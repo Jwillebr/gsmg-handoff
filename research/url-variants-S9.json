@@ -1,0 +1,76 @@
+{
+  "id": "S9-2026-11-28",
+  "auditedAt": "2026-11-28T20:59:02.3399588Z",
+  "generatorSha256": "f2a033fa8afcc8f1a3b374dd97f46e7be9583b91dc2623cf19284d957327d8ec",
+  "s6Sha256": "628e1d7f00be6d989ac8243f91222b30ce9ed8128f2898c2a8deb9b85591d705",
+  "method": "Six read-only GETs: original URL, four exact byte-21 variants, and unrelated route control. No redirects followed, forms submitted or URL-wide scan.",
+  "results": [
+    {
+      "name": "baseline",
+      "url": "https://gsmg.io/theseedisplanted",
+      "status": 200,
+      "bytes": 832,
+      "bodySha256": "7cb766d406008a397f8ae32b3a38ca68b42724bb07b3481deb84baad5c725183",
+      "contentType": "text/html; charset=utf-8",
+      "location": "",
+      "hasForm": true,
+      "hasTextarea": false
+    },
+    {
+      "name": "marker-parity-flip",
+      "url": "https://gsmg.io/theseedisplaoted",
+      "status": 404,
+      "bytes": 9,
+      "bodySha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788",
+      "contentType": "text/plain; charset=utf-8",
+      "location": "",
+      "hasForm": false,
+      "hasTextarea": false
+    },
+    {
+      "name": "offwhite-bit-flip",
+      "url": "https://gsmg.io/theseedispla~ted",
+      "status": 404,
+      "bytes": 9,
+      "bodySha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788",
+      "contentType": "text/plain; charset=utf-8",
+      "location": "",
+      "hasForm": false,
+      "hasTextarea": false
+    },
+    {
+      "name": "marked-byte-delete",
+      "url": "https://gsmg.io/theseedisplated",
+      "status": 404,
+      "bytes": 9,
+      "bodySha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788",
+      "contentType": "text/plain; charset=utf-8",
+      "location": "",
+      "hasForm": false,
+      "hasTextarea": false
+    },
+    {
+      "name": "marked-byte-uppercase",
+      "url": "https://gsmg.io/theseedisplaNted",
+      "status": 404,
+      "bytes": 9,
+      "bodySha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788",
+      "contentType": "text/plain; charset=utf-8",
+      "location": "",
+      "hasForm": false,
+      "hasTextarea": false
+    },
+    {
+      "name": "unrelated-control",
+      "url": "https://gsmg.io/gsmg-research-control-20261128",
+      "status": 404,
+      "bytes": 9,
+      "bodySha256": "4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788",
+      "contentType": "text/plain; charset=utf-8",
+      "location": "",
+      "hasForm": false,
+      "hasTextarea": false
+    }
+  ],
+  "limitation": "Tests only these exact live paths at this time. Error or matching response bodies do not disprove every interpretation of S6 or establish historical behavior."
+}

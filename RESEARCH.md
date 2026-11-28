@@ -6,15 +6,16 @@ Continue investigating the public GSMG puzzle's remaining Cosmic Duality lock.
 The handoff is in `index.html`; its statements about earlier attempts are
 inherited reports, not independently reproduced results in this checkout.
 
-The existing worker runs from `C:\Users\Jake.Willebrandt\Downloads\Worker data`.
-Do not restart it or change its inputs during a run. `sync_progress.ps1` copies
+Worker files are in `C:\Users\Jake.Willebrandt\Downloads\Worker data`.
+Preserve their inputs and do not start duplicate sweeps. `sync_progress.ps1` copies
 only its progress log into this repo and pushes it every five minutes.
 The dictionary worker and recurring research are separate processes.
 
 As of 2026-11-28 14:58:44 EST, the original v1 dictionary sweep is complete
 with no reported hit (370,165 candidate lines / 4,446,144 total decryptions).
 Local `Downloads\Worker data\gsmg_worker.ps1` is now a separate v2 with resume
-support; the repo retains v1. Existing v2 is still running. Do not restart a
+support; the repo retains v1. V2 later stopped at checkpoint 128,000 (see S9).
+Do not automatically restart a
 completed sweep, duplicate the resume implementation, or change its inputs.
 See S8 below for version/input fingerprints and the completion-count audit.
 
@@ -80,6 +81,10 @@ See S8 below for version/input fingerprints and the completion-count audit.
    but different bits within that byte. Use this as a constraint when reviewing
    instructions, not as an instruction to flip/delete n. Keep zero-based
    spiral index 163 distinct from one-based 164. No password is established.
+   S9 tests the direct URL-mutation interpretation: n-to-o, n-to-tilde,
+   deletion, and uppercase all return the same 404 body as an unrelated
+   control while the original path works. Do not repeat this route family
+   or broaden into URL guessing without an independently decoded path.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
@@ -608,3 +613,31 @@ candidate requires verification without disclosing it.
   `research/dictionary-completion-S8.json`. Runtime 2,249 ms. This audit adds no
   candidate sweep or new plaintext. Existing v2 continues; research should now
   prioritize a source-supported new hypothesis over another identical dictionary.
+
+## 2026-11-28 15:59 EST: bounded live route test S9; v2 stopped
+
+- Tested one independently falsifiable interpretation of S6: whether changing
+  its selected byte opens a different live puzzle route. Six read-only GETs,
+  with no redirect following or form submissions: original path, byte-21
+  parity flip n->o, off-white-bit flip n->tilde, byte deletion, uppercase N,
+  and one unrelated control. This is a bounded source-based hypothesis, not
+  a general URL scan or another passphrase family.
+- [Original route](https://gsmg.io/theseedisplanted) returns HTTP 200, 832-byte
+  HTML containing a form. All four variants return HTTP 404 with the same
+  nine-byte body as the unrelated control, SHA-256
+  `4641333e9699e25eb72091a08cb77797c8822281e360d7cf88894c413fa6c788`.
+  Tested paths: `/theseedisplaoted`, `/theseedispla~ted`, `/theseedisplated`,
+  `/theseedisplaNted`. There is no new route in this family. This does not
+  establish historical behavior or disprove every non-URL reading of S6.
+- Reproducer and exact live URLs/statuses/body fingerprints/content checks:
+  `research/audit-url-variants.ps1`, `research/url-variants-S9.json`, retrieval
+  2026-11-28 at 20:59 UTC. Response bodies stay in ignored local
+  `.gsmg-private/routes-S9/`. No AES candidates or new plaintext/keys.
+- Read-only process inspection now shows v2 PID 48288 is absent; sync PID
+  22608 remains active. Last v2 log checkpoint is 128,000 physical lines /
+  1,538,994 decryptions at 15:45:11, and `resume.txt` contains 128000. No new
+  v2 completion line or FOUND.txt was observed. Reason for stopping is unknown;
+  do not call it a crash without evidence. This automation did not stop or
+  restart it. Original v1's full dictionary sweep was already completed as
+  recorded in S8. Source-based research remains active, so no duplicate
+  dictionary process was started. Sync last reported success at 15:54:14.
