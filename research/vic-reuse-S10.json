@@ -1,0 +1,42 @@
+{
+  "id": "S10-L6-2026-11-28",
+  "generatedAt": "2026-11-28T21:58:41.950Z",
+  "generatorSha256": "d83bd7d4d2d599d3e1d28c72333962ae310c2ca5715ceaed997c8627683f7f46",
+  "sourceUtf8Sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "historicalArchiveSha256": "ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875",
+  "method": "Reuse solved phase3.2 straddling checkerboard, row prefixes 1/4, 28-slot square; map a-i to digits1..9; no new key search, zero insertion, reversal, or board permutations",
+  "positiveControl": {
+    "cipherEnvelopeSha256": "9d172dc017034564b40eb381fa61e31421f509a08430864c77ccf86cfc8fe784",
+    "stagePlaintextSha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+    "decodedInstructionSha256": "878b7afacc9e35412e76b8506cc8297fa5aeba5381e108dc421b71a0ab8993d8",
+    "matchesKnownInstruction": true
+  },
+  "square": "FUBCDORA.LETHINGKYMVPS.JQZXW",
+  "prefixes": [
+    "1",
+    "4"
+  ],
+  "materials": [
+    {
+      "name": "dbbi",
+      "sourceLength": 91,
+      "digitsSha256": "baada508a1913cf2dc19eb508dd43aa768af149ab0854bfda264a720910c6f61",
+      "decodedLength": 84,
+      "decodedSha256": "97bddfc389a05e3432882471b7b1aa840345a1015331c41fed6cb19b2cfc4e1b",
+      "clueSubstrings": []
+    },
+    {
+      "name": "faed",
+      "sourceLength": 570,
+      "digitsSha256": "a5b7bfaeb6da44df94ec216a791ae3b68801561f4f875f442202dbbf48f5536f",
+      "decodedLength": 482,
+      "decodedSha256": "cc50f34ae6b961e00f01a467c0cef31add075d5db9af391062c3064386ae0f31",
+      "clueSubstrings": []
+    }
+  ],
+  "candidates": 8,
+  "candidateSha256": "94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c",
+  "candidateLocation": ".gsmg-private/vic-L6/candidates.txt",
+  "variants": "Direct checkerboard outputs upper/lowercase, raw/SHA256 UTF8-hex, against target envelopes; no previous candidate duplicates",
+  "limitation": "Direct VIC reuse has been proposed in community research. This is a bounded independent verification with a positive control, not a newly discovered broad search space. Mapping to letters alone does not establish meaningful text."
+}

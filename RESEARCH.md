@@ -60,6 +60,10 @@ See S8 below for version/input fingerprints and the completion-count audit.
    L5 now directly gates the full S5 transform, its prefix-stripped remainder
    and alternating channels as raw/hashed passphrases, without a verified hit.
    Do not repeat that construction or treat its one binary padding hit as proof.
+   S10/L6 validates the historical VIC checkerboard on the actual decrypted
+   phase3.2 number, then tests direct reuse on DBBI/FAED. All eight resulting
+   password variants fail the AES gate. Do not repeat this direct board reuse;
+   another board, zero insertion or transposition needs source justification.
 2. Choose one justified, bounded experiment from actual source structure.
    Simple double/triple hashes (L1) and round-robin interleaving (L2) are already
    tested. Treat byte-140 and community suggestions as hypotheses until
@@ -641,3 +645,42 @@ candidate requires verification without disclosing it.
   restart it. Original v1's full dictionary sweep was already completed as
   recorded in S8. Source-based research remains active, so no duplicate
   dictionary process was started. Sync last reported success at 15:54:14.
+
+## 2026-11-28 16:59 EST: historical checkerboard positive control and direct reuse S10/L6
+
+- Tested a specific source-supported cipher reuse: the solved phase3.2
+  straddling checkerboard with row prefixes 1/4 and 28-slot alphabet
+  `FUBCDORA.LETHINGKYMVPS.JQZXW`, applied to the two unresolved runs after
+  the page's a-i -> digits1..9 substitution. No new board search or zero
+  insertion is performed. Community research has already proposed this
+  family; this is a small independent regression with an authenticated positive
+  control, not a claim of a new broad frontier.
+- Positive control: decrypted the exact historical phase3.2 envelope using
+  its verified solved password/KDF, checked its known plaintext SHA-256,
+  extracted its actual numeric line, and reproduced the documented instruction
+  about the keys belonging to half/better half. Instruction SHA-256:
+  `878b7afacc9e35412e76b8506cc8297fa5aeba5381e108dc421b71a0ab8993d8`.
+  Thus the decoder is validated by a real solved-stage output rather than
+  interpreting arbitrary letters as successful plaintext.
+- Applying that fixed decoder to DBBI produces 84 letters/punctuation and
+  FAED produces 482. Neither contains any of the explicitly checked clue
+  substrings PASSWORD/PRIVATEKEY/BITCOIN/MATRIX/ENTER/HALF/HASH/GSMG. Absence
+  of those substrings alone is not a general language or cipher rejection.
+- Actual gate: test both outputs uppercase/lowercase, raw/SHA-256 UTF-8 hex,
+  removing all L1..L5 overlaps. Eight distinct passwords / 48 decryptions
+  across three targets and SHA-256/MD5 EVP; zero valid-padding outputs,
+  zero review flags or target-key matches. No solution is confirmed.
+- Reproducer with hand-derived checkerboard fixtures:
+  `research/generate-vic-reuse-batch.cjs`. Full source/positive-control/input
+  hashes and settings: `research/vic-reuse-S10.json`; completed checkpoint:
+  `research/checkpoint-L6.json`. Exact candidate strings remain private at
+  `.gsmg-private/vic-L6/candidates.txt`, SHA-256
+  `94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c`.
+- Sources: the pinned
+  [historical-stage archive](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md)
+  and authenticated
+  [creator-hosted Salphaseion snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  saved 2026-11-27; exact input fingerprints are checked/recorded in the artifact.
+- Source-worker log remains at its last v2 checkpoint of 128,000 (15:45:11).
+  No worker was launched, restarted, or modified; the original v1 full sweep
+  remains complete. No new user action from this bounded research result.
