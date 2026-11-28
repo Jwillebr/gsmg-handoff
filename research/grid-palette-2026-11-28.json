@@ -1,0 +1,22 @@
+{
+  "source": "https://gsmg.io/img/follow_the_white_rabbit.png",
+  "auditedAt": "2026-11-28T18:02:42.8022539Z",
+  "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+  "method": "Exact RGB census; fefefe cell coordinates are zero-based row,column on 25px cells.",
+  "palette": {
+    "fff200": 5625,
+    "ffffff": 52200,
+    "000000": 54675,
+    "3f48cc": 9375,
+    "fefefe": 625
+  },
+  "offWhiteCells": {
+    "7,4": 625
+  },
+  "offWhiteBoundsZeroBased": {
+    "maxY": 199,
+    "minY": 175,
+    "minX": 100,
+    "maxX": 124
+  }
+}

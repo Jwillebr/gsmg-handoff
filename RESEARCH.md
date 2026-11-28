@@ -68,6 +68,11 @@ The dictionary worker and recurring research are separate processes.
    more matrix dimensions or operations, require an additional source-supported
    constraint or independently testable prediction. Arbitrary word fragments
    from a 7x12/Hill interpretation are not validation. Do not repeat S3 or L3.
+   S6 adds a concrete cross-artifact relation: the unique off-white grid cell
+   and the 84-cell parse's sole marker mismatch both select URL byte 21 (n),
+   but different bits within that byte. Use this as a constraint when reviewing
+   instructions, not as an instruction to flip/delete n. Keep zero-based
+   spiral index 163 distinct from one-based 164. No password is established.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
@@ -485,3 +490,39 @@ candidate requires verification without disclosing it.
 - No new external claims used. Inputs remain the source-verified FAED stream
   from the [creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
   and the explicitly documented S5 transform. Source provenance is unchanged.
+
+## 2026-11-28 13:03 EST: off-white/DBBI byte relation S6; two worker processes
+
+- Tested whether the independently measurable off-white pixel anomaly points
+  to the same decoded byte as the earlier DBBI marker disagreement. Exact RGB
+  census of the authenticated original 350x350 grid gives five colours: black
+  54,675 pixels, white 52,200, blue 9,375, yellow 5,625, off-white `fefefe` 625.
+  All off-white pixels occupy one complete 25x25 cell, zero-based row 7/col 4
+  (one-based row 8/col 5), bounding box x100..124/y175..199.
+- Following the already verified CCW spiral places that cell at zero-based
+  bit index 163 / one-based index 164, byte 21, bit 4 (1-based, MSB first).
+  That byte is `n` in the original URL. The sole 84-cell DBBI marker mismatch
+  is marker/byte 21, at prime-slot 73, comparing the marker's LSB parity.
+  Thus the two features point to the same byte, not the same bit. The 83-cell
+  parse has this disagreement plus a second one at byte 23.
+- This is a descriptive relation within previously selected models, not a
+  new significance test or proof of intended encoding. It does not determine
+  whether a byte is to be flipped, deleted, zeroed or used as an index. In
+  particular, index 163 being prime uses a different indexing convention from
+  the one-based DBBI prime slots; do not silently merge those conventions.
+  No AES candidates or confirmed plaintext in this run.
+- Reproducers: `research/extract-grid-palette.ps1`,
+  `research/audit-byte-bridge.cjs`. Exact palette, coordinates, source hashes
+  and both parse comparisons: `research/grid-palette-2026-11-28.json`,
+  `research/byte-bridge-S6.json`. Input is the previously authenticated
+  [creator-hosted grid](https://gsmg.io/img/follow_the_white_rabbit.png),
+  saved 2026-11-27 with SHA-256 `5e8d84b8...90d204f` (full hash in artifacts).
+- Read-only process inspection now confirms two CPU-active PowerShell
+  processes whose command line launches `gsmg_worker.ps1`: original PID 28188
+  and PID 48288, created 2026-11-28 at 12:03:01. The shared log interleaves a
+  316,000-word / 3,795,234-decryption trajectory (13:02:05) and a 37,000-word /
+  446,994-decryption trajectory (13:01:21). Do not interpret this file as a
+  single run or infer resets by looking at its last line alone. The exact
+  writer of each entry is not PID-tagged. This research did not launch or
+  terminate either worker; both are preserved along with sync PID 22608.
+  A future logging revision should identify the run/PID to avoid ambiguity.

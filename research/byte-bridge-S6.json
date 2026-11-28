@@ -1,0 +1,57 @@
+{
+  "id": "S6-2026-11-28",
+  "auditedAt": "2026-11-28T18:02:43.015Z",
+  "generatorSha256": "478d6116a4478fb2b048aa02413a4e10ab8fe300590177d624c5c8f7e4d3b0d3",
+  "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "offWhite": {
+    "rowZeroBased": 7,
+    "columnZeroBased": 4,
+    "rowOneBased": 8,
+    "columnOneBased": 5,
+    "pixels": 625,
+    "spiralIndexZeroBased": 163,
+    "spiralIndexOneBased": 164,
+    "byteIndexZeroBased": 20,
+    "byteIndexOneBased": 21,
+    "bitWithinByteOneBased": 4,
+    "decodedCharacter": "n",
+    "characterCode": 110
+  },
+  "comparisons": [
+    {
+      "cells": 84,
+      "markerDifferences": [
+        {
+          "markerIndex": 21,
+          "prime": 73,
+          "dbbi": "B",
+          "grid": "Y"
+        }
+      ],
+      "includesOffWhiteByte": true,
+      "onlyMismatchIsOffWhiteByte": true
+    },
+    {
+      "cells": 83,
+      "markerDifferences": [
+        {
+          "markerIndex": 21,
+          "prime": 73,
+          "dbbi": "B",
+          "grid": "Y"
+        },
+        {
+          "markerIndex": 23,
+          "prime": 83,
+          "dbbi": "Y",
+          "grid": "B"
+        }
+      ],
+      "includesOffWhiteByte": true,
+      "onlyMismatchIsOffWhiteByte": false
+    }
+  ],
+  "exactRelation": "The unique off-white cell and the sole mismatch of the 84-cell DBBI color-marker alignment select the same URL byte (21). They select different bits within that byte.",
+  "caveats": "Descriptive relation in previously selected models, not an independent statistical significance claim or proof of intended encoding. Zero-based spiral index 163 and one-based 164 must not be mixed. No instruction to flip/delete/zero the byte has been established; no AES candidate or plaintext is validated."
+}
