@@ -39,6 +39,13 @@ See S8 below for version/input fingerprints and the completion-count audit.
 
 ## Next research run
 
+S11 now supplies the raw public Telegram export locally, with a verified Git
+blob hash, for bounded source-context checks. Prefer original record context
+over another recipe from a later digest. Next inspect the surrounding records
+for creator-attributed #1837 and #5966/#5969 before using their numbers/primes
+as cipher operands. The #8446 binary hint is an unspaced 161-character string,
+not seven explicit fields; do not present a seven-key/XOR recipe as its text.
+
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
    Source authentication is complete for the two page blobs: direct PowerShell
@@ -684,3 +691,28 @@ candidate requires verification without disclosing it.
 - Source-worker log remains at its last v2 checkpoint of 128,000 (15:45:11).
   No worker was launched, restarted, or modified; the original v1 full sweep
   remains complete. No new user action from this bounded research result.
+
+## 2026-11-28 17:59 EST: original-record binary-hint provenance audit S11
+
+- Retrieved the community-hosted
+  [Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json):
+  31,347,583 bytes, 61,798 messages; Git blob
+  `a7fabadb52f4ddc13c25c0639cd6b1217ddd4581`, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  Stored only at `.gsmg-private/sources/telegram-puzzle-2026-09-13.json`.
+- Independently decoded creator-attributed record #8446 (2023-02-23): reverse
+  its entire 1,288-bit stream, then read eight-bit ASCII. Result: 161 lowercase
+  letters with **no field or word separators**, SHA-256
+  `d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018`.
+  Reply #8448 in the same export byte-matches this independent decode.
+- The known fragments `yellowblueprimes`, `matrixsumlist`,
+  `lastwordsbeforearchichoice`, `yinyang` occur at offsets 0,16,29,55. The
+  message contains no literal XOR, MD5, or secondanswer instruction. This
+  does not forbid an operation, but seven-operand recipes and word boundaries
+  are interpretations rather than encoded field boundaries.
+- Reproducer and attribution/date/reply fingerprints:
+  `research/audit-hint-provenance.cjs`, `research/hint-provenance-S11.json`.
+  Full decoded text remains local. The mirror authenticates retrieved bytes,
+  not Telegram authorship or original edit history; matching records in one
+  export are not independent archives. No AES batch, plaintext or key confirmed.
+- Worker checkpoint remains 128,000. No worker or inputs were changed.

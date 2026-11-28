@@ -1,0 +1,134 @@
+{
+  "id": "S11-2026-11-28",
+  "auditedAt": "2026-11-28T22:58:39.978Z",
+  "generatorSha256": "91d8d598f7857115fb473f3bf844283e9ae4eec7fe2fa5eb01149a3199cab510",
+  "source": {
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "gitBlobSha": "a7fabadb52f4ddc13c25c0639cd6b1217ddd4581",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "bytes": 31347583,
+    "chatName": "GSMG Puzzle Solvers",
+    "messageCount": 61798,
+    "status": "community-hosted export of attributed messages; not cryptographic authentication of Telegram authorship or original edit history"
+  },
+  "hint": {
+    "id": 8446,
+    "sourceLocalDate": "2023-02-23T18:20:03",
+    "utcFromUnix": "2023-02-23T23:20:03.000Z",
+    "edited": "2023-12-02T17:47:40",
+    "textSha256": "db5584dc1a7a24d4d8d219192deeed03e7d41a70d5e322fc430ba61d9fa9c375",
+    "textLength": 1448,
+    "attributedDisplayName": "Jrk Bgrt",
+    "attributedAccountId": "user9815232",
+    "binaryGroups": 161,
+    "bits": 1288
+  },
+  "decode": {
+    "method": "Remove group whitespace, reverse the entire bitstream, then decode 8-bit ASCII",
+    "length": 161,
+    "sha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018",
+    "containsOnlyUnspacedLowercaseLetters": true,
+    "hasExplicitWordOrFieldSeparators": false,
+    "knownClueLocations": [
+      {
+        "fragment": "yellowblueprimes",
+        "indexZeroBased": 0,
+        "occurrences": 1
+      },
+      {
+        "fragment": "matrixsumlist",
+        "indexZeroBased": 16,
+        "occurrences": 1
+      },
+      {
+        "fragment": "lastwordsbeforearchichoice",
+        "indexZeroBased": 29,
+        "occurrences": 1
+      },
+      {
+        "fragment": "yinyang",
+        "indexZeroBased": 55,
+        "occurrences": 1
+      }
+    ],
+    "startsWithConcatenatedFourKnownClues": true,
+    "explicitLiteralStrings": {
+      "xor": false,
+      "md5": false,
+      "secondanswer": false
+    }
+  },
+  "reply": {
+    "id": 8448,
+    "sourceLocalDate": "2023-02-24T22:58:12",
+    "utcFromUnix": "2023-02-25T03:58:12.000Z",
+    "edited": null,
+    "textSha256": "c0616bd05c97e7c56e83aa6579881e68ef1fe14a97bc2de4ba540f148f6add41",
+    "textLength": 178,
+    "independentlyDecodedBytesMatchReplyText": true,
+    "sameExportOnly": true
+  },
+  "contextualRecordMetadata": [
+    {
+      "id": 5966,
+      "sourceLocalDate": "2021-03-01T06:34:42",
+      "utcFromUnix": "2021-03-01T11:34:42.000Z",
+      "edited": "2025-09-08T18:33:25",
+      "textSha256": "7840883ac2ba37d9c71b7aa6c66cf211fca26114eedadf080ec01cc99dbd5b3d",
+      "textLength": 36,
+      "attributedToSameAccount": true,
+      "replyToMessageId": null
+    },
+    {
+      "id": 5969,
+      "sourceLocalDate": "2021-03-01T06:35:15",
+      "utcFromUnix": "2021-03-01T11:35:15.000Z",
+      "edited": null,
+      "textSha256": "46af598dae055ccd3bf29ab03a9ea3281d478a3e4e9caaace5c0738be9def4ad",
+      "textLength": 66,
+      "attributedToSameAccount": true,
+      "replyToMessageId": null
+    },
+    {
+      "id": 8000,
+      "sourceLocalDate": "2021-12-26T15:18:32",
+      "utcFromUnix": "2021-12-26T20:18:32.000Z",
+      "edited": "2026-02-15T19:29:51",
+      "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8",
+      "textLength": 355,
+      "attributedToSameAccount": true,
+      "replyToMessageId": null
+    },
+    {
+      "id": 8311,
+      "sourceLocalDate": "2022-12-11T10:30:38",
+      "utcFromUnix": "2022-12-11T15:30:38.000Z",
+      "edited": null,
+      "textSha256": "fd8872ae8a952f5e952e02e55bebe876b7c16c2af391cb3c4c9efec6be02092a",
+      "textLength": 26,
+      "attributedToSameAccount": true,
+      "replyToMessageId": 8310
+    },
+    {
+      "id": 8328,
+      "sourceLocalDate": "2023-01-08T23:52:11",
+      "utcFromUnix": "2023-01-09T04:52:11.000Z",
+      "edited": null,
+      "textSha256": "c4cc8cdd60cfcb1e7cae23da4c2e43554e48a24e0b6bc17fe0a71f406a83c959",
+      "textLength": 51,
+      "attributedToSameAccount": true,
+      "replyToMessageId": null
+    },
+    {
+      "id": 8483,
+      "sourceLocalDate": "2023-04-07T22:53:03",
+      "utcFromUnix": "2023-04-08T02:53:03.000Z",
+      "edited": "2026-02-16T12:24:25",
+      "textSha256": "0351c0c22a530cc956cdb3af4b79bd8ca1448d6de0f0f01280e0fa57ddcaaf3d",
+      "textLength": 6,
+      "attributedToSameAccount": true,
+      "replyToMessageId": 8448
+    }
+  ],
+  "limitations": "Word boundaries and seven-ingredient recipes are interpretations, not explicit fields in this binary message. Absence of an operator name does not rule it out, but cannot be cited as the creator prescribing it. Edited metadata alone does not prove a textual change. Full export and decoded text remain local."
+}
