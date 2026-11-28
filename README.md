@@ -48,3 +48,13 @@ checkpoint. Changed candidate files, targets, or tester code require a new
 checkpoint. Each password is tested on all three targets with SHA-256 and MD5
 derivation. Keep possible solutions in `.gsmg-private/`, which Git ignores.
 Valid padding or a text-review flag alone does not establish a solution.
+
+For every padding-valid result, run `node research/verify-padding-results.cjs`
+with that batch's checkpoint filename. It independently reproduces the bytes
+with OpenSSL and checks for structured Bitcoin keys matching the puzzle address.
+The key check is entirely offline and prints no candidate secrets. Its tests use
+four public Bitcoin Core WIF/address fixtures:
+
+```powershell
+node --test research/key-material.test.cjs
+```

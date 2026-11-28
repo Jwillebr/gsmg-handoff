@@ -1,0 +1,152 @@
+{
+  "id": "S7-2026-11-28",
+  "auditedAt": "2026-11-28T18:59:25.370Z",
+  "target": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+  "generatorSha256": "b20379727618e37a7aedc6b34d1789d3f2f906b5594d615b0c41cd6c5d710c02",
+  "validatorSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b",
+  "method": "Offline WIF Base58Check/mainnet/scalar checks and secp256k1 P2PKH target comparison; standalone 64-hex tokens and exactly 32-byte plaintext also tested in both pubkey encodings",
+  "totals": {
+    "recordsChecked": 12,
+    "syntacticWifTokens": 0,
+    "validWifTokens": 0,
+    "hexKeyTokens": 0,
+    "rawKeyTokens": 0,
+    "structuredKeyCandidates": 0,
+    "puzzleMatches": 0
+  },
+  "records": [
+    {
+      "batch": "1be9d71b0572062cc0a0b58841662dec38d73540a1c9a7e0adf4ff8717f25953",
+      "file": "18-phase32end-sha256.json",
+      "plaintextSha256": "9c8298ec91dade6c385091a3f53833da21b24bea6cf042cac41ab945911c3675",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6861da08182ec786a31b15a70b1a8baf4537b1723bf872a1f100d4ca4adc866b",
+      "file": "26-salphaseion-md5.json",
+      "plaintextSha256": "e981514060ee40fe6ea1cb1682ffda5fc677a110e4114f2cf788c0bd3b0a3bc2",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "124-salphaseion-md5.json",
+      "plaintextSha256": "11bd4a3770d5d35e7046f7096bcaec57afcf5c2d2ac12c5129a182d3604a5413",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "159-salphaseion-sha256.json",
+      "plaintextSha256": "cdec9a23dedc6c2651a8c1a0a6abbbc1d0075fcb431481ef80b875ae26b74787",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "17-cosmic-md5.json",
+      "plaintextSha256": "e882c3e1c8cac3afa8dae197023ecd35aa363b8900ef51160829d15d3c901ced",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "40-phase32end-sha256.json",
+      "plaintextSha256": "778503dfc1adb62f1de054af4328f042b483192554839b035ecbb6f2914ba4b6",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "76-cosmic-sha256.json",
+      "plaintextSha256": "04fd0e9f2dc937424a1bb763809f8220eb0c0f56a789b7ff8a93a85df96efea4",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba",
+      "file": "90-salphaseion-md5.json",
+      "plaintextSha256": "c2f4e9df55cfb17f57444b2c331a6dd96923001f864d11b31e2a397ccfe97dda",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "b890251745dece7ce9e1652150a3fe94a6951e0fe8b223ef9370cd8b0fd68c5f",
+      "file": "130-cosmic-md5.json",
+      "plaintextSha256": "f9ce12a845a1d320f3a73495efe809a6a362b3d23db0cf8891747d714c93ea75",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "b890251745dece7ce9e1652150a3fe94a6951e0fe8b223ef9370cd8b0fd68c5f",
+      "file": "32-cosmic-md5.json",
+      "plaintextSha256": "06169fbf3fba82fb4ea3f8b458fee989458f72d4e42a0d2d8d559a1443380b9c",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "b890251745dece7ce9e1652150a3fe94a6951e0fe8b223ef9370cd8b0fd68c5f",
+      "file": "36-salphaseion-md5.json",
+      "plaintextSha256": "5166d7d3becda8af827afb64720c18cfbee715f2fecfde307ea9447a2f6f7152",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    {
+      "batch": "f56b4fa16547332dfc460e1228f1d8f4c72087f7b3c0befe00f23d09d237257a",
+      "file": "1-salphaseion-sha256.json",
+      "plaintextSha256": "4b6b273008eae0b2569407524e879a103f3f567d516ef4e4368f9da8287c9072",
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    }
+  ],
+  "limitation": "Only structured whole keys and text tokens are checked, not arbitrary binary windows or all encodings. Matching a known funded target is stronger evidence than checksum or printable text; this scan makes no network calls or transactions."
+}

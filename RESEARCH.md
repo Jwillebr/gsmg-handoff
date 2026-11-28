@@ -76,6 +76,10 @@ The dictionary worker and recurring research are separate processes.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
+   Run `verify-padding-results.cjs` on each new batch: it now independently
+   decrypts with OpenSSL and validates structured Bitcoin keys offline against
+   the exact puzzle address. Checksum-valid WIF or readable text alone is not
+   enough; preserve any candidate secret locally for verification and review.
 
 ## Recording rules
 
@@ -526,3 +530,40 @@ candidate requires verification without disclosing it.
   writer of each entry is not PID-tagged. This research did not launch or
   terminate either worker; both are preserved along with sync PID 22608.
   A future logging revision should identify the run/PID to avoid ambiguity.
+
+## 2026-11-28 14:00 EST: offline target-key validation S7
+
+- Added a stronger exact validation gate for future automated research.
+  `research/key-material.cjs` verifies mainnet WIF Base58Check, compression
+  marker, private-scalar range, secp256k1 public-key derivation, and P2PKH
+  address against the known puzzle target. Standalone 64-hex text tokens and
+  exactly 32-byte plaintexts are also checked in both public-key encodings.
+  A valid checksum or plausible key that misses the target is not a solve.
+  No network calls, signatures, transactions or candidate secrets are emitted.
+- `node --test research/key-material.test.cjs`: three tests passed. These
+  compare four independent public compressed/uncompressed WIF/address vectors
+  from [Bitcoin Core's own tests](https://github.com/bitcoin/bitcoin/blob/master/src/test/key_tests.cpp),
+  retrieved 2026-11-28, source blob
+  `ba37ce0f687ba2b34e579326df41e6f25eaf562a`. Additional cases reject bad
+  checksums and zero/out-of-range scalars and distinguish a valid fixture's
+  address from the puzzle target. Fixtures are public software test data,
+  not puzzle-derived private material.
+- Bounded experiment: apply the validator to all 12 cached padding-valid
+  results from completed batches. Zero syntactic WIF tokens, zero valid WIFs,
+  zero standalone hex/exact-32-byte key candidates, and zero puzzle-address
+  matches. This audits existing outputs without repeating AES sweeps. It does
+  not test arbitrary sliding binary windows or every possible key encoding.
+- Reproducer: `research/audit-cached-key-material.cjs`. Public aggregate report
+  and per-record plaintext fingerprints (no plaintext or passwords):
+  `research/cached-key-material-S7.json`. Source fingerprints ensure the
+  validator/report can be tracked. All underlying candidate outputs stay in
+  ignored local storage.
+- Integrated this gate into `research/verify-padding-results.cjs` so future
+  batches automatically get the additional target check after the independent
+  OpenSSL comparison. Tested integration on L5's one binary padding result:
+  byte-match true, zero structured keys, zero target matches. Core tester and
+  checkpoint manifests are unchanged; no completed candidate batch was rerun.
+- Source log shows the existing interleaved trajectories at 340,000 words /
+  4,083,234 decryptions (13:54:04), and 67,000 words / 806,994 decryptions
+  (13:56:11). No new reset inference and no worker/input changes. No confirmed
+  solution or new user action from this run.
