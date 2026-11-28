@@ -1,0 +1,61 @@
+{
+  "id": "S8-2026-11-28",
+  "auditedAt": "2026-11-28T20:02:28.599Z",
+  "generatorSha256": "6d33caea7ab1e47d52e32625c5a3c415b2faf040bce4ccef322380e49f013d8e",
+  "inputs": {
+    "repoV1ScriptSha256": "8ecf127e4f987981437b79a06fcec512de26dd1a8fbe0e485c735ef0a24acb6a",
+    "currentLocalScriptSha256": "6d8e5004ccd0c505ebff41d546d8353e03cc9ab3e6c4e7ffccbd8ee74b4d87dd",
+    "wordlistSha256": "f21f7ef95fc8612a61fa4192f875c29dcb49dae9fc06e5268c203b8239fbf79c",
+    "repoWordlistSha256": "f21f7ef95fc8612a61fa4192f875c29dcb49dae9fc06e5268c203b8239fbf79c",
+    "normalizedWordlistsMatch": true,
+    "scriptVersionsDiffer": true
+  },
+  "recipe": {
+    "targets": [
+      {
+        "name": "cosmic",
+        "sha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ],
+    "tokenCount": 20,
+    "coreCount": 6,
+    "singles": 234,
+    "pairs": 2280,
+    "triples": 720,
+    "wordlistPhysicalLines": 370167,
+    "candidateLines": 370165,
+    "blankLines": 0,
+    "commentLines": 2,
+    "variantHistogram": {
+      "4": 370106,
+      "6": 11,
+      "10": 48
+    },
+    "variantCount": 1480970,
+    "wordlistDecryptions": 4442910,
+    "totalExpectedDecryptions": 4446144
+  },
+  "completion": {
+    "logLine": "ALL PHASES COMPLETE, tried=4446144, NO HIT. 11/28/2026 14:58:44",
+    "reportedDecryptions": 4446144,
+    "countMatchesExpected": true,
+    "reportedCandidateLines": 370165,
+    "candidateLineCountMatches": true
+  },
+  "currentLocalVersion": {
+    "resumeHeaderPresent": true,
+    "resumeCheckpointPresent": true,
+    "resumeLine": 101000,
+    "targetEnvelopesMatchVerifiedRepo": true
+  },
+  "elapsedMs": 2249,
+  "limitations": "Counts are reconstructed against current snapshots, not a tamper-proof per-candidate execution record. No proof inputs stayed fixed throughout the historical run. V1 uses a printable heuristic without PKCS7 validation. No success is inferred from arithmetic agreement; no workers or inputs were changed."
+}

@@ -11,6 +11,13 @@ Do not restart it or change its inputs during a run. `sync_progress.ps1` copies
 only its progress log into this repo and pushes it every five minutes.
 The dictionary worker and recurring research are separate processes.
 
+As of 2026-11-28 14:58:44 EST, the original v1 dictionary sweep is complete
+with no reported hit (370,165 candidate lines / 4,446,144 total decryptions).
+Local `Downloads\Worker data\gsmg_worker.ps1` is now a separate v2 with resume
+support; the repo retains v1. Existing v2 is still running. Do not restart a
+completed sweep, duplicate the resume implementation, or change its inputs.
+See S8 below for version/input fingerprints and the completion-count audit.
+
 ## 2026-11-27: initial local audit
 
 - Worker process was present. Latest source-log checkpoint observed during setup:
@@ -567,3 +574,37 @@ candidate requires verification without disclosing it.
   4,083,234 decryptions (13:54:04), and 67,000 words / 806,994 decryptions
   (13:56:11). No new reset inference and no worker/input changes. No confirmed
   solution or new user action from this run.
+
+## 2026-11-28 15:03 EST: original dictionary completion and coverage audit S8
+
+- The shared log now reports `wordlist done (370165 words)` and
+  `ALL PHASES COMPLETE, tried=4446144, NO HIT` at 14:58:44 EST. Original worker
+  PID 28188 is no longer present; v2 PID 48288 and sync PID 22608 remain.
+  This is a completed bounded sweep, not a puzzle solution. Do not restart it.
+- Reconstructed the v1 recipe's exact attempt counts from the current script
+  and wordlist snapshots without running AES again. Twenty clue tokens give
+  234 single-token decryptions, 2,280 pair decryptions, and 720 triple
+  decryptions. Of 370,167 physical wordlist lines, two are comments and
+  370,165 are candidates. Their variant-count histogram is 370,106 lines with
+  4 variants, 11 with 6, and 48 with 10: 1,480,970 variant invocations times
+  three targets = 4,442,910 wordlist decryptions. Add token phases to obtain
+  **4,446,144**, exactly matching the completion log. These are invocations,
+  not a globally deduplicated count of distinct passwords.
+- Source and repository wordlist bytes match exactly, SHA-256
+  `f21f7ef95fc8612a61fa4192f875c29dcb49dae9fc06e5268c203b8239fbf79c`.
+  Arithmetic agreement supports the reported coverage but is not a tamper-proof
+  per-candidate record or proof the inputs stayed unchanged during execution.
+  V1's no-hit result uses its printable heuristic without PKCS#7 validation;
+  it does not exhaust arbitrary binary plaintexts, other KDFs, or other inputs.
+- Read-only inspection identifies the active local script as **v2 with RESUME**,
+  changed at 12:02:51. It stores `resume.txt` every 1,000 physical lines, has
+  `-StartLine`, and logs `resumeAt`. Current checkpoint was 101,000. Its three
+  embedded target hashes match our authenticated envelopes. Repo v1 and local
+  v2 are different files; do not assume edits to the repository script affect
+  the running process. No script was copied, launched, stopped or modified.
+- Reproducer with known variant-count fixtures:
+  `research/audit-dictionary-completion.cjs`. Exact script/wordlist/target
+  fingerprints, counts, completion line and local resume metadata:
+  `research/dictionary-completion-S8.json`. Runtime 2,249 ms. This audit adds no
+  candidate sweep or new plaintext. Existing v2 continues; research should now
+  prioritize a source-supported new hypothesis over another identical dictionary.
