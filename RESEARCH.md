@@ -41,6 +41,9 @@ The dictionary worker and recurring research are separate processes.
    the full prefix and tail; seek an encoding/generation explanation for that
    boundary rather than assuming the entire run is uniform noise or plaintext.
    Do not repeat the same suffix permutation test without a changed hypothesis.
+   L4 has tested full FAED/prefix538/tail32 as literal or numeric password
+   material, raw/hashed and forward/reversed, without a verified hit. Do not
+   repeat that family; another attempt needs an additional encoding constraint.
    S5 reproduces the Bifid BTCSEED prefix, but explains the alternating
    four-letter channel as a deterministic property of that transform. Neither
    is a verified solved stage. Further work on that reading must make an
@@ -409,3 +412,39 @@ candidate requires verification without disclosing it.
   [Salphaseion snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32).
 - Worker checkpoint: 282,000 words / 3,387,234 reported decryptions at
   20:02:43 EST. Existing worker and sync processes remain active and untouched.
+
+## 2026-11-28 11:59 EST: FAED-boundary password batch L4; worker counter reset
+
+- Tested whether the independently observed 538/32 FAED boundary directly
+  supplies password material. Inputs are full FAED, its first 538 letters,
+  and final 32 letters. Each is encoded as literal lowercase/uppercase, a-i
+  digit strings 1..9 or alternatively 0..8; use forward and reversed forms,
+  raw or SHA-256 UTF-8 hex. These are explicit password hypotheses, not claims
+  that either numeric mapping or a 32-letter suffix is a decoded key. All
+  candidate overlaps with L1/L2/L3 are removed.
+- Completed 48 distinct passwords / 288 decryptions against all three target
+  envelopes with SHA-256 and MD5 EVP in 56 ms. One padding-valid binary result,
+  zero text-review flags. Independent OpenSSL byte-matched the binary result.
+  No confirmed solution. Local result plaintext remains ignored by Git.
+- Reproducer with digit-map fixtures: `research/generate-tail-batch.cjs`.
+  Derivation/source hashes: `research/tail-batch-L4.json`; exact candidate
+  inputs: `research/candidates-L4.txt`; completed checkpoint with target/tester
+  hashes: `research/checkpoint-L4.json`. Candidate SHA-256:
+  `8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd`.
+  Source is the previously authenticated
+  [creator-hosted Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  saved 2026-11-27. This batch tests EVP passphrases, not unspecified direct-key
+  and IV constructions. No unsupported cipher variants were added.
+- The scheduled check-in timestamp was 2026-11-28 04:20 UTC, but execution
+  tools reported actual time around 16:58 UTC / 11:58 EST when work ran.
+  Do not infer unattended compute continued throughout that delay.
+- Worker log last reached 288,000 words / 3,459,234 decryptions on
+  2026-11-27 at 20:17:22 EST. It then contains a new START at 2026-11-28
+  11:58:21, followed by phase 1/2/3 completion with counters 234/2,514/3,234.
+  There is no completion line for the earlier wordlist sweep between those
+  entries. The log therefore shows a new sweep with reset counters, not a
+  preserved resume position. Cause not established. Existing worker PID 28188
+  is still present and accumulating CPU; sync PID 22608 is also present.
+  This research run did not start, stop, restart or alter either process.
+  No FOUND.txt was present at the check. Preserve the active run; any future
+  checkpoint enhancement must be separate and must not duplicate its work.

@@ -1,0 +1,41 @@
+{
+  "id": "L4-2026-11-28",
+  "generatedAt": "2026-11-28T16:58:50.936Z",
+  "sourceUtf8Sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "generatorSha256": "e7015dc0860c6b62788d446183e35fe21cb23801ba5ce1c12594aa83bb88feb1",
+  "segments": [
+    {
+      "name": "full",
+      "length": 570,
+      "sha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    },
+    {
+      "name": "prefix",
+      "length": 538,
+      "sha256": "a2149950812d89a72fa6c409a5f1056356d3f38636a54782a6f49e89d3e43e00"
+    },
+    {
+      "name": "tail",
+      "length": 32,
+      "sha256": "47c840bd13ccf320b70f29b776ddb7e59df055ccd5f474c057c429d057f690b8"
+    }
+  ],
+  "family": "Full FAED, prefix538, tail32; literal lowercase/uppercase, a-i=1..9 or a-i=0..8 digit strings; forward/reversed; raw or SHA256 UTF8-hex",
+  "exclusions": [
+    {
+      "file": "candidates-L1.txt",
+      "sha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c"
+    },
+    {
+      "file": "candidates-L2.txt",
+      "sha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f"
+    },
+    {
+      "file": "candidates-L3.txt",
+      "sha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d"
+    }
+  ],
+  "candidates": 48,
+  "candidateSha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd",
+  "limitation": "The boundary was observed statistically; no source explicitly calls these segments passwords. This tests EVP passphrases, not arbitrary direct-AES-key/IV constructions."
+}
