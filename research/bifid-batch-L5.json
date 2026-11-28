@@ -1,0 +1,61 @@
+{
+  "id": "L5-2026-11-28",
+  "generatedAt": "2026-11-28T17:01:54.768Z",
+  "generatorSha256": "001f2b2e80e7d88e05b57fd0bc4b5f960ced7864ea85f52ee5fa5ffdb846f77c",
+  "sourceDecodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+  "materials": [
+    {
+      "name": "full",
+      "length": 570,
+      "sha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+    },
+    {
+      "name": "after-public-header",
+      "length": 563,
+      "sha256": "18ca76bf19bb791af556ff4daed3436f39ba3398bcbcfa162af4f77c67d22fb5"
+    },
+    {
+      "name": "full-even",
+      "length": 285,
+      "sha256": "33fc727b5a9d1d11013051bc4bc3af2c9c5dcf60ff07e4a9688ad041bf0889fb"
+    },
+    {
+      "name": "full-odd",
+      "length": 285,
+      "sha256": "559ca4e1b0e19d8cff512e6dc65e37381efbbeca9405f3b031cee34424e30df9"
+    },
+    {
+      "name": "tail-even",
+      "length": 282,
+      "sha256": "7ceb770bda16818188cc53e2dca515fa374b93be06fa70dfb388df37c74d6c4a"
+    },
+    {
+      "name": "tail-odd",
+      "length": 281,
+      "sha256": "615e3f61fa388a345d3556e92f752eaa8f109a802a7a3faccb1163123e7be88c"
+    }
+  ],
+  "variants": "Full S5 Bifid transform, remainder after its seven-character public prefix, and alternating channels of both; uppercase/lowercase, raw/SHA256 UTF8-hex",
+  "exclusions": [
+    {
+      "file": "candidates-L1.txt",
+      "sha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c"
+    },
+    {
+      "file": "candidates-L2.txt",
+      "sha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f"
+    },
+    {
+      "file": "candidates-L3.txt",
+      "sha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d"
+    },
+    {
+      "file": "candidates-L4.txt",
+      "sha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd"
+    }
+  ],
+  "candidates": 24,
+  "candidateSha256": "6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd",
+  "candidateLocation": ".gsmg-private/bifid-L5/candidates.txt",
+  "limitation": "Tests only these exact passphrase constructions. Neither the Bifid prefix nor its forced alternating alphabet establishes the cipher is intended."
+}

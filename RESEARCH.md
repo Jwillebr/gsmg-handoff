@@ -49,6 +49,9 @@ The dictionary worker and recurring research are separate processes.
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   L5 now directly gates the full S5 transform, its prefix-stripped remainder
+   and alternating channels as raw/hashed passphrases, without a verified hit.
+   Do not repeat that construction or treat its one binary padding hit as proof.
 2. Choose one justified, bounded experiment from actual source structure.
    Simple double/triple hashes (L1) and round-robin interleaving (L2) are already
    tested. Treat byte-140 and community suggestions as hypotheses until
@@ -448,3 +451,37 @@ candidate requires verification without disclosing it.
   This research run did not start, stop, restart or alter either process.
   No FOUND.txt was present at the check. Preserve the active run; any future
   checkpoint enhancement must be separate and must not duplicate its work.
+
+## 2026-11-28 12:02 EST: correction to worker inference; Bifid gate batch L5
+
+- **Correction to the previous entry and notification:** the next source-log
+  checkpoint is 290,000 words / 3,483,234 decryptions at 11:59:54, following
+  the new START/phase lines. Thus the active sweep has advanced beyond the
+  earlier 288,000-word checkpoint. The inference that the active worker reset
+  and was replaying its dictionary was too strong. The START lines are real,
+  but the shared log does not identify their writer, so their cause and any
+  additional sweep are unestablished. Do not infer a worker restart or lost
+  progress solely from those interleaved entries. No processes were stopped
+  or restarted by this research. The existing sync published current progress
+  successfully at 12:01:18. No user action is established as necessary.
+- L5 supplies an actual cryptographic gate for the S5 Bifid reading instead
+  of treating its short prefix or forced channel alphabet as confirmation.
+  Use six materials: full 570-letter transform, its 563-letter remainder
+  after the seven-character public prefix, and even/odd channels of each.
+  Test uppercase/lowercase, raw or SHA-256 UTF-8 hex, excluding L1..L4 repeats.
+  Full transformed material and exact candidate strings stay in ignored local
+  storage; only generator, fingerprints and aggregate results are committed.
+- Completed 24 passwords / 144 decryptions over three targets and both
+  SHA-256/MD5 EVP in 33 ms. One padding-valid binary result, zero text-review
+  flags. Independent OpenSSL reproduced it exactly. No confirmed solution.
+  This rules out only the stated passphrase construction, not every possible
+  Bifid-related transformation or a direct-key/IV model.
+- Reproducer: `research/generate-bifid-batch.cjs`, reading the exact S5 output
+  with its checksum verified. Settings and material fingerprints:
+  `research/bifid-batch-L5.json`; completed checkpoint:
+  `research/checkpoint-L5.json`. Private candidates:
+  `.gsmg-private/bifid-L5/candidates.txt` (Git ignore verified), SHA-256
+  `6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd`.
+- No new external claims used. Inputs remain the source-verified FAED stream
+  from the [creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  and the explicitly documented S5 transform. Source provenance is unchanged.
