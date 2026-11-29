@@ -75,9 +75,13 @@ not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S22 also checks the paired literal shabef directives on the live-page snapshot:
 their common bef->256 prefix supports an operator reading, but anstoo does
 not establish a value named secondanswer or a discovered first/second pair.
-The handoff's formerly definitive token claim is corrected. Next identify the
-first-hint referent from an explicitly linked original record before deriving
-new answer combinations; do not hash the interpretive labels again.
+The handoff's formerly definitive token claim is corrected. S23 traces the
+first-piece discussion to #1710 through an explicit solver reply; adjacent
+creator comments support the initial-piece context without explicitly naming
+the later directive's referent. L9 tests hashing that full hint in two defined
+forms: no hit. Do not repeat those forms or expand hint aliases without a new
+constraint. The first-hint referent still needs an independent link before
+deriving new answer combinations; do not hash interpretive labels again.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -1099,3 +1103,38 @@ candidate requires verification without disclosing it.
   solution, worker inputs untouched and v2 checkpoint remains 128,000.
   Next: establish the first-hint referent using an original linked record,
   before treating any hypothesized answer pair as cryptographic input.
+
+## 2026-11-29 08:20 EST: first-piece context and exact-hint gate S23/L9
+
+- Traced a specific return-to-first-piece hint in the fingerprinted export.
+  Creator-attributed #1710 is the Roses/Yellow/Blue/rabbit-door message. Solver
+  #4101 explicitly replies to it, asking whether first means the initial or
+  zero piece. Adjacent creator-attributed #4102/#4105 answer that the answer is
+  there and first or zero. These creator comments have no explicit reply
+  links. The context supports returning to the initial piece, while it does
+  not prove #1710 is the later Salphaseion directive's first-hint referent.
+  Earlier creator hints exist; no claim that this was the first hint globally.
+- Ran a bounded cryptographic test of that possible referent: SHA-256 of the
+  entire original #1710 UTF-8 text, or of its lowercase ASCII letters only.
+  Use the ASCII hexadecimal digest as password, matching the known earlier
+  stage convention. No line subsets, raw-text passwords, extra hashes or
+  combinations. Checked against L1-L8 exact candidate files; zero duplicates.
+- **2 passwords / 12 decryptions**, all three unchanged envelopes with SHA-256
+  and MD5 EVP KDFs and strict PKCS#7: **zero padding-valid outputs**, zero review
+  candidates. No possible solution to reproduce independently. This rules out
+  only those two exact password models, not the hint's broader interpretation.
+- Generator/context reproducer: `research/generate-first-piece-hint-batch.cjs`;
+  record IDs, text hashes, attribution, actual reply links, UTC dates and scope:
+  `research/first-piece-hint-L9.json`; completed checkpoint:
+  `research/checkpoint-L9.json`. Candidate file stays ignored at
+  `.gsmg-private/first-piece-L9/candidates.txt`, SHA-256
+  `6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646`.
+- Sources inspected locally 2026-11-29: the
+  [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28, and the S22-verified
+  [directive page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27. No new web retrieval or external messaging.
+- No confirmed solution or worker changes; v2 remains at 128,000. Do not
+  repeat direct hashing of this full hint. The open requirement is a concrete
+  operation/referent linking the source directives to the unresolved data,
+  rather than further permutations of hint labels.

@@ -1,0 +1,38 @@
+{
+  "manifest": {
+    "testerSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "inputSha256": "6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646",
+    "targets": [
+      {
+        "name": "cosmic",
+        "sha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ],
+    "digests": [
+      "sha256",
+      "md5"
+    ],
+    "encoding": "utf8-exact-lines",
+    "uniqueCandidates": 2
+  },
+  "manifestHash": "30061e388d0c88c14b4a7cc237331edaba6c86eca1cf0643382e02d9e36ef2b2",
+  "next": 2,
+  "decryptions": 12,
+  "validPadding": 0,
+  "reviewCandidates": 0,
+  "complete": true,
+  "updatedAt": "2026-11-29T13:22:12.716Z",
+  "lastBatch": {
+    "begin": 0,
+    "end": 2,
+    "elapsedMs": 6
+  }
+}

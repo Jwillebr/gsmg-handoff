@@ -1,0 +1,81 @@
+{
+  "id": "S23-L9-2026-11-29",
+  "auditedAt": "2026-11-29T13:22:12.511Z",
+  "generatorSha256": "4a33866ec2c7b8c58945cb074a493058bcdca19b02f6fa900e976bbfe6f22d0b",
+  "sources": {
+    "exportUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "inspected": "2026-11-29"
+  },
+  "context": [
+    {
+      "id": 1710,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69",
+      "utcFromUnix": "2020-01-14T10:38:06.000Z"
+    },
+    {
+      "id": 4101,
+      "attributedToCreator": false,
+      "replyToMessageId": 1710,
+      "textSha256": "eac67cc6b120dee540175be357d4209815f54f8da7abc40ed5a362c2de9115b1",
+      "utcFromUnix": "2020-05-21T02:36:25.000Z"
+    },
+    {
+      "id": 4102,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "40bf874cafe931330f102e3d8c5f40744983cd13ae0277f8ba61dd0334586f1b",
+      "utcFromUnix": "2020-05-21T02:40:46.000Z"
+    },
+    {
+      "id": 4104,
+      "attributedToCreator": false,
+      "replyToMessageId": 4102,
+      "textSha256": "1ef9e1d216e799927b61e62c93cc28eceeffeaeca5fc4096fb4519d8444ceb0c",
+      "utcFromUnix": "2020-05-21T05:18:29.000Z"
+    },
+    {
+      "id": 4105,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "f629d8aa89b42bc8f90700444d29ce38156841dfbff8c625dc459adb2b61c287",
+      "utcFromUnix": "2020-05-21T06:12:59.000Z"
+    }
+  ],
+  "finding": "A solver explicitly replies to #1710 while asking if first means the initial rabbit piece. Adjacent creator-attributed answers say answer is there and First or zero, with no explicit reply links. This supports the first-piece context, not an explicit assignment of the later first-hint directive.",
+  "hypothesis": "As one bounded alternative to hashing interpretive labels, test whether the S22 SHA256 first-hint directive uses the full original #1710 return-to-first-piece hint as its operand.",
+  "variants": [
+    {
+      "name": "exact-export-utf8",
+      "utf8Bytes": 234,
+      "materialSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69"
+    },
+    {
+      "name": "lowercase-ascii-letters-only",
+      "utf8Bytes": 182,
+      "materialSha256": "67ee80c9fe68636994829f14a6fcbd596cd8c422b869c9d08ec081164d17a15b"
+    }
+  ],
+  "passwordConstruction": "Exactly one SHA256 over either the original export UTF8 text or its lowercase ASCII letters only; use ASCII hex digest as password. No raw, double-hash, line-subset or cross-answer variants.",
+  "candidates": 2,
+  "duplicateProposalsSkipped": 0,
+  "priorCandidateFiles": [
+    "research/candidates-L1.txt",
+    "research/candidates-L2.txt",
+    "research/candidates-L3.txt",
+    "research/candidates-L4.txt",
+    ".gsmg-private/bifid-L5/candidates.txt",
+    ".gsmg-private/vic-L6/candidates.txt",
+    ".gsmg-private/zeroed-L7/candidates.txt",
+    ".gsmg-private/beaufort-L8/candidates.txt"
+  ],
+  "candidateLocation": ".gsmg-private/first-piece-L9/candidates.txt",
+  "candidateSha256": "6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646",
+  "limitations": "#1710 is not established as the intended first hint; earlier creator hints also exist. Timeline and adjacency do not prove a referent. Export attribution is not cryptographic creator authentication. Negative AES results reject only these two exact password models."
+}
