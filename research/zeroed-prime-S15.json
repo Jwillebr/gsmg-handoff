@@ -1,0 +1,63 @@
+{
+  "id": "S15-L7-2026-11-28",
+  "generatedAt": "2026-11-29T03:09:05.473Z",
+  "generatorSha256": "8eab13a7108262bf7de78d07c8f1f99c5c3e3f85850cb501920e362b63861840",
+  "sourceUtf8Sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "parseArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+  "method": "For both complete DBBI parses, replace every 1-based prime-marker cell with 0; ordinary a-i=1..9. Interpret resulting decimal as an integer, then hex bytes.",
+  "positiveControls": "Both known page decimal clues reproduce their documented ASCII strings.",
+  "materials": [
+    {
+      "cells": 84,
+      "zeroedDecimalLength": 84,
+      "zeroedDecimalSha256": "d0d2f86c7e3ffb0466c5cca65537c432335b44e9aea73cb80ae4e95c6fb871d1",
+      "integerByteLength": 35,
+      "integerBytesSha256": "a83b350bf540b1e86c43a3b8c94ab43daac41ddc674f3eda7bedf931b29a7e1a",
+      "validUtf8": false,
+      "ascii": false,
+      "printableByteFraction": 0.4
+    },
+    {
+      "cells": 83,
+      "zeroedDecimalLength": 83,
+      "zeroedDecimalSha256": "c912a229e5946083ef2112bb4e36350bae3c2bfc5cc6d24a8a9cc27ea7beb7d1",
+      "integerByteLength": 35,
+      "integerBytesSha256": "5823ceff2c5a8af07aa8211aed1a092ee28b40b87aed48872ab4de1a0f3f330f",
+      "validUtf8": false,
+      "ascii": false,
+      "printableByteFraction": 0.3142857142857143
+    }
+  ],
+  "passwordRepresentations": "Zeroed decimal digits and integer hex, raw/SHA256 UTF8-hex; SHA256 hex of integer bytes; literal decoded text only if valid ASCII. No raw-binary password or arbitrary IV variants.",
+  "exclusions": [
+    {
+      "file": "research\\candidates-L1.txt",
+      "sha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c"
+    },
+    {
+      "file": "research\\candidates-L2.txt",
+      "sha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f"
+    },
+    {
+      "file": "research\\candidates-L3.txt",
+      "sha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d"
+    },
+    {
+      "file": "research\\candidates-L4.txt",
+      "sha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd"
+    },
+    {
+      "file": ".gsmg-private\\bifid-L5\\candidates.txt",
+      "sha256": "6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd"
+    },
+    {
+      "file": ".gsmg-private\\vic-L6\\candidates.txt",
+      "sha256": "94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c"
+    }
+  ],
+  "candidates": 10,
+  "candidateSha256": "bea833cdd3f3259b9f689d130bdc80d55c9bb4f6aeda4e897775671e7a538998",
+  "candidateLocation": ".gsmg-private/zeroed-L7/candidates.txt",
+  "limitation": "Source hints mention primes and zeroing, but do not explicitly prescribe these positions or this operation. Local previous batches have no exact construction match; broad community claims may overlap. This tests one defined family, not a new general frontier."
+}

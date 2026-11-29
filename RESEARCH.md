@@ -49,11 +49,14 @@ those as creator-prescribed cipher operands. S13 has now inspected attachment
 Cosmic Duality title and star-filled yin-yang motif. S14 independently matches
 the design to a Time-Life volume via its library cover/catalog; exact printing
 and any need for book contents remain unestablished. Do not pursue a game-name
-or book-text password without another source constraint. Next check whether
-explicitly zeroing the prime-marker cells in BOTH lossless DBBI parses, then
-using the established decimal-to-hex codec, is an exact duplicate of an existing
-recorded batch. If not, test only that small defined family with positive
-codec controls and the actual AES gate, rather than a general zero-insertion sweep.
+or book-text password without another source constraint. S15/L7 now tests
+zeroing prime-marker cells in both complete DBBI parses, then the known decimal
+codec and defined password representations: no text or AES gate opened. Do not
+repeat that family. Next trace the still-unconsumed X2SH block in the actual
+upstream plaintext and its source context, with a verified historical-stage
+positive control, before deciding whether it supplies a missing operand.
+Do not fill its unresolved variables with guessed numbers or start another
+broad permutation sweep merely because the prior family failed.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -805,3 +808,37 @@ candidate requires verification without disclosing it.
 - Next work returns to the explicit numeric/prime source hypothesis rather
   than assuming outside book text is needed. Worker log remains at 128,000;
   no process or inputs changed.
+
+## 2026-11-28 22:10 EST: parsed-prime zeroing and decimal-codec batch S15/L7
+
+- Checked local completed generators/checkpoints for this exact construction:
+  none used prime-marker **cell** zeroing after both lossless DBBI parses.
+  Broad community negative claims may overlap; this is not represented as a
+  previously untouched general search space.
+- Hypothesis: retain each 83/84-cell parse, replace its one-based prime-marker
+  cells with 0, ordinary a-i=1..9, then apply the page's decimal-integer -> hex
+  -> bytes codec. This differs from inserting zeros into the original 91-letter
+  stream. Both known solved page decimal clues serve as positive controls and
+  reproduce their expected text exactly.
+- Both transformed integers yield 35 bytes, invalid as UTF-8, with printable
+  fractions 0.3143 and 0.4. They do not directly recover readable instructions.
+  That observation alone does not disprove all binary or other encoding models.
+- Actual gate uses zeroed decimal and integer-hex strings, raw/SHA-256 UTF-8
+  hex, plus SHA-256 hex of integer bytes. No lossy UTF-8 conversion, raw-binary
+  passwords, arbitrary IVs, board permutations or additional zero locations.
+  Removed any candidate overlaps with L1..L6. Completed 10 passwords / 60
+  decryptions on all three targets and SHA-256/MD5 EVP: zero valid-padding
+  outputs, zero text-review flags and target matches. No solution confirmed.
+- Generator and codec controls: `research/generate-zeroed-prime-batch.cjs`.
+  Full source/parse/model hashes: `research/zeroed-prime-S15.json`;
+  completed checkpoint: `research/checkpoint-L7.json`. Candidates remain at
+  `.gsmg-private/zeroed-L7/candidates.txt`, SHA-256
+  `bea833cdd3f3259b9f689d130bdc80d55c9bb4f6aeda4e897775671e7a538998`.
+- Source motivation: creator-attributed #8000 in the hashed public export
+  mentions primes and zeroing, but does not specify these positions or the
+  operation. Primary data are the authenticated
+  [Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  and the S2 lossless parses. Neither the source nor this result authorizes
+  arbitrary larger insertion searches without another constraint.
+- V2 log remains at 128,000; no worker or inputs were changed. Next evidence
+  check moves upstream to the orphan X2SH block rather than repeating L7.
