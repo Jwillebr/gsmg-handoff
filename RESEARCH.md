@@ -44,9 +44,12 @@ blob hash, for bounded source-context checks. Prefer original record context
 over another recipe from a later digest. S12 has now checked #1837 and
 #5966/#5969: the negative pair is supported as game coordinates, while the
 specific small-prime set and 14x15 dimensions came from solvers. Do not reuse
-those as creator-prescribed cipher operands. Next inspect original attachment
-#8310 and endorsements #8311/#8328, with image provenance, before inventing a
-Cosmic Duality interpretation. The #8446 binary hint is an unspaced 161-character string,
+those as creator-prescribed cipher operands. S13 has now inspected attachment
+#8310 and its direct attributed endorsement: the compatible mirror shows a
+Cosmic Duality title and star-filled yin-yang motif. Next independently identify
+the pictured work from a publisher/catalog image if pursuing that lead; do not
+assume an unrelated game's terminology or unverified book text is required.
+The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
@@ -745,3 +748,32 @@ candidate requires verification without disclosing it.
   messages without reply links do not establish every referent unambiguously.
 - No AES candidates or new plaintext/key. V2 log remains at 128,000; no worker
   or inputs changed. The next evidence check is the actual endorsed image.
+
+## 2026-11-28 20:08 EST: endorsed image provenance and PNG audit S13
+
+- Inspected the available mirror of barrystyle's image-post record #8310.
+  Export metadata specifies a 146,396-byte PNG at 377x499; the retrieved mirror
+  matches both exactly. The attributed creator's #8311 explicitly replies to
+  #8310; #8315 and #8328 provide further contextual endorsement. The poster's
+  #8312 describes finding the image through a phrase search, not decrypting it.
+- Visual inspection shows the title **Cosmic Duality** and a star-filled
+  yin-yang figure with two bright centers, on a dark cover-like graphic. No
+  author, edition, full book title, game identity or necessary password is
+  established by this low-resolution view. The earlier Honkai guess is not
+  supported by this image. An association is evidence; a specific recipe is not.
+- Bounded format check: verified PNG signature, every chunk CRC, dimensions,
+  and file termination. Chunks are IHDR/pHYs/IDAT/IEND; no textual metadata
+  chunks and zero trailing bytes. This does **not** rule out pixel steganography.
+  CRC implementation passed the standard reference-string sanity check.
+- Reproducer: `research/audit-endorsed-image.cjs`; complete message/attachment
+  metadata, chunk inventory and fingerprints: `research/endorsed-image-S13.json`.
+  [Mirror image](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/originals/cosmic_duality_images/barrystyle_2022-12-11_cosmic_duality.png)
+  Git blob `86e34ac88e3b5bfaf41ceadb75a7bd0d14649ba8`, SHA-256
+  `3a9b0a6ecacef83e1ef9f688303105570b3dcae95fd82be75f1fcbd2f5fddd04`;
+  stored only in `.gsmg-private/sources/barrystyle-cosmic-duality.png`.
+- Sources retrieved/inspected 2026-11-28: the image above,
+  [export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  (same verified S11 blob), and [PNG specification](https://www.w3.org/TR/2025/REC-png-3-20250624/).
+  The export omits attachment bytes, so size/dimension agreement is compatible
+  provenance rather than cryptographic proof of the original Telegram image.
+  No AES candidates or confirmed solution. Worker state unchanged at 128,000.
