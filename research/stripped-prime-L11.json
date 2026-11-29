@@ -1,0 +1,73 @@
+{
+  "id": "S26-L11-2026-11-29",
+  "generatedAt": "2026-11-29T17:20:31.249Z",
+  "generatorSha256": "6d3bad1e657661eb2bcfd1aa7a9824d5a86dc451b922d552e64c940e855e6423",
+  "sources": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "htmlSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "parseArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156"
+  },
+  "hypothesis": "In the independently reproduced prime-slot grammar, b/be are control markers rather than decimal payload. Remove complete prime tokens, retain ordinary symbols a-i=1..9, and reuse the demonstrated decimal-integer to hex-byte codec.",
+  "distinction": "L7 replaced prime cells with digit zero; this family removes them entirely. No shape/ordering change or deletion of raw character indices.",
+  "positiveControls": "Both known page decimal-to-ASCII clues match exactly",
+  "materials": [
+    {
+      "cells": 84,
+      "removedPrimeTokens": 23,
+      "decimalDigits": 61,
+      "decimalSha256": "2c867055865d925338cdaa21741490158c4a39c71e07afee58f4fe0073f9b65f",
+      "integerBytes": 26,
+      "integerBytesSha256": "e7bbf05038c0048dcc198fd92e74b8b9535815aeee403d25fe57969fee7663ec",
+      "validUtf8": false,
+      "ascii": false,
+      "printableByteFraction": 0.3076923076923077,
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "cells": 83,
+      "removedPrimeTokens": 23,
+      "decimalDigits": 60,
+      "decimalSha256": "6087fbd65fc3273a456248fdc62465a2805373e277679a62c3168ecc01a15990",
+      "integerBytes": 25,
+      "integerBytesSha256": "46e2f446871804c20dfd2b8a6701914d1eed997ec0b936b80f9ceb345475f8fc",
+      "validUtf8": false,
+      "ascii": false,
+      "printableByteFraction": 0.48,
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    }
+  ],
+  "passwordRepresentations": "Retained decimal and integer hex strings, each raw or SHA256 ASCII hex; SHA256 of integer bytes; decoded text only if strict printable ASCII. No raw-binary passphrase, arbitrary IV, offset or reversal.",
+  "priorCandidateFiles": [
+    "research/candidates-L1.txt",
+    "research/candidates-L2.txt",
+    "research/candidates-L3.txt",
+    "research/candidates-L4.txt",
+    ".gsmg-private/bifid-L5/candidates.txt",
+    ".gsmg-private/vic-L6/candidates.txt",
+    ".gsmg-private/zeroed-L7/candidates.txt",
+    ".gsmg-private/beaufort-L8/candidates.txt",
+    ".gsmg-private/first-piece-L9/candidates.txt",
+    ".gsmg-private/prime-grid-L10/candidates.txt"
+  ],
+  "duplicatesRemoved": 0,
+  "candidates": 10,
+  "candidateSha256": "bc03459bc92fee02d531684c0b6095246a3d22c2437eb96db6d2a87fb2d765b9",
+  "candidateLocation": ".gsmg-private/stripped-L11/candidates.txt",
+  "limitations": "The source grammar does not itself prescribe discarding these markers or identify the result as an answer. Negative gates cover only the stated representations. No solution claimed by valid padding alone."
+}

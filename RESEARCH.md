@@ -149,6 +149,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    deletion, and uppercase all return the same 404 body as an unrelated
    control while the original path works. Do not repeat this route family
    or broaden into URL guessing without an independently decoded path.
+   S26/L11 separates prime control tokens from ordinary DBBI digits, then
+   reuses the known decimal codec: 83/84 parses yield invalid UTF-8 and ten
+   defined password representations all fail padding. Unlike L7, markers are
+   removed rather than replaced by zeros. Do not repeat this family.
    L10 now tests original 14x14 geometry with ordinal-prime values at the
    coloured cells (blue negative/yellow positive, black=1/white=0), followed
    by defined row/column sum lists and one SHA256. Eight passwords yield one
@@ -1254,3 +1258,34 @@ candidate requires verification without disclosing it.
 - One direct residual model, zero new AES candidates/decryptions, no confirmed
   solution. Worker progress remains at v2 checkpoint 128,000. Do not repeat the
   mask or broaden crop/packing choices without another source instruction.
+
+## 2026-11-29 12:19 EST: separated DBBI payload/marker gate S26/L11
+
+- Tested a new consequence of S2's lossless prime-slot grammar: treat its
+  b/be prime tokens as control markers and remove complete tokens before
+  reading the ordinary a-i symbols as digits 1..9. Reused the page's demonstrated
+  decimal-integer -> hex-byte codec. Unlike S15/L7, this removes the prime
+  cells instead of inserting digit zero; no raw-character position deletion.
+  Removing control markers is an explicit hypothesis, not a source directive.
+- Both known page decimal clues remain exact positive controls. Checked that
+  both parses reconstruct the original source and each removes exactly 23
+  prime tokens. The 84-cell parse leaves 61 digits / 26 bytes, about 30.8%
+  printable; the 83-cell parse leaves 60 digits / 25 bytes, 48.0% printable.
+  Both fail strict UTF-8 and contain zero recognized key candidates/matches.
+- Also gated ten exact representations: decimal and integer-hex strings,
+  raw/one SHA-256 hex, plus SHA-256 hex of integer bytes for each parse. No
+  literal invalid-UTF-8 password, arbitrary IV, reversal or offset variant.
+  Zero duplicates against L1-L10. **10 passwords / 60 decryptions**, all three
+  unchanged envelopes with SHA-256/MD5 EVP and strict PKCS#7: **zero padding
+  hits**, zero review candidates. No positive output needed independent
+  OpenSSL reproduction; no confirmed solution.
+- Generator: `research/generate-stripped-prime-batch.cjs`; full source/parse/
+  transform hashes and scope: `research/stripped-prime-L11.json`; completed
+  checkpoint: `research/checkpoint-L11.json`. All transformed bytes and exact
+  candidates stay ignored in `.gsmg-private/stripped-L11/`. Candidate SHA-256
+  `bc03459bc92fee02d531684c0b6095246a3d22c2437eb96db6d2a87fb2d765b9`.
+  Source: [verified page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash on 2026-11-29. No new web retrieval.
+- Worker and its inputs preserved; v2 log still ends at 128,000. Do not repeat
+  the marker-stripped decimal family or reformat these outputs without a new
+  constraint. The prime grammar still does not specify the final operator.
