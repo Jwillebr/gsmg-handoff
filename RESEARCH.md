@@ -139,6 +139,11 @@ deriving new answer combinations; do not hash interpretive labels again.
    and reconstructs their exact legacy SIGHASH_ALL digests from raw transaction
    data. Any nonce-bias premise remains unestablished; do not repeat signature/
    transaction checks or infer recoverable nonces from valid public signatures.
+   S30 locates both quoted OP_RETURN strings in May 2025 incoming payments to
+   the issue's quoted donation address, not the cached puzzle-address history.
+   These payments do not spend the receiving address; message presence supplies
+   no creator-authorship proof or cryptographic operator. Do not repeat this
+   exact-message search or treat an incoming donation comment as a signed hint.
    S2 now reproduces a strong prime-slot grammar in DBBI, with two complete
    parses (83/84 cells). Neither marker-count pair matches the live poster's
    measured 15 blue / 9 yellow cells. Before using a colour or 7x12-grid model,
@@ -1394,3 +1399,36 @@ candidate requires verification without disclosing it.
   reconstruction on unchanged data. A signature-based model still requires
   a supported premise linking these otherwise valid public signatures to a
   puzzle instruction; public availability alone supplies none.
+
+## 2026-11-29 16:22 EST: OP_RETURN message provenance and attribution S30
+
+- Resolved another checkable issue #78 claim using finite history snapshots.
+  Both quoted messages exist as exact normalized UTF-8 OP_RETURN payloads:
+  [ying-yang message transaction](https://blockstream.info/tx/5c10a19c6ac342810d75546bfb9bfc671c75d5d74a2f0531ada14ca03d2bf177)
+  (reported 2025-05-24 04:36:24 UTC) and
+  [140-investment message transaction](https://blockstream.info/tx/2b6f8b68f6174e432a2cdd33ce1e46d365e4cef3a51272432baf35fed86bb449)
+  (reported 2025-05-23 22:25:59 UTC).
+- Both are incoming payments to the address called donation address by the
+  issue. Neither spends that receiving address. This does not authenticate
+  the receiver/creator as the message author; ownership of sending keys and
+  any common ownership were not determined. The literal comments do not
+  themselves prescribe XOR, nonce bias, repeated hashing or byte offset 140.
+- Scanned all 135 puzzle-address confirmed transactions cached in S29 and
+  all four confirmed transactions in the newly retrieved quoted-address
+  snapshot, each complete against its explorer count. All **88 OP_RETURN
+  outputs** parsed as push-only data. Neither claimed full payload matched
+  the puzzle-address history; both matched the other address's history.
+  This exact-match result does not exclude paraphrases or other encodings.
+- `research/audit-opreturn-claims.cjs` handles direct pushes and PUSHDATA1/2/4,
+  with positive fixtures and malformed/non-push rejection checks, strict UTF-8,
+  then case/whitespace normalization for full-payload equality. Metadata,
+  scope, every snapshot URL/hash and message fingerprints:
+  `research/opreturn-claims-S30.json`. Unrelated message payloads stay private.
+- Sources retrieved/inspected 2026-11-29: the linked transactions above and
+  [quoted-address history API](https://blockstream.info/api/address/1JK27jtvE1wS4VG9k7Zpo8wBufMbYwy3r8/txs/chain),
+  plus S29's cached puzzle-address history. Confirmation is explorer-reported;
+  no independent full-node/inclusion proof or unrelated-address traversal.
+- Zero AES candidates/decryptions, no constructed/broadcast transaction,
+  worker/input changes or confirmed solution. V2 remains at 128,000. Do not
+  repeat these exact-message checks. Any use as a creator-prescribed operation
+  requires independent authorship/instruction evidence, not a donation comment.

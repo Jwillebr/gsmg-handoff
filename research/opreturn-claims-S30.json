@@ -1,0 +1,108 @@
+{
+  "id": "S30-2026-11-29",
+  "auditedAt": "2026-11-29T21:24:48.959Z",
+  "generatorSha256": "1ba17d29916b11bf3db2db8eb8662578ada7b37bec25a461a5e8ccdaf070d41b",
+  "sourcesRetrieved": "2026-11-29",
+  "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/78",
+  "scope": "All confirmed transactions in the two finite explorer snapshots; no mempool, unrelated-address traversal or new history polling",
+  "method": "Decode OP_RETURN push data including direct pushes and PUSHDATA1/2/4, strict UTF8, then case-fold and whitespace-normalize for exact full-payload equality. Preserve unrelated messages privately; no arbitrary substring used as proof.",
+  "results": [
+    {
+      "label": "puzzle address",
+      "address": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "transactions": 135,
+      "explorerReportedConfirmedTransactions": 135,
+      "completeSnapshotByCount": true,
+      "opReturnOutputs": 86,
+      "fullyParsedPushOnlyScripts": 86,
+      "strictUtf8Payloads": 84,
+      "matches": [],
+      "snapshots": [
+        {
+          "file": "puzzle-address-txs-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain",
+          "sha256": "6db69374b8ae3affc62326e8f33bc6d15972386ec186bac2a194a454bbe4c3f0"
+        },
+        {
+          "file": "puzzle-address-txs-page2-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/432edcc89387c31557f24737dea8e245cc88a62c1b083c763768f8ebc52cf19b",
+          "sha256": "0052668e3967b899e5021aa3dfd985a512f9c3c11e9ffab0486c81b643a4a434"
+        },
+        {
+          "file": "puzzle-address-txs-page3-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/2891a19577c9becc8d93e2207ac6af446a49c80a6a7f4bf39dea74090b7e69b5",
+          "sha256": "1bd0517d86a2f4e6746dd61ee1b0eb7d0d096f33ebf398b8fe5f6d58755068e9"
+        },
+        {
+          "file": "puzzle-address-txs-page4-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/cfafec470abe58138565b5308f20280d50222f5d9a72fab9d76d925ad7c01a19",
+          "sha256": "9a4fcb12c42109c78728b99dfa6634afa923ddae132a1e270ff3b0044a3f9b9f"
+        },
+        {
+          "file": "puzzle-address-txs-page5-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/4e689d921d7f280ce4c32a031fc4c8cb737be0925bb4586345c5075b9a5b17f5",
+          "sha256": "844c952b4bc01921b6eb68d42b3c9c659d81ea619f31cd596ed1dbbc76bbed92"
+        },
+        {
+          "file": "puzzle-address-txs-page6-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/2e67fc77bb767f67d0927da94f6591cda46460849ba52a0abbcf6b209591bd3c",
+          "sha256": "f25f56d3ee7601225443aeffcb1cca5b5e582bbade274d04e0796bf68cd99bb6"
+        }
+      ],
+      "statsUrl": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+      "statsSha256": "a8f9425849bc11e30f31ad888a297f6ec5c89f1e1f7e0992968b086729833cdc"
+    },
+    {
+      "label": "address called donation address by issue #78; ownership not established here",
+      "address": "1JK27jtvE1wS4VG9k7Zpo8wBufMbYwy3r8",
+      "transactions": 4,
+      "explorerReportedConfirmedTransactions": 4,
+      "completeSnapshotByCount": true,
+      "opReturnOutputs": 2,
+      "fullyParsedPushOnlyScripts": 2,
+      "strictUtf8Payloads": 2,
+      "matches": [
+        {
+          "claim": "for ying yang thank you!",
+          "txid": "5c10a19c6ac342810d75546bfb9bfc671c75d5d74a2f0531ada14ca03d2bf177",
+          "outputIndex": 0,
+          "scriptSha256": "fad104bd352f25db148f450b0ac0e92e15290781ff5d3ff344a011dc46dc8631",
+          "payloadBytes": 24,
+          "payloadSha256": "8ae3ffb73f4a3056759c9a1441bd676ce7ab14d6c8b98ed86876274f686a2660",
+          "blockHeightReported": 898096,
+          "blockTimeUtcReported": "2025-05-24T04:36:24.000Z",
+          "hasInputSpendingQuotedAddress": false,
+          "paysQuotedAddress": true
+        },
+        {
+          "claim": "it myself 140 investment",
+          "txid": "2b6f8b68f6174e432a2cdd33ce1e46d365e4cef3a51272432baf35fed86bb449",
+          "outputIndex": 0,
+          "scriptSha256": "73b3a42470fccf0a97e007fe3798b075cdf131d26f6e84e94a6e0e7773b155e8",
+          "payloadBytes": 24,
+          "payloadSha256": "ec2d387ef8552201434894831ac9ed24abcd7d76bdf479bc2aac69b30fd723d3",
+          "blockHeightReported": 898064,
+          "blockTimeUtcReported": "2025-05-23T22:25:59.000Z",
+          "hasInputSpendingQuotedAddress": false,
+          "paysQuotedAddress": true
+        }
+      ],
+      "snapshots": [
+        {
+          "file": "donation-address-txs-page1-2026-11-29.json",
+          "url": "https://blockstream.info/api/address/1JK27jtvE1wS4VG9k7Zpo8wBufMbYwy3r8/txs/chain",
+          "sha256": "db69a4a706e996be8f8aeb3a7dc747d7d0c00dd759c6dcdc9988e328176c7c64"
+        }
+      ],
+      "statsUrl": "https://blockstream.info/api/address/1JK27jtvE1wS4VG9k7Zpo8wBufMbYwy3r8",
+      "statsSha256": "7627664305b66ad2d9b9a08a531e6bba3af75caa4a4174f9bd6f8c984b884b47"
+    }
+  ],
+  "finding": "Both literal messages are present in incoming transactions paying the address called donation address by the issue. Neither matched transaction spends that address. They do not occur in the cached puzzle-address history. Their presence does not authenticate creator authorship or prescribe XOR, nonce bias, 140 hashes, or byte offset 140.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: public message provenance audit; no transactions constructed or broadcast"
+  },
+  "limitations": "Snapshot completeness is against one explorer count; no local full-node or Merkle-inclusion check. A transaction paying an address need not be authored by its owner, and common ownership of sending/receiving keys is not determined. Exact-match absence does not exclude paraphrases, other encodings or other addresses. No solution confirmed."
+}
