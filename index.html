@@ -50,7 +50,7 @@ hr{border:0;border-top:1px solid var(--bd);margin:30px 0}
 - <strong>a1z26 digits → read as decimal → convert to base-16 → decode hex as ASCII</strong>:
   - <code>174161018595377387932283725836301293648834223172419022725145445</code> → <code>lastwordsbeforearchichoice</code>
   - <code>36026487402470099740341006948</code> → <code>thispassword</code>
-- <strong>Hidden clues:</strong> "our first hint is your last command" → token <code>yourlastcommand</code>; "shabefanstoo" → "SHA be fans too" → token <code>secondanswer</code>
+- <strong>Literal directives (S22):</strong> <code>shabefourfirsthintisyourlastcommand</code> and <code>shabefanstoo</code>. Mapping only the shared <code>bef</code> prefix to 256 supports <code>sha256 our first hint is your last command</code> and <code>sha256 ans too</code>. These are instructions to interpret; neither establishes a password value named <code>secondanswer</code>. See <a href="RESEARCH.md">research checkpoint S22</a>.
 - Embedded base64 → the AES blobs below.</p>
 <hr />
 <h2 id="3-the-aes-blobs-the-targets">3. The AES blobs (the targets)</h2>
@@ -138,7 +138,7 @@ Pattern from solved stages: <strong>assemble phrase → SHA-256 → hex used as 
 <li><strong>"The halves" (physical vs ghost)</strong> and a <strong>byte-140 offset</strong> are referenced in community GitHub issue #78 (treat as <em>speculative/unverified</em> — that post has no reproducible method). The "worth hundred fourty" line in the Architect text may literally mean <strong>byte offset 140</strong>.</li>
 <li>The creator says the key is <strong>intertwined/layered</strong> — likely a <em>combination</em> of two answers (e.g. a "first answer" + <code>secondanswer</code>), possibly XOR'd or concatenated in a specific way.</li>
 <li>The two 80-byte blobs may each yield a <em>half</em> of the final key; decrypt those first, combine, then open Cosmic.</li>
-<li><code>secondanswer</code> implies a <strong>"first answer"</strong> exists — identify it.</li>
+<li>The source suffix <code>anstoo</code> may mean "answer two" or "answer too". A first/second answer pair remains a hypothesis; the literal token <code>secondanswer</code> is absent from the source (S22).</li>
 </ul>
 <hr />
 <h2 id="7-working-test-rig-powershell-no-install-needed">7. Working test rig (PowerShell, no install needed)</h2>

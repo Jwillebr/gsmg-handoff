@@ -72,6 +72,12 @@ artifacts to choose a new encoding constraint. H/X/Y and the sequence's
 downstream role remain unresolved; no complete tuple is established.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
+S22 also checks the paired literal shabef directives on the live-page snapshot:
+their common bef->256 prefix supports an operator reading, but anstoo does
+not establish a value named secondanswer or a discovered first/second pair.
+The handoff's formerly definitive token claim is corrected. Next identify the
+first-hint referent from an explicitly linked original record before deriving
+new answer combinations; do not hash the interpretive labels again.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -1065,3 +1071,31 @@ candidate requires verification without disclosing it.
 - Do not repeat direct Beaufort reuse with this key. Another transformation
   needs an additional constraint. Worker inputs and the existing sync were
   preserved; source v2 progress still ends at checkpoint 128,000.
+
+## 2026-11-29 07:21 EST: paired SHA directives and handoff correction S22
+
+- Inspected both literal directives in the exact S1-verified first textarea,
+  including their boundaries adjacent to the small envelope. Prefix-only
+  mapping bef -> 256 yields `sha256ourfirsthintisyourlastcommand` and
+  `sha256anstoo`. This is consistent with the demonstrated letter-number
+  convention and identifies a shared operator model; it does not establish
+  either operand's value or a final password.
+- Neither firstanswer nor secondanswer occurs in that source. The actual
+  suffix anstoo permits ans-two/answer-too readings. The phrase yourlastcommand
+  occurs within the first directive, but that does not independently instruct
+  use of the suffix itself as a password. A first/second answer pair or XOR
+  operation requires additional evidence. L1 already tested its defined
+  repeated-hash interpretation; no duplicate hash/candidate sweep was run.
+- Corrected `index.html`'s definitive hidden-token assertion and the claim
+  that secondanswer proves a first answer exists. Kept the literal strings and
+  their interpretive limits visible, with a link to this checkpoint. This
+  prevents later experiments from treating an inherited label as solved data.
+- Reproducer: `research/audit-sha-directives.cjs`; exact offsets, source and
+  generator hashes, normalization rules and presence checks:
+  `research/sha-directives-S22.json`. Assertions passed. Source:
+  [creator-hosted Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and inspected locally 2026-11-29 without refetching.
+- Zero new passwords/decryptions; no KDF or envelope changes, no confirmed
+  solution, worker inputs untouched and v2 checkpoint remains 128,000.
+  Next: establish the first-hint referent using an original linked record,
+  before treating any hypothesized answer pair as cryptographic input.

@@ -1,0 +1,45 @@
+{
+  "id": "S22-2026-11-29",
+  "auditedAt": "2026-11-29T12:22:35.945Z",
+  "generatorSha256": "d5638a54509c8a8d04c068d510a6b8b9db7dc0f12062852ac44e36db22b3b915",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27; inspected locally 2026-11-29",
+    "htmlSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "compactFirstTextareaSha256": "26e37652067c549c0eee624356be9ffd40a243901197335a41f91fb6c78e6156",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "directives": [
+    {
+      "literal": "shabefourfirsthintisyourlastcommand",
+      "offsetZeroBasedInCompactFirstTextarea": 860,
+      "normalized": "sha256ourfirsthintisyourlastcommand",
+      "normalization": "Only the shared prefix bef uses a-i=1..9 -> 256; leave the English suffix unchanged"
+    },
+    {
+      "literal": "shabefanstoo",
+      "offsetZeroBasedInCompactFirstTextarea": 1063,
+      "normalized": "sha256anstoo",
+      "normalization": "Only the shared prefix bef uses a-i=1..9 -> 256; leave the English suffix unchanged"
+    }
+  ],
+  "exactPresence": {
+    "secondanswer": false,
+    "firstanswer": false,
+    "yourlastcommand": true,
+    "ourfirsthint": true
+  },
+  "findings": {
+    "sharedHashPrefix": "Both literal strings support the same SHA256 operator reading under the demonstrated letter-number convention",
+    "first": "The normalized source says our first hint is your last command. It does not by itself say to use the literal suffix yourlastcommand as a password.",
+    "second": "anstoo admits ans two / answer too readings; treating it as the value secondanswer, a discovered first/second answer pair, or an XOR recipe requires further evidence.",
+    "dependency": "The first directive may point back to an earlier hint. This audit does not identify the referent or resolve an answer value."
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "decryptions": 0,
+    "KDF": "Not applicable: exact source parsing and inference audit; unknown target envelopes unchanged"
+  },
+  "limitations": "The 256 prefix normalization is a model consistent with the page convention, not a verified final password. No fresh search of operator/hash combinations, no confirmed solution, no worker change."
+}
