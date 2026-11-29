@@ -116,6 +116,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    key search: every label doubles internally, so whichever label means xx
    forces forbidden xxxx separators. All 9! mappings are covered by this
    obstruction. Do not enumerate Morbit keys under the unchanged model.
+   S32 independently excludes complete fixed-label Pollux with Morse units
+   up to eight symbols: all 512 separator-label subsets either create xxx
+   or force a nonseparator run of at least 19. Do not search dot/dash keys
+   for this unchanged model; any transposition/segmentation needs another clue.
    L5 now directly gates the full S5 transform, its prefix-stripped remainder
    and alternating channels as raw/hashed passphrases, without a verified hit.
    Do not repeat that construction or treat its one binary padding hit as proof.
@@ -1466,3 +1470,34 @@ candidate requires verification without disclosing it.
 - Zero new passwords/AES decryptions; no confirmed solution or worker/input
   changes. V2 still ends at 128,000. Do not spend future runs enumerating keys
   for this unchanged Morbit model; it is structurally impossible as defined.
+
+## 2026-11-29 18:32 EST: Pollux separator obstruction S32
+
+- Tested a distinct established nine-label Morse interpretation, rather than
+  varying Morbit keys: Pollux maps each label to one dot, dash or divider,
+  allowing many-to-one substitution. Consulted the primary
+  [ACA Pollux reference](https://www.cryptogram.org/downloads/aca.info/ciphers/Pollux.pdf),
+  retrieved 2026-11-29. Its worked numerical example reproduces LUCK HELPS.
+  This is a model from FAED's alphabet shape, not a creator-prescribed cipher.
+- Enumerated all **512 subsets** of labels that could stand for dividers.
+  **503** cause forbidden xxx; of the remaining nine, one is empty and gives
+  a 570-symbol unseparated unit. The other eight require a maximum unit length
+  of at least **19** (best divider set cf). Therefore none works for the
+  stated complete-message model with units of at most eight symbols, even
+  allowing dot/dash combinations that are not valid Morse characters.
+- This covers all **19,683** mappings of the nine labels to dot/dash/x
+  logically, without enumerating the irrelevant dot/dash choices. It is a
+  different obstruction from S31's pair-bijection proof. Positive reference
+  and synthetic separator/run-length controls passed; each surviving separator
+  set has a recorded exact long-run witness.
+- Reproducer `research/audit-pollux-obstruction.cjs`; complete subset counts,
+  witness locations/hashes, primary-reference and source fingerprints:
+  `research/pollux-obstruction-S32.json`. Source:
+  [verified Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused locally by hash on 2026-11-29. Reference
+  snapshot stays at `.gsmg-private/sources/ACA-Pollux.pdf`.
+- Scope excludes untransposed fixed-label messages with the stated divider
+  and unit bounds. It does not reject a custom long-unit system, reordered or
+  segmented data, changing keys, omitted separators or corruption. No automatic
+  search of those repairs is justified. Zero AES candidates/decryptions,
+  no confirmed solution or worker changes; v2 remains at 128,000.

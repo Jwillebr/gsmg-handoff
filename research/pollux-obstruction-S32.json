@@ -1,0 +1,93 @@
+{
+  "id": "S32-2026-11-29",
+  "auditedAt": "2026-11-29T23:34:13.439Z",
+  "generatorSha256": "a256219fe907ca4742d8ece9a4bbabdd4486ac49f0e6543cf94b9f9d052dc40e",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "referenceUrl": "https://www.cryptogram.org/downloads/aca.info/ciphers/Pollux.pdf",
+    "referenceRetrieved": "2026-11-29",
+    "referenceSha256": "ad777b6e3ed4fe75ddf1f1af148ef12c67ff2287a17743506bc20cc05a4c1405"
+  },
+  "motivation": "The nine-label decimal-like stream also admits the established Pollux hypothesis, where each label represents one Morse symbol. Unlike S31, this is many-to-one, so the Morbit doubled-symbol proof does not apply.",
+  "positiveControl": {
+    "exampleCiphertext": "086393425702417685963041456234908745360",
+    "decoded": "LUCK HELPS",
+    "matchesAcaWorkedExampleIgnoringPrintedPunctuation": true
+  },
+  "model": "Complete untransposed fixed-label Pollux-type message: each a-i label maps to dot, dash or x, no three consecutive dividers, and each unseparated Morse unit has at most eight symbols. The test allows every dot/dash pattern of that length, even invalid Morse characters.",
+  "counts": {
+    "separatorSubsetsTested": 512,
+    "subsetsRejectedForTripleDividers": 503,
+    "remainingIncludingEmpty": 9,
+    "remainingNonempty": 8,
+    "minimumNecessaryMaxUnitForNonemptySets": 19,
+    "viableWithMaxEight": 0,
+    "fixedTernaryLabelMappingsCoveredLogically": 19683
+  },
+  "survivingSeparatorSetsAndLongRunWitnesses": [
+    {
+      "separators": "",
+      "maxNonseparatorRun": 570,
+      "witnessStartZeroBased": 0,
+      "witnessSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+    },
+    {
+      "separators": "a",
+      "maxNonseparatorRun": 59,
+      "witnessStartZeroBased": 216,
+      "witnessSha256": "3e3afbcb6bdbce777922b0cc083110e614ba43e4f6c9892810da446bb7789aa1"
+    },
+    {
+      "separators": "b",
+      "maxNonseparatorRun": 42,
+      "witnessStartZeroBased": 203,
+      "witnessSha256": "d166e664b8ce154d03b6877188a7d0041c917f37e70e1996498206fb73a9e27f"
+    },
+    {
+      "separators": "ab",
+      "maxNonseparatorRun": 29,
+      "witnessStartZeroBased": 216,
+      "witnessSha256": "51288fb991ed0cac8864603adee33c7e0b38868646ca166bfc72e006f8bc4893"
+    },
+    {
+      "separators": "c",
+      "maxNonseparatorRun": 36,
+      "witnessStartZeroBased": 425,
+      "witnessSha256": "2d8899698138627382e51d29bda4ce06856595d1579572b59636c388f4bc9461"
+    },
+    {
+      "separators": "d",
+      "maxNonseparatorRun": 59,
+      "witnessStartZeroBased": 53,
+      "witnessSha256": "53b5cfe4231fd45a4a4e490a7043172ebd4c866bdf883f441ad2aaa732db887c"
+    },
+    {
+      "separators": "f",
+      "maxNonseparatorRun": 30,
+      "witnessStartZeroBased": 381,
+      "witnessSha256": "53a89c558f0ada22b902992ff286f0390cb5a9acb4a7683c665a40ebf985a0e7"
+    },
+    {
+      "separators": "cf",
+      "maxNonseparatorRun": 19,
+      "witnessStartZeroBased": 388,
+      "witnessSha256": "1fe749f49d5f490093af4d893b9242c24a15e18bc8d16b6405d827872f980fcb"
+    },
+    {
+      "separators": "h",
+      "maxNonseparatorRun": 62,
+      "witnessStartZeroBased": 63,
+      "witnessSha256": "bd08d5d5943e4d2fa76ddd8d0a4bc759a69229c7151c5d09495e8283beb04113"
+    }
+  ],
+  "result": "Every assignment either creates xxx or requires an unseparated unit at least 19 symbols long (570 if there is no separator). No dictionary or dot/dash key search can fix that under the stated model.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: separator grammar experiment; AES targets unchanged"
+  },
+  "limitations": "Does not exclude a custom system with 19-symbol units, transposition, rekeying, segmentation, corruption or omitted separators. No such change is justified by this result. Not an English-scoring or randomness test; no confirmed solution."
+}
