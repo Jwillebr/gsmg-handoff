@@ -91,6 +91,10 @@ not seven explicit fields; do not present a seven-key/XOR recipe as its text.
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S20 tests the natural nine-symbol -> paired-trit -> five-trit-byte reading
+   with alphabetic/DBBI key orders and both coordinate orientations: all four
+   outputs fail strict UTF-8 and contain no recognized key material. Do not
+   repeat those direct models or expand permutations without another clue.
    L5 now directly gates the full S5 transform, its prefix-stripped remainder
    and alternating channels as raw/hashed passphrases, without a verified hit.
    Do not repeat that construction or treat its one binary padding hit as proof.
@@ -959,3 +963,32 @@ candidate requires verification without disclosing it.
 - Next: return to DBBI/FAED encoding structure. A numerical X2SH password
   experiment needs a consistent B interpretation, independent H evidence and
   an actual rule for X/Y and sequence use.
+
+## 2026-11-29 04:11 EST: nine-symbol ternary packing prediction S20
+
+- Tested a new direct-encoding hypothesis from the exact FAED alphabet/length:
+  nine symbols can encode two trits via a 3x3 square; five trits represent
+  integers 0..242. The 570 symbols yield exactly 228 bytes without padding.
+  This is a structural hypothesis, not an inherited claim of a solved cipher.
+- Fixed four models before decoding: alphabetic or first-occurrence DBBI
+  symbol order (append the missing letter), each with row/column or
+  column/row coordinates. Five-trit values are big-endian, starting at the
+  first source symbol. No key permutations, offsets or reversals were searched.
+  The independent prediction was readable UTF-8 instructions or recognized
+  key material. Positional arithmetic assertions cover 0, 1, 80 and 242.
+- All four 228-byte results fail strict UTF-8; ASCII-printable fractions are
+  approximately 34.6%, 43.9%, 42.5%, 39.0%. Zero text-review flags, recognized
+  WIF/hex/raw-key candidates or puzzle-address matches. This rejects those
+  four *direct text/key* models; it does not exclude encrypted payloads or all
+  ternary encodings. The S4 suffix starts after 1,076 trits, one trit into a
+  five-trit group, so it does not independently mark a byte boundary here.
+- Reproducer: `research/audit-ternary-packing.cjs`; complete four-model hashes,
+  scope and counts: `research/ternary-packing-S20.json`. Decoded bytes remain
+  only in `.gsmg-private/ternary-S20/`. Exact input is the S1-verified
+  [creator-hosted source](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused locally with hash checks. No external factual
+  claims or new retrievals were needed for this mathematical experiment.
+- Zero new AES passwords/decryptions; KDFs and envelope fingerprints unchanged.
+  No confirmed solution, input changes or duplicate processes. V2 log remains
+  at 128,000. Next encoding work needs an additional source constraint rather
+  than expansion of this failed four-model family.

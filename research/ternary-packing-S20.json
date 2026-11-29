@@ -1,0 +1,117 @@
+{
+  "id": "S20-2026-11-29",
+  "auditedAt": "2026-11-29T09:12:57.817Z",
+  "generatorSha256": "737552175a3acfd39ec1770df474c044cefaeb2fbba5ee469c463a6901832346",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+  },
+  "hypothesis": "A nine-symbol alphabet represents pairs of base-3 digits in a 3x3 square; five trits form one value in 0..242. Exact 570-symbol length gives 228 bytes without padding.",
+  "definedFamily": "Two source-supported symbol orders (alphabetic; first-occurrence DBBI then missing alphabet) times two coordinate orders. Start at symbol zero, big-endian five-trit values. No permutation search, offset, reversal, resynchronization or byte shifts.",
+  "prediction": "A direct encoding of instructions or key material should produce strict UTF-8 with meaningful printable structure or a recognized offline key format matching the puzzle address.",
+  "results": [
+    {
+      "label": "key-0-row-column",
+      "key": "abcdefghi",
+      "order": "row-column",
+      "bytes": 228,
+      "sha256": "0567c7610a5ae274bfdc66de761c32eea7df1816938d7c87c1d4f087b6c7f938",
+      "assessment": {
+        "review": false,
+        "strictUtf8": false,
+        "asciiPrintableFraction": 0.34649122807017546
+      },
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "label": "key-0-column-row",
+      "key": "abcdefghi",
+      "order": "column-row",
+      "bytes": 228,
+      "sha256": "405521f8fb4b560eacafe66df17a1c8bc0380e4107ea95ae1f47c8b19a601757",
+      "assessment": {
+        "review": false,
+        "strictUtf8": false,
+        "asciiPrintableFraction": 0.43859649122807015
+      },
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "label": "key-1-row-column",
+      "key": "dbifhcega",
+      "order": "row-column",
+      "bytes": 228,
+      "sha256": "aeffdb3478914518b43cb24de4dfa62fbe17963382e83ce25b0fd98d38381ce9",
+      "assessment": {
+        "review": false,
+        "strictUtf8": false,
+        "asciiPrintableFraction": 0.42543859649122806
+      },
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "label": "key-1-column-row",
+      "key": "dbifhcega",
+      "order": "column-row",
+      "bytes": 228,
+      "sha256": "5a04f2627b74e4843660515ab0c81295e701a2dddf67c82a11c900966cba9941",
+      "assessment": {
+        "review": false,
+        "strictUtf8": false,
+        "asciiPrintableFraction": 0.39035087719298245
+      },
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    }
+  ],
+  "totals": {
+    "models": 4,
+    "decodedBytes": 912,
+    "textReviewFlags": 0,
+    "structuredKeyCandidates": 0,
+    "puzzleKeyMatches": 0
+  },
+  "boundary": {
+    "faedTailStart": 538,
+    "tritsBeforeTail": 1076,
+    "completeFiveTritUnitsBeforeTail": 215,
+    "remainingTrits": 1,
+    "observation": "The previously observed suffix boundary does not coincide with a five-trit byte boundary in this fixed-origin model."
+  },
+  "cryptography": {
+    "newPasswordCandidates": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: direct decoding/structure experiment; AES target fingerprints unchanged"
+  },
+  "limitations": "Negative result covers only these four direct packing models, not all ternary encodings or an encrypted payload. No entropy or randomness conclusion, no exhaustive key-window search, no solution confirmed. All decoded material stays ignored locally."
+}
