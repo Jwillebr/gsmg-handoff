@@ -133,6 +133,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    and target-public-key correspondence are correct. No fragment extraction
    or rule choosing an offset is supplied. Do not force-padding these fragments
    or treat the public-key match as validation of the proposed private-key method.
+   S28 also verifies both posted R/S/Z tuples mathematically against that public
+   key using prehashed OpenSSL verification with positive/tampered controls.
+   Transaction provenance and any nonce-bias premise remain unestablished;
+   do not repeat these signature checks or infer recoverable nonces from them.
    S2 now reproduces a strong prime-slot grammar in DBBI, with two complete
    parses (83/84 cells). Neither marker-count pair matches the live poster's
    measured 15 blue / 9 yellow cells. Before using a colour or 7x12-grid model,
@@ -1324,3 +1328,32 @@ candidate requires verification without disclosing it.
   checkpoint 128,000; no confirmed solution. Require reproducible fragment
   extraction and transaction provenance before using this issue as a numerical
   constraint. Do not repeat the count/public-key checks on unchanged text.
+
+## 2026-11-29 14:20 EST: exact issue #78 signature verification S28
+
+- Checked one outstanding part of S27: both public R/S/Z tuples in
+  [issue #78](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/78)
+  **verify mathematically** against its posted secp256k1 public key, already
+  shown to match the puzzle address. Canonical DER encoding preserves the
+  integer values, including leading-zero/odd-length hexadecimal handling.
+  Both R/S pairs are within the curve's scalar range.
+- Verified exact posted 32-byte Z values as already computed digests using
+  OpenSSL pkeyutl, without -rawin or -digest. Used -pkeyopt digest:sha256 for
+  digest-length checking. This follows the
+  [OpenSSL 3.5 documentation](https://docs.openssl.org/3.5/man1/openssl-pkeyutl/),
+  inspected 2026-11-29, and avoids silently hashing the posted Z a second time.
+- Integration controls: Node signs a known message with a public software
+  fixture key; Node verifies it; OpenSSL accepts its exact digest and rejects
+  a single-bit changed digest. Both controls passed before checking the issue
+  tuples. No modified-digest/endian/key search was applied to issue data.
+- Reproducer `research/audit-issue78-signatures.cjs`; exact issue-body,
+  canonical signature and digest fingerprints, method and counts:
+  `research/issue78-signatures-S28.json`. Public-data intermediates stay in
+  `.gsmg-private/signature-S28/`. Reused the GitHub snapshot retrieved earlier
+  on 2026-11-29; did not refetch or change the proposal.
+- These checks authenticate a mathematical relation among the posted data,
+  not its blockchain provenance or the issue's nonce-bias/byte-140 claims.
+  There is no private-key recovery or confirmed puzzle solution. Zero AES
+  candidates/decryptions or nonce searches, no worker/input changes; v2 still
+  at 128,000. Next require transaction provenance and a supported cryptographic
+  premise before pursuing any signature-based model; do not repeat verification.

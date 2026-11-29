@@ -1,0 +1,49 @@
+{
+  "id": "S28-2026-11-29",
+  "auditedAt": "2026-11-29T19:21:41.630Z",
+  "generatorSha256": "a8987cb8c6306d74180e2abc18b7ae73457835293f5624540e032de42b13cd70",
+  "source": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/78",
+    "issueBodySha256": "a2f0b1aa92c699cd40ee19a891d47d837904ceb34bdc689a6efc84c1db814869",
+    "issueRetrieved": "2026-11-29",
+    "documentation": "https://docs.openssl.org/3.5/man1/openssl-pkeyutl/",
+    "documentationInspected": "2026-11-29"
+  },
+  "method": "Canonical DER-encode the posted scalar integers and verify their exact big-endian 32-byte Z against the posted secp256k1 public key using OpenSSL pkeyutl. No -rawin or -digest option, so Z is already a digest; -pkeyopt digest:sha256 checks length without hashing again.",
+  "controls": {
+    "nodeKnownMessageSignatureVerified": true,
+    "opensslExactDigestPassed": true,
+    "opensslOneBitChangedDigestFailed": true
+  },
+  "results": [
+    {
+      "index": 0,
+      "rAndSInScalarRange": true,
+      "digestBytes": 32,
+      "derBytes": 71,
+      "canonicalDerSha256": "8e37c1e732af5fb56deb20dc537152c39fb3b37011e3e12337d9a4dbc354b4e8",
+      "digestSha256": "afaddac5d90e80ca3dbb919651e66fe69251bac44f6e575c2c9717b76f4bef73",
+      "verifiedAgainstExactPostedDigestAndPublicKey": true
+    },
+    {
+      "index": 1,
+      "rAndSInScalarRange": true,
+      "digestBytes": 32,
+      "derBytes": 71,
+      "canonicalDerSha256": "0f824e1cb17acb0d3b73591cbc65d8c0dedb74ecc43d11abaa74ecb2e42357bd",
+      "digestSha256": "925d098d9011ca4f84fff8746e89059e8b97a520d0d324e488c4be9de56e9f48",
+      "verifiedAgainstExactPostedDigestAndPublicKey": true
+    }
+  ],
+  "totals": {
+    "postedTuples": 2,
+    "verified": 2
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "nonceOrPrivateKeySearches": 0,
+    "KDF": "Not applicable: public signature verification"
+  },
+  "limitations": "Tuple verification concerns the exact provided public data. It does not establish blockchain transaction provenance, nonce bias, a byte-140 instruction or a puzzle solution. No altered-endian, changed-Z, or alternative-key searches were performed on issue tuples."
+}
