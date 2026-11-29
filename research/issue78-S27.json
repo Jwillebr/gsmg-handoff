@@ -1,0 +1,56 @@
+{
+  "id": "S27-2026-11-29",
+  "auditedAt": "2026-11-29T18:22:51.196Z",
+  "generatorSha256": "177022597fe1218ba6489bd913099f1cba5b387f0a9f55713201aac4653ae2ee",
+  "source": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/78",
+    "apiUrl": "https://api.github.com/repos/puzzlehunt/gsmgio-5btc-puzzle/issues/78",
+    "retrieved": "2026-11-29",
+    "method": "Connected GitHub fetch, original issue resource",
+    "snapshotSha256": "b58fb0f51d22921c401c5df1e09ed3bfe4b13f53a6d4034bd6cf6da7cd96e9c7",
+    "bodySha256": "a2f0b1aa92c699cd40ee19a891d47d837904ceb34bdc689a6efc84c1db814869",
+    "createdAt": "2026-02-19T19:59:15Z",
+    "updatedAt": "2026-02-19T19:59:15Z",
+    "comments": 0
+  },
+  "fragmentCountAudit": {
+    "claimedBits": 730,
+    "actualBits": 890,
+    "wholeBytes": 111,
+    "remainingBits": 2,
+    "claimedPhysicalBytes": 112,
+    "claimedMatchingBytes": 91,
+    "bitStringSha256": "dd76375a2704934f8eaa27e093753a7f2ff16bc023923969753477b2e165cbb9",
+    "finding": "The literal bit lines are not 730 bits and do not form 91 or 112 complete bytes. Padding/truncation would be an additional unspecified operation; no such operation was applied."
+  },
+  "passwordListAudit": {
+    "entries": 16,
+    "claimedConcatenatedCharacters": 372,
+    "actualConcatenatedCharacters": 372,
+    "exactCountMatches": true,
+    "concatenationSha256": "d3261e48f234db48679a543c6041cf0ec6c9466ccc1f2d2c3f2e8b9fd1d6fbb9",
+    "finding": "The length claim is correct. This does not authenticate the entries as sixteen intended passwords or establish the prescribed combination."
+  },
+  "publicKeyAudit": {
+    "bytes": 65,
+    "validSecp256k1Point": true,
+    "publicKeySha256": "22126726fa9aec552e6a98ef22669cbd1d4048a0d151d8fccbf903ebe889e2b2",
+    "derivedMainnetUncompressedP2pkh": "1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "matchesPuzzleAddress": true,
+    "routeCrossChecked": true,
+    "finding": "The posted public key corresponds to the public puzzle address. This is not a private-key recovery or proof that the proposed halves/offsets are correct."
+  },
+  "unresolvedClaims": [
+    "No transaction IDs or raw transactions are supplied for the alleged OP_RETURN messages, so their provenance was not verified here",
+    "The issue supplies alternatives for 140 (nonce bias, iterations, byte offset) without a reproducible selection rule",
+    "S22 already shows that the source does not literally supply the claimed secondanswer value",
+    "Signature R/S/Z provenance and mathematical verification were not checked in this bounded audit"
+  ],
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: count and public-key consistency checks; no private-key or nonce search"
+  },
+  "next": "Require a reproducible fragment extraction and transaction provenance before considering this issue as a numerical constraint. Do not pad/truncate its inconsistent bits to force a half-key model.",
+  "limitations": "Original issue authorship is a community proposal, not a creator endorsement. Some independently checkable details are correct and others inconsistent; neither blanket acceptance nor blanket dismissal is justified. No solution confirmed."
+}

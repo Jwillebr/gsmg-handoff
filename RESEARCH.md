@@ -128,6 +128,11 @@ deriving new answer combinations; do not hash interpretive labels again.
    Its hundred-fourty line concerns investment; it does not literally specify
    bytes or offsets. Do not repeat this solved-layer validation or treat the
    inherited byte-140 interpretation as a creator-prescribed operation.
+   S27 now reads original community issue #78: its fragment has 890 bits,
+   contradicting its 730-bit/91-byte/112-byte claims; its 372-character count
+   and target-public-key correspondence are correct. No fragment extraction
+   or rule choosing an offset is supplied. Do not force-padding these fragments
+   or treat the public-key match as validation of the proposed private-key method.
    S2 now reproduces a strong prime-slot grammar in DBBI, with two complete
    parses (83/84 cells). Neither marker-count pair matches the live poster's
    measured 15 blue / 9 yellow cells. Before using a colour or 7x12-grid model,
@@ -1289,3 +1294,33 @@ candidate requires verification without disclosing it.
 - Worker and its inputs preserved; v2 log still ends at 128,000. Do not repeat
   the marker-stripped decimal family or reformat these outputs without a new
   constraint. The prime grammar still does not specify the final operator.
+
+## 2026-11-29 13:21 EST: primary issue #78 consistency audit S27
+
+- Retrieved the actual [community issue #78](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/78)
+  through the connected GitHub API on 2026-11-29, instead of relying on the
+  inherited physical/ghost summary. It is a community proposal dated
+  2026-02-19, with zero comments at retrieval; not a creator-endorsed method.
+- Its literal binary fragment contains **890 bits = 111 bytes + 2 bits**.
+  This contradicts its 730-bit label and the asserted 91/112-byte lengths.
+  No unspecified padding or truncation was applied to make its halves fit.
+- Two details do reproduce: the sixteen listed strings concatenate to **372
+  characters**, and the 65-byte uncompressed public key is a valid secp256k1
+  point whose mainnet P2PKH address equals the public puzzle address. Checked
+  the public-key address route against the previously validated address helper.
+  This is public-key correspondence, not private-key recovery or validation
+  of the proposed fragment/XOR/offset interpretation.
+- The alleged OP_RETURN statements have no transaction identifiers or raw
+  transactions in the issue, so their blockchain provenance is unverified
+  here. The post offers multiple unrelated meanings of 140 without an exact
+  selection rule. Signature R/S/Z provenance and mathematical validity were
+  outside this bounded audit; no nonce or private-key search was attempted.
+- Reproducer: `research/audit-issue78.cjs`; retrieved-body/snapshot hashes,
+  exact counts and public-key checks: `research/issue78-S27.json`. Full API
+  snapshot stays ignored at `.gsmg-private/sources/github-issue-78-2026-11-29.json`.
+  Updated `index.html` to state both the reproduced details and the fragment
+  inconsistency, rather than presenting an undifferentiated unverified lead.
+- Zero new passwords/AES decryptions or worker/input changes. V2 remains at
+  checkpoint 128,000; no confirmed solution. Require reproducible fragment
+  extraction and transaction provenance before using this issue as a numerical
+  constraint. Do not repeat the count/public-key checks on unchanged text.
