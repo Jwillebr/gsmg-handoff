@@ -145,6 +145,11 @@ deriving new answer combinations; do not hash interpretive labels again.
    deletion, and uppercase all return the same 404 body as an unrelated
    control while the original path works. Do not repeat this route family
    or broaden into URL guessing without an independently decoded path.
+   L10 now tests original 14x14 geometry with ordinal-prime values at the
+   coloured cells (blue negative/yellow positive, black=1/white=0), followed
+   by defined row/column sum lists and one SHA256. Eight passwords yield one
+   independently reproduced binary padding hit and no solution. Do not repeat
+   these lists or expand formatting/sign variants without another constraint.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
@@ -1138,3 +1143,40 @@ candidate requires verification without disclosing it.
   repeat direct hashing of this full hint. The open requirement is a concrete
   operation/referent linking the source directives to the unresolved data,
   rather than further permutations of hint labels.
+
+## 2026-11-29 09:16 EST: original-geometry prime-grid sum gate L10
+
+- Tested a concrete bridge between S23's initial-piece context and the S11
+  decoded yellowblueprimesmatrixsumlist prefix. Preserve the original 14x14
+  grid and assign the first 24 primes to its 24 coloured cells in the already
+  demonstrated URL-spiral order. Use the S3 sign model, blue negative/yellow
+  positive, with ordinary black=1 and white/near-white=0. This differs from
+  L3's reshaped 84-cell DBBI matrix and the inherited binary-grid sums.
+  The weighting/sign interpretation remains a hypothesis, not literal source.
+- Independently checked the actual image fingerprint, marker positions,
+  first-24-prime sequence, black count 86, blue weights 484, yellow weights
+  479 and conservation of both row/column totals at **81**. Nothing was changed
+  in the image, including its off-white cell. The prime-valued grid's total
+  does not reproduce the signed DBBI total 101; no equality was assumed.
+- Fixed eight passwords: rows, columns and their two concatenation orders;
+  each list concatenated or comma-delimited, then exactly one SHA-256 hex
+  digest. No raw, modulo-26, swapped signs or other separators. No exact
+  candidate overlaps with L1-L9.
+- Completed **8 passwords / 48 decryptions** on the three unchanged targets,
+  SHA-256/MD5 EVP, strict PKCS#7. One padding-valid binary result, zero text
+  flags, zero structured key candidates or puzzle-address matches. Independent
+  OpenSSL reproduced that result byte-for-byte; all material remains local.
+  This is not a confirmed solution or evidence validating the prime-grid model.
+- Generator `research/generate-prime-grid-batch.cjs`; all lists, inputs and
+  model hashes: `research/prime-grid-L10.json`; completed checkpoint:
+  `research/checkpoint-L10.json`. Ignored candidate file
+  `.gsmg-private/prime-grid-L10/candidates.txt`, SHA-256
+  `63266018b0953e218ceb10f857a6d26286b4e516d10b59cca18cb75a1ad10d5c`.
+- Sources reused by hash on 2026-11-29: the
+  [original grid](https://gsmg.io/img/follow_the_white_rabbit.png), retrieved
+  2026-11-27, and S11's independently decoded #8446 from the
+  [export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28. No new source retrieval or external messages.
+- Worker inputs/sync preserved; v2 still ends at 128,000. Do not repeat these
+  sum lists or broaden formatting/sign variants. A further model needs an
+  independently testable connection to the unresolved source data.
