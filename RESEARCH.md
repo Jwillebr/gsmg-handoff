@@ -63,9 +63,13 @@ S17 independently supports S=32 and the B-riddle's Intel product identity;
 B=-16 still depends on the explicit i5->5i wordplay model. S18 supports the Q
 identification and the conditional I,W -> 8,2 keyboard reading using a firsthand
 interview and a primary layout diagram. Do not recheck those unchanged sources.
-Next investigate H's exact restrictive wording in its upstream context; do not
-assume 42 from a different, better-known riddle. X/Y remain unresolved, and no
-full numerical tuple or downstream use has been established.
+S19 now audits H's restrictive wording and historical sign/coordinate claims.
+The creator-attributed standalone 42 is not explicitly linked to H; the later
+coordinate recipe substitutes B=25 and cannot reproduce the B=-16 model.
+Do not repeat that provenance search or optimize operands to fit an address.
+Return next to priority 1's DBBI/FAED structure, using the existing S2-S6
+artifacts to choose a new encoding constraint. H/X/Y and the sequence's
+downstream role remain unresolved; no complete tuple is established.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -925,3 +929,33 @@ candidate requires verification without disclosing it.
   target changes, no confirmed solution. H/X/Y and the sequence's downstream
   role remain unresolved. V2 checkpoint is still 128,000; worker inputs and
   existing sync process were preserved.
+
+## 2026-11-29 03:11 EST: H context and coordinate consistency S19
+
+- Checked the exact H line in the authenticated upstream plaintext, then
+  performed a bounded keyword search over creator-attributed messages in the
+  [fingerprinted public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28, inspected locally 2026-11-29. Only #8385 matched the
+  defined search (42/X2SH/exact H wording/Hitchhiker). It says 42 without an
+  explicit reply link, following #8383's question about how much mathematics
+  was used. This is not an explicit assignment of H. Keyword absence cannot
+  exclude indirect hints, edits or missing records; mirror attribution remains
+  weaker than authenticated creator authorship.
+- Solver records #9336 and #9541/#9542 disagree over how the negation relates
+  to 42. The latter explicitly offers a semantic-opposite interpretation.
+  No independently established H value follows from these discussions.
+- Reproduced an important limitation of the historical coordinate recipe
+  #9337: its substituted sequence requires **S=32,H=42,Q=82,B=25**. Substituting
+  the S17 complex-number B=-16 model, with either proposed H sign, does not
+  reproduce that sequence. The address fit therefore cannot verify that
+  operand model or determine H. No location lookup or new full-tuple guessing.
+- Reproducer `research/audit-h-context.cjs` checks source hashes, record
+  attribution, context, tokenization and all three exact sequence comparisons.
+  `research/h-context-S19.json` records the explicit search scope, matching
+  IDs, text hashes, UTC timestamps and model results without exporting the
+  conversation. All assertions passed. Zero new candidates/decryptions;
+  KDFs and target fingerprints unchanged. No solution confirmed, worker input
+  changes or duplicate processes; progress remains at v2 checkpoint 128,000.
+- Next: return to DBBI/FAED encoding structure. A numerical X2SH password
+  experiment needs a consistent B interpretation, independent H evidence and
+  an actual rule for X/Y and sequence use.

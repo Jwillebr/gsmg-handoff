@@ -1,0 +1,120 @@
+{
+  "id": "S19-2026-11-29",
+  "auditedAt": "2026-11-29T08:13:48.450Z",
+  "generatorSha256": "ef16187dbe738d6c1e0ffc903bebf554bf9228c2dde91676715dff3d09f83518",
+  "sources": {
+    "upstreamPlaintextSha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrieved": "2026-11-28; locally inspected 2026-11-29"
+  },
+  "search": {
+    "scope": "All messages attributed to user9815232 in the fingerprinted export",
+    "pattern": "\\b42\\b|\\bX2SH\\b|answer to only|nothing else|hitchhiker",
+    "matches": [
+      8385
+    ],
+    "limitation": "Keyword search cannot rule out indirect hints, deleted material, other accounts, edits or missing messages"
+  },
+  "context": [
+    {
+      "id": 8383,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "textSha256": "94f3988d57f8b20549978802e2b2fb6982d06213d0d1605e84e6888fa973da68",
+      "utcFromUnix": "2023-01-24T08:05:41.000Z"
+    },
+    {
+      "id": 8385,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "73475cb40a568e8da8a045ced110137e159f890ac4da883b6b17dc651b3a8049",
+      "utcFromUnix": "2023-01-25T14:59:19.000Z"
+    },
+    {
+      "id": 8386,
+      "attributedToCreator": false,
+      "replyToMessageId": 8385,
+      "textSha256": "7fe01c0150ee613453bee0ac17f394436984e1b63d65e31250c5043396a8b22e",
+      "utcFromUnix": "2023-01-25T15:03:23.000Z"
+    },
+    {
+      "id": 9336,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "textSha256": "fb481c33f29d7adfe1fdeae99b863038144e9f047df3bd6c95b23fcd5c2264b1",
+      "utcFromUnix": "2023-08-05T22:24:22.000Z"
+    },
+    {
+      "id": 9337,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "textSha256": "59cba4ab710df53760713a8dcf2cb75f634c81e5d4bb2a4f117e89c2144731b5",
+      "utcFromUnix": "2023-08-05T22:24:33.000Z"
+    },
+    {
+      "id": 9541,
+      "attributedToCreator": false,
+      "replyToMessageId": 9337,
+      "textSha256": "b08a1eed3c81213fb0d4d12cf4bfc69e02b388031c800dd10f2224c644e90980",
+      "utcFromUnix": "2023-08-06T03:18:58.000Z"
+    },
+    {
+      "id": 9542,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "textSha256": "4451c40ef8f179ad5f7a6b2a38c5a887cb4ce8b4b486d328f545f556e7a48a2f",
+      "utcFromUnix": "2023-08-06T03:20:11.000Z"
+    }
+  ],
+  "attributionFinding": "The only matched creator-attributed 42 has no explicit reply link and follows a question about how much mathematics was used. It does not explicitly assign H. Later H sign explanations are solver interpretations.",
+  "coordinateConsistency": {
+    "historicalOperandAssignments": {
+      "S": 32,
+      "H": 42,
+      "Q": 82,
+      "B": 25
+    },
+    "models": [
+      {
+        "label": "historical-coordinate-fit",
+        "S": 32,
+        "H": 42,
+        "Q": 82,
+        "B": 25,
+        "equalsHistoricalRecipe": true,
+        "reverseContainsMinus": false,
+        "reverseSha256": "f72d69cc1913fb3a954b8b32d8390345efef99e82fc32138a85214d8bb4d016c"
+      },
+      {
+        "label": "conditional-complex-B-positive-H",
+        "S": 32,
+        "H": 42,
+        "Q": 82,
+        "B": -16,
+        "equalsHistoricalRecipe": false,
+        "reverseContainsMinus": true,
+        "reverseSha256": "54eed99ec60617635e43a97ba178a659be4775ab9bd223e75a637df55a152694"
+      },
+      {
+        "label": "conditional-complex-B-negative-H",
+        "S": 32,
+        "H": -42,
+        "Q": 82,
+        "B": -16,
+        "equalsHistoricalRecipe": false,
+        "reverseContainsMinus": true,
+        "reverseSha256": "d5aa7542226ab83527cbe84466c87b71bb65a37ed40edcda37d7929cae818047"
+      }
+    ],
+    "conclusion": "The reported coordinate recipe requires B=25. It does not reproduce the conditional B=-16 model, nor resolve H by independent evidence. No nearby-location verification was attempted."
+  },
+  "cryptography": {
+    "newCandidates": 0,
+    "decryptions": 0,
+    "KDF": "Not applicable: provenance and deterministic consistency checks",
+    "targetFingerprints": "Unchanged S16/S17"
+  },
+  "next": "Return to verified DBBI/FAED structure. A numerical X2SH batch needs independent evidence for H, X/Y and a consistent B model; do not optimize operands to fit an address.",
+  "limitations": "Export attribution is not cryptographic creator authentication. This refutes only exact equivalence of the stated models, not every coordinate interpretation or later use. No solution or private key confirmed."
+}
