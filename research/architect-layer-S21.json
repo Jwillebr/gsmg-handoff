@@ -1,0 +1,49 @@
+{
+  "id": "S21-2026-11-29",
+  "auditedAt": "2026-11-29T10:17:39.071Z",
+  "generatorSha256": "142e0011985c1dd6c6a73367f8c06068c7cba155e62ef1c7cfb77652b7b66357",
+  "converterSha256": "470d834e27b7ffb2e182e71682a646b3e0156690cb76899795bd0f62e976c6ea",
+  "sources": {
+    "liveUpstream": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "retrieved": "2026-11-28",
+    "upstreamPlaintextSha256": "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+    "historicalRecipe": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md",
+    "archiveSha256": "ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875"
+  },
+  "knownGate": {
+    "envelopeSha256": "9d172dc017034564b40eb381fa61e31421f509a08430864c77ccf86cfc8fe784",
+    "KDF": "EVP_BytesToKey SHA-256, AES-256-CBC, strict PKCS#7; known ASCII hexadecimal SHA256 passphrase",
+    "plaintextSha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+    "priorIndependentOpenSslValidation": "S16 and phase32 verification; not rerun here"
+  },
+  "transcode": {
+    "direction": "Interpret raw byte values as ISO-8859-1 characters, then ENCODE those characters with .NET CP1141 using exception fallbacks",
+    "bytes": 1539,
+    "asciiLowercaseOnly": true,
+    "cipherSha256": "6d66e0e0e2dfdb812d5ecee2be6f54c1f3b8c84b0d74580686cf2053d76a200e",
+    "note": "Decoding raw bytes as CP1141 is the opposite operation and does not reproduce the archived lowercase ciphertext"
+  },
+  "beaufort": {
+    "key": "THEMATRIXHASYOU",
+    "formula": "P=(K-C) mod 26, A=0",
+    "plaintextLength": 1539,
+    "plaintextSha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241",
+    "equalsNormalizedArchivedPlaintext": true,
+    "involutionChecked": true
+  },
+  "wording": {
+    "investmentPhrasePresent": true,
+    "investmentPhraseOffsetZeroBased": 557,
+    "literalBytePresent": false,
+    "literalOffsetPresent": false,
+    "finding": "The authenticated layer mentions hundred fourty of the investment. Assigning it to byte offset 140 is an additional hypothesis, not the literal instruction."
+  },
+  "cryptography": {
+    "knownGateDecryptions": 1,
+    "unknownTargetDecryptions": 0,
+    "newCandidates": 0,
+    "unknownTargetsUnchanged": true
+  },
+  "next": "Use the now-reproduced Architect wording as a constraint; do not promote byte 140 or seven mandatory password fields to creator instructions. Another encoding or layering model needs an explicit bridge.",
+  "limitations": "This reproduces a previously solved historical layer, not Cosmic Duality. Whitespace/hyphens are supplied by the archive; underlying result is 1539 unspaced uppercase letters. No solution/private key confirmed; plaintext stays ignored locally."
+}

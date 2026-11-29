@@ -106,6 +106,11 @@ not seven explicit fields; do not present a seven-key/XOR recipe as its text.
    Simple double/triple hashes (L1) and round-robin interleaving (L2) are already
    tested. Treat byte-140 and community suggestions as hypotheses until
    supported by source evidence. Compare against the inherited ruled-out list.
+   S21 now reproduces the Architect layer from authenticated upstream bytes:
+   Latin-1 interpretation -> CP1141 encoding -> Beaufort, THEMATRIXHASYOU.
+   Its hundred-fourty line concerns investment; it does not literally specify
+   bytes or offsets. Do not repeat this solved-layer validation or treat the
+   inherited byte-140 interpretation as a creator-prescribed operation.
    S2 now reproduces a strong prime-slot grammar in DBBI, with two complete
    parses (83/84 cells). Neither marker-count pair matches the live poster's
    measured 15 blue / 9 yellow cells. Before using a colour or 7x12-grid model,
@@ -992,3 +997,39 @@ candidate requires verification without disclosing it.
   No confirmed solution, input changes or duplicate processes. V2 log remains
   at 128,000. Next encoding work needs an additional source constraint rather
   than expansion of this failed four-model family.
+
+## 2026-11-29 05:14 EST: original Architect-layer reproduction S21
+
+- Returned to an inherited instruction that could constrain further models:
+  the Architect text's hundred-fourty wording. Reproduced the entire layer
+  from the exact live-upstream-derived phase 3.2 bytes, rather than relying
+  on the handoff's quote or a later community paraphrase.
+- The 1,539-byte symbolic block requires a specific conversion direction:
+  interpret its raw byte values as Latin-1 Unicode characters, then **encode**
+  those characters into CP1141. Strict .NET exception fallbacks produce exactly
+  1,539 lowercase ASCII letters. Decoding the raw bytes as CP1141 instead is
+  the opposite operation and does not reproduce the historical ciphertext.
+- Beaufort P=(K-C) mod 26 with THEMATRIXHASYOU reproduces all 1,539 letters
+  of the normalized historical Architect text, SHA-256
+  `56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241`.
+  Checked positional arithmetic and Beaufort involution, upstream/phase hashes,
+  strict PKCS#7 on the known AES gate and exact archive equality. This is a
+  reproducible previously solved layer, not a Cosmic Duality solution.
+- The result includes the hundred-fourty investment phrase; neither BYTE nor
+  OFFSET occurs. This establishes the original wording, without disproving
+  a possible indirect offset interpretation. No explicit byte-140 operation
+  follows from that line. Spacing and hyphens belong to the archive's rendering;
+  the directly recovered layer is unspaced uppercase text.
+- Reproducers: `research/audit-architect-layer.cjs` and
+  `research/convert-phase32-ebcdic.ps1`; compact results and fingerprints:
+  `research/architect-layer-S21.json`. Full recovered material stays local at
+  `.gsmg-private/phase32-S21/`. Sources: the
+  [live upstream page](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself)
+  retrieved 2026-11-28, reused by hash, and the
+  [pinned historical recipe](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md).
+  One known-gate decryption, zero unknown-target decryptions or new passwords.
+  Earlier independent OpenSSL gate verification was not repeated.
+- No confirmed solution or worker change; v2 remains at checkpoint 128,000.
+  Next: use the recovered wording to constrain a concrete new layering or
+  encoding model; do not repeat this known layer or turn its rhetorical
+  cipher/password counts into mandatory fields without another bridge.
