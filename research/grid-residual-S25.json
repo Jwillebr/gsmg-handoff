@@ -1,0 +1,54 @@
+{
+  "id": "S25-2026-11-29",
+  "auditedAt": "2026-11-29T16:21:28.810Z",
+  "generatorSha256": "4b55b4b1107550cf83e8335a1a787ab7a6042a6852780cc1fa889d8131499006",
+  "extractorSha256": "692d4839d0ecb2b90178c1d64ef84cb1e5049f84b0039679c3b48d72dfd7ca7a",
+  "source": {
+    "url": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "retrieved": "2026-11-27",
+    "inspected": "2026-11-29",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "coarseGridArtifactSha256": "2dad4c87bc69571ab5eee06264f1cb29d66ad9a60b2f21a6769956adc8f0a11d"
+  },
+  "question": "Does the original 25px-cell majority grid discard a separate, directly byte-readable residual? Test one fixed model before further image-key guessing.",
+  "method": "Classify black/white/blue/yellow, normalizing known fefefe to white. Verify EVERY 5x5 pixel block is uniform. Compare each block against its 25px majority cell; changed=1, unchanged=0. Crop tightly to the residual, retain top-to-bottom left-to-right orientation.",
+  "geometry": {
+    "fivePixelBlockSize": 5,
+    "all4900BlocksUniform": true,
+    "changedBlocks": 37,
+    "changedPixels": 925,
+    "cropWidth": 14,
+    "cropHeight": 13,
+    "cropBits": 182,
+    "boundsPixelsZeroBased": {
+      "minX": 160,
+      "maxX": 229,
+      "minY": 150,
+      "maxY": 214
+    },
+    "residualBitStringSha256": "f77c97df4e5140becc6a2e5ab70f3673ab0ea9d3f7734be92d0a720eef2c5f98"
+  },
+  "directByteProbe": {
+    "model": "Unchanged source orientation, row-major changed/unchanged mask, MSB-first bytes, fixed tight bounding box; no offsets/inversions/rotations/other crop choices",
+    "wholeBytes": 22,
+    "residualBits": "000000",
+    "byteAligned": false,
+    "strictUtf8": false,
+    "asciiPrintableFraction": 0.18181818181818182,
+    "payloadSha256": "35ae4f8ab8e0b1a72b8f2415bacee2d5af684000f81287b4abed23a0ab82ca71",
+    "keys": {
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    }
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: image residual/format experiment; all AES targets unchanged"
+  },
+  "limitations": "Majority-cell underlay is a reconstruction assumption, not an independently available pre-overlay original. Residual differences are not the entire rabbit drawing where its colour agrees with the background. Geometry alone is not a hidden instruction or significance test. No solution/private key confirmed; mask and bytes remain ignored locally."
+}

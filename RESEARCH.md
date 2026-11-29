@@ -154,6 +154,11 @@ deriving new answer combinations; do not hash interpretive labels again.
    by defined row/column sum lists and one SHA256. Eight passwords yield one
    independently reproduced binary padding hit and no solution. Do not repeat
    these lists or expand formatting/sign variants without another constraint.
+   S25 audits pixel information discarded by the original-grid majority model:
+   37 uniform 5px blocks differ, all in the central overlay; its tight 14x13
+   residual does not directly decode as UTF-8/key material in the fixed source
+   orientation. Do not repeat that mask or scan crop/bit-order variants without
+   an independent instruction. The residual is not a recovered pre-overlay image.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
@@ -1214,3 +1219,38 @@ candidate requires verification without disclosing it.
   solution, no worker/input changes; v2 remains at checkpoint 128,000. Do not
   repeat this fixed mapping or expand its order/alphabet variants without
   additional source evidence.
+
+## 2026-11-29 11:19 EST: fine-grid residual inventory and byte probe S25
+
+- Investigated information discarded by the 25px-cell majority model before
+  proposing another key derived from the initial image. Viewed the original
+  image and exhaustively classified all pixels, normalizing the previously
+  known near-white cell to white. Every one of the **4,900 5x5 blocks** is
+  uniform. Against the 14x14 majority grid, **37 blocks / 925 pixels** differ,
+  confined to the central overlay's bounds x=160..229,y=150..214 (zero-based).
+  This supplies a reproducible inventory of the omitted fine detail.
+- One fixed direct-byte model: changed=1, unchanged=0; tight residual crop,
+  original top-to-bottom/left-to-right orientation, MSB-first. The 14x13 mask
+  yields 182 bits: 22 full bytes plus six zero bits. Bytes fail strict UTF-8,
+  are about 18.2% ASCII-printable, and contain zero recognized WIF/hex/raw-key
+  candidates or puzzle-address matches. No instruction or key was established.
+  No offsets, rotations, inversions or alternative crop sizes were searched.
+- The majority-cell background is an assumed underlay; a difference mask is
+  not the entire rabbit drawing where its colour matches the background.
+  Neither the small lattice nor zero residual bits are independent proof of
+  a hidden payload. This negative direct-format result does not rule out
+  other steganography or interpretations of the drawing.
+- Reproducers: `research/extract-grid-residual.ps1` and
+  `research/audit-grid-residual.cjs`; pixel bounds, source/generator hashes,
+  exact model and format checks: `research/grid-residual-S25.json`. Full mask
+  and bytes remain ignored under `.gsmg-private/grid-residual-S25/`; byte SHA
+  `35ae4f8ab8e0b1a72b8f2415bacee2d5af684000f81287b4abed23a0ab82ca71`.
+  Source: [original image](https://gsmg.io/img/follow_the_white_rabbit.png),
+  retrieved 2026-11-27, reused by hash and visually/pixel-inspected 2026-11-29.
+- Fixed an execution portability issue found during reproduction: standalone
+  Windows PowerShell could not resolve Get-FileHash in the inherited module
+  environment, so the extractor now uses .NET SHA256 directly. Reproduction
+  then passed. No source files or existing worker helpers were modified.
+- One direct residual model, zero new AES candidates/decryptions, no confirmed
+  solution. Worker progress remains at v2 checkpoint 128,000. Do not repeat the
+  mask or broaden crop/packing choices without another source instruction.
