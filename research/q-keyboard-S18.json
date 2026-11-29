@@ -1,0 +1,59 @@
+{
+  "id": "S18-2026-11-29",
+  "auditedAt": "2026-11-29T07:08:07.596Z",
+  "generatorSha256": "7b605205c11ff89d3ea210a5a0ee9989ed7f53dc077e67a9f7c03de9beab6913",
+  "authenticatedUpstreamPlaintextSha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+  "identification": {
+    "name": "Qwerty",
+    "basis": "Firsthand cast interview",
+    "status": "Supported; this audit does not identify the species or independently resolve swordless"
+  },
+  "layout": {
+    "url": "https://www.w3.org/TR/uievents-code/images/keyboard-101-us.svg",
+    "parent": "https://www.w3.org/TR/uievents-code/",
+    "svgSha256": "890eee09d13bbd9ed4be718dd33de8dfd6d38ec38db74ed2a0fbd66225e42a0c",
+    "viewedRasterSha256": "65a92f456f723983e5adf72c964e77a46f4b38b146208e4a2aed72d1a7bad49a",
+    "method": "Manual inspection of primary W3C US-layout diagram; rows transcribed and indexed in source order I,W",
+    "rows": {
+      "letters": "qwertyuiop",
+      "digits": "1234567890"
+    },
+    "selected": [
+      {
+        "letter": "i",
+        "digit": "8"
+      },
+      {
+        "letter": "w",
+        "digit": "2"
+      }
+    ]
+  },
+  "conditionalInterpretation": {
+    "model": "Extend QWERTY to its full letter row and select the number-row keys above I then W",
+    "result": "82",
+    "status": "Source-supported puzzle interpretation, not a creator-explicit number or cryptographic confirmation"
+  },
+  "references": [
+    {
+      "url": "https://www.yahoo.com/entertainment/mr-robot-premiere-rami-malek-dog-flipper-122363596070.html",
+      "sha256": "dec8ad7a616644d6735dfeb6cb7699fbc43e8109ed3cecebc1ddcdf7ade24540",
+      "retrieved": "2026-11-29",
+      "role": "Firsthand Rami Malek interview; native HTTP retrieval succeeded after web fetch returned 429"
+    }
+  ],
+  "rejectedShortcut": "Search surfaced an earlier pilot draft identifying a cat. It was not used as proof of the aired fish; draft download returned 403. Interview accounts for the discrepancy.",
+  "unresolved": [
+    "Independent meaning of swordless",
+    "H riddle value",
+    "X and Y",
+    "Use/order of complete numerical sequence"
+  ],
+  "cryptography": {
+    "newCandidates": 0,
+    "decryptions": 0,
+    "KDF": "Not applicable: source/interpretation audit; no new password tested",
+    "targets": "Unchanged from S16/S17"
+  },
+  "limitations": "No complete numerical tuple, solution plaintext, private key, or worker change. Row alignment is a stated model; keyboard geometry is staggered."
+}

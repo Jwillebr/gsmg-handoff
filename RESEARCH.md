@@ -60,9 +60,12 @@ operand from its actual riddle/object; retain X/Y as unresolved. Do not treat
 inherited H=42 or Q=82 assumptions as explicitly written source numbers, or
 start another broad permutation sweep merely because the prior family failed.
 S17 independently supports S=32 and the B-riddle's Intel product identity;
-B=-16 still depends on the explicit i5->5i wordplay model. Next verify the Q
-fish/keyboard interpretation from a primary scene/script and keyboard layout
-if accessible, before assigning its value. H and X/Y remain unresolved here.
+B=-16 still depends on the explicit i5->5i wordplay model. S18 supports the Q
+identification and the conditional I,W -> 8,2 keyboard reading using a firsthand
+interview and a primary layout diagram. Do not recheck those unchanged sources.
+Next investigate H's exact restrictive wording in its upstream context; do not
+assume 42 from a different, better-known riddle. X/Y remain unresolved, and no
+full numerical tuple or downstream use has been established.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -898,3 +901,27 @@ candidate requires verification without disclosing it.
 - No complete X2SH numerical tuple is established. Q's object identification,
   H's riddle answer and X/Y need separate evidence. No unknown-target AES batch,
   solve, transaction or worker change. V2 checkpoint remains 128,000.
+
+## 2026-11-29 02:06 EST: Q identification and keyboard model S18
+
+- [Malek's firsthand interview](https://www.yahoo.com/entertainment/mr-robot-premiere-rami-malek-dog-flipper-122363596070.html)
+  supports Qwerty. The retrieved source is fingerprinted locally; a web-tool
+  429 was bypassed by ordinary HTTP retrieval. An earlier pilot-draft search
+  result describes a cat and was not treated as evidence of the aired fish.
+- Independently downloaded and viewed the W3C's
+  [US keyboard diagram](https://www.w3.org/TR/uievents-code/images/keyboard-101-us.svg)
+  from its [keyboard layout reference](https://www.w3.org/TR/uievents-code/).
+  Extending QWERTY to QWERTYUIOP and reading the number row above I then W
+  yields **82**. This supports a conditional puzzle reading; the source never
+  states Q=82 outright, and the separate word "swordless" remains unexplained.
+  Keyboard rows are staggered; the model uses corresponding row positions.
+- `research/audit-q-keyboard.cjs` verifies the authenticated riddle, checks the
+  identifying interview text, and reproduces row indexing. The diagram is
+  outlined SVG, so its row transcription was manually visually checked, not
+  automatically extracted. `research/q-keyboard-S18.json` records inputs,
+  hashes, method, interpretations, unresolved components and source URLs.
+  All references retrieved 2026-11-29; original snapshots remain ignored.
+- This is a bounded source audit: zero new passwords/decryptions, no KDF or
+  target changes, no confirmed solution. H/X/Y and the sequence's downstream
+  role remain unresolved. V2 checkpoint is still 128,000; worker inputs and
+  existing sync process were preserved.
