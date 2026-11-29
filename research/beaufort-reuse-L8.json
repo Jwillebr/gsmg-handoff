@@ -1,0 +1,48 @@
+{
+  "id": "L8-2026-11-29",
+  "generatedAt": "2026-11-29T11:19:36.512Z",
+  "generatorSha256": "799f50dc46099063b0e3b75d8274cb378815d53667d048c6ba7ac05e894840b9",
+  "sourcePageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "rationale": "Test exact reuse of a demonstrated upstream layer, now independently reproduced in S21, before inventing a new cipher/key. Reuse on DBBI/FAED remains a hypothesis.",
+  "method": "Standard Beaufort P=(K-C) mod26, A=0; key THEMATRIXHASYOU, reset at start of each full run; no byte transcoding of already-ASCII letters, no key/period search, reversal or partial-run slicing",
+  "positiveControl": {
+    "historicalCipherSha256": "6d66e0e0e2dfdb812d5ecee2be6f54c1f3b8c84b0d74580686cf2053d76a200e",
+    "knownPlainSha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241",
+    "exactMatch": true,
+    "involutionMatch": true
+  },
+  "materials": [
+    {
+      "name": "dbbi",
+      "inputLength": 91,
+      "inputSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "outputLength": 91,
+      "outputSha256": "90fd4b0bf82a04a6db3134fbfc0fa3699393ba5cddfb045fc67ac09cdbe35ef1",
+      "explanatoryClueMatches": []
+    },
+    {
+      "name": "faed",
+      "inputLength": 570,
+      "inputSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "outputLength": 570,
+      "outputSha256": "8ac3a89313727cc9635b38b4f31cdcd70f0cd35c23c4478af123f342566291b4",
+      "explanatoryClueMatches": []
+    }
+  ],
+  "variants": "Each complete transformed run, uppercase/lowercase, raw or ASCII SHA256 hex",
+  "priorBatchesChecked": [
+    "research/candidates-L1.txt",
+    "research/candidates-L2.txt",
+    "research/candidates-L3.txt",
+    "research/candidates-L4.txt",
+    ".gsmg-private/bifid-L5/candidates.txt",
+    ".gsmg-private/vic-L6/candidates.txt",
+    ".gsmg-private/zeroed-L7/candidates.txt"
+  ],
+  "priorDistinctCandidates": 548,
+  "duplicateProposalsSkipped": 0,
+  "candidates": 8,
+  "candidateSha256": "7ee22e35c450c89df91bef0a0a647fa6ba4fdf501337d316169d182b6c03f498",
+  "candidateLocation": ".gsmg-private/beaufort-L8/candidates.txt",
+  "limitation": "Alphabetic output alone supplies no plaintext evidence. Validate only by strict-padding target decryptions plus meaningful structure and independent reproduction. No new solved layer or source instruction to reuse this key is asserted."
+}

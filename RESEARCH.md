@@ -91,6 +91,9 @@ not seven explicit fields; do not present a seven-key/XOR recipe as its text.
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   L8 tests exact reuse of S21's Beaufort key on both full letter runs,
+   uppercase/lowercase and raw/hashed: eight passwords, no padding-valid hit.
+   Do not repeat that reuse family without another source constraint.
    S20 tests the natural nine-symbol -> paired-trit -> five-trit-byte reading
    with alphabetic/DBBI key orders and both coordinate orientations: all four
    outputs fail strict UTF-8 and contain no recognized key material. Do not
@@ -1033,3 +1036,32 @@ candidate requires verification without disclosing it.
   Next: use the recovered wording to constrain a concrete new layering or
   encoding model; do not repeat this known layer or turn its rhetorical
   cipher/password counts into mandatory fields without another bridge.
+
+## 2026-11-29 06:18 EST: exact historical Beaufort reuse gate L8
+
+- Tested a bounded extension of S21's demonstrated upstream cipher: use the
+  exact Beaufort key THEMATRIXHASYOU on each complete DBBI/FAED letter run.
+  This is a reuse hypothesis, not a creator instruction. No key search,
+  permutations, changed period, offsets, reversals or partial strings.
+  The inputs are already ASCII letters, so no CP1141 conversion was added.
+- Positive control reproduces S21's full 1,539-letter Architect text from its
+  exact historical ciphertext and also checks Beaufort involution. Applied
+  P=(K-C) mod26, A=0 with the key reset at the beginning of each run. Tested
+  each complete transformed result uppercase/lowercase, raw/SHA-256 hex.
+  Checked all eight proposals against exact L1-L7 candidate lists: no repeats.
+- Completed **8 distinct passwords / 48 AES decryptions**, all three unchanged
+  targets, SHA-256 and MD5 EVP derivation, strict PKCS#7. **Zero padding-valid
+  outputs**, zero text-review candidates, no confirmed solution. Independent
+  OpenSSL output checking had zero records to reproduce; this is not positive
+  evidence from the verifier's vacuous all-records check.
+- Reproducer: `research/generate-beaufort-reuse-batch.cjs`; source/transform/
+  generator hashes and exact scope: `research/beaufort-reuse-L8.json`;
+  completed immutable-input checkpoint: `research/checkpoint-L8.json`.
+  Candidate file remains ignored at `.gsmg-private/beaufort-L8/candidates.txt`,
+  SHA-256 `7ee22e35c450c89df91bef0a0a647fa6ba4fdf501337d316169d182b6c03f498`.
+  Source is the S1-verified
+  [Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27, and S21's known layer, both reused locally by hash.
+- Do not repeat direct Beaufort reuse with this key. Another transformation
+  needs an additional constraint. Worker inputs and the existing sync were
+  preserved; source v2 progress still ends at checkpoint 128,000.
