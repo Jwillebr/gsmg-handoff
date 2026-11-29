@@ -101,6 +101,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S24 tests a distinct payload prediction: read that forced channel's actual
+   2x2 coordinates as bit pairs. Its 71 bytes fail UTF-8/key checks and leave
+   trailing 11, contradicting a direct zero-filled byte model. Do not repeat
+   this fixed mapping or expand bit-order/alphabet variants without a clue.
    L8 tests exact reuse of S21's Beaufort key on both full letter runs,
    uppercase/lowercase and raw/hashed: eight passwords, no padding-valid hit.
    Do not repeat that reuse family without another source constraint.
@@ -1180,3 +1184,33 @@ candidate requires verification without disclosing it.
 - Worker inputs/sync preserved; v2 still ends at 128,000. Do not repeat these
   sum lists or broaden formatting/sign variants. A further model needs an
   independently testable connection to the unresolved source data.
+
+## 2026-11-29 10:24 EST: Bifid channel binary-payload prediction S24
+
+- Tested whether S5's forced four-letter channel carries a direct binary
+  payload, rather than counting the forced pattern as plaintext evidence.
+  Fixed the mapping from the actual key-square coordinates: D=00, B=01,
+  C=10, E=11. Use even zero-based positions of the complete S5 transform,
+  row then column, MSB-first bytes, without deleting BTCSEED. No inversions,
+  reversals, offsets or alphabet permutations.
+- Independently derived exactly the same 570 bits by interleaving the row
+  coordinates of the two 285-symbol halves of the original FAED ciphertext.
+  This checks the channel reconstruction from two representations, rather
+  than repeating S5's key-order search or L5's literal-letter password gate.
+- Result: **71 full bytes plus trailing 11**. The remainder contradicts the
+  stated zero-fill model; the bytes fail strict UTF-8, are approximately 31.0%
+  ASCII-printable, and contain zero recognized WIF/hex/raw-key candidates or
+  puzzle-address matches. No direct text/key payload was established. This
+  does not exclude an encrypted payload, another encoding or an intentional
+  trailer; the source does not independently prescribe zero filling.
+- Reproducer `research/audit-bifid-binary-channel.cjs`; exact mapping, input/
+  generator/output hashes and checks: `research/bifid-binary-S24.json`. Full
+  bytes stay at `.gsmg-private/bifid-binary-S24/payload.bin`, SHA-256
+  `f7b183536c502b773fff37533763332fe470f409fd5d2989d3c0f093439bb34e`.
+  Source is the [creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused locally by hash on 2026-11-29, together
+  with S5's fingerprinted output. No new external factual claims or retrievals.
+- One direct decoding model, zero new AES passwords/decryptions. No confirmed
+  solution, no worker/input changes; v2 remains at checkpoint 128,000. Do not
+  repeat this fixed mapping or expand its order/alphabet variants without
+  additional source evidence.

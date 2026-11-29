@@ -1,0 +1,51 @@
+{
+  "id": "S24-2026-11-29",
+  "auditedAt": "2026-11-29T15:25:50.012Z",
+  "generatorSha256": "a05ad3ce05382628e6a1ab7c4888e6d11a17e5eb6c8ffb7f73cb933dc7fc0221",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "inspected": "2026-11-29",
+    "htmlSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "s5DecodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "hypothesis": "Interpret the forced four-letter channel as binary coordinate pairs, rather than treating its existence as evidence of plaintext. A direct encoded text/key payload with zero fill should have usable structure and zero trailing fill bits.",
+  "definedModel": {
+    "keySquare": "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+    "selectedIndices": "Even zero-based indices in the complete 570-character S5 output; no prefix deletion",
+    "mapping": {
+      "D": "00",
+      "B": "01",
+      "C": "10",
+      "E": "11"
+    },
+    "bitOrder": "Row then column; MSB-first bytes from first bit",
+    "independentCoordinateDerivationMatches": true,
+    "searches": "One fixed mapping; no inversion, reversal, offsets, 4! alphabet permutations or other channel packing"
+  },
+  "result": {
+    "bits": 570,
+    "wholeBytes": 71,
+    "residualBits": "11",
+    "zeroFillConditionSatisfied": false,
+    "payloadSha256": "f7b183536c502b773fff37533763332fe470f409fd5d2989d3c0f093439bb34e",
+    "strictUtf8": false,
+    "asciiPrintableFraction": 0.30985915492957744,
+    "keys": {
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    }
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: direct binary-payload prediction; AES target fingerprints unchanged"
+  },
+  "conclusion": "Nonzero trailing bits reject the stated zero-fill model. Full-byte structure/key checks are reported separately; neither a forced channel nor a short prefix validates a payload.",
+  "limitations": "Does not rule out another encoding or an encrypted payload. No claim that zero padding was explicitly prescribed. No solution/private key confirmed; decoded bytes remain ignored locally."
+}
