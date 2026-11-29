@@ -52,11 +52,13 @@ and any need for book contents remain unestablished. Do not pursue a game-name
 or book-text password without another source constraint. S15/L7 now tests
 zeroing prime-marker cells in both complete DBBI parses, then the known decimal
 codec and defined password representations: no text or AES gate opened. Do not
-repeat that family. Next trace the still-unconsumed X2SH block in the actual
-upstream plaintext and its source context, with a verified historical-stage
-positive control, before deciding whether it supplies a missing operand.
-Do not fill its unresolved variables with guessed numbers or start another
-broad permutation sweep merely because the prior family failed.
+repeat that family. S16 now authenticates X2SH in the actual live upstream
+plaintext and reproduces the next solved gate without assigning X/Y. That
+shows the block can remain unused on the known route, not that it is irrelevant
+later. Before testing any numeric interpretation, independently justify each
+operand from its actual riddle/object; retain X/Y as unresolved. Do not treat
+inherited H=42 or Q=82 assumptions as explicitly written source numbers, or
+start another broad permutation sweep merely because the prior family failed.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -842,3 +844,31 @@ candidate requires verification without disclosing it.
   arbitrary larger insertion searches without another constraint.
 - V2 log remains at 128,000; no worker or inputs were changed. Next evidence
   check moves upstream to the orphan X2SH block rather than repeating L7.
+
+## 2026-11-28 23:06 EST: live upstream X2SH chain/context audit S16
+
+- Retrieved the actual [upstream page](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself)
+  (HTTP 200). The two envelopes have 656 and 4,096 ciphertext bytes. The known
+  phase2 password convention opens 648 plaintext bytes; the published seven-part
+  next-gate recipe opens 4,090. Both are independently byte-matched by OpenSSL
+  using SHA-256 EVP. MD5 with those same known passwords fails padding. No
+  general assertion about the unsolved envelopes' KDF follows from that alone.
+- The first authenticated plaintext contains the literal ten-token block
+  `X 2 S H 4 Y 0 Q B 15`, and explicit riddle lines for B/H/Q/S only. X and Y
+  have no explicit riddle lines there. The known seven-part recipe then opens
+  the next gate without an X/Y assignment and reveals the exact phase3.2
+  envelope already verified in earlier audits. This is a self-checking source
+  chain, not an arbitrary interpretation of noisy output.
+- Export records #8566–#8568 discuss the unopened terminal blob and orphan
+  material. Creator-attributed #8569 gives three short responses, but no reply
+  link explicitly binds each response to a question. Correspondence by order
+  is plausible, not proof the block is irrelevant or already solved.
+- Reproducer: `research/audit-upstream-x2sh.cjs`. Exact HTML/envelope/plaintext
+  fingerprints, known-gate checks, riddle-letter inventory and context hashes:
+  `research/upstream-x2sh-S16.json`. Full plaintext stays at
+  `.gsmg-private/upstream-S16/`; no unknown-target candidate batch was started.
+- Sources: live page above (retrieved 2026-11-28), pinned
+  [historical recipe archive](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md),
+  and the S11-hashed [export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json).
+  The audit assigns no numeric values to X/Y or the four letter riddles.
+  No confirmed puzzle solution; v2 checkpoint stays at 128,000, inputs untouched.

@@ -1,0 +1,84 @@
+{
+  "id": "S16-2026-11-28",
+  "auditedAt": "2026-11-29T04:05:21.404Z",
+  "generatorSha256": "2f4b17efd9cdb74bf648a9c4ee692e6313adc5577fb5acaa7fbf2ac96f7ab697",
+  "sources": {
+    "liveUrl": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "htmlSha256": "06fbd4461ab20d45c54a7053c7c0cfa256ba82a5ad4c73a47fac67f3f1cdf7d9",
+    "historicalArchiveSha256": "ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "gates": [
+    {
+      "index": 0,
+      "envelopeSha256": "a089144531c666e59770c799427c05d1ea4ae074857b97d61b8d3924ff14c7e7",
+      "ciphertextBytes": 656,
+      "passwordHexSha256": "e247937178328eca1daa5bf0de15bef8a90fef406968c1c29ab454fbae71dd88",
+      "plaintextBytes": 648,
+      "plaintextSha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+      "opensslByteMatch": true,
+      "knownPasswordMd5PaddingValid": false
+    },
+    {
+      "index": 1,
+      "envelopeSha256": "9163a38d8c49038d01005bc468d9c677183b49b14d7a88fdf3bade75d1443f30",
+      "ciphertextBytes": 4096,
+      "passwordHexSha256": "2b96bce9e60de48d81df49fea0be4365e464fc7b5ffe74a7446cc66e504f38ce",
+      "plaintextBytes": 4090,
+      "plaintextSha256": "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f",
+      "opensslByteMatch": true,
+      "knownPasswordMd5PaddingValid": false
+    }
+  ],
+  "x2sh": {
+    "literalBlock": "X 2 S H 4 Y 0 Q B 15",
+    "tokenCount": 10,
+    "definedLetterRiddles": [
+      "B",
+      "H",
+      "Q",
+      "S"
+    ],
+    "lettersWithoutExplicitRiddles": [
+      "X",
+      "Y"
+    ]
+  },
+  "solvedGate": {
+    "publishedSevenPartRecipeSha256": "1a57c572caf3cf722e41f5f9cf99ffacff06728a43032dd44c481c77d2ec30d5",
+    "opensNextStageWithoutAssigningXorY": true,
+    "nextPhase32EnvelopeSha256": "9d172dc017034564b40eb381fa61e31421f509a08430864c77ccf86cfc8fe784"
+  },
+  "context": [
+    {
+      "id": 8566,
+      "attributedToCreator": false,
+      "utcFromUnix": "2023-06-09T18:58:54.000Z",
+      "replyToMessageId": null,
+      "textSha256": "8b815c4a76eee7136de16b46c1c340538ae78ae629235020d9c95055d780dab5"
+    },
+    {
+      "id": 8567,
+      "attributedToCreator": false,
+      "utcFromUnix": "2023-06-09T18:59:46.000Z",
+      "replyToMessageId": null,
+      "textSha256": "8d7a48c149ca27119339a5346fd80dac7d1b01edbf6fbf125cd2e316481fb645"
+    },
+    {
+      "id": 8568,
+      "attributedToCreator": false,
+      "utcFromUnix": "2023-06-09T19:30:09.000Z",
+      "replyToMessageId": null,
+      "textSha256": "4c5ab73f11a673ec989e12bfae7e40e0827e6d7bc36586d793f9b40dab889c7a"
+    },
+    {
+      "id": 8569,
+      "attributedToCreator": true,
+      "utcFromUnix": "2023-06-10T06:39:07.000Z",
+      "replyToMessageId": null,
+      "textSha256": "972b2f417f918f98810e7433c0c4379d1670ffa62236a1152e8ec60f1281f274"
+    }
+  ],
+  "conclusions": "The block is present in authenticated live-stage plaintext. The established next-gate recipe does not require an X/Y assignment. Creator-attributed #8569 has no explicit reply link; mapping its three answers to three prior messages is an interpretation, not proof the orphan block is irrelevant or solved.",
+  "limitations": "No values for X/Y, H, Q, B or S are endorsed by this audit. Cipher reuse in later stages remains possible. No unresolved-target candidates, private-key solve, transaction or worker restart occurred."
+}
