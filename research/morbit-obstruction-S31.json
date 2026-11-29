@@ -1,0 +1,88 @@
+{
+  "id": "S31-2026-11-29",
+  "auditedAt": "2026-11-29T22:26:49.608Z",
+  "generatorSha256": "53e4e6373cad72613c28a1d3d5f5b5fca8b638af274413c0af1a6609737e2ad2",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "referenceUrl": "https://www.cryptogram.org/downloads/aca.info/ciphers/Morbit.pdf",
+    "referenceRetrieved": "2026-11-29",
+    "referenceSha256": "0c3877ad5188e5972f44110a45677030e1f0ea25020ff3927494a07d381ff998"
+  },
+  "motivation": "FAED uses exactly nine symbols. Standard Morbit maps the nine pairs over dot/dash/x bijectively to nine ciphertext labels; this is a specific alternative to S20 fixed-width ternary byte packing.",
+  "positiveControl": {
+    "keyword": "WISECRACK",
+    "ranks": "958427136",
+    "exampleCiphertext": "27435881512827465679378",
+    "decoded": "ONCE UPON A TIME",
+    "matchesAcaWorkedExampleIgnoringPrintedPunctuation": true
+  },
+  "model": "One complete standard Morbit message with a fixed bijection onto the nine pairs; x separates letters, xx separates nonempty words, so interior xxx is forbidden. Boundary filling cannot remove an interior obstruction.",
+  "witnesses": [
+    {
+      "symbol": "a",
+      "interiorDoubleOccurrences": 4,
+      "firstInteriorDoubleIndexZeroBased": 35
+    },
+    {
+      "symbol": "b",
+      "interiorDoubleOccurrences": 4,
+      "firstInteriorDoubleIndexZeroBased": 92
+    },
+    {
+      "symbol": "c",
+      "interiorDoubleOccurrences": 2,
+      "firstInteriorDoubleIndexZeroBased": 417
+    },
+    {
+      "symbol": "d",
+      "interiorDoubleOccurrences": 2,
+      "firstInteriorDoubleIndexZeroBased": 25
+    },
+    {
+      "symbol": "e",
+      "interiorDoubleOccurrences": 9,
+      "firstInteriorDoubleIndexZeroBased": 6
+    },
+    {
+      "symbol": "f",
+      "interiorDoubleOccurrences": 3,
+      "firstInteriorDoubleIndexZeroBased": 116
+    },
+    {
+      "symbol": "g",
+      "interiorDoubleOccurrences": 28,
+      "firstInteriorDoubleIndexZeroBased": 4
+    },
+    {
+      "symbol": "h",
+      "interiorDoubleOccurrences": 9,
+      "firstInteriorDoubleIndexZeroBased": 15
+    },
+    {
+      "symbol": "i",
+      "interiorDoubleOccurrences": 13,
+      "firstInteriorDoubleIndexZeroBased": 221
+    }
+  ],
+  "proof": [
+    "Every possible ciphertext label has an interior doubled occurrence.",
+    "A bijection onto all nine pairs assigns exactly one of those labels to xx.",
+    "That label doubled expands to xxxx inside the message.",
+    "Therefore every such bijection violates the standard separator grammar, regardless of its key or Morse-letter dictionary."
+  ],
+  "result": {
+    "fixedBijectionsCoveredLogically": 362880,
+    "bijectionsEnumerated": 0,
+    "possibleBijectionsUnderStatedGrammar": 0,
+    "byteOrPlaintextCandidateProduced": false
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: exact combinatorial obstruction; AES targets unchanged"
+  },
+  "limitations": "Rules out only this complete fixed-bijection standard Morbit model. Does not exclude Pollux many-to-one substitutions, transpositions, segmented/rekeyed messages, corruption or nonstandard empty-word separators. Those require independent justification; no randomness conclusion or confirmed solution follows."
+}

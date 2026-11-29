@@ -112,6 +112,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    with alphabetic/DBBI key orders and both coordinate orientations: all four
    outputs fail strict UTF-8 and contain no recognized key material. Do not
    repeat those direct models or expand permutations without another clue.
+   S31 rules out complete standard fixed-bijection Morbit on FAED without a
+   key search: every label doubles internally, so whichever label means xx
+   forces forbidden xxxx separators. All 9! mappings are covered by this
+   obstruction. Do not enumerate Morbit keys under the unchanged model.
    L5 now directly gates the full S5 transform, its prefix-stripped remainder
    and alternating channels as raw/hashed passphrases, without a verified hit.
    Do not repeat that construction or treat its one binary padding hit as proof.
@@ -1432,3 +1436,33 @@ candidate requires verification without disclosing it.
   worker/input changes or confirmed solution. V2 remains at 128,000. Do not
   repeat these exact-message checks. Any use as a creator-prescribed operation
   requires independent authorship/instruction evidence, not a donation comment.
+
+## 2026-11-29 17:25 EST: key-independent Morbit obstruction S31
+
+- Tested a specific encoding model suggested by FAED's exact nine-symbol
+  alphabet: standard Morbit substitutes the nine dot/dash/x pairs. This is a
+  hypothesis from the data shape, not a creator clue or a repeat of S20's
+  fixed-width ternary byte packing. Consulted the original
+  [ACA Morbit reference](https://www.cryptogram.org/downloads/aca.info/ciphers/Morbit.pdf),
+  retrieved 2026-11-29. Its worked WISECRACK example reproduces ONCE UPON A
+  TIME using the independently transcribed table.
+- Found a simple exact obstruction: **each of FAED's nine symbols has an
+  interior doubled occurrence**. A bijection onto all nine pairs must assign
+  one label to xx. That label doubled creates interior xxxx, which violates
+  the model's x-between-letters / xx-between-nonempty-words grammar. Boundary
+  padding cannot repair an interior occurrence. Therefore **zero of the 9! =
+  362,880 fixed bijections** satisfy the stated complete-message model;
+  no permutation enumeration or English-scoring search was needed.
+- This rules out that precise conventional Morbit interpretation only. It
+  says nothing about Pollux's many-to-one mapping, a transposition, rekeyed
+  segments, corrupted text or nonstandard empty-word separators. Those are
+  additional models needing independent justification, not automatic repairs.
+- Reproducer `research/audit-morbit-obstruction.cjs`; all nine source witness
+  positions/counts, worked-example check, source/reference/generator hashes
+  and proof scope: `research/morbit-obstruction-S31.json`. The source remains
+  the [verified live-page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash on 2026-11-29. Reference PDF stays
+  ignored locally at `.gsmg-private/sources/ACA-Morbit.pdf`.
+- Zero new passwords/AES decryptions; no confirmed solution or worker/input
+  changes. V2 still ends at 128,000. Do not spend future runs enumerating keys
+  for this unchanged Morbit model; it is structurally impossible as defined.
