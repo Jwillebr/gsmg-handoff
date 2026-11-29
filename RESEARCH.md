@@ -135,8 +135,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    or treat the public-key match as validation of the proposed private-key method.
    S28 also verifies both posted R/S/Z tuples mathematically against that public
    key using prehashed OpenSSL verification with positive/tampered controls.
-   Transaction provenance and any nonce-bias premise remain unestablished;
-   do not repeat these signature checks or infer recoverable nonces from them.
+   S29 locates both signatures in inputs 0/1 of transaction 2aa9a4a9...b071b13
+   and reconstructs their exact legacy SIGHASH_ALL digests from raw transaction
+   data. Any nonce-bias premise remains unestablished; do not repeat signature/
+   transaction checks or infer recoverable nonces from valid public signatures.
    S2 now reproduces a strong prime-slot grammar in DBBI, with two complete
    parses (83/84 cells). Neither marker-count pair matches the live poster's
    measured 15 blue / 9 yellow cells. Before using a colour or 7x12-grid model,
@@ -1357,3 +1359,38 @@ candidate requires verification without disclosing it.
   candidates/decryptions or nonce searches, no worker/input changes; v2 still
   at 128,000. Next require transaction provenance and a supported cryptographic
   premise before pursuing any signature-based model; do not repeat verification.
+
+## 2026-11-29 15:27 EST: signature transaction provenance S29
+
+- Located S28's two signatures in inputs **0 and 1** of transaction
+  [2aa9a4a9...b071b13](https://blockstream.info/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13).
+  The explorer reports block 630001, 2020-05-11 20:02:50 UTC. Exact DER and
+  public-key bytes match the issue data. This establishes a concrete source
+  for those tuples, beyond their abstract mathematical validity.
+- Independently serialized the transaction from explorer JSON, compared it
+  byte-for-byte with the separately fetched raw transaction, and recomputed
+  its txid. Rebuilt each legacy SIGHASH_ALL preimage using the current input's
+  previous P2PKH script and blank other input scripts; both double-SHA256
+  results exactly equal the posted Z values. No nonce/private-key search.
+- Bounded read-only retrieval: six history pages / 135 unique confirmed
+  transactions, matching the explorer's reported count, plus its stats and
+  the matched transaction's raw hex. Latest pages contained many incoming
+  transactions; the matched historical spend appears on the sixth page.
+  Mempool, unrelated addresses, current balances and alleged OP_RETURN
+  message provenance were not investigated.
+- Reproducer `research/audit-signature-transaction.cjs`; snapshot hashes,
+  every paginated URL, exact input matches and preimage checks:
+  `research/signature-transaction-S29.json`. Snapshots remain ignored under
+  `.gsmg-private/sources/`. No local full node, header chain or Merkle proof
+  was used: confirmation status is explorer-reported, while txid/digest binding
+  was checked locally. This does not establish a nonce-bias or offset premise.
+- Sources retrieved/inspected 2026-11-29: the
+  [address-history API](https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain),
+  [raw transaction](https://blockstream.info/api/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13/hex),
+  [Esplora documentation](https://github.com/Blockstream/esplora/blob/master/API.md)
+  and [signature-hash reference](https://developer.bitcoin.org/devguide/transactions.html#signature-hash-types).
+- Zero AES candidates/decryptions or worker/input changes; v2 remains at
+  checkpoint 128,000. No confirmed solution. Do not repeat signature/transaction
+  reconstruction on unchanged data. A signature-based model still requires
+  a supported premise linking these otherwise valid public signatures to a
+  puzzle instruction; public availability alone supplies none.

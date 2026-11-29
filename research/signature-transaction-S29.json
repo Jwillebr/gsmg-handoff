@@ -1,0 +1,110 @@
+{
+  "id": "S29-2026-11-29",
+  "auditedAt": "2026-11-29T20:30:39.993Z",
+  "generatorSha256": "988a6cefcd205f82d8832db98e95105d33729c7805319c69d8741bed51492cb7",
+  "sources": {
+    "addressHistoryUrl": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain",
+    "addressStatsUrl": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "rawTransactionUrl": "https://blockstream.info/api/tx/2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13/hex",
+    "retrieved": "2026-11-29",
+    "pageSnapshots": [
+      {
+        "file": "puzzle-address-txs-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain",
+        "transactions": 25,
+        "sha256": "6db69374b8ae3affc62326e8f33bc6d15972386ec186bac2a194a454bbe4c3f0"
+      },
+      {
+        "file": "puzzle-address-txs-page2-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/432edcc89387c31557f24737dea8e245cc88a62c1b083c763768f8ebc52cf19b",
+        "transactions": 25,
+        "sha256": "0052668e3967b899e5021aa3dfd985a512f9c3c11e9ffab0486c81b643a4a434"
+      },
+      {
+        "file": "puzzle-address-txs-page3-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/2891a19577c9becc8d93e2207ac6af446a49c80a6a7f4bf39dea74090b7e69b5",
+        "transactions": 25,
+        "sha256": "1bd0517d86a2f4e6746dd61ee1b0eb7d0d096f33ebf398b8fe5f6d58755068e9"
+      },
+      {
+        "file": "puzzle-address-txs-page4-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/cfafec470abe58138565b5308f20280d50222f5d9a72fab9d76d925ad7c01a19",
+        "transactions": 25,
+        "sha256": "9a4fcb12c42109c78728b99dfa6634afa923ddae132a1e270ff3b0044a3f9b9f"
+      },
+      {
+        "file": "puzzle-address-txs-page5-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/4e689d921d7f280ce4c32a031fc4c8cb737be0925bb4586345c5075b9a5b17f5",
+        "transactions": 25,
+        "sha256": "844c952b4bc01921b6eb68d42b3c9c659d81ea619f31cd596ed1dbbc76bbed92"
+      },
+      {
+        "file": "puzzle-address-txs-page6-2026-11-29.json",
+        "url": "https://blockstream.info/api/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe/txs/chain/2e67fc77bb767f67d0927da94f6591cda46460849ba52a0abbcf6b209591bd3c",
+        "transactions": 10,
+        "sha256": "f25f56d3ee7601225443aeffcb1cca5b5e582bbade274d04e0796bf68cd99bb6"
+      }
+    ],
+    "statsSha256": "a8f9425849bc11e30f31ad888a297f6ec5c89f1e1f7e0992968b086729833cdc",
+    "issueBodySha256": "a2f0b1aa92c699cd40ee19a891d47d837904ceb34bdc689a6efc84c1db814869"
+  },
+  "boundedScope": {
+    "confirmedHistoryPages": 6,
+    "uniqueTransactions": 135,
+    "explorerReportedConfirmedCount": 135,
+    "historySnapshotCompleteByCount": true,
+    "mempoolExamined": false
+  },
+  "method": "Match canonical DER and exact public key in P2PKH scriptSig pushes. Serialize historical transaction from JSON and match raw API bytes and txid. Rebuild legacy SIGHASH_ALL with blank other scripts, current previous-output script, and uint32 sighash suffix; double SHA256 must equal posted Z.",
+  "matches": [
+    {
+      "issueIndex": 0,
+      "txid": "2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13",
+      "inputIndex": 0,
+      "confirmedHeightReported": 630001,
+      "blockHashReported": "00000000000000000004e772f5a00a5bb86cb74f3b35407e9256fdb0fb38a904",
+      "blockTimeUtcReported": "2020-05-11T20:02:50.000Z",
+      "sighashType": "SIGHASH_ALL (1)",
+      "signatureDerSha256": "8e37c1e732af5fb56deb20dc537152c39fb3b37011e3e12337d9a4dbc354b4e8",
+      "preimageBytes": 230,
+      "preimageSha256": "372fb8917f6db8dfb0ae784c84ff2e7cbe2805d62b0cc6edd5f95b4d87f0eb3c",
+      "postedZMatchesRecomputedDoubleSha256": true,
+      "serializedTransactionMatchesRawApiBytes": true,
+      "recomputedTxidMatches": true
+    },
+    {
+      "issueIndex": 1,
+      "txid": "2aa9a4a90be819d5122d70c993280785a0508f163521e7b38cebb4db0b071b13",
+      "inputIndex": 1,
+      "confirmedHeightReported": 630001,
+      "blockHashReported": "00000000000000000004e772f5a00a5bb86cb74f3b35407e9256fdb0fb38a904",
+      "blockTimeUtcReported": "2020-05-11T20:02:50.000Z",
+      "sighashType": "SIGHASH_ALL (1)",
+      "signatureDerSha256": "0f824e1cb17acb0d3b73591cbc65d8c0dedb74ecc43d11abaa74ecb2e42357bd",
+      "preimageBytes": 230,
+      "preimageSha256": "411ca4777ae831e389bfc735f7dd165c272375fc2b1449597f5b9be72511cbcd",
+      "postedZMatchesRecomputedDoubleSha256": true,
+      "serializedTransactionMatchesRawApiBytes": true,
+      "recomputedTxidMatches": true
+    }
+  ],
+  "references": [
+    {
+      "url": "https://raw.githubusercontent.com/Blockstream/esplora/master/API.md",
+      "inspected": "2026-11-29",
+      "role": "API pagination and raw transaction semantics"
+    },
+    {
+      "url": "https://developer.bitcoin.org/devguide/transactions.html#signature-hash-types",
+      "inspected": "2026-11-29",
+      "role": "Legacy transaction/signature hash concepts"
+    }
+  ],
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "nonceOrPrivateKeySearches": 0,
+    "KDF": "Not applicable: public transaction provenance and digest reconstruction"
+  },
+  "limitations": "Uses one explorer for chain history and raw transaction retrieval. Local hashing binds the exact transaction data to the reported txid, but no local full-node, header-chain or Merkle-inclusion verification was performed. Provenance does not establish nonce bias, an offset operation or private-key recovery. No solution confirmed."
+}
