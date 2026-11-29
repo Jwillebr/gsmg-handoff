@@ -46,9 +46,14 @@ over another recipe from a later digest. S12 has now checked #1837 and
 specific small-prime set and 14x15 dimensions came from solvers. Do not reuse
 those as creator-prescribed cipher operands. S13 has now inspected attachment
 #8310 and its direct attributed endorsement: the compatible mirror shows a
-Cosmic Duality title and star-filled yin-yang motif. Next independently identify
-the pictured work from a publisher/catalog image if pursuing that lead; do not
-assume an unrelated game's terminology or unverified book text is required.
+Cosmic Duality title and star-filled yin-yang motif. S14 independently matches
+the design to a Time-Life volume via its library cover/catalog; exact printing
+and any need for book contents remain unestablished. Do not pursue a game-name
+or book-text password without another source constraint. Next check whether
+explicitly zeroing the prime-marker cells in BOTH lossless DBBI parses, then
+using the established decimal-to-hex codec, is an exact duplicate of an existing
+recorded batch. If not, test only that small defined family with positive
+codec controls and the actual AES gate, rather than a general zero-insertion sweep.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -777,3 +782,26 @@ candidate requires verification without disclosing it.
   The export omits attachment bytes, so size/dimension agreement is compatible
   provenance rather than cryptographic proof of the original Telegram image.
   No AES candidates or confirmed solution. Worker state unchanged at 128,000.
+
+## 2026-11-28 21:11 EST: independent cover identification S14
+
+- Compared the endorsed attachment with the cover attached to
+  [Open Library's Cosmic Duality record](https://openlibrary.org/books/OL26821796M).
+  They show the same design: title, stepped dark frame, star-filled yin-yang
+  disc, and upper-white/lower-yellow bright centers. This identifies the design
+  with Time-Life's Mysteries of the Unknown volume, rather than an unrelated
+  game's item. It is a visual design match, not byte identity.
+- The [catalog JSON](https://openlibrary.org/books/OL26821796M.json) describes
+  its own 1991 Time Life edition, ISBN 0809465175 / 9780809465170, cover ID
+  8487777. The [catalog cover](https://covers.openlibrary.org/b/id/8487777-L.jpg)
+  is 45,743 bytes, SHA-256
+  `0519040e2fdb494009a6dc6904f7173f64c36b016088753fecdebbc07b1f9b25`.
+  A shared cover cannot identify the exact printing/ISBN of the posted copy.
+- Reproducer/record validation: `research/audit-cover-identification.cjs`;
+  observations and catalog/image fingerprints: `research/cover-identification-S14.json`.
+  Library JSON and cover remain in ignored local sources. Sources inspected
+  2026-11-28. No book content, required password recipe, or solve established;
+  no purchase, borrowing, account action, or AES batch was performed.
+- Next work returns to the explicit numeric/prime source hypothesis rather
+  than assuming outside book text is needed. Worker log remains at 128,000;
+  no process or inputs changed.

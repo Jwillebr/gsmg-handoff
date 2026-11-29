@@ -1,0 +1,48 @@
+{
+  "id": "S14-2026-11-28",
+  "auditedAt": "2026-11-29T02:10:05.417Z",
+  "generatorSha256": "d79b90f60e6032018f08a32f89157cbe1036dcddc0275053da9a9038240c48dc",
+  "catalog": {
+    "source": "https://openlibrary.org/books/OL26821796M.json",
+    "sha256": "97a6c8e7dc99c64385d278d61767a29eb30e727fea2fcf81e3bc421dcffd6a6a",
+    "key": "/books/OL26821796M",
+    "title": "Cosmic Duality",
+    "publishers": [
+      "Time Life"
+    ],
+    "publishDate": "Dec 30, 1991",
+    "isbn10": [
+      "0809465175"
+    ],
+    "isbn13": [
+      "9780809465170"
+    ],
+    "coverIds": [
+      8487777
+    ],
+    "recordRevision": 2,
+    "lastModified": {
+      "type": "/type/datetime",
+      "value": "2021-09-01T05:02:48.252873"
+    }
+  },
+  "cover": {
+    "source": "https://covers.openlibrary.org/b/id/8487777-L.jpg",
+    "sha256": "0519040e2fdb494009a6dc6904f7173f64c36b016088753fecdebbc07b1f9b25",
+    "bytes": 45743
+  },
+  "s13AttachmentSha256": "3a9b0a6ecacef83e1ef9f688303105570b3dcae95fd82be75f1fcbd2f5fddd04",
+  "byteIdenticalImages": false,
+  "manualVisualComparison": {
+    "method": "Direct visual comparison of both full cover images; not a pixel-identity or automated similarity assertion",
+    "matchingFeatures": [
+      "Cosmic Duality title",
+      "Mysteries of the Unknown series placement on the catalog cover",
+      "Dark stepped rectangular frame",
+      "Star-filled yin-yang disc",
+      "Upper white and lower yellow bright centers"
+    ],
+    "conclusion": "The attachment depicts the same cover design as the cataloged Time-Life Cosmic Duality volume."
+  },
+  "limits": "A shared cover design does not identify the exact printing or ISBN of the posted copy. The catalog record describes its own edition (1991); other editions may share artwork. No book contents or required book-based password has been established. No purchase, borrowing, account login or AES test was performed."
+}
