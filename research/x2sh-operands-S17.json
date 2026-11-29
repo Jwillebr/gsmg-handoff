@@ -1,0 +1,64 @@
+{
+  "id": "S17-2026-11-29",
+  "auditedAt": "2026-11-29T05:04:52.391Z",
+  "generatorSha256": "28fab08a1af049cde9843a3a5b74fd5ee7c49a7af7af09476d320318b8f8817a",
+  "authenticatedUpstreamPlaintextSha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+  "S": {
+    "lexicon": [
+      {
+        "word": "cha'",
+        "english": "two",
+        "value": 2
+      },
+      {
+        "word": "vagh",
+        "english": "five",
+        "value": 5
+      },
+      {
+        "word": "jav",
+        "english": "six",
+        "value": 6
+      }
+    ],
+    "value": 32,
+    "expression": "2 + (5 * 6)",
+    "status": "Direct arithmetic once the source vocabulary is identified as Klingon"
+  },
+  "B": {
+    "partCode": "BV80605001911AP",
+    "verifiedProductIdentity": "Intel Core i5-750",
+    "vendorDocument": "PCN 110417-00, February 7 2011, product table page 3",
+    "identityMethod": "Manually read original Intel table via PDF text; script fingerprints the downloaded PDF, not an automated table extraction",
+    "conditionalModel": "If i5 is read as 5*i, then (5*i - i)^2 = -16",
+    "conditionalResult": {
+      "real": -16,
+      "imaginary": 0
+    },
+    "status": "Product identity is externally verified; interpreting the label as a complex number is a puzzle hypothesis, not a vendor fact"
+  },
+  "unresolved": {
+    "H": "No numeric answer established here; source only specifies negation of its riddle answer",
+    "Q": "Fish/keyboard identification not independently verified here",
+    "X": "No explicit riddle line in authenticated source",
+    "Y": "No explicit riddle line in authenticated source"
+  },
+  "references": [
+    {
+      "url": "https://klingonska.org/ref/num.html",
+      "sha256": "ae4709810cff6f21c64c168ab0ec9551be1f952df057afff08b9b89e38698065",
+      "check": "Explicit two/five/six dictionary rows"
+    },
+    {
+      "url": "https://www.kli.org/duolingo/use-numbers/",
+      "sha256": "2c16edc27348fec69533bf548c0ba48239158c59223d6ea17744d2aad9992f8d",
+      "check": "Institutional number-system corroboration"
+    },
+    {
+      "url": "https://cdrdv2-public.intel.com/800468/PCN110417-00.pdf",
+      "sha256": "3da379bfab033868ac319b6b4eb17657a6b995ed0e686707af35a1563486c271",
+      "check": "Original manufacturer ordering-code table, page 3"
+    }
+  ],
+  "limitations": "No full numerical X2SH tuple, gate recipe or new AES password is inferred. Product identification does not independently prove the complex-number substitution. No workers, inputs or funds were changed."
+}

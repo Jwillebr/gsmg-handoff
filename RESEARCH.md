@@ -59,6 +59,10 @@ later. Before testing any numeric interpretation, independently justify each
 operand from its actual riddle/object; retain X/Y as unresolved. Do not treat
 inherited H=42 or Q=82 assumptions as explicitly written source numbers, or
 start another broad permutation sweep merely because the prior family failed.
+S17 independently supports S=32 and the B-riddle's Intel product identity;
+B=-16 still depends on the explicit i5->5i wordplay model. Next verify the Q
+fish/keyboard interpretation from a primary scene/script and keyboard layout
+if accessible, before assigning its value. H and X/Y remain unresolved here.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
@@ -872,3 +876,25 @@ candidate requires verification without disclosing it.
   and the S11-hashed [export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json).
   The audit assigns no numeric values to X/Y or the four letter riddles.
   No confirmed puzzle solution; v2 checkpoint stays at 128,000, inputs untouched.
+
+## 2026-11-29 00:05 EST: externally grounded X2SH operands S17
+
+- Checked the S/B riddle lines against the exact authenticated S16 plaintext.
+  The [Klingonska number reference](https://klingonska.org/ref/num.html) gives
+  cha'=2, vagh=5, jav=6, corroborated by the
+  [Klingon Language Institute](https://www.kli.org/duolingo/use-numbers/).
+  Therefore the stated S expression evaluates to 2+(5*6)=**32**. This is an
+  externally checked vocabulary/arithmetic result, not a guessed full tuple.
+- [Intel's original PCN 110417-00](https://cdrdv2-public.intel.com/800468/PCN110417-00.pdf),
+  dated February 7, 2011, page 3, maps BV80605001911AP to Core i5-750.
+  If the model label i5 is interpreted as 5*i, the source expression becomes
+  (5i-i)^2=-16. Product identity is verified; that complex-number substitution
+  remains a puzzle interpretation, not an Intel specification.
+- Reproducer with source-line checks and arithmetic assertions:
+  `research/audit-x2sh-operands.cjs`; reference fingerprints and status of
+  each inference: `research/x2sh-operands-S17.json`. References retrieved
+  2026-11-29; original snapshots stay in ignored local sources. Vendor PDF
+  row was manually inspected, not automatically extracted by the script.
+- No complete X2SH numerical tuple is established. Q's object identification,
+  H's riddle answer and X/Y need separate evidence. No unknown-target AES batch,
+  solve, transaction or worker change. V2 checkpoint remains 128,000.
