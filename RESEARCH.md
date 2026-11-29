@@ -41,9 +41,12 @@ See S8 below for version/input fingerprints and the completion-count audit.
 
 S11 now supplies the raw public Telegram export locally, with a verified Git
 blob hash, for bounded source-context checks. Prefer original record context
-over another recipe from a later digest. Next inspect the surrounding records
-for creator-attributed #1837 and #5966/#5969 before using their numbers/primes
-as cipher operands. The #8446 binary hint is an unspaced 161-character string,
+over another recipe from a later digest. S12 has now checked #1837 and
+#5966/#5969: the negative pair is supported as game coordinates, while the
+specific small-prime set and 14x15 dimensions came from solvers. Do not reuse
+those as creator-prescribed cipher operands. Next inspect original attachment
+#8310 and endorsements #8311/#8328, with image provenance, before inventing a
+Cosmic Duality interpretation. The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
@@ -716,3 +719,29 @@ candidate requires verification without disclosing it.
   not Telegram authorship or original edit history; matching records in one
   export are not independent archives. No AES batch, plaintext or key confirmed.
 - Worker checkpoint remains 128,000. No worker or inputs were changed.
+
+## 2026-11-28 19:06 EST: numeric/prime-hint context audit S12
+
+- Inspected source records around #1837 and #5966/#5969 from the hashed export,
+  instead of taking the later hint table as a list of cryptographic operands.
+  The negative pair in #1837 follows explicit game/parcel discussion in
+  #1835/#1836. Visual inspection of the pinned Decentraland screenshot confirms
+  the same coordinate pair, **(-41,-17)**, in its top-left puzzle-parcel map.
+  This supports a location reading, not choosing two signed DBBI primes.
+- Around #5966, the creator-attributed account acknowledges prime relevance
+  and then remarks that it may have given a hint (#5969). However, the proposed
+  2/3/5/7 set (#5963), 14x15 dimensions (#5977), and matrix interpretation of
+  the halves (#5976) are solver-authored. None is an explicit creator instruction
+  in those records. Keep acknowledgement separate from endorsed parameters.
+- Reproducer: `research/audit-prime-hint-context.cjs`. Source record hashes,
+  author-attribution flags, dates, context checks and screenshot fingerprint:
+  `research/prime-hint-context-S12.json`. All eight checks pass.
+- Sources: [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  (same verified blob as S11), and
+  [pinned screenshot](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/photo_2020-04-26_09-24-30.jpg),
+  inspected 2026-11-28; screenshot SHA-256
+  `312dfc1898cb0a453ad093d7febb21c1d799717b2c089a5ea1d204aa96df9a35`.
+  Export attribution is not cryptographic authorship verification; adjacent
+  messages without reply links do not establish every referent unambiguously.
+- No AES candidates or new plaintext/key. V2 log remains at 128,000; no worker
+  or inputs changed. The next evidence check is the actual endorsed image.

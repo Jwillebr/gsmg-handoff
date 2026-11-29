@@ -1,0 +1,121 @@
+{
+  "id": "S12-2026-11-28",
+  "auditedAt": "2026-11-29T00:05:38.999Z",
+  "generatorSha256": "6f54090661b3ae5a4ea244cb844ee4d001018c1bf9d9da2829c44e15057bdd83",
+  "source": {
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "gitBlobSha": "a7fabadb52f4ddc13c25c0639cd6b1217ddd4581",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "records": [
+    {
+      "id": 1826,
+      "attributedToCreator": false,
+      "utcFromUnix": "2020-02-22T18:28:56.000Z",
+      "replyToMessageId": 1779,
+      "edited": null,
+      "textLength": 49,
+      "textSha256": "e60b560146c48bf5530ffc48bcaa001318ee298b2b5250d49eb458579cc6bdc1"
+    },
+    {
+      "id": 1835,
+      "attributedToCreator": false,
+      "utcFromUnix": "2020-02-22T19:57:27.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 80,
+      "textSha256": "58389f37e8d5d07adf0a86175e6760ed902fac6d273b5f43224684cbb4520311"
+    },
+    {
+      "id": 1836,
+      "attributedToCreator": false,
+      "utcFromUnix": "2020-02-22T19:57:55.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 45,
+      "textSha256": "b7feeae9815f8263a270d2d170e85ae70e2d1ed293b0f8f15ee2a8fc6261a91d"
+    },
+    {
+      "id": 1837,
+      "attributedToCreator": true,
+      "utcFromUnix": "2020-02-22T20:30:18.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 20,
+      "textSha256": "c6d3e174fa6dc52f27da0b43c42fbcf4d3158b4a43b80126e82676601baf9f78"
+    },
+    {
+      "id": 5963,
+      "attributedToCreator": false,
+      "utcFromUnix": "2021-03-01T11:34:22.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 41,
+      "textSha256": "82b0646109152bc0711f1cf0f41c27205b17172d0de50498e60c9c28425105ea"
+    },
+    {
+      "id": 5966,
+      "attributedToCreator": true,
+      "utcFromUnix": "2021-03-01T11:34:42.000Z",
+      "replyToMessageId": null,
+      "edited": "2025-09-08T18:33:25",
+      "textLength": 36,
+      "textSha256": "7840883ac2ba37d9c71b7aa6c66cf211fca26114eedadf080ec01cc99dbd5b3d"
+    },
+    {
+      "id": 5969,
+      "attributedToCreator": true,
+      "utcFromUnix": "2021-03-01T11:35:15.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 66,
+      "textSha256": "46af598dae055ccd3bf29ab03a9ea3281d478a3e4e9caaace5c0738be9def4ad"
+    },
+    {
+      "id": 5976,
+      "attributedToCreator": false,
+      "utcFromUnix": "2021-03-01T11:37:28.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 55,
+      "textSha256": "dda3aa94143f48df01e0c9da56f801fc13daa5d679fc4d9aa16d84528e83b6d9"
+    },
+    {
+      "id": 5977,
+      "attributedToCreator": false,
+      "utcFromUnix": "2021-03-01T11:37:36.000Z",
+      "replyToMessageId": null,
+      "edited": null,
+      "textLength": 24,
+      "textSha256": "4682d32cd53dddf1c0cc7ac63dd658daa35370b41544d256bdd1d012ce968744"
+    }
+  ],
+  "checks": {
+    "coordinatesInCreatorMessage": true,
+    "precedingParcelDiscussion": true,
+    "precedingExplicitGameClarification": true,
+    "smallPrimeSetFromSolver": true,
+    "primeAcknowledgementFromCreator": true,
+    "laterHintRemarkFromCreator": true,
+    "dimension14x15FromSolver": true,
+    "halfMatrixInterpretationFromSolver": true
+  },
+  "screenshotCorroboration": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/photo_2020-04-26_09-24-30.jpg",
+    "bytes": 90957,
+    "sha256": "312dfc1898cb0a453ad093d7febb21c1d799717b2c089a5ea1d204aa96df9a35",
+    "manualObservation": {
+      "method": "Visual inspection of the top-left map overlay; not OCR",
+      "parcelLabel": "GSMG.io Puzzle piece",
+      "coordinates": [
+        -41,
+        -17
+      ]
+    }
+  },
+  "conclusions": {
+    "numericPairContext": "Game/parcel location context, corroborated visually by map coordinates; not evidence for choosing these as signed DBBI primes.",
+    "primeContext": "Prime relevance is acknowledged, but the 2/3/5/7 set and 14x15 dimensions are solver suggestions, not explicit creator instructions in these records."
+  },
+  "caveats": "Community-export authorship attribution and edit history remain unverified independently. Adjacent messages without reply links support context but do not establish an unambiguous referent. This audit does not rule out those numbers appearing elsewhere for other reasons; no cryptographic solve is claimed."
+}
