@@ -119,6 +119,10 @@ A DEL-based model needs a concrete rule/independent prediction, not a literal
    that same fixed channel: 81 characters, 18 non-whitespace controls, no DEL,
    residual 011, no recognized key. Do not repeat seven/eight-bit packing or
    expand offsets/alphabets without an additional instruction.
+   S41 separately tests raw FAED order as fixed one-bit-per-label data: all
+   512 maps in 7/8-bit character framing, none wholly printable or >=95%.
+   Every label occurs at an eight-bit MSB position, so strict ASCII forces
+   all-zero data. Do not repeat this raw-order binary-label family.
    L8 tests exact reuse of S21's Beaufort key on both full letter runs,
    uppercase/lowercase and raw/hashed: eight passwords, no padding-valid hit.
    Do not repeat that reuse family without another source constraint.
@@ -1803,3 +1807,33 @@ candidate requires verification without disclosing it.
   inputs unchanged, v2 still 128,000. Format heuristics cannot prove absence
   of steganography. Do not convert these counts into coordinates, byte-140
   offsets or a key without an independently specified extraction operation.
+
+## 2026-11-30 03:42 EST: exhaustive raw-order binary-label prediction S41
+
+- Tested a different binary model from the reordered S24/S39 Bifid channel:
+  one fixed bit per raw a-i symbol in original FAED order. Motivation is the
+  page's demonstrated ABBA binary substitution plus the independently decoded
+  yinyang clue; neither explicitly prescribes this many-label encoding.
+  Enumerated **all 512 assignments**, with first-symbol origin and 7/8-bit
+  MSB-first groups. No coordinate transform, deletion, offset or word guessing.
+- **No wholly printable mapping**, and none reaches 95% allowed ASCII
+  (including tab/LF/CR), in either framing. Seven-bit best is **73/81 = 90.1%**;
+  eight-bit best **39/71 = 54.9%**. No recognized WIF/hex/raw-key candidates or
+  puzzle-address matches. Incomplete residual bits remain recorded, not repaired.
+- A key-independent check strengthens the eight-bit result: **all nine source
+  labels occur at complete-byte MSB positions**. If these bytes are strict
+  seven-bit ASCII, every label must be zero, yielding only NULs. Thus no
+  nonconstant fixed map can produce wholly ASCII text at this origin.
+- Source-positive control decodes the actual first binary run to matrixsumlist;
+  hand-derived seven-bit AZ and residual fixtures also pass. Reproducer:
+  `research/audit-binary-label-substitution.cjs`; full scope/counts, all nine
+  MSB witnesses and input/generator/result hashes: `research/binary-label-S41.json`.
+  Best-format byte samples stay ignored in `.gsmg-private/binary-label-S41/`;
+  no decoded payload or supposed password was published.
+- Source: [verified Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash. No new external retrieval was needed.
+  Zero new passwords/AES decryptions or target changes (checkpoint L14),
+  no worker/input changes, v2 still at 128,000; no confirmed solution.
+- This excludes only the defined direct printable-character model, not binary
+  ciphertext or a changing/reordered map. Do not repeat it or hash its binary
+  outputs into another password family without a separate source-supported rule.

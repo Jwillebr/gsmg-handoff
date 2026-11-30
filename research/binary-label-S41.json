@@ -1,0 +1,90 @@
+{
+  "id": "S41-2026-11-30",
+  "auditedAt": "2026-11-30T08:44:37.012Z",
+  "generatorSha256": "285a81b31b5786a492750fbdd2af46a414e25974baf2976411b4d4d47be302c8",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "rationale": "The page demonstrates binary substitution in its ABBA runs; its separately decoded hint includes yinyang. Test the specific hypothesis that FAED is a many-label representation of binary data. Neither clue prescribes this hypothesis.",
+  "model": "One fixed bit per raw a-i symbol, literal FAED order, origin at first symbol, MSB-first 7/8-bit character groups. Enumerate all 2^9 mappings, including constant maps. No Bifid reordering, offsets, inversions outside the enumerated label map, deletions or case/word scoring.",
+  "controls": "Actual matrixsumlist binary from source and hand-derived seven-bit AZ/residual fixtures passed",
+  "summaries": [
+    {
+      "bitsPerCharacter": 7,
+      "mappingsTested": 512,
+      "completeCharacters": 81,
+      "unconsumedBits": 3,
+      "fullyPrintableMappings": 0,
+      "mappingsAt95PercentPrintability": 0,
+      "bestPrintableCharacters": 73,
+      "bestPrintableFraction": 0.9012345679012346,
+      "bestPayloadSha256": "67aa787ac18a37581d0c091fb5adfa9a5aecf668a75a8952507a2916ad08d9a9"
+    },
+    {
+      "bitsPerCharacter": 8,
+      "mappingsTested": 512,
+      "completeCharacters": 71,
+      "unconsumedBits": 2,
+      "fullyPrintableMappings": 0,
+      "mappingsAt95PercentPrintability": 0,
+      "bestPrintableCharacters": 39,
+      "bestPrintableFraction": 0.5492957746478874,
+      "bestPayloadSha256": "df43dba8f95d2a45b4dce3556b62e62b1070bf4a46c333c82b6366ade22a0766"
+    }
+  ],
+  "eightBitAsciiObstruction": {
+    "msbWitnesses": [
+      {
+        "symbol": "a",
+        "firstFullByteMsbIndexZeroBased": 104
+      },
+      {
+        "symbol": "b",
+        "firstFullByteMsbIndexZeroBased": 80
+      },
+      {
+        "symbol": "c",
+        "firstFullByteMsbIndexZeroBased": 264
+      },
+      {
+        "symbol": "d",
+        "firstFullByteMsbIndexZeroBased": 8
+      },
+      {
+        "symbol": "e",
+        "firstFullByteMsbIndexZeroBased": 24
+      },
+      {
+        "symbol": "f",
+        "firstFullByteMsbIndexZeroBased": 0
+      },
+      {
+        "symbol": "g",
+        "firstFullByteMsbIndexZeroBased": 32
+      },
+      {
+        "symbol": "h",
+        "firstFullByteMsbIndexZeroBased": 16
+      },
+      {
+        "symbol": "i",
+        "firstFullByteMsbIndexZeroBased": 168
+      }
+    ],
+    "proof": "Every source label occurs at a complete-byte MSB position. Strict seven-bit ASCII in eight-bit bytes therefore forces ALL labels to bit zero, giving only NUL bytes. No nonconstant mapping can produce a wholly ASCII payload at this origin."
+  },
+  "keys": {
+    "structuredKeyCandidates": 0,
+    "puzzleMatches": 0
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: direct printable-payload grammar/format test",
+    "targetFingerprintReference": "research/checkpoint-L14.json; targets unchanged"
+  },
+  "limitations": "Rejects only the fixed raw-order direct-character model at this origin. Binary ciphertext, another framing/order, a changing map or a prior transform remain separate hypotheses requiring a rule. Not a statistical randomness test and not a reason to hash these binary outputs as new passwords. No confirmed solution."
+}
