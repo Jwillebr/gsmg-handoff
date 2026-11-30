@@ -1,0 +1,112 @@
+{
+  "id": "S44-2026-11-30",
+  "auditedAt": "2026-11-30T11:46:07.598Z",
+  "generatorSha256": "d00d91e400880a98ae4379d6ea1b7f25f7535945113b1fe394027f07038fe9a9",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "hypothesis": "A matrix/segmentation rule might be present in original whitespace that compact parsing discarded. Inspect raw fields before proposing more reshapes or treating the statistical tail boundary as an explicit delimiter.",
+  "fields": [
+    {
+      "index": 0,
+      "openingTag": "<textarea style=\"width: 100%; height: 200px\">",
+      "rawCharacters": 2149,
+      "compactCharacters": 1075,
+      "rawSha256": "d39d10b1e1902d2620eb19ebcad4215e23c048de639466cca9a26bdc9303330c",
+      "compactSha256": "26e37652067c549c0eee624356be9ffd40a243901197335a41f91fb6c78e6156",
+      "whitespaceCounts": {
+        "U+0020": 1074
+      },
+      "distinctWhitespaceRuns": 1,
+      "whitespaceRunCodepoints": [
+        "32"
+      ],
+      "lineLengths": [
+        2149
+      ],
+      "nonAsciiCharacters": 0,
+      "reconstructionExact": true
+    },
+    {
+      "index": 1,
+      "openingTag": "<textarea style=\"width: 100%; height: 200px\">",
+      "rawCharacters": 1820,
+      "compactCharacters": 1792,
+      "rawSha256": "82947b022bef734b913935d1b3a66890ff4405a3de73ffd280740900eff7be1d",
+      "compactSha256": "92f9dddfdf5cb8722727c95e0120782af3c4fb4c3c78490923e83758760604c5",
+      "whitespaceCounts": {
+        "U+000a": 28
+      },
+      "distinctWhitespaceRuns": 1,
+      "whitespaceRunCodepoints": [
+        "10"
+      ],
+      "lineLengths": [
+        0,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "nonAsciiCharacters": 0,
+      "reconstructionExact": true
+    }
+  ],
+  "identities": {
+    "firstField": "Exactly one ASCII space between every adjacent compact character, no leading/trailing whitespace, one raw line",
+    "secondField": "One initial LF followed by exactly 28 full 64-character lines separated by LF, no trailing LF",
+    "firstRawLengthEqualsTwiceCompactMinusOne": true,
+    "rawTextareaColumnsOrRowsDeclared": false,
+    "style": "Both textareas specify width:100%; height:200px. No explicit row/column text grid is declared."
+  },
+  "tailBoundary": {
+    "faedStartCompactIndex": 195,
+    "tailStartWithinFaed": 538,
+    "tailStartCompactIndex": 733,
+    "tailStartRawIndex": 1466,
+    "precedingGap": "The same single ASCII space as every other adjacent pair",
+    "explicitWhitespaceBoundary": false
+  },
+  "wrappingArithmetic": {
+    "base64CharactersPerLine": 64,
+    "decodedBytesPerFullLine": 48,
+    "fullEnvelopeBlocksPerLine": 3,
+    "lines": 28,
+    "totalEnvelopeBlocks": 84,
+    "cosmicEnvelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805",
+    "interpretation": "This follows mechanically from the uniform Base64 wrapping; it is not an additional independently encoded dimension or operator."
+  },
+  "conclusion": "In this exact snapshot, both raw fields reconstruct from their compact content and fixed simple formatting rules. Normalization did not discard irregular spacing, non-ASCII invisible characters, or authored line rows within DBBI/FAED.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: lossless source-format audit; envelope fingerprints unchanged"
+  },
+  "limitations": "Does not exclude information in compact character content, historical versions, rendered overlays or other resources. No proof of creator intent from formatting uniformity. No new payload or solution confirmed; worker inputs unchanged."
+}

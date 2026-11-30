@@ -102,6 +102,11 @@ mutations; a different use of the relation needs an independent prediction.
    quantifies the restriction against all 36 omitted-pair alternatives. Keep
    the full prefix and tail; seek an encoding/generation explanation for that
    boundary rather than assuming the entire run is uniform noise or plaintext.
+   S44 checks discarded source formatting: the entire first textarea is one
+   hard line with exactly one ASCII space between every compact character.
+   The 538/32 boundary has no special gap or row delimiter; both textareas
+   reconstruct losslessly from compact content and fixed formatting. Do not
+   infer authored matrix rows from responsive visual wrapping.
    Do not repeat the same suffix permutation test without a changed hypothesis.
    L4 has tested full FAED/prefix538/tail32 as literal or numeric password
    material, raw/hashed and forward/reversed, without a verified hit. Do not
@@ -1912,3 +1917,35 @@ candidate requires verification without disclosing it.
   v2 still 128,000. The numerical bridge remains available as a clue candidate,
   but this bit-deletion route model fails. Do not repeat it or broaden URL
   mutations without an independently decoded operation.
+
+## 2026-11-30 06:42 EST: lossless textarea-format/whitespace audit S44
+
+- Tested whether compact source extraction had discarded a separate layout
+  channel or an explicit matrix dimension. The first textarea is **2,149
+  characters**: exactly **1,075 compact characters separated by 1,074 single
+  ASCII spaces**, one hard line, no leading/trailing whitespace. Reconstructing
+  it with a fixed single-space formatter matches the raw source exactly.
+- Consequently, the statistically noted FAED 538/32 split has the same
+  ordinary space as every other adjacent pair. It has no source newline,
+  variable gap or invisible non-ASCII delimiter. This distinguishes S4's
+  statistical boundary from an explicitly authored data-field boundary.
+- The Cosmic textarea similarly reconstructs exactly: one initial LF, then
+  **28 full 64-character lines**, LF-separated, without a trailing LF. No
+  non-ASCII characters occur in either field. Tags specify width 100% and
+  height 200px, with no rows/cols/wrap attributes or hard DBBI/FAED row grid.
+  This does not make browser-rendered wrapping an authored matrix dimension.
+- Each 64-character Base64 line represents 48 bytes / three envelope blocks;
+  28 lines therefore account mechanically for 84 blocks. This is the same
+  envelope-size information observed in S42, not another independent clue.
+  No decoding/password operation was inferred from these formatting counts.
+- Reproducer `research/audit-textarea-whitespace.cjs`; exact identities,
+  raw/compact hashes, whitespace codepoints, tag attributes and tail boundary
+  offsets: `research/textarea-whitespace-S44.json`. Every reconstruction and
+  fingerprint assertion passed. This tests a previously discarded input channel,
+  rather than repeating source authentication or a candidate batch.
+- Source: [verified Salphaseion snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, reused by hash with no refetch. Zero new AES passwords/
+  decryptions, unchanged envelope fingerprints, no worker/input changes; v2
+  still 128,000, no confirmed solution. This excludes irregular textarea
+  whitespace in this snapshot only, not content-level encoding, historical
+  versions, other resources or every form of steganography.
