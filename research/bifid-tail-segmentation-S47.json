@@ -1,0 +1,59 @@
+{
+  "id": "S47-2026-11-30",
+  "auditedAt": "2026-11-30T15:54:39.392Z",
+  "generatorSha256": "9a49fc3d5de3ceb19811d5488fb3d53a85316c9c321d6b2704108303b1bb83ae",
+  "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "source": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrieved": "2026-11-27; cached verified source reused",
+  "baselineArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+  "boundaryArtifactSha256": "1cad8f0b67045b5f5d2ef76347c0475599154728708cc4782a946c5c9ae07261",
+  "keySquare": "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+  "prediction": "If the statistical 538/32 boundary separates independently Bifid-encoded fields under the established square while retaining the proposed BTCSEED header, that header should survive the two-field decoding.",
+  "scope": "Exactly two fixed segmentations: previous whole-message control and the independently observed S4 boundary. No period, key, offset or alphabet search.",
+  "results": [
+    {
+      "name": "S5-control-whole-570",
+      "periods": [
+        570
+      ],
+      "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+      "firstSevenSha256": "c7de5b8cdf300a6e4f7711b98daeea966b8f92a5dcf488713fd1cb63284e7642",
+      "preservesBtcseedHeader": true,
+      "matchingLeadingHeaderLetters": 7,
+      "inverseReencodesToSource": true
+    },
+    {
+      "name": "S4-boundary-independent-538-and-32",
+      "periods": [
+        538,
+        32
+      ],
+      "decodedSha256": "c1bd136d3e9fff28c706930b3ce7f604ce3a715fde0fb91c81f3a24db46c37f9",
+      "firstSevenSha256": "ea2aba8a6ff6789279ef5c9ff481c8bd07fac22211291098eb1e201e155f267c",
+      "preservesBtcseedHeader": false,
+      "matchingLeadingHeaderLetters": 1,
+      "inverseReencodesToSource": true
+    }
+  ],
+  "cryptography": {
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; classical transform and round-trip checks only",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Neither statistical boundary nor BTCSEED is a verified solved layer. Losing a header rejects their specific joint interpretation, not Bifid generally or every role of the tail. Round trips check transform consistency, not semantic truth. Derived outputs remain private."
+}

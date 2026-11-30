@@ -126,6 +126,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S47 combines S4's fixed 538/32 boundary with the same Bifid square:
+   decoding the two fields independently loses the BTCSEED header (only its
+   first letter matches). Do not repeat that segmentation or sweep periods
+   to restore the noticed header. The tail statistic and header cannot both
+   support that specific independent-field model.
    S38/L14 uses the fixed first-nine S5 square positions as base-nine digits
    and converts each complete run to minimal integer bytes: no direct text/key
    structure and ten password representations all fail padding. This differs
@@ -2031,3 +2036,35 @@ candidate requires verification without disclosing it.
   a new DBBI/FAED generation model. Do not repair colour mismatches by changing
   arbitrary symbols, extending/restarting this grammar, or trying passwords
   derived from the failed continuation.
+
+## 2026-11-30 10:57 EST: joint Bifid/header and statistical-tail model S47
+
+- Tested a new prediction joining two previously separate observations: S4's
+  exact 538/32 FAED boundary and S5's fixed-square BTCSEED prefix. If that
+  boundary separates independently Bifid-encoded fields while preserving the
+  proposed header, decoding the 538-symbol prefix separately should retain
+  BTCSEED. Used exactly the existing `DBIFHCEGAKLMNOPQRSTUVWXYZ` square, with
+  periods 538 and 32, compared with the existing whole-period-570 control.
+  No period/key/offset/alphabet search or password representation was added.
+- The whole-message control reproduces the exact S5 output fingerprint and
+  seven-letter header. The segmented model retains **only the first header
+  letter** and has decoded SHA-256
+  `c1bd136d3e9fff28c706930b3ce7f604ce3a715fde0fb91c81f3a24db46c37f9`.
+  Thus the statistical suffix and noticed header do not corroborate this
+  specific independent-field model. They are not separately verified layers;
+  this does not exclude other tail roles or prove Bifid generally unintended.
+- Both transforms re-encode exactly to their source chunks using the inverse
+  algorithm. A hand-derived two-letter fixture checks both directions. This
+  checks implementation consistency, not semantic correctness. All derived
+  text is kept in ignored `.gsmg-private/bifid-tail-S47/`; tracked artifacts
+  contain hashes, lengths and header-match counts rather than new plaintext.
+- Reproducer `research/audit-bifid-tail-segmentation.cjs`; inputs, generator
+  hash, two models, checks and unchanged envelope fingerprints:
+  `research/bifid-tail-segmentation-S47.json`. Source:
+  [creator-hosted Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; verified cached bytes reused without a network request.
+  No AES passwords/decryptions or KDF operation; original worker/inputs
+  untouched, latest checkpoint still 128,000. No solution is confirmed.
+- Next: seek an independently specified operator for DBBI/FAED or the tail.
+  Do not sweep Bifid periods to recover an already noticed word, or use the
+  failed segmentation as grounds for new unstructured password batches.
