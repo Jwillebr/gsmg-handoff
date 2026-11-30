@@ -1,0 +1,95 @@
+{
+  "id": "S53-2026-11-30",
+  "auditedAt": "2026-11-30T21:58:01.219Z",
+  "generatorSha256": "cb8787d6e4709d0ceed50124fd5efca9d145da7f68fe91fe5222f797938fccb6",
+  "sources": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108",
+    "retrievedAt": "2026-11-30T21:57:07.747Z",
+    "issueCacheSha256": "7980e6b4da48c54eddace2a5e5db97357a125a45d46473a28eb8363bf7fdc0c1",
+    "issueBodySha256": "c3efb309ad32e8750de462d2f9337203a08c8f355486d2eeb558f27a5fc40de9",
+    "creatorPageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "creatorPageRetrieved": "2026-11-27; cached verified snapshot reused",
+    "creatorPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "targetEnvelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+  "passwordSha256": "a35346830e8e94ea068ec6606a59f2bd7b21c2ad1fe042a05c9b75b740b85f28",
+  "parameters": "Exact public claim password, UTF-8; EVP_BytesToKey MD5, one iteration; AES-256-CBC; strict PKCS#7",
+  "sourceComparison": {
+    "quotedFixedBlobEqualsCachedSource": true,
+    "positions": [
+      {
+        "index": 18,
+        "claimedBefore": "R",
+        "claimedAfter": "J",
+        "cachedSource": "J",
+        "alreadyAfter": true
+      },
+      {
+        "index": 51,
+        "claimedBefore": "k",
+        "claimedAfter": "s",
+        "cachedSource": "s",
+        "alreadyAfter": true
+      }
+    ],
+    "scope": "No edits were required for the cached source. This does not establish historical page bytes or prove no earlier version contained those characters."
+  },
+  "result": {
+    "paddingValid": true,
+    "plaintextBytes": 79,
+    "plaintextSha256": "1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf",
+    "assessment": {
+      "review": false,
+      "reason": "binary-valid-padding",
+      "binary": true
+    },
+    "opensslByteMatch": true,
+    "fieldMatches": [
+      {
+        "label": "K_C1",
+        "bytes": 32,
+        "quotedHexLength": 64,
+        "matches": true
+      },
+      {
+        "label": "K_C2",
+        "bytes": 32,
+        "quotedHexLength": 64,
+        "matches": true
+      },
+      {
+        "label": "E_C",
+        "bytes": 15,
+        "quotedHexLength": 30,
+        "matches": true
+      }
+    ],
+    "quotedWifChecksumValid": true,
+    "quotedWifSecretMatchesFirst32Bytes": true,
+    "arbitrary32ByteChunkKeyChecks": [
+      {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 1,
+        "structuredKeyCandidates": 2,
+        "puzzleMatches": 0
+      },
+      {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 1,
+        "structuredKeyCandidates": 2,
+        "puzzleMatches": 0
+      }
+    ]
+  },
+  "counts": {
+    "exactPasswordNodeDecryptions": 1,
+    "independentOpenSSLDecryptions": 1
+  },
+  "interpretation": "The stated MD5 decryption and binary length are reproducible on the unedited current snapshot. The quoted fixed blob already is that snapshot. A WIF encoding of a selected random 32-byte substring is not independent plaintext authentication; neither selected 32-byte chunk matches the prize address in compressed/uncompressed form. No downstream chain is verified here.",
+  "next": "Do not call this a confirmed solved stage or infer that modifying ciphertext was necessary. Require an independently authenticated downstream object or prize-key correspondence, not self-derived hashes/encodings of the same binary result.",
+  "limitations": "Source issue is a community claim. Valid padding and matching its own reported binary slices do not establish semantic structure or creator intent. All derived plaintext and key-like chunks remain private; no transactions or external messages."
+}

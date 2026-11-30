@@ -44,6 +44,12 @@ The exact joined 96-byte source match above remains valid; author-intended
 assembly is a separate question. All 617 distinct L1-L14 passwords fail to
 yield structured text/key on the short target (1,234 decryptions, one binary
 padding hit independently matched by OpenSSL). Do not repeat that set/target.
+S53 independently reproduces issue #108's exact MD5 claim: 79 binary bytes,
+SHA-256 `1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf`.
+The issue's quoted fixed blob already equals our unedited source snapshot.
+Its selected 32-byte chunks match its own quoted fields/WIF but neither yields
+the prize address. This is a verified binary decryption result, not an
+authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
@@ -2284,3 +2290,49 @@ candidate requires verification without disclosing it.
   the readings; do not repeat L1-L14 passwords on the short target. No rule
   has been established for interpreting the remaining 48 bytes separately.
   No solution is confirmed.
+
+## 2026-11-30 16:57 EST: reproduce issue #108 without assuming its chain S53
+
+- Checked [original issue #108](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108)
+  and its comments, retrieved 2026-11-30 via the GitHub connector. It claims
+  two Base64 corrections and an MD5 decryption yielding 79 binary bytes,
+  then interprets fixed 32/32/15-byte slices as keys and downstream data.
+  Reproduced its exact claimed password/parameters rather than accepting or
+  dismissing the claim from its title or the comments' opinions.
+- The issue's entire quoted fixed blob **already equals our unedited verified
+  96-byte source envelope**. Source Base64 positions 18 and 51 already contain
+  J and s, the purported replacement characters. No edit was applied. This
+  establishes the state of our 2026-11-27 snapshot, not all historical versions
+  of the page; it does not establish that a correction was ever necessary.
+- Exact public-claim password fingerprint:
+  `a35346830e8e94ea068ec6606a59f2bd7b21c2ad1fe042a05c9b75b740b85f28`.
+  AES-256-CBC, EVP_BytesToKey **MD5**, one iteration, strict PKCS#7 yields
+  **79 bytes**, SHA-256
+  `1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf`.
+  Independent OpenSSL decryption matches every byte. Output fails strict
+  UTF-8 and the text-review heuristic. Its hash differs from the separate
+  unverified 79-byte hash quoted in issue #122; equal length is not identity.
+- All three issue-quoted 32/32/15-byte fields match the corresponding output
+  slices, and the quoted checksum-valid WIF encodes the first 32-byte slice.
+  Those matches are reproducible arithmetic, but a WIF constructed from the
+  same bytes is not independent authentication. Testing each 32-byte slice
+  as a scalar with both compressed/uncompressed addresses gives **zero prize
+  address matches**. Arbitrarily selected binary chunks can be valid scalars;
+  the four address constructions are not evidence of meaningful key structure.
+  No claimed downstream chain has been verified in this run.
+- Reproducer `research/audit-issue108-decryption.cjs`; exact parameters,
+  password/source/generator fingerprints, source-position comparison, aggregate
+  field/key checks and independent verification: `research/issue108-decryption-S53.json`.
+  Issue cache and all decrypted bytes/key-like chunks stay ignored in
+  `.gsmg-private/sources/` and `.gsmg-private/issue108-S53/`; no new plaintext,
+  password or private key is published. One exact Node decryption plus one
+  independent OpenSSL reproduction per audit invocation; no candidate sweep.
+  Creator [page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash; envelope fingerprint remains
+  `9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258`.
+- Next: treat this as a verified binary result with an unverified meaning.
+  Any proposed continuation must authenticate an independently sourced object
+  or match a prize key, rather than recursively re-encode these same bytes.
+  Do not repeat the exact MD5 claim or introduce arbitrary ciphertext edits.
+  Worker/inputs unchanged, latest checkpoint remains 128,000; no solution or
+  confirmed solved stage is established.
