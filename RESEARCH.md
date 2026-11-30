@@ -87,6 +87,11 @@ verifies DEL in RFC 20. The solver first-hint/last-command/DEL proposal (#25419)
 predates that reply by months; no explicit target or deletion rule follows.
 A DEL-based model needs a concrete rule/independent prediction, not a literal
 127/DEL password or an assumed instruction to delete index 127.
+S43 connects the marked FE gray channel to DEL by eight-bit reversal
+(254 -> 127), a relation also juxtaposed by a later solver record. Its one
+concrete marked-bit deletion test produces invalid UTF-8, not another URL.
+This does not establish an intended image/DEL operator or justify more route
+mutations; a different use of the relation needs an independent prediction.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -1872,3 +1877,38 @@ candidate requires verification without disclosing it.
 - Keep the exact size relation available for an independently constrained
   model, but do not repeat this digital-root test or turn it into a search
   over checksum functions, row selectors or input reorderings without a rule.
+
+## 2026-11-30 05:41 EST: marked-cell/DEL bridge and single-bit deletion S43
+
+- Combined verified observations from S6/S11/S37: the uniquely marked grid
+  cell has gray channels FE = 254, and **eight-bit reversal maps 11111110
+  to 01111111 = 127 = DEL**. Ordinary white FF is unchanged by reversal.
+  Bit reversal is demonstrated in the original binary hint, but applying its
+  bytewise component to image channels is still a hypothesis. It is also not
+  the only numerical operation relating 254 and 127.
+- Solver #66395 already juxtaposes these two bit patterns; this is an
+  independent check against the actual marked-cell value and verified ASCII
+  identity, not a claim of first discovery. That record's underdefined
+  prime-comparison recipe was not used or promoted to creator instruction.
+- Tested one explicit consequence: if the marked cell represents DEL,
+  remove **its logical bit** at zero-based spiral index **163**, then regroup
+  from the original first bit. This differs from S9's selected-byte URL
+  deletion and keeps the already demonstrated grid direction/origin fixed.
+- Result: 195 bits, **24 full bytes plus 000**, preserving the known host
+  prefix but containing **three non-ASCII bytes** and failing strict UTF-8.
+  It is not a syntactically valid decoded route. No URL probes, character
+  substitutions, extra deletions, offsets or arbitrary output hashing.
+- Reproducer `research/audit-offwhite-del-bit.cjs`; input/record/generator
+  hashes, exact bit indices and output checks:
+  `research/offwhite-del-bit-S43.json`. Payload remains ignored at
+  `.gsmg-private/offwhite-del-S43/deleted-bit.bin`, SHA-256
+  `cfd28c37d2de9511addc57369ab66b13f44c8b9978086ed5255e1ccd1941ecec`.
+- Sources: [original grid](https://gsmg.io/img/follow_the_white_rabbit.png),
+  retrieved 2026-11-27; [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28 (#8446, #32613, #66395); and S37's
+  [RFC 20 check](https://www.rfc-editor.org/rfc/rfc20.html), retrieved
+  2026-11-30 UTC. All reused by hash, no new external retrieval.
+- Zero AES candidates/decryptions, no confirmed solution or worker changes;
+  v2 still 128,000. The numerical bridge remains available as a clue candidate,
+  but this bit-deletion route model fails. Do not repeat it or broaden URL
+  mutations without an independently decoded operation.

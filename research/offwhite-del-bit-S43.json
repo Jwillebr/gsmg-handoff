@@ -1,0 +1,52 @@
+{
+  "id": "S43-2026-11-30",
+  "auditedAt": "2026-11-30T10:45:37.632Z",
+  "generatorSha256": "b711d79bb168cc7f63c6d04e0c553a9e0fbd2cc7213298742f7d350154c05489",
+  "sources": {
+    "imageUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "imageRetrieved": "2026-11-27",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "s6ArtifactSha256": "628e1d7f00be6d989ac8243f91222b30ce9ed8128f2898c2a8deb9b85591d705",
+    "s11ArtifactSha256": "03fa19c8eb1ceba1cf0d3d7af710f524cc17fa5ca737066ee00757a656c5948a",
+    "s37ArtifactSha256": "097dd2f12fdc397b518979b55d2a314e1bd20fe8325328c7357b816524bf84b2"
+  },
+  "numericalBridge": {
+    "offWhiteGrayChannelHex": "fe",
+    "offWhiteGrayChannelDecimal": 254,
+    "eightBitRepresentation": "11111110",
+    "reversedEightBits": "01111111",
+    "reversedValue": 127,
+    "verifiedAsciiName": "DEL / Delete",
+    "unchangedOrdinaryWhite": true,
+    "scope": "Bytewise reversal is motivated by the bit-reversal method demonstrated in S11; applying it to RGB channels is a hypothesis, not an explicit source instruction."
+  },
+  "relatedCommunityRecord": {
+    "id": 66395,
+    "attributedToCreator": false,
+    "textSha256": "a703e5d836851aa1fc1204fbdb6d95b29bd63ac0f9fa0f77d580f8e523c26504",
+    "scope": "This solver record also juxtaposes the 127/254 bit patterns. Its underdefined prime-comparison recipe was not adopted; the present operation is the single marked-bit deletion test."
+  },
+  "hypothesis": "If the uniquely marked grid cell is an encoded DEL marker, remove exactly its one logical bit from the demonstrated URL spiral before byte framing. Predict another valid route without guessing replacements.",
+  "model": "Original grid/direction/origin, selected zero-based bit 163, delete one bit only, regroup from original first bit in eight-bit MSB-first bytes. No additional offsets, flips, byte deletion, URL substitutions or hashing.",
+  "result": {
+    "originalBits": 196,
+    "deletedPositionZeroBased": 163,
+    "deletedPositionOneBased": 164,
+    "resultBits": 195,
+    "fullBytes": 24,
+    "remainingBits": "000",
+    "strictUtf8": false,
+    "nonAsciiBytes": 3,
+    "knownHostPrefixPreserved": true,
+    "syntacticallyValidDecodedRoute": false,
+    "payloadSha256": "cfd28c37d2de9511addc57369ab66b13f44c8b9978086ed5255e1ccd1941ecec"
+  },
+  "distinction": "S9 removed or changed an entire selected URL byte; this test removes the marked logical bit before decoding. No URL request was made from the invalid output.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "networkRouteProbes": 0,
+    "KDF": "Not applicable: exact deletion/route prediction; all AES target fingerprints unchanged"
+  },
+  "limitations": "The 254-to-127 relationship is exact but not a unique possible numerical operation or proof of an intended DEL marker. The named ASCII remark does not identify this object/operator. Failure rejects only this single bit-deletion route model, not every use of the marker. No solution confirmed; derived bytes stay ignored locally."
+}
