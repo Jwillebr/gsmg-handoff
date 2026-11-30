@@ -1,0 +1,99 @@
+{
+  "id": "S45-2026-11-30",
+  "auditedAt": "2026-11-30T12:46:50.847Z",
+  "generatorSha256": "1674133f1807ee02bc0f537d4a1ec7c929b4d2426f643834ae6f0118bbb10003",
+  "extractorSha256": "ae2ea1601bf909c638eaf10145a53d192032bae757af163a6f82ae6287a506b5",
+  "sources": {
+    "retrieved": "2026-11-30",
+    "routes": [
+      {
+        "url": "https://gsmg.io/puzzle",
+        "savedAs": "lowercase.bin",
+        "bodyKind": "PNG poster",
+        "bytes": 29931,
+        "sha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830"
+      },
+      {
+        "url": "https://gsmg.io/PUZZLE",
+        "savedAs": "uppercase.bin",
+        "bodyKind": "HTML with directly referenced image",
+        "bytes": 2155,
+        "sha256": "4e2c43f2378705e495e2d920c2c49829b2b6bf29093c9d2efcd9c0724942c902"
+      }
+    ],
+    "linkedAsset": {
+      "url": "https://gsmg.io/img/follow_the_white_rabbit.png",
+      "bytes": 1958,
+      "sha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f"
+    },
+    "exportUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "acquisition": {
+    "exactGetRequests": 4,
+    "note": "Initial case-only response filenames collided on Windows; uppercase body was retained under a distinct name and lowercase re-fetched. Four read-only GETs total including the explicitly linked image; HTML parsed without executing site JavaScript."
+  },
+  "prediction": "The explicitly discussed case variants may differ in presentation while retaining the initial puzzle payload. Compare actual source-linked images at logical cell level, rather than infer a different route algorithm from HTML or dimensions.",
+  "logicalGridComparison": {
+    "posterDimensions": [
+      1048,
+      1556
+    ],
+    "gridSquareSide": 1047,
+    "separatorRowZeroBased": 1047,
+    "minimumMajorityFraction": 0.6286222222222222,
+    "all196CellClassesEqualToSmallGrid": true,
+    "logicalRowsSha256": "7e910c365055fbff3be3dc2eb818343911dbc7550f79b81d2df9f7b1cb494e7b",
+    "decodedUrl": "gsmg.io/theseedisplanted",
+    "residualBits": "0000",
+    "ones": 101
+  },
+  "feContext": {
+    "records": [
+      {
+        "id": 32696,
+        "attributedToCreator": false,
+        "replyToMessageId": null,
+        "utc": "2024-11-29T11:20:38.000Z",
+        "textSha256": "a6b7e332a45d61caa4eaf32e10f49ac1c745767a039e34676b738940343e98aa"
+      },
+      {
+        "id": 32699,
+        "attributedToCreator": true,
+        "replyToMessageId": 32696,
+        "utc": "2024-11-29T11:23:12.000Z",
+        "textSha256": "ecb366a2191883a529ea90061858802011a080d6db49ceca96ab5099b7a9b009"
+      },
+      {
+        "id": 32700,
+        "attributedToCreator": false,
+        "replyToMessageId": null,
+        "utc": "2024-11-29T11:24:24.000Z",
+        "textSha256": "94c2ac1725515cc13d8d0850023ef4e9e248845795c4ab3c1808f04e5332342f"
+      },
+      {
+        "id": 32701,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utc": "2024-11-29T11:25:31.000Z",
+        "textSha256": "8095d9926d4bcda35194cf2ff057a1e9ba7ca35662222a8aa294ec122c135ca3"
+      },
+      {
+        "id": 32702,
+        "attributedToCreator": false,
+        "replyToMessageId": 32701,
+        "utc": "2024-11-29T11:26:01.000Z",
+        "textSha256": "2d1e03116e0f73fc7aad3b3542a54f03324cef2557073d8436d2e97537a126f6"
+      }
+    ],
+    "finding": "The creator-attributed case-route reply is explicitly linked. The adjacent FE-guys remark follows a frontend/backend question, with no explicit reply link; FEFE is then written by a solver. This is not an explicit creator confirmation of an FEFEFE colour marker.",
+    "scope": "Current static HTML differs from the historical discussion of Vue. Current source equality cannot establish every historical version or creator intention."
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: source-version/context comparison; AES targets unchanged"
+  },
+  "limitations": "Logical majority-cell equality is not whole-image pixel identity: the poster and small grid have different sizes and additional artwork. The image extractor uses measured separator bounds and the previously used fixed colour thresholds. Account attribution remains mirror-based. No new stage or solution confirmed; worker inputs unchanged."
+}

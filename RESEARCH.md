@@ -92,6 +92,10 @@ S43 connects the marked FE gray channel to DEL by eight-bit reversal
 concrete marked-bit deletion test produces invalid UTF-8, not another URL.
 This does not establish an intended image/DEL operator or justify more route
 mutations; a different use of the relation needs an independent prediction.
+S45 checks the adjacent FE-guys remark: its context is frontend/backend route
+handling, and FEFE is supplied by a solver, not an explicit creator colour
+instruction. Current /puzzle poster and /PUZZLE linked grid have identical
+196 logical cell classes and URL payload; do not infer a new path from case.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -1949,3 +1953,40 @@ candidate requires verification without disclosing it.
   still 128,000, no confirmed solution. This excludes irregular textarea
   whitespace in this snapshot only, not content-level encoding, historical
   versions, other resources or every form of steganography.
+
+## 2026-11-30 07:41 EST: case-route payload comparison and FE remark context S45
+
+- Checked a fresh original context for the FE lead. Creator-attributed #32699
+  explicitly replies to #32696 about /PUZZLE versus /puzzle and says the
+  distinction is not expected to affect the puzzle. Solver #32700 discusses
+  frontend/backend handling; adjacent creator #32701 mentions FE guys without
+  an explicit reply link. Solver #32702 then replies with FEFE. This context
+  is not an explicit creator instruction or confirmation of an FEFEFE marker;
+  possible wordplay remains interpretive.
+- Tested the source-version prediction using only the two explicitly named
+  routes and the image actually linked by the uppercase route. Current
+  [lowercase /puzzle](https://gsmg.io/puzzle) returns the 1048x1556 PNG poster;
+  [uppercase /PUZZLE](https://gsmg.io/PUZZLE) returns HTML directly linking the
+  [350x350 image](https://gsmg.io/img/follow_the_white_rabbit.png). Both image
+  bodies match their previously verified fingerprints. The current HTML is
+  static; it cannot establish all details of the historical Vue discussion.
+- Extracted the poster's top square from its measured red-separator boundary
+  at row 1047, divided into 14x14 bins, and used the same fixed colour
+  classifier as the small-grid audit. **All 196 dominant cell classes match**,
+  minimum majority 62.86%. Both yield the same known URL, **101 one bits** and
+  trailing **0000**. This is logical-payload equality, not whole-image pixel
+  equality; the poster has additional artwork and different dimensions.
+- Reproducers `research/audit-case-routes.cjs` and
+  `research/extract-poster-logical-grid.ps1`; response/context hashes, exact
+  source links, measured bounds, payload and attribution checks:
+  `research/case-routes-S45.json`. An initial case-only filename collision on
+  Windows was corrected with distinct filenames and one lowercase refetch:
+  **four GETs total**, including the linked image. Original cached sources
+  were untouched; response/analysis files stay in ignored
+  `.gsmg-private/case-routes-S45/`. No forms or site JavaScript executed.
+- Sources retrieved 2026-11-30: the three linked creator-hosted resources;
+  context from the [export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, #32696/#32699/#32700/#32701/#32702. Mirror attribution
+  is not cryptographic authorship. No new AES passwords/decryptions, confirmed
+  stage or worker/input changes; v2 remains at 128,000. Do not repeat this
+  case comparison or treat frontend terminology as a specified colour operation.
