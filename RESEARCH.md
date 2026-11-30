@@ -72,6 +72,12 @@ artifacts to choose a new encoding constraint. H/X/Y and the sequence's
 downstream role remain unresolved; no complete tuple is established.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
+S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
+posting date, and a creator-attributed direct reply to a validity question
+invokes April first. Do not use that tuple as numerical cipher operands.
+The later primes/zeroing message has no explicit link to that tuple; the
+2026 hidden-door remark replies to a social/laptop conversation. Neither
+provides a new numeric instruction for DBBI/FAED.
 S22 also checks the paired literal shabef directives on the live-page snapshot:
 their common bef->256 prefix supports an operator reading, but anstoo does
 not establish a value named secondanswer or a discovered first/second pair.
@@ -2068,3 +2074,37 @@ candidate requires verification without disclosing it.
 - Next: seek an independently specified operator for DBBI/FAED or the tail.
   Do not sweep Bifid periods to recover an already noticed word, or use the
   failed segmentation as grounds for new unstructured password batches.
+
+## 2026-11-30 11:52 EST: door-tuple date prediction and reply-chain audit S48
+
+- Tested a previously unexamined numeric lead in the original mirrored chat:
+  creator-attributed #6884 describes another door with brace tuple **1,4,21**.
+  Before interpreting this as DBBI/FAED indices, checked the prediction that
+  these are a date. The record's Unix timestamp is **2021-04-01T06:57:38Z**:
+  day/month/two-digit-year matches all three numbers exactly.
+- Crucially, #7528 directly replies to #6884 asking whether this is a usable
+  hint given its April-first date. Creator-attributed #7529 directly replies
+  to #7528 by invoking what happens on April first. Solver #7531 then calls it
+  a joke. The exact date and explicit two-hop reply chain strongly support
+  that reading; the solver's conclusion alone is not the evidence. This is
+  not a source-backed 1/4/21 selection rule, and no index variants were tested.
+- Reviewed all **six** creator-account messages matching case-insensitive
+  `door` in this export: #1710, #3923, #4590, #6884, #8000, #66903. The general
+  additional-door lead remains real context. December #8000 still mentions
+  primes and zeroing, but has no reply link identifying the April tuple;
+  it cannot silently reauthenticate those numbers. July 2026 #66903 replies
+  directly to #66901's social/laptop discussion, not a newly decoded stage.
+  Exact keyword coverage is not coverage of synonyms, other accounts or
+  records absent from the mirror.
+- Reproducer `research/audit-door-date-hint.cjs`; date checks, reply links,
+  record timestamps/text hashes, source/generator fingerprints and unchanged
+  ciphertext envelope hashes: `research/door-date-hint-S48.json`. Source:
+  [public Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28; verified cached bytes reused without new requests.
+  Attribution is to the mirrored account, not independently proven authorship.
+  No plaintext/key publication, AES passwords/decryptions or KDF operation;
+  worker/inputs unchanged and latest checkpoint remains 128,000.
+- Next: continue requiring a concrete source object/operator for the unresolved
+  additional-door and prime/zeroing leads. Do not turn the date tuple into a
+  new candidate family or treat a social hidden-door remark as puzzle progress.
+  No solution is confirmed.

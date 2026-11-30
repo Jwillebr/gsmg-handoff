@@ -1,0 +1,201 @@
+{
+  "id": "S48-2026-11-30",
+  "auditedAt": "2026-11-30T16:52:39.025Z",
+  "generatorSha256": "8e32859a629008001c53a1d4590a48a1d270a7ea41dc73b028efc4f042d2f6db",
+  "source": {
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrieved": "2026-11-28; cached export reused",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "hypothesis": "The attributed door tuple {1},{4},{21} supplies a new numeric selection rule for the unresolved source streams.",
+  "checks": {
+    "numbers": [
+      1,
+      4,
+      21
+    ],
+    "matchesPostingDateDayMonthShortYear": true,
+    "explicitReplyChain": [
+      7529,
+      7528,
+      6884
+    ],
+    "creatorAprilFirstResponsePresent": true,
+    "laterPrimeZeroingMessageHasNoExplicitReplyLink": true,
+    "recentHiddenDoorReplyIsToLaptopConversation": true
+  },
+  "records": [
+    {
+      "id": 6884,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "utcFromUnix": "2021-04-01T06:57:38.000Z",
+      "textSha256": "115baa5b4cb81eb04599caa889ed4126090dcd7eb1b51cd2ea07f9ee2c6f7e4b",
+      "edited": "2025-02-02T20:11:21"
+    },
+    {
+      "id": 6890,
+      "attributedToCreator": false,
+      "replyToMessageId": 6884,
+      "utcFromUnix": "2021-04-01T07:50:36.000Z",
+      "textSha256": "0fa95e622fac379e7ad6a67c9b44d51204898614429d8bf8ac8fb7ca817a0c5f",
+      "edited": null
+    },
+    {
+      "id": 6891,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2021-04-01T08:06:06.000Z",
+      "textSha256": "99227cf6615f69d53628fd00d689a5460ecf2b997dd40179a5a74e494859ea43",
+      "edited": null
+    },
+    {
+      "id": 6894,
+      "attributedToCreator": false,
+      "replyToMessageId": 6884,
+      "utcFromUnix": "2021-04-01T08:15:19.000Z",
+      "textSha256": "434ac8100bb8f2bd29cca0c4d386df18e5ed4709dc50ecd00bdbfbe5f2d6216f",
+      "edited": null
+    },
+    {
+      "id": 6895,
+      "attributedToCreator": true,
+      "replyToMessageId": 6891,
+      "utcFromUnix": "2021-04-01T08:34:22.000Z",
+      "textSha256": "54e95569ee31f1737cdee04486198cd042a4c543907219bd0d76202282cef58f",
+      "edited": null
+    },
+    {
+      "id": 7528,
+      "attributedToCreator": false,
+      "replyToMessageId": 6884,
+      "utcFromUnix": "2021-04-18T18:22:43.000Z",
+      "textSha256": "b0a9963ab711b01aba660654b4b9904f0383ed63c6fddc7db21e43949b1582d3",
+      "edited": null
+    },
+    {
+      "id": 7529,
+      "attributedToCreator": true,
+      "replyToMessageId": 7528,
+      "utcFromUnix": "2021-04-18T18:24:13.000Z",
+      "textSha256": "291e0242f040eb99a21b64770eff5fe4a2bfbf281231c2b80c2e069bb49bc3e2",
+      "edited": "2026-07-22T10:09:58"
+    },
+    {
+      "id": 7530,
+      "attributedToCreator": false,
+      "replyToMessageId": 7529,
+      "utcFromUnix": "2021-04-18T18:25:01.000Z",
+      "textSha256": "658f3b4e013d1af633cccf3d62b2973c6cb1e2bea07e8f4157fa10c2a1cc1442",
+      "edited": "2021-04-18T14:25:20"
+    },
+    {
+      "id": 7531,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2021-04-18T18:26:51.000Z",
+      "textSha256": "7a33abcc50630eef01ce446a94acdc8dab11d800924943d5ddece5a2536e808f",
+      "edited": null
+    },
+    {
+      "id": 8000,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "utcFromUnix": "2021-12-26T20:18:32.000Z",
+      "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8",
+      "edited": "2026-02-15T19:29:51"
+    },
+    {
+      "id": 66901,
+      "attributedToCreator": false,
+      "replyToMessageId": 66884,
+      "utcFromUnix": "2026-07-16T22:17:36.000Z",
+      "textSha256": "1a5c8e55585591a83604857de3ab2c79275df05ef9113162cff11fb6db81885e",
+      "edited": "2026-07-16T18:17:57"
+    },
+    {
+      "id": 66903,
+      "attributedToCreator": true,
+      "replyToMessageId": 66901,
+      "utcFromUnix": "2026-07-16T22:19:17.000Z",
+      "textSha256": "df9d85fd8df2388e8d370264bf46d35dabf24d7a4cec84b36f0b6a9b2a77a777",
+      "edited": "2026-07-16T18:20:35"
+    }
+  ],
+  "keywordScope": {
+    "pattern": "door (case-insensitive)",
+    "creatorMatches": [
+      {
+        "id": 1710,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utcFromUnix": "2020-01-14T10:38:06.000Z",
+        "textSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69",
+        "edited": "2024-04-24T02:58:18"
+      },
+      {
+        "id": 3923,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utcFromUnix": "2020-05-11T20:31:25.000Z",
+        "textSha256": "1e1a99e1d849aceb4598874a6038de8039bfffd627a25d716195f31971cb9618",
+        "edited": "2024-12-23T04:22:01"
+      },
+      {
+        "id": 4590,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utcFromUnix": "2020-08-02T16:56:20.000Z",
+        "textSha256": "3dc15c8d631e5ab27ce834e634b5e22583dd35475bdd119058dcc7fb5a7127de",
+        "edited": null
+      },
+      {
+        "id": 6884,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utcFromUnix": "2021-04-01T06:57:38.000Z",
+        "textSha256": "115baa5b4cb81eb04599caa889ed4126090dcd7eb1b51cd2ea07f9ee2c6f7e4b",
+        "edited": "2025-02-02T20:11:21"
+      },
+      {
+        "id": 8000,
+        "attributedToCreator": true,
+        "replyToMessageId": null,
+        "utcFromUnix": "2021-12-26T20:18:32.000Z",
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8",
+        "edited": "2026-02-15T19:29:51"
+      },
+      {
+        "id": 66903,
+        "attributedToCreator": true,
+        "replyToMessageId": 66901,
+        "utcFromUnix": "2026-07-16T22:19:17.000Z",
+        "textSha256": "df9d85fd8df2388e8d370264bf46d35dabf24d7a4cec84b36f0b6a9b2a77a777",
+        "edited": "2026-07-16T18:20:35"
+      }
+    ],
+    "limitation": "Exact keyword search does not cover synonyms, missing records, edits or other accounts."
+  },
+  "finding": "The tuple exactly matches its April 1, 2021 posting date; a later direct question about its validity receives an attributed April-first response. This strongly supports a joke reading rather than a usable numeric instruction. The December primes/zeroing hint does not explicitly identify this tuple, and the July 2026 hidden-door remark replies to a laptop/social conversation.",
+  "next": "Do not create index/password variants from the brace tuple or treat the latest literal door mention as a new puzzle hint. The general additional-door lead and the independently attributed primes/zeroing statement remain unresolved.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; bounded original-context verification",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Mirror account attribution is not cryptographic authorship. The rhetorical response strongly supports the date/joke interpretation without providing a formal retraction. No solution or deletion/index rule is established."
+}
