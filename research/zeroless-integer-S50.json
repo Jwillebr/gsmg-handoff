@@ -1,0 +1,73 @@
+{
+  "id": "S50-2026-11-30",
+  "auditedAt": "2026-11-30T18:53:31.820Z",
+  "generatorSha256": "9a43c4a5a0c308055bfda91bbbcbe0ba1138f60dcf1c1ffbae1f0c40d0bf7742",
+  "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "source": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrieved": "2026-11-27; verified cached snapshot reused",
+  "motivation": "Both unresolved streams use all nine a-i labels but no o/zero, whereas the adjacent already-decoded decimal word fields use o. Test a whole-number representation with nine nonzero digit values directly, without borrowing the Bifid square or adding a zero label.",
+  "model": "a-i have digit values 1-9; start N=0 and update N=9*N+digit. Encode the final integer as minimal unsigned big-endian bytes. Keep full streams, natural source order, fixed alphabet; no chunks, reversals, offsets or alternative radices.",
+  "distinction": "S38 uses Bifid-square positions 0-8 as ordinary radix-nine digits; S20 packs trit coordinates in fixed blocks. This model uses the source alphabetical values 1-9 and a whole-number recurrence instead.",
+  "fixtures": 7,
+  "results": [
+    {
+      "name": "dbbi",
+      "sourceLength": 91,
+      "sourceSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "losslessRoundTrip": true,
+      "decodedBytes": 36,
+      "decodedSha256": "15cfa0c4fd37fa2a3cf4a8bd71ee21c8e6efd4737ee4434aac69c473fc7f77d5",
+      "validUtf8": false,
+      "allowedAsciiBytes": 14,
+      "allowedAsciiFraction": 0.3888888888888889,
+      "keyInspection": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "name": "faed",
+      "sourceLength": 570,
+      "sourceSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "losslessRoundTrip": true,
+      "decodedBytes": 226,
+      "decodedSha256": "1897795eef2a1b58f87b5a5a10c741bdbc3f66b82bb18150587390f2c225ad97",
+      "validUtf8": false,
+      "allowedAsciiBytes": 86,
+      "allowedAsciiFraction": 0.3805309734513274,
+      "keyInspection": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; direct encoding hypothesis, no password variants generated",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "If direct output lacks text/key structure, record the negative result without generating arbitrary hashed/binary password representations or varying alphabets/radices.",
+  "limitations": "Absence of zero motivates this one model but does not authenticate it. Invalid text does not exclude an intermediate binary layer. Round-trip consistency is not a solved stage; private output files are not published."
+}

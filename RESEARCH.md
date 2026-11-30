@@ -148,6 +148,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    structure and ten password representations all fail padding. This differs
    from S20 blockwise trit packing. Do not repeat or vary the key/radix without
    a new constraint; the public label canonical is not creator authentication.
+   S50 separately tests the zero-absent alphabet as values 1-9 with the
+   whole-stream recurrence N=9*N+digit, keeping source order and no Bifid key.
+   Both outputs fail UTF-8 and recognized-key checks. This exhausts that fixed
+   direct model; do not add alphabet/radix variants or hash its binary output
+   into password batches without a further source constraint.
    S24 tests a distinct payload prediction: read that forced channel's actual
    2x2 coordinates as bit pairs. Its 71 bytes fail UTF-8/key checks and leave
    trailing 11, contradicting a direct zero-filled byte model. Do not repeat
@@ -2151,3 +2156,37 @@ candidate requires verification without disclosing it.
   an authenticated target, rather than merely identify the already known cover.
   Do not turn estimates into indices or use them to justify a broad URL search.
   No solution is confirmed.
+
+## 2026-11-30 13:52 EST: direct whole-number encoding without a zero label S50
+
+- Tested a distinct encoding constraint from the raw source alphabet. Both
+  unresolved runs use all nine a-i labels and omit o/zero, while zero is
+  available in the nearby already-decoded decimal word fields. Model these
+  nine nonzero labels directly as values 1-9 with recurrence **N=9*N+digit**,
+  then encode the resulting integer as minimal unsigned big-endian bytes.
+  This preserves the source's alphabetical digit values without borrowing
+  S5's square or introducing a tenth label. It differs from S38's ordinary
+  0-8 Bifid-position radix-nine model and S20's blockwise trit packing.
+- Scope: exactly **two full-stream decodes**, original order, no segmentation,
+  reversals, offsets, key permutations or radix search. Seven hand-derived
+  fixtures and inverse conversion back to both exact inputs pass. Source hash
+  and each nine-label alphabet are asserted. These checks validate the stated
+  recurrence; they do not prove the creator intended it.
+- DBBI gives **36 bytes**, SHA-256
+  `15cfa0c4fd37fa2a3cf4a8bd71ee21c8e6efd4737ee4434aac69c473fc7f77d5`,
+  14/36 allowed ASCII bytes. FAED gives **226 bytes**, SHA-256
+  `1897795eef2a1b58f87b5a5a10c741bdbc3f66b82bb18150587390f2c225ad97`,
+  86/226 allowed ASCII bytes. Both fail strict UTF-8 and contain no recognized
+  WIF, 64-hex key token or raw 32-byte key. No puzzle-address match results.
+  This rejects a direct text/recognized-key reading, not every binary layer.
+- Reproducer `research/audit-zeroless-integer.cjs`; input/generator hashes,
+  recurrence, fixtures, counts, key-inspection aggregates and unchanged target
+  envelope hashes: `research/zeroless-integer-S50.json`. Derived bytes remain
+  ignored in `.gsmg-private/zeroless-S50/`. Source:
+  [creator-hosted Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, reused by verified hash without refetch. No AES passwords,
+  decryptions or KDF operation; no worker/input changes, latest v2 checkpoint
+  remains 128,000. No solution is confirmed.
+- Next: seek an operator tied to another actual source constraint. Do not
+  expand this fixed no-zero model with alphabet/radix permutations or convert
+  unstructured output into arbitrary raw/hashed password variants.
