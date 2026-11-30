@@ -1,0 +1,131 @@
+{
+  "id": "S40-2026-11-30",
+  "auditedAt": "2026-11-30T07:42:03.759Z",
+  "generatorSha256": "41098eaaf10d5840a8dcda36bdaa213f3400b7c6703d5b5198c13827025ed043",
+  "nativeRoundtripScriptSha256": "287beb12cbc9f76734b46ea7e3ac1c9c76f1dfffea584facbfe1f683c033b918",
+  "sources": {
+    "imageUrl": "https://gsmg.io/puzzle",
+    "imageRetrieved": "2026-11-27",
+    "imageSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "claimRecord": 49536,
+    "claimAttributedToCreator": false,
+    "claimHasReplyLink": false,
+    "claimTextSha256": "fd2a740bdd99c391b804539bf38ae9258d30b342442d553c8e3c8eabd49b1d42",
+    "claimUtc": "2025-09-24T20:31:25.000Z",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "references": [
+      "https://www.w3.org/TR/png-3/",
+      "https://www.w3.org/TR/REC-png-961001"
+    ],
+    "referencesInspected": "2026-11-30"
+  },
+  "png": {
+    "header": {
+      "width": 1048,
+      "height": 1556,
+      "depth": 8,
+      "colorType": 6,
+      "interlace": 0
+    },
+    "chunks": [
+      {
+        "type": "IHDR",
+        "bytes": 13,
+        "crcValid": true
+      },
+      {
+        "type": "sRGB",
+        "bytes": 1,
+        "crcValid": true
+      },
+      {
+        "type": "gAMA",
+        "bytes": 4,
+        "crcValid": true
+      },
+      {
+        "type": "pHYs",
+        "bytes": 9,
+        "crcValid": true
+      },
+      {
+        "type": "IDAT",
+        "bytes": 29824,
+        "crcValid": true
+      },
+      {
+        "type": "IEND",
+        "bytes": 0,
+        "crcValid": true
+      }
+    ],
+    "inflatedBytes": 6524308,
+    "filterCounts": {
+      "0": 1,
+      "1": 91,
+      "2": 1464
+    },
+    "noneRowsZeroBased": [
+      1416
+    ],
+    "filterSequenceSha256": "28949335d623d20d320ec1aefb1860918b6df0c915c11aa5755fd3af3e05cf29"
+  },
+  "arithmetic": {
+    "selectedRowZeroBased": 1416,
+    "selectedRowOneBased": 1417,
+    "rowsStrictlyAfter": 139,
+    "rowsIncludingSelectedThroughEnd": 140,
+    "assessment": "140 includes the selected row; there are 139 rows strictly after it. DBBI length 91 matches a filter count, but no extraction rule follows from this count alone."
+  },
+  "heuristic": {
+    "method": "Smallest sum of absolute signed residual bytes; ties choose lowest filter number",
+    "allFiveTypes": {
+      "matchingRows": 1464,
+      "totalRows": 1556,
+      "chosenCounts": {
+        "0": 1,
+        "1": 47,
+        "2": 1416,
+        "4": 92
+      }
+    },
+    "observedTypesOnly012": {
+      "matchingRows": 1556,
+      "totalRows": 1556,
+      "chosenCounts": {
+        "0": 1,
+        "1": 91,
+        "2": 1464
+      },
+      "selectionCaveat": "This restricted filter set was selected after observing the file; it is not an independently identified encoder."
+    },
+    "selectedRow": {
+      "rowZeroBased": 1416,
+      "actualFilter": 0,
+      "signedAbsoluteResidualScores": [
+        31489,
+        36910,
+        32795,
+        78658,
+        33294
+      ],
+      "minimumScoreFilter": 0,
+      "minimumIsUnique": true
+    }
+  },
+  "nativeDefaultBaseline": {
+    "encoder": "Windows System.Drawing Bitmap.Save PNG, no explicit filter options",
+    "decodedPixelsIdentical": true,
+    "filterCounts": {
+      "0": 1556
+    },
+    "sameOriginalFilterSequence": false,
+    "interpretation": "Identical pixels need not retain filter counts. This baseline does not identify the original encoder."
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: image encoding/generation audit; target fingerprints unchanged"
+  },
+  "limitations": "The None-row is also the unique ordinary heuristic minimum at that row. Counts and coordinates are reproducible but do not prove intentional steganography, encoded primes, a byte-140 operation or a decoded key. Heuristic comparisons cannot prove absence of hidden data. No source pixels modified; roundtrip is a separate ignored analysis artifact. No solution confirmed."
+}

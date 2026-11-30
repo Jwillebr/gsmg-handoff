@@ -218,6 +218,11 @@ A DEL-based model needs a concrete rule/independent prediction, not a literal
    residual does not directly decode as UTF-8/key material in the fixed source
    orientation. Do not repeat that mask or scan crop/bit-order variants without
    an independent instruction. The residual is not a recovered pre-overlay image.
+   S40 reproduces full-poster PNG filter counts (None=1/Sub=91/Up=1464), but
+   shows the selected row leaves 139 strictly following rows, not 140. A
+   restricted observed-type heuristic reproduces all filters; the full five-
+   type heuristic and native encoder do not. No creator rule or payload follows
+   from these encoding counts. Do not repeat this format/count audit.
 3. Use `research/tester.cjs` to run exact candidate lines with a persistent
    checkpoint. SHA-256 and MD5 are separate KDF hypotheses. Do not repeat the
    completed fixture validation unless the tester or dependencies change.
@@ -1760,3 +1765,41 @@ candidate requires verification without disclosing it.
   checkpoint L14), no worker/input changes; v2 still 128,000, no confirmed
   solution. Do not repeat this packing or vary alignment/alphabet without
   another independent instruction. Other interpretations of DEL remain open.
+
+## 2026-11-30 02:36 EST: original-poster PNG filter-generation audit S40
+
+- Investigated the concrete numerical claim in solver record #49536, using
+  the **1048x1556 original poster**, distinct from the 350x350 grid. Verified
+  every PNG chunk CRC, inflated RGBA scanline lengths and filter types:
+  **None=1, Sub=91, Up=1,464**. The single None row is zero-based **1416**,
+  one-based 1417. The claimed 140 remaining rows includes that row: there
+  are **139 rows strictly after it**. These source facts reproduce, but no
+  extraction rule follows merely from Sub-count 91 matching DBBI length.
+- Tested ordinary filter-selection explanations using the published minimum
+  absolute signed-residual heuristic. Across all five filter types it matches
+  **1,464/1,556 rows**; at row 1416, None is the **unique** minimum even when
+  all five types are allowed. Restricting the available types to the observed
+  0/1/2 reproduces **all 1,556** choices. That restriction was selected after
+  inspecting the file, so it is not an independently identified encoder or
+  proof that the observed encoding is unintentional.
+- A separate native Windows System.Drawing PNG round-trip preserves **every
+  decoded pixel** but uses None on all rows. This does not match the original
+  encoder; it demonstrates that these counts are not pixel invariants. Both
+  the mismatching baseline and unrestricted heuristic are retained in results.
+  Original source bytes were preserved; only a new ignored copy was encoded.
+- Reproducer `research/audit-poster-png-filters.cjs` and native helper
+  `research/roundtrip-poster-png.ps1`; CRCs, filter sequence/hash, exact row
+  costs, all comparison policies and attribution metadata:
+  `research/poster-png-filters-S40.json`. Hand-derived fixtures for all five
+  inverse filters and Paeth ties passed. Analysis copies remain ignored in
+  `.gsmg-private/png-filters-S40/`.
+- Sources: [creator-hosted poster](https://gsmg.io/puzzle), retrieved
+  2026-11-27; the [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28 (#49536 is solver-authored, not creator-attributed);
+  [current PNG filter specification](https://www.w3.org/TR/png-3/) and
+  [original filter-selection recommendation](https://www.w3.org/TR/REC-png-961001#Filter-selection),
+  inspected 2026-11-30. No new source-image download was needed.
+- Zero AES candidates/decryptions, no confirmed payload or solution; worker
+  inputs unchanged, v2 still 128,000. Format heuristics cannot prove absence
+  of steganography. Do not convert these counts into coordinates, byte-140
+  offsets or a key without an independently specified extraction operation.
