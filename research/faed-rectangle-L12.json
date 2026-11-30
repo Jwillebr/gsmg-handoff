@@ -1,0 +1,360 @@
+{
+  "id": "S34-L12-2026-11-29",
+  "generatedAt": "2026-11-30T01:34:35.003Z",
+  "generatorSha256": "74ce992d5301f216519692aa6d6435c56d6ff9529f507759c3c51512efd48a54",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "htmlSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "hypothesis": "matrixsumlist immediately precedes FAED in the source. Treat the following numeric run as a matrix, sum its rows/columns, and test direct ASCII byte codes. This is a new data object, not L3 DBBI sums or L10 original-image sums.",
+  "definedFamily": "a-i=1..9, complete 570-cell run, row-major rectangles for ALL 16 exact factor heights including degenerate vectors, both axes. No padding, discarded tail, transposition search, modulo reduction, ASCII shifts or numeric-list passwords.",
+  "total": 3079,
+  "models": [
+    {
+      "height": 1,
+      "width": 570,
+      "axis": "rows",
+      "outputLength": 1,
+      "min": 3079,
+      "max": 3079,
+      "sumListSha256": "f218cee113c088666c8e768994ca8a32b437ed5563e6414d0b88f7286d993d27",
+      "printableAscii": false
+    },
+    {
+      "height": 1,
+      "width": 570,
+      "axis": "columns",
+      "outputLength": 570,
+      "min": 1,
+      "max": 9,
+      "sumListSha256": "4bdbacff45be4f382f0d582d529112c3d4515be801bbf2ce290dfd0c3f7bd8f1",
+      "printableAscii": false
+    },
+    {
+      "height": 2,
+      "width": 285,
+      "axis": "rows",
+      "outputLength": 2,
+      "min": 1486,
+      "max": 1593,
+      "sumListSha256": "cfdb117b659c81b9bc42c7a75cc24e31b174681072687062990d0606a564a8e7",
+      "printableAscii": false
+    },
+    {
+      "height": 2,
+      "width": 285,
+      "axis": "columns",
+      "outputLength": 285,
+      "min": 3,
+      "max": 18,
+      "sumListSha256": "62fc98111d52f6492eecf17ca87166fca0fa15b031fb429dabb4484742827db9",
+      "printableAscii": false
+    },
+    {
+      "height": 3,
+      "width": 190,
+      "axis": "rows",
+      "outputLength": 3,
+      "min": 948,
+      "max": 1091,
+      "sumListSha256": "52ee530dda728176eb0d45358bf1667700fbe944e0b27fc86a62c4782bd0f561",
+      "printableAscii": false
+    },
+    {
+      "height": 3,
+      "width": 190,
+      "axis": "columns",
+      "outputLength": 190,
+      "min": 6,
+      "max": 26,
+      "sumListSha256": "2db0d721e8906598559bad48887cf29592bd3162a419902e3d4a63a4fc9ab798",
+      "printableAscii": false
+    },
+    {
+      "height": 5,
+      "width": 114,
+      "axis": "rows",
+      "outputLength": 5,
+      "min": 554,
+      "max": 662,
+      "sumListSha256": "96d3efca48d39f01f0a656bbc84e6a8b9b346dea49b70e417a75af1e020f27c4",
+      "printableAscii": false
+    },
+    {
+      "height": 5,
+      "width": 114,
+      "axis": "columns",
+      "outputLength": 114,
+      "min": 15,
+      "max": 39,
+      "sumListSha256": "c05dcdb86e1d8427785cd7d110092b7b77749a8042ea1bb3e3a7594cf9a35fd2",
+      "printableAscii": false
+    },
+    {
+      "height": 6,
+      "width": 95,
+      "axis": "rows",
+      "outputLength": 6,
+      "min": 467,
+      "max": 553,
+      "sumListSha256": "908f1b99d8792890c4173e3f941c9f9b6604856b944cca26203ae879400c1b7d",
+      "printableAscii": false
+    },
+    {
+      "height": 6,
+      "width": 95,
+      "axis": "columns",
+      "outputLength": 95,
+      "min": 19,
+      "max": 48,
+      "sumListSha256": "77e7a708baee325b05b916e78caa8552634178d2cfa5b60e8392add7adde28df",
+      "printableAscii": false
+    },
+    {
+      "height": 10,
+      "width": 57,
+      "axis": "rows",
+      "outputLength": 10,
+      "min": 274,
+      "max": 336,
+      "sumListSha256": "6d42b2d2268f1383bab8b2c78be9d2ec6b41a043e3585337a26477d801f4d923",
+      "printableAscii": false
+    },
+    {
+      "height": 10,
+      "width": 57,
+      "axis": "columns",
+      "outputLength": 57,
+      "min": 40,
+      "max": 72,
+      "sumListSha256": "cff4675de848cc7f2d41d571fe0f569fa8fda844789dd90c00dee218561cdbca",
+      "printableAscii": true,
+      "outputSha256": "e78b588aa5ce1f3d7f26345bc8bd70ce68bb94067ce88960fb4f76c4f7d6487f"
+    },
+    {
+      "height": 15,
+      "width": 38,
+      "axis": "rows",
+      "outputLength": 15,
+      "min": 167,
+      "max": 226,
+      "sumListSha256": "9dce6384cf2707fca643eb00516e8471e7bfc2cf562547adcdd6696184aa8f53",
+      "printableAscii": false
+    },
+    {
+      "height": 15,
+      "width": 38,
+      "axis": "columns",
+      "outputLength": 38,
+      "min": 67,
+      "max": 110,
+      "sumListSha256": "352e750a857b4805defbdd37b794ac21f84134478d1188f0fc31cbb4bf761038",
+      "printableAscii": true,
+      "outputSha256": "8b7c5605b1799177fef533a28f5af0d8bd2a0732edb3bc2129b7975e1d319ef1"
+    },
+    {
+      "height": 19,
+      "width": 30,
+      "axis": "rows",
+      "outputLength": 19,
+      "min": 134,
+      "max": 195,
+      "sumListSha256": "b1ac80fe0e13488220ba98318f045cb3637dc1d224dd19923c3ce83f3f085d42",
+      "printableAscii": false
+    },
+    {
+      "height": 19,
+      "width": 30,
+      "axis": "columns",
+      "outputLength": 30,
+      "min": 80,
+      "max": 125,
+      "sumListSha256": "25731460b1ccaf340776036bb21769fbca9630da28d95c902e72f78e6796ff82",
+      "printableAscii": true,
+      "outputSha256": "b883acd712565529e406bc1475fc61c01d3f0a666d8e167b9dc778c2a3141f6d"
+    },
+    {
+      "height": 30,
+      "width": 19,
+      "axis": "rows",
+      "outputLength": 30,
+      "min": 80,
+      "max": 130,
+      "sumListSha256": "37ea32a6b3c8cdd897a37e2e55e7691b12083f7430f283f33350d78f20375856",
+      "printableAscii": false
+    },
+    {
+      "height": 30,
+      "width": 19,
+      "axis": "columns",
+      "outputLength": 19,
+      "min": 144,
+      "max": 201,
+      "sumListSha256": "6613f4f989d7a4a015931e1aaa3a39a914aa477010744da4e2c6dbf9a19a2130",
+      "printableAscii": false
+    },
+    {
+      "height": 38,
+      "width": 15,
+      "axis": "rows",
+      "outputLength": 38,
+      "min": 62,
+      "max": 108,
+      "sumListSha256": "481c791839b894182c94905fbc51f2158a78389add9ddb19d467806261e36e5c",
+      "printableAscii": true,
+      "outputSha256": "8f74c4378287920bd49f1b417487c9c62c0c7e2c252a4567abccb3e3e8aa2441"
+    },
+    {
+      "height": 38,
+      "width": 15,
+      "axis": "columns",
+      "outputLength": 15,
+      "min": 181,
+      "max": 228,
+      "sumListSha256": "623c689aa04307f7ccc1e4228981ed28ee76371dc707d047bc8ec57a7f78257a",
+      "printableAscii": false
+    },
+    {
+      "height": 57,
+      "width": 10,
+      "axis": "rows",
+      "outputLength": 57,
+      "min": 38,
+      "max": 75,
+      "sumListSha256": "1a89bca8d3c15a437f0cd3f0e00f43b47f8d472ea8894a0ab320013acf95d870",
+      "printableAscii": true,
+      "outputSha256": "e92f1c55b3672b45ff57b3797fcefd690bc6482a1dab1739d396511a065499a9"
+    },
+    {
+      "height": 57,
+      "width": 10,
+      "axis": "columns",
+      "outputLength": 10,
+      "min": 286,
+      "max": 336,
+      "sumListSha256": "8a20bf2d1fa7f39ad40b3b19050d24ab994eacd4a3f52f92a1d0c2b5ae5f7817",
+      "printableAscii": false
+    },
+    {
+      "height": 95,
+      "width": 6,
+      "axis": "rows",
+      "outputLength": 95,
+      "min": 20,
+      "max": 47,
+      "sumListSha256": "8f0a2cece1675a513e202c1c5f05eddf1fb911f910245f5d3da8c24aab6b36d9",
+      "printableAscii": false
+    },
+    {
+      "height": 95,
+      "width": 6,
+      "axis": "columns",
+      "outputLength": 6,
+      "min": 461,
+      "max": 550,
+      "sumListSha256": "f3146aece7dd5241c8475b47f6ac26e4213db7021077332788b4d2c1c7b07e3d",
+      "printableAscii": false
+    },
+    {
+      "height": 114,
+      "width": 5,
+      "axis": "rows",
+      "outputLength": 114,
+      "min": 12,
+      "max": 43,
+      "sumListSha256": "51b2fadc4bd09eb930d58fbe56fe2add2029cfe219f5ae5143fac58331a070ca",
+      "printableAscii": false
+    },
+    {
+      "height": 114,
+      "width": 5,
+      "axis": "columns",
+      "outputLength": 5,
+      "min": 600,
+      "max": 648,
+      "sumListSha256": "e851ae6bca6de3bdcaef29d8a9c0a4cecbe1297b81a380d62501cb4fa950291c",
+      "printableAscii": false
+    },
+    {
+      "height": 190,
+      "width": 3,
+      "axis": "rows",
+      "outputLength": 190,
+      "min": 6,
+      "max": 27,
+      "sumListSha256": "e02a5b3742d4ac07b8957d5e450dfb64a98b87489d0df7a47000c1cd13a193bb",
+      "printableAscii": false
+    },
+    {
+      "height": 190,
+      "width": 3,
+      "axis": "columns",
+      "outputLength": 3,
+      "min": 988,
+      "max": 1098,
+      "sumListSha256": "1d31f2ba99bd665afb3a951686d9727f5e780f19e5f401e88db571f86032c2e9",
+      "printableAscii": false
+    },
+    {
+      "height": 285,
+      "width": 2,
+      "axis": "rows",
+      "outputLength": 285,
+      "min": 2,
+      "max": 18,
+      "sumListSha256": "8bf205f59e9c1675ad66c3932e4f5ddf43020fc7bd36fb09750222c003c65696",
+      "printableAscii": false
+    },
+    {
+      "height": 285,
+      "width": 2,
+      "axis": "columns",
+      "outputLength": 2,
+      "min": 1519,
+      "max": 1560,
+      "sumListSha256": "e4e1674c4d636e1d4a2b45f956de9b1781ca1310211776fb2b9f3651b2b10de9",
+      "printableAscii": false
+    },
+    {
+      "height": 570,
+      "width": 1,
+      "axis": "rows",
+      "outputLength": 570,
+      "min": 1,
+      "max": 9,
+      "sumListSha256": "4bdbacff45be4f382f0d582d529112c3d4515be801bbf2ce290dfd0c3f7bd8f1",
+      "printableAscii": false
+    },
+    {
+      "height": 570,
+      "width": 1,
+      "axis": "columns",
+      "outputLength": 1,
+      "min": 3079,
+      "max": 3079,
+      "sumListSha256": "f218cee113c088666c8e768994ca8a32b437ed5563e6414d0b88f7286d993d27",
+      "printableAscii": false
+    }
+  ],
+  "passwordRepresentations": "Only wholly printable ASCII sum vectors; full original/uppercase/lowercase strings, each raw or one SHA256 ASCII-hex. Printable alone is not plaintext evidence; AES gate is required.",
+  "priorCandidateFiles": [
+    "research/candidates-L1.txt",
+    "research/candidates-L2.txt",
+    "research/candidates-L3.txt",
+    "research/candidates-L4.txt",
+    ".gsmg-private/bifid-L5/candidates.txt",
+    ".gsmg-private/vic-L6/candidates.txt",
+    ".gsmg-private/zeroed-L7/candidates.txt",
+    ".gsmg-private/beaufort-L8/candidates.txt",
+    ".gsmg-private/first-piece-L9/candidates.txt",
+    ".gsmg-private/prime-grid-L10/candidates.txt",
+    ".gsmg-private/stripped-L11/candidates.txt"
+  ],
+  "duplicateProposalsRemoved": 0,
+  "candidates": 26,
+  "candidateSha256": "df40498054ea9dee9182aaff0a61de81dcb259d6b3cfa5645342ad3b2feab342",
+  "candidateLocation": ".gsmg-private/faed-rectangle-L12/candidates.txt",
+  "limitations": "The source does not specify these dimensions or direct ASCII interpretation. Factor enumeration is a bounded hypothesis test, not an endorsed recipe. Nonprintable outputs were rejected rather than repaired. Possible transformed text remains local until a real solution is verified."
+}

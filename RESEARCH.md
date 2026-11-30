@@ -127,6 +127,11 @@ deriving new answer combinations; do not hash interpretive labels again.
    phase3.2 number, then tests direct reuse on DBBI/FAED. All eight resulting
    password variants fail the AES gate. Do not repeat this direct board reuse;
    another board, zero insertion or transposition needs source justification.
+   S34/L12 tests matrixsumlist as acting on the following FAED run: all exact
+   factor rectangles, both sum axes, direct printable ASCII only. Five such
+   vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
+   Do not repeat this complete direct-ASCII rectangle family or repair its
+   rejected vectors with offsets/modulo operations without an independent clue.
 2. Choose one justified, bounded experiment from actual source structure.
    Simple double/triple hashes (L1) and round-robin interleaving (L2) are already
    tested. Treat byte-140 and community suggestions as hypotheses until
@@ -1539,3 +1544,36 @@ candidate requires verification without disclosing it.
   these same target sequences. Noncontiguous assignments, reorderings or
   another operator require an independent rule; this result does not disprove
   every possible DBBI/grid relationship or establish randomness.
+
+## 2026-11-29 20:32 EST: following-run matrix/ASCII gate S34/L12
+
+- Tested matrixsumlist as an operation on **FAED, the run immediately after
+  that binary marker**, rather than L3's DBBI matrix or L10's original image.
+  Use the demonstrated a-i=1..9 convention, keep all 570 values, and enumerate
+  every exact factor rectangle in source row-major order. The total is 3,079.
+  There are 16 possible heights including degenerate vectors, hence **32
+  row/column sum vectors**. No guessed one-off dimension or discarded tail.
+- The independent decoding prediction was direct printable ASCII byte codes.
+  Five vectors meet that format: columns of 10x57, 15x38, 19x30, and rows of
+  38x15 and 57x10. Printable format alone does not establish English or a key.
+  Vectors outside ASCII 32..126 were rejected without shifting, modulo
+  reduction or adding missing values. A small hand-derived matrix fixture
+  and total conservation for all 32 vectors passed.
+- Tested each full printable string in original/upper/lowercase, raw or one
+  SHA-256 hex: **26 distinct passwords**, zero overlap with L1-L11. **156
+  decryptions** across the three unchanged targets, SHA-256/MD5 EVP, strict
+  PKCS#7: **zero padding-valid outputs**, zero review candidates. No possible
+  solution needed independent reproduction; no confirmed puzzle solution.
+- Generator `research/generate-faed-rectangle-batch.cjs`; all dimensions,
+  extrema, list/output fingerprints and representations:
+  `research/faed-rectangle-L12.json`; completed checkpoint:
+  `research/checkpoint-L12.json`. Transformed bytes and exact candidates stay
+  ignored under `.gsmg-private/faed-rectangle-L12/`, candidate SHA-256
+  `df40498054ea9dee9182aaff0a61de81dcb259d6b3cfa5645342ad3b2feab342`.
+- Source: [verified creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash. Audit timestamp is UTC in artifacts;
+  this heading uses EST. The source supplies the marker/run adjacency, but
+  does not explicitly specify this direct ASCII interpretation or dimensions.
+- No worker/input changes; v2 remains at 128,000. Do not repeat this complete
+  direct-ASCII rectangle family or broaden rejected vectors with numerical
+  repairs without an independent instruction.
