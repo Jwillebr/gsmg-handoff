@@ -1,0 +1,45 @@
+{
+  "id": "S35-2026-11-29",
+  "auditedAt": "2026-11-30T02:29:45.948Z",
+  "generatorSha256": "98d1977e0f2869c909cc8e75cfb2a7ea69977379673a7da8addde953dd0afdab",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "htmlSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "hypothesis": "The unexplained a-i runs could be individual printable ASCII character values concatenated in decimal, rather than one large decimal integer. Test that exact numeric encoding before treating decimal/ASCII probes as interchangeable.",
+  "model": "Map a-i to 1..9 and consume the full original run as unpadded canonical decimal codes 32..126, each two or three digits. No separators, leading zeroes, deleted markers, offsets or byte shifts.",
+  "method": "Dynamic programming counts all complete tokenizations. Canonical printable decimal ASCII codes also have disjoint leading-digit ranges (three-digit codes start with 1; two-digit codes with 3..9), so no alternative boundary choice repairs a failed prefix.",
+  "controls": {
+    "perCharacterPrintablePositiveFixtures": 3,
+    "truncatedAndLeadingZeroNegativeFixtures": 2,
+    "knownPageWholeIntegerCluesReproduced": 2
+  },
+  "results": [
+    {
+      "name": "dbbi",
+      "symbols": 91,
+      "sourceRunSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "decimalSha256": "baada508a1913cf2dc19eb508dd43aa768af149ab0854bfda264a720910c6f61",
+      "completeParses": "0",
+      "furthestReachableDigitOffset": 2,
+      "reachableEndpoints": 2
+    },
+    {
+      "name": "faed",
+      "symbols": 570,
+      "sourceRunSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "decimalSha256": "a5b7bfaeb6da44df94ec216a791ae3b68801561f4f875f442202dbbf48f5536f",
+      "completeParses": "0",
+      "furthestReachableDigitOffset": 14,
+      "reachableEndpoints": 8
+    }
+  ],
+  "conclusion": "Neither raw run has a complete printable decimal-ASCII parse. This also excludes ASCII-only Base64/WIF text directly encoded by that exact scheme, without a dictionary/password search.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: direct encoding grammar test; all target envelopes unchanged"
+  },
+  "limitations": "Does not exclude control-byte encodings, zero padding, offsets, non-ASCII Unicode, a prior cipher, prime-token transformations or the demonstrated whole-integer codec. No such repairs were searched. No randomness claim or confirmed solution."
+}

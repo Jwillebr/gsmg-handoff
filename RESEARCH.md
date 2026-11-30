@@ -127,6 +127,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    phase3.2 number, then tests direct reuse on DBBI/FAED. All eight resulting
    password variants fail the AES gate. Do not repeat this direct board reuse;
    another board, zero insertion or transposition needs source justification.
+   S35 distinguishes per-character decimal ASCII from the known whole-integer
+   codec. Neither raw numeric run can be fully tokenized into unpadded codes
+   32..126 (DBBI stops at digit 2, FAED at 14). Do not retry this direct parser
+   or hash its already-tested numeric input strings as a new batch.
    S34/L12 tests matrixsumlist as acting on the following FAED run: all exact
    factor rectangles, both sum axes, direct printable ASCII only. Five such
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
@@ -1577,3 +1581,31 @@ candidate requires verification without disclosing it.
 - No worker/input changes; v2 remains at 128,000. Do not repeat this complete
   direct-ASCII rectangle family or broaden rejected vectors with numerical
   repairs without an independent instruction.
+
+## 2026-11-29 21:28 EST: per-character decimal-ASCII grammar S35
+
+- Tested a precise alternative to the page's known large-integer codec:
+  a-i -> 1..9, then consume the complete run as concatenated **individual
+  printable ASCII decimal codes 32..126**, without zero padding or delimiters.
+  This interpretation is distinct from converting one whole decimal integer
+  to hexadecimal bytes, and from L4's literal numeric passwords.
+- Exact tokenization finds **zero complete parses** for either raw run.
+  DBBI cannot continue beyond digit offset 2; FAED stops at offset 14.
+  Codes have disjoint leading ranges (three-digit values begin with 1;
+  two-digit values begin with 3..9), so changing token boundaries cannot
+  rescue these prefixes. This also excludes directly encoded printable
+  Base64/WIF text under the same scheme, without guessing any words.
+- Three hand-derived positive fixtures and truncated/leading-zero negative
+  fixtures passed. Both known whole-integer page clues separately reproduce
+  their documented text, confirming the distinction between codecs. No
+  offset, control-byte, padding, prime-removal or Unicode repair was searched.
+- Reproducer `research/audit-decimal-ascii-grammar.cjs`; exact models, source/
+  generator hashes, full-parse counts and reachable boundaries:
+  `research/decimal-ascii-grammar-S35.json`. Source:
+  [verified Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash; artifact timestamps use UTC, this
+  journal heading EST. No transformed plaintext or key material published.
+- Zero new passwords/AES decryptions, no worker/input changes or confirmed
+  solution; v2 remains at 128,000. Do not repeat this direct parser or rerun
+  the same numeric-string candidates already covered by L4. Other encodings
+  require their own source-supported operation.
