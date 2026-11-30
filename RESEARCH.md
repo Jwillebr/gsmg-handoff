@@ -219,6 +219,13 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
    Do not repeat this complete direct-ASCII rectangle family or repair its
    rejected vectors with offsets/modulo operations without an independent clue.
+   S54 audits issue #115's separate drop-FAE / nine-symbol sums / Vigenere /
+   XOR / 6x5 spiral proposal as published, not as a source-validated new rule.
+   Its YIN and BYTENPHASE fragments reproduce with period 12 (the written
+   period 11 is wrong), but 43,680 twelve-letter keys preserve both noticed
+   fragments and give 43,680 different remainders. Require independent support
+   for the proposed key and preprocessing; do not choose keys by these words
+   or turn all compatible remainders into AES candidates.
 2. Choose one justified, bounded experiment from actual source structure.
    Simple double/triple hashes (L1) and round-robin interleaving (L2) are already
    tested. Treat byte-140 and community suggestions as hypotheses until
@@ -2336,3 +2343,47 @@ candidate requires verification without disclosing it.
   Do not repeat the exact MD5 claim or introduce arbitrary ciphertext edits.
   Worker/inputs unchanged, latest checkpoint remains 128,000; no solution or
   confirmed solved stage is established.
+
+## 2026-11-30 17:54 EST: reproduce BYTENPHASE and audit header constraints S54
+
+- Audited the explicit proposal in [issue #115, comment 6085276517](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/115#issuecomment-6085276517),
+  retrieved 2026-11-30 via the GitHub connector. Unlike the issue's original
+  unexplained string, that comment supplies exact input, operations and outputs.
+  Its 570 letters match the verified creator-page FAED snapshot exactly.
+- Reproduced its fixed pipeline: discard initial FAE, sum the remaining
+  567 symbols in 63 groups of nine with a-i=1..9, reduce each sum modulo 26,
+  Vigenere-subtract THEPROBLEMIS, set aside YIN, XOR alternating characters
+  pairwise as A=0..Z=25, fill six rows by five columns, down-first inward spiral.
+  The published 63-letter intermediate and 30-value output match exactly.
+  The two XOR values above 25 are preserved, not repaired modulo 26.
+- Found the formula discrepancy also identified by a later commenter: the
+  actual key has **12 letters**. The written modulo-11 formula does not produce
+  the published output; modulo 12 does, including the noticed public prefixes
+  YIN and BYTENPHASE. All full derived outputs remain private. This verifies
+  arithmetic, not a reason to discard FAE, choose nine, XOR, or choose 6x5.
+- Independently checked the later comment's underdetermination assertion with
+  finite constraints. YIN fixes the first three key letters to THE. The ten
+  spiral-prefix values constrain six **disjoint key-position pairs**, with
+  **26, 1, 1, 12, 7, 20** allowed assignments respectively. Their product is
+  **43,680 compatible twelve-letter keys**. Enumerating exactly those assignments
+  verifies that every one preserves both headers and that all **43,680**
+  20-value remainders differ. THEPROBLEMIS is included. No other pipeline
+  choices or English-key prior enter this count; it is not a significance
+  probability or a proof that the proposed key is wrong.
+- Reproducer `research/audit-bytenphase.cjs`; source/comment/generator hashes,
+  period comparison, intermediate fingerprints, pair constraints and exhaustive
+  counts: `research/bytenphase-S54.json`. Full intermediate text and numeric
+  output stay ignored in `.gsmg-private/bytenphase-S54/`. Source comment cache
+  remains private. Creator [page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash, without refetch. No community
+  code executed; only the explicitly described arithmetic was implemented.
+- No AES password variants generated or decryptions performed. In particular,
+  the later comment's claimed 144-decryption batch is not adopted as reproduced
+  evidence, and the 43,680 possible remainders were not tested as passwords.
+  All original ciphertext fingerprints and worker inputs remain unchanged;
+  latest dictionary checkpoint is still 128,000.
+- Next: the key's thematic motivation alone does not validate all the other
+  operations. Require an independent prediction or justification for those
+  choices before treating the remainder as payload. Do not optimize keys for
+  the same short words, sweep preprocessing or generate a mass password batch
+  from the compatible keys. No solution or verified stage is confirmed.

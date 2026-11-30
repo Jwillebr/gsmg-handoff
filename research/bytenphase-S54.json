@@ -1,0 +1,108 @@
+{
+  "id": "S54-2026-11-30",
+  "auditedAt": "2026-11-30T22:54:22.802Z",
+  "generatorSha256": "c11a0c90226b74d876c70f8b5af386fd368bdd9d27a9265b99147be5ccfa2581",
+  "source": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/115",
+    "proposalCommentUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/115#issuecomment-6085276517",
+    "retrievedAt": "2026-11-30T22:53:30.185Z",
+    "cacheSha256": "e63d759ec80dc3a03923c5b30118f4eb79f23038403a9ded0350834e383ada17",
+    "creatorPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "creatorPageRetrieved": "2026-11-27; cached verified snapshot reused",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "pipeline": "Drop FAE; sum consecutive nine-symbol groups with A=1..I=9; modulo 26, A=0; Vigenere subtraction THEPROBLEMIS; drop YIN; XOR consecutive pairs as 0..25; six-row/five-column down-first inward spiral; display exact 0..31 values in Base32 alphabet",
+  "reproduction": {
+    "exactInputMatches": true,
+    "summedLetters": 63,
+    "quotedSumMatches": true,
+    "keyLength": 12,
+    "publishedModulo11FormulaMatches": false,
+    "publishedVigenereOutputRequiresPeriod12": true,
+    "vigenereOutputSha256": "c8875e52ab6ea08cb47e30adc2c3a9fac4f07e1cc63ec5019373c239b6386a60",
+    "literalPeriod11OutputSha256": "02fd9395bd417a5c9e71929f448283eb4e55e82ee591acf081f4c9d3c6c2ca18",
+    "spiralValues": 30,
+    "noticedPrefix": "BYTENPHASE",
+    "quotedSpiralMatches": true,
+    "remainingValues": 20,
+    "remainingBits": 100,
+    "completeValuesSha256": "b4ca4f888dc46328a5a39966eb58127fa6fdc0d951e3a2531910b0133130d661"
+  },
+  "headerConstraintAudit": {
+    "fixedFirstThreeKeyLetters": "THE",
+    "pairs": [
+      {
+        "keyPositionsZeroBased": [
+          3,
+          4
+        ],
+        "constraints": 1,
+        "allowedAssignments": 26
+      },
+      {
+        "keyPositionsZeroBased": [
+          1,
+          2
+        ],
+        "constraints": 2,
+        "allowedAssignments": 1
+      },
+      {
+        "keyPositionsZeroBased": [
+          11,
+          0
+        ],
+        "constraints": 2,
+        "allowedAssignments": 1
+      },
+      {
+        "keyPositionsZeroBased": [
+          9,
+          10
+        ],
+        "constraints": 2,
+        "allowedAssignments": 12
+      },
+      {
+        "keyPositionsZeroBased": [
+          7,
+          8
+        ],
+        "constraints": 2,
+        "allowedAssignments": 7
+      },
+      {
+        "keyPositionsZeroBased": [
+          5,
+          6
+        ],
+        "constraints": 1,
+        "allowedAssignments": 20
+      }
+    ],
+    "compatibleTwelveLetterKeys": 43680,
+    "includesProposedKey": true,
+    "distinctRemainderVectors": 43680,
+    "scope": "All 26-letter assignments to the six disjoint key pairs satisfying exactly YIN and the ten spiral-prefix values; no English-key prior or alternative pipeline choices included"
+  },
+  "cryptography": {
+    "aesDecryptions": 0,
+    "passwordsGenerated": 0,
+    "KDF": "Not applicable; exact classical-pipeline and finite constraint audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Arithmetic and short word-like prefixes do not establish intended decoding. Removal, grouping, key choice, XOR and dimensions require independent justification. Compatible-key counts are not significance probabilities. Derived outputs remain private; no candidate sweep or verified solution."
+}
