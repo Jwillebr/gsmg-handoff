@@ -1,0 +1,109 @@
+{
+  "id": "S49-2026-11-30",
+  "auditedAt": "2026-11-30T17:48:55.990Z",
+  "generatorSha256": "3b5a02c5df7bda3983209241ceffc45d4ca87bdc92867134904138eb36123280",
+  "source": {
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrieved": "2026-11-28; verified cached export reused",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "hypothesis": "The already recognized and acknowledged Cosmic Duality cover establishes that the later yin-yang milestone has been reached.",
+  "records": [
+    {
+      "id": 8310,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2022-12-10T23:09:18.000Z",
+      "textSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "edited": null
+    },
+    {
+      "id": 8311,
+      "attributedToCreator": true,
+      "replyToMessageId": 8310,
+      "utcFromUnix": "2022-12-11T15:30:38.000Z",
+      "textSha256": "fd8872ae8a952f5e952e02e55bebe876b7c16c2af391cb3c4c9efec6be02092a",
+      "edited": null
+    },
+    {
+      "id": 9599,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "utcFromUnix": "2023-08-06T12:12:13.000Z",
+      "textSha256": "fd8a10729e0b61aceec3d116da78d426a167048d4d741a339037891a2907f9bc",
+      "edited": "2024-02-11T07:17:56"
+    },
+    {
+      "id": 9605,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2023-08-06T12:18:41.000Z",
+      "textSha256": "ededf44db24e01aa66937a2ba0d802c1041e8e5e7a7d5a65cc48fc1b0675c427",
+      "edited": null
+    },
+    {
+      "id": 9607,
+      "attributedToCreator": true,
+      "replyToMessageId": 9605,
+      "utcFromUnix": "2023-08-06T12:19:07.000Z",
+      "textSha256": "31a72656e9fc4b6f117f4fe952af9270fd87a4c8fe90e1f1d295fbe714eba9ad",
+      "edited": null
+    },
+    {
+      "id": 32579,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "utcFromUnix": "2024-11-29T10:28:47.000Z",
+      "textSha256": "663a017f9614fb559a9b448ec6c1f16553638f126297820eaf2676b410c59268",
+      "edited": "2024-11-29T05:29:16"
+    },
+    {
+      "id": 39224,
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "utcFromUnix": "2025-04-28T16:57:17.000Z",
+      "textSha256": "6a6129f85f7ca44d567ea170af826f2ae6ba2d82de956eea1df8d870cd15e209",
+      "edited": "2025-04-28T12:57:31"
+    }
+  ],
+  "chronology": {
+    "acknowledgedCoverUtc": "2022-12-11T15:30:38.000Z",
+    "firstYinyangSameDayClaimUtc": "2023-08-06T12:12:13.000Z",
+    "laterYinyangNotKnownReachedClaimUtc": "2025-04-28T16:57:17.000Z",
+    "acknowledgmentPredatesLaterNotReachedClaim": true
+  },
+  "search": {
+    "pattern": "\\by[ie]n[g]?\\s*yang\\b (case insensitive)",
+    "creatorMatches": [
+      9599,
+      39224
+    ],
+    "limitation": "Only explicit English spelling variants; no synonym, attachment, missing-record or other-account coverage."
+  },
+  "findings": [
+    "The later account-attributed statement still describes yin-yang as apparently unreached despite the earlier public cover acknowledgment. Cover recognition alone therefore does not establish the claimed milestone.",
+    "Same-day and two-hour statements are attributed expectations, not measured solution times, cipher specifications or validation of a candidate.",
+    "The all-info reply is explicitly linked to a question combining another-URL inquiry with a proposed broad brute force. It discourages assuming missing information, but does not unambiguously prove that no further URL exists."
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; bounded source-context hypothesis check",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Require a reproducible transformation or authenticated gate for yin-yang; do not mark cover recognition as a solved layer, infer a numeric operand from timing estimates, or start unbounded URL guessing.",
+  "limitations": "Mirrored account attribution is not cryptographic authorship. The author may lack knowledge of private solver progress. These remarks cannot prove a unique intended method or guarantee that every source remains available now."
+}

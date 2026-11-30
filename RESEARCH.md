@@ -78,6 +78,12 @@ invokes April first. Do not use that tuple as numerical cipher operands.
 The later primes/zeroing message has no explicit link to that tuple; the
 2026 hidden-door remark replies to a social/laptop conversation. Neither
 provides a new numeric instruction for DBBI/FAED.
+S49 traces the explicit yin-yang milestone remarks: the 2025 attributed
+not-yet-reached assessment follows the 2022 cover acknowledgment. Recognizing
+that cover alone does not establish a solved yin-yang layer. Same-day/two-hour
+claims are expectations, not decoding rules. The 2023 all-info reply has an
+explicit URL/brute-force question as its context, but does not unambiguously
+say no additional URL exists. Require a reproducible gate or transformation.
 S22 also checks the paired literal shabef directives on the live-page snapshot:
 their common bef->256 prefix supports an operator reading, but anstoo does
 not establish a value named secondanswer or a discovered first/second pair.
@@ -2107,4 +2113,41 @@ candidate requires verification without disclosing it.
 - Next: continue requiring a concrete source object/operator for the unresolved
   additional-door and prime/zeroing leads. Do not turn the date tuple into a
   new candidate family or treat a social hidden-door remark as puzzle progress.
+  No solution is confirmed.
+
+## 2026-11-30 12:48 EST: yin-yang milestone versus cover recognition S49
+
+- Checked a concrete source interpretation before building on it: does the
+  acknowledged Cosmic Duality book cover already constitute reaching the
+  creator's later yin-yang milestone? S13/S14 verified the cover identification;
+  this run audits the later milestone claims rather than repeating that work.
+- Original mirrored record #8311 acknowledges the cover in a direct reply to
+  #8310 on **2022-12-11**. Attributed #9599 on **2023-08-06** says reaching
+  yin-yang should permit solving the same day. Attributed #39224 on
+  **2025-04-28** still says the author does not think anyone has found it,
+  with an estimated two hours after reaching it. This chronology does not
+  support equating the earlier cover recognition with a completed layer.
+  It does not prove nobody privately solved it: the author may not know.
+- Also checked attributed #9607's explicit reply to solver #9605, which asks
+  whether another URL remains and proposes a broad brute force. The response
+  says the information is already available. Its context supports avoiding a
+  presumption of missing external information, but its combined question and
+  terse answer do **not** prove that no additional URL exists. Attributed
+  #32579's later microstep/same-day remark likewise specifies no algorithm.
+- Exhaustive creator-account keyword check for explicit English yin/ying-yang
+  spellings returns only #9599 and #39224 in this snapshot. This is a bounded
+  spelling search, not coverage of synonyms, attachments or missing records.
+  Expected solve durations are neither demonstrated timings nor operands;
+  no literal timing, cover-name or book-text password batch was generated.
+- Reproducer `research/audit-yinyang-milestone.cjs`; chronology, exact reply
+  links, record text hashes, source/generator hashes and unchanged target
+  envelope fingerprints: `research/yinyang-milestone-S49.json`. Source:
+  [public Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28; verified cached bytes reused without new requests.
+  Mirror attribution is not independently proven authorship. No new AES
+  passwords/decryptions, KDF operation or published derived plaintext/key;
+  worker and inputs untouched, latest checkpoint remains 128,000.
+- Next: a yin-yang proposal must predict a reproducible transformation or open
+  an authenticated target, rather than merely identify the already known cover.
+  Do not turn estimates into indices or use them to justify a broad URL search.
   No solution is confirmed.
