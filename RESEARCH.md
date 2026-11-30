@@ -111,6 +111,12 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    The 538/32 boundary has no special gap or row delimiter; both textareas
    reconstruct losslessly from compact content and fixed formatting. Do not
    infer authored matrix rows from responsive visual wrapping.
+   S46 tests crossing the DBBI/binary-word boundary under the unchanged prime
+   grammar. Both seed parses give blue at prime cell 89, where the image's
+   24th marker is yellow, and fail at cell 97. Do not repeat direct continuation
+   into matrixsumlist. The grammar permits a short extension, so it does not
+   independently identify the precise 91-symbol endpoint. A missing-marker
+   repair needs an independently specified source object or operator.
    Do not repeat the same suffix permutation test without a changed hypothesis.
    L4 has tested full FAED/prefix538/tail32 as literal or numeric password
    material, raw/hashed and forward/reversed, without a verified hit. Do not
@@ -1990,3 +1996,38 @@ candidate requires verification without disclosing it.
   is not cryptographic authorship. No new AES passwords/decryptions, confirmed
   stage or worker/input changes; v2 remains at 128,000. Do not repeat this
   case comparison or treat frontend terminology as a specified colour operation.
+
+## 2026-11-30 09:51 EST: prime grammar across the adjacent binary word S46
+
+- Tested a concrete explanation for S3's missing 24th marker: perhaps the
+  91-symbol DBBI endpoint is premature, since the next 104 source symbols are
+  also a/b and share the first textarea's uniform spacing (S44). Continued
+  both complete S2 parses in unchanged source order into that exact next word.
+  No characters were edited, omitted, reordered or reused.
+- The control decodes those 104 a/b symbols as eight-bit ASCII to
+  `matrixsumlist`. Their SHA-256 is
+  `29b59b580d592d009d10d3513e92b4466c79934cbf1a8b7d5710e23b924626a5`.
+  Source, seed token reconstruction, prime positions and S3 colour identities
+  pass assertions. Because the continuation starts with a and contains no e,
+  there is no cross-boundary be token or extra tokenization branch.
+- Both parses reach the 24th prime, **cell 89**, after appending five or six
+  symbols respectively. Both produce **b / blue**, contradicting the original
+  image's **yellow** 24th marker under S3's fixed b=blue, be=yellow mapping.
+  Both then fail the grammar at **cell 97**, where source a cannot be a prime
+  token: appended symbol 13 for the 84-cell seed, 14 for the 83-cell seed.
+  Neither can consume the whole binary word. The 12/13 shorter nonempty
+  prefixes do parse; therefore prime grammar alone does not establish the
+  exact endpoint at 91 source symbols. This is a failed boundary-extension
+  model, not proof that every possible mixed encoding is excluded.
+- Reproducer `research/audit-prime-boundary-extension.cjs`; fingerprints,
+  tested prefix lengths, source offsets, failures, counts and unchanged target
+  envelope hashes: `research/prime-boundary-extension-S46.json`. Source:
+  [creator-hosted Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by verified hash; no new network requests.
+  Exactly two seed continuations; no AES passwords/decryptions or KDF operation.
+  No possible plaintext/key material published. No worker/input changes;
+  latest v2 checkpoint remains 128,000. No solution is confirmed.
+- Next: require a separate source constraint for a missing-marker operation or
+  a new DBBI/FAED generation model. Do not repair colour mismatches by changing
+  arbitrary symbols, extending/restarting this grammar, or trying passwords
+  derived from the failed continuation.

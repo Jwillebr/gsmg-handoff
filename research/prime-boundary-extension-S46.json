@@ -1,0 +1,110 @@
+{
+  "id": "S46-2026-11-30",
+  "auditedAt": "2026-11-30T14:51:21.333Z",
+  "generatorSha256": "1929adcf613726216030bbcc1ec14a0a317a97816ca6a6f97eafafd07677a9a9",
+  "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "source": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrieved": "2026-11-27; cached source reused without refetch",
+  "seedArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+  "alignmentArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "continuation": {
+    "compactOffsetZeroBased": 91,
+    "length": 104,
+    "sha256": "29b59b580d592d009d10d3513e92b4466c79934cbf1a8b7d5710e23b924626a5",
+    "decoded": "matrixsumlist"
+  },
+  "hypothesis": "Continue both lossless DBBI prime-slot parses directly into the adjacent binary word; predict the missing 24th marker as yellow be at prime cell 89.",
+  "mapping": "S3 fixed b=blue, be=yellow; one-based prime logical cells, unchanged source order; no substitutions/deletions/restarts",
+  "results": [
+    {
+      "seedCells": 84,
+      "twentyFourthMarker": {
+        "cell": 89,
+        "appendedSymbolOneBased": 5,
+        "token": "b",
+        "kind": "B",
+        "expectedGridKind": "Y",
+        "matches": false
+      },
+      "firstFailure": {
+        "cell": 97,
+        "appendedSymbolOneBased": 13,
+        "compactSourceOffsetZeroBased": 103,
+        "token": "a",
+        "required": "b or be"
+      },
+      "validNonemptyAppendLengths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "whole104SymbolContinuationParses": false
+    },
+    {
+      "seedCells": 83,
+      "twentyFourthMarker": {
+        "cell": 89,
+        "appendedSymbolOneBased": 6,
+        "token": "b",
+        "kind": "B",
+        "expectedGridKind": "Y",
+        "matches": false
+      },
+      "firstFailure": {
+        "cell": 97,
+        "appendedSymbolOneBased": 14,
+        "compactSourceOffsetZeroBased": 104,
+        "token": "a",
+        "required": "b or be"
+      },
+      "validNonemptyAppendLengths": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "whole104SymbolContinuationParses": false
+    }
+  ],
+  "counts": {
+    "seedParses": 2,
+    "continuationSymbolsPerSeed": 104,
+    "aesPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "targets": [
+    {
+      "name": "cosmic",
+      "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+    },
+    {
+      "name": "salphaseion",
+      "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+    },
+    {
+      "name": "phase32end",
+      "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+    }
+  ],
+  "kdf": "Not applicable: structural experiment only; no ciphertext decryption",
+  "limitations": "The grammar permits some extension past symbol 91, so it does not independently fix that boundary. Direct continuation supplies blue rather than yellow and fails before consuming the binary word; mixed encodings, other source objects and other operators remain unresolved."
+}
