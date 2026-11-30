@@ -208,6 +208,11 @@ A DEL-based model needs a concrete rule/independent prediction, not a literal
    reuses the known decimal codec: 83/84 parses yield invalid UTF-8 and ten
    defined password representations all fail padding. Unlike L7, markers are
    removed rather than replaced by zeros. Do not repeat this family.
+   S42 identifies an exact additional dimension constraint: the two DBBI
+   parses match Cosmic's 83 ciphertext blocks / 84 whole-envelope blocks.
+   A fixed row-byte-sum digital-root prediction fails both layouts. The size
+   relation remains a clue candidate, not a license to search arbitrary byte
+   selectors/checksums; a different operator needs an independently stated rule.
    L10 now tests original 14x14 geometry with ordinal-prime values at the
    coloured cells (blue negative/yellow positive, black=1/white=0), followed
    by defined row/column sum lists and one SHA256. Eight passwords yield one
@@ -1837,3 +1842,33 @@ candidate requires verification without disclosing it.
 - This excludes only the defined direct printable-character model, not binary
   ciphertext or a changing/reordered map. Do not repeat it or hash its binary
   outputs into another password family without a separate source-supported rule.
+
+## 2026-11-30 04:46 EST: DBBI/Cosmic block-size link and checksum prediction S42
+
+- Identified a concrete matrix-dimension constraint across verified inputs:
+  DBBI's two complete parses contain **83/84 cells**; Cosmic contains **83
+  16-byte ciphertext blocks**, or **84** blocks when including its 16-byte
+  OpenSSL header/salt. The first envelope block is header/salt, not a stored
+  IV. This exact size relation avoids guessing a new rectangle width, but
+  does not by itself establish any decoding operator.
+- Tested one explicit independently checkable prediction from matrixsumlist
+  and the ordinary a-i=1..9 range: each ordinary DBBI cell equals the decimal
+  digital root of the corresponding 16-byte row sum. Excluded prime control
+  tokens rather than inventing their numeric content. Literal source order,
+  exactly those two layouts; no permutations, offsets or changed arithmetic.
+- Ciphertext-only/83-cell model matches **5 of 60** ordinary cells, failing
+  already at position 1. Whole-envelope/84-cell model matches **9 of 61**,
+  failing at position 4. Its header-row match is only an isolated match;
+  neither model satisfies the stated checksum prediction. No password was
+  derived from these failed comparisons and no significance claim is made.
+- Reproducer `research/audit-dbbiblock-checksum.cjs`; full dimensions, target/
+  source/parse hashes, comparison fingerprints and mismatch witnesses:
+  `research/dbbiblock-checksum-S42.json`. Hand-derived digital-root fixtures
+  and an independent repeated-digit-sum computation agree on every actual row.
+- Source: [verified creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, plus exact locally fingerprinted Cosmic envelope and
+  S2 parses. No new network retrieval. Zero AES candidates/decryptions or
+  KDF changes; worker inputs untouched, v2 still 128,000, no confirmed solution.
+- Keep the exact size relation available for an independently constrained
+  model, but do not repeat this digital-root test or turn it into a search
+  over checksum functions, row selectors or input reorderings without a rule.
