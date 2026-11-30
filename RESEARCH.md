@@ -106,6 +106,11 @@ A DEL-based model needs a concrete rule/independent prediction, not a literal
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S38/L14 uses the fixed first-nine S5 square positions as base-nine digits
+   and converts each complete run to minimal integer bytes: no direct text/key
+   structure and ten password representations all fail padding. This differs
+   from S20 blockwise trit packing. Do not repeat or vary the key/radix without
+   a new constraint; the public label canonical is not creator authentication.
    S24 tests a distinct payload prediction: read that forced channel's actual
    2x2 coordinates as bit pairs. Its 71 bytes fail UTF-8/key checks and leave
    trailing 11, contradicting a direct zero-filled byte model. Do not repeat
@@ -1687,3 +1692,39 @@ candidate requires verification without disclosing it.
   v2 remains at 128,000. Next DEL-based work requires a concrete rule or
   independent decoding prediction. Do not treat a literal code name or an
   assumed delete-position-127 operation as source-established.
+
+## 2026-11-30 00:39 EST: fixed Bifid-order radix-nine gate S38/L14
+
+- Investigated a public report's claim that the S5-derived alphabet order is
+  canonical numerical data. Inspected the curator's
+  [Salphaseion notebook](https://github.com/Naddiseo/gsmgio-5btc-puzzle/blob/master/salphaseion.ipynb)
+  as static text only. Verified Git blob
+  `242cccd7a30af797c6ff811ba051021e65616766` and local SHA-256. The notebook
+  uses the known a-i/o -> 1..9/0 translator and does not mention Bifid; it does
+  not independently establish the report's numeric mapping. No notebook code
+  was executed or community solve/sweep claims adopted.
+- Tested a precise mathematical consequence of the already reproduced S5
+  square: its first nine positions DBIFHCEGA provide digits 0..8. Interpret
+  each complete DBBI/FAED mapped string as one **base-nine integer**, then
+  minimal unsigned big-endian bytes. This differs from S20's fixed five-trit
+  units. No new key permutation, alternate radix, endian or length padding.
+  Leading zero symbols carry no value in this stated integer model.
+- Three small independent radix fixtures and full numeral round trips passed.
+  DBBI produces 36 bytes, FAED 226; both fail strict UTF-8, with about 30.6%
+  and 42.0% ASCII-printable bytes, and no recognized key material/matches.
+- Gated mapped digit/hex strings raw or one SHA-256, plus SHA-256 of integer
+  bytes: **10 passwords / 60 decryptions**, zero duplicates against L1-L13,
+  three unchanged targets, SHA-256/MD5 EVP, strict PKCS#7. **Zero padding hits**
+  or review candidates. No positive output needed independent reproduction.
+- Generator `research/generate-bifid-radix9-batch.cjs`; mapping, context/source/
+  generator and output hashes: `research/bifid-radix9-L14.json`; completed
+  checkpoint: `research/checkpoint-L14.json`. Candidate hash
+  `bacc5a7b5f96bdd4d5309f699d4f9b9c6f2643b3d3838f50a5c5dd87008930c0`;
+  all transformed bytes/candidates stay in ignored `.gsmg-private/bifid-radix9-L14/`.
+- Sources: curator notebook retrieved 2026-11-30; the
+  [verified creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by hash, plus S5. The report's terminology
+  comes from [community issue #106](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/106),
+  not an explicit creator instruction. No confirmed solution or worker/input
+  changes; v2 stays at 128,000. Do not repeat this fixed codec or expand its
+  alphabet/radix choices without independent evidence.

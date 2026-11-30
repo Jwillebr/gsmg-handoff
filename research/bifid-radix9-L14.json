@@ -1,0 +1,101 @@
+{
+  "id": "S38-L14-2026-11-30",
+  "generatedAt": "2026-11-30T05:42:26.696Z",
+  "generatorSha256": "8eb6a8e866050b9041a3b8fd0a105755f12c0f21a99c478aaf9f752dbdad6687",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "s5Key": "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+    "s5ArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e"
+  },
+  "hypothesis": "The fixed independently reproduced S5 key starts with all nine source letters. Interpret their zero-based square positions as base-nine digits and decode the complete big-endian numeral; no new alphabet/key search.",
+  "mapping": {
+    "D": 0,
+    "B": 1,
+    "I": 2,
+    "F": 3,
+    "H": 4,
+    "C": 5,
+    "E": 6,
+    "G": 7,
+    "A": 8
+  },
+  "method": "Minimal unsigned big-endian integer bytes. Leading zero symbols have no value in this numeral model. No sign, endian, length-padding or offset variants.",
+  "distinction": "S20 packed pairs of trits into five-trit units. Here the entire base-nine integer is converted to binary bytes, a different codec. A public report calls this order canonical; that terminology is not treated as creator authority.",
+  "referenceContext": {
+    "curatorNotebookGitBlob": "242cccd7a30af797c6ff811ba051021e65616766",
+    "curatorNotebookSha256": "2c4b2e6aa4aa3d8d3f5b5ee49ffc6a2c03e894efccdffc6dc30bc2536c384b14",
+    "inspected": "2026-11-30",
+    "notebookUsesKnownA1Z26NumericTranslator": true,
+    "notebookMentionsBifid": false,
+    "method": "Static source inspection only; notebook code not executed",
+    "caveat": "The inspected curator notebook does not establish the proposed Bifid-order numeric mapping. The candidate alphabet comes from S5 mathematics, not this reference."
+  },
+  "controls": "Three independent small radix fixtures and full numeral round-trip checks passed",
+  "materials": [
+    {
+      "name": "dbbi",
+      "symbols": 91,
+      "inputSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "mappedDigitSha256": "e7098891b151574534a9eec7c0023a62753693198408226785e68c8290e1d7e9",
+      "leadingZeroSymbols": 1,
+      "integerBits": 283,
+      "integerBytes": 36,
+      "integerBytesSha256": "4f8d7be53261fdef84fd18275e9af4f22db776970fcac072d5eaac4f06f63f0c",
+      "strictUtf8": false,
+      "printableAscii": false,
+      "asciiPrintableFraction": 0.3055555555555556,
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    },
+    {
+      "name": "faed",
+      "symbols": 570,
+      "inputSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "mappedDigitSha256": "5ed600c8cbd307fd7542fdc7148ad31d8cedb0661898a4205d44e18b8f345c70",
+      "leadingZeroSymbols": 0,
+      "integerBits": 1806,
+      "integerBytes": 226,
+      "integerBytesSha256": "90ad439612c0e6caac56ddde86d4bbe53688b5ea0a8a5d422a94af9328cb8d5e",
+      "strictUtf8": false,
+      "printableAscii": false,
+      "asciiPrintableFraction": 0.42035398230088494,
+      "keys": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    }
+  ],
+  "passwordRepresentations": "Mapped digit and minimal hex strings, each raw/one SHA256 hex; SHA256 of integer bytes. Direct decoded text only if strict printable ASCII. No raw-binary password or arbitrary IV.",
+  "priorCandidateFiles": [
+    "research/candidates-L1.txt",
+    "research/candidates-L2.txt",
+    "research/candidates-L3.txt",
+    "research/candidates-L4.txt",
+    ".gsmg-private/bifid-L5/candidates.txt",
+    ".gsmg-private/vic-L6/candidates.txt",
+    ".gsmg-private/zeroed-L7/candidates.txt",
+    ".gsmg-private/beaufort-L8/candidates.txt",
+    ".gsmg-private/first-piece-L9/candidates.txt",
+    ".gsmg-private/prime-grid-L10/candidates.txt",
+    ".gsmg-private/stripped-L11/candidates.txt",
+    ".gsmg-private/faed-rectangle-L12/candidates.txt",
+    ".gsmg-private/faed-zero-L13/candidates.txt"
+  ],
+  "duplicatesRemoved": 0,
+  "candidates": 10,
+  "candidateSha256": "bacc5a7b5f96bdd4d5309f699d4f9b9c6f2643b3d3838f50a5c5dd87008930c0",
+  "candidateLocation": ".gsmg-private/bifid-radix9-L14/candidates.txt",
+  "limitations": "The source does not prescribe a radix-nine integer codec. Using its fixed S5 alphabet is a bounded interpretation, not a validated Bifid solve or a creator-endorsed numeric mapping. No solution follows from formatting alone."
+}
