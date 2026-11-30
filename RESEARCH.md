@@ -131,6 +131,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    codec. Neither raw numeric run can be fully tokenized into unpadded codes
    32..126 (DBBI stops at digit 2, FAED at 14). Do not retry this direct parser
    or hash its already-tested numeric input strings as a new batch.
+   S36/L13 applies the attributed primes/zeroing hint to FAED's own one-based
+   prime positions (104), then the known integer codec: invalid UTF-8, five
+   exact password representations, zero padding hits. This is separate from
+   L7's parsed DBBI cells. Do not repeat or vary indexing without another clue.
    S34/L12 tests matrixsumlist as acting on the following FAED run: all exact
    factor rectangles, both sum axes, direct printable ASCII only. Five such
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
@@ -1609,3 +1613,37 @@ candidate requires verification without disclosing it.
   solution; v2 remains at 128,000. Do not repeat this direct parser or rerun
   the same numeric-string candidates already covered by L4. Other encodings
   require their own source-supported operation.
+
+## 2026-11-29 22:37 EST: FAED one-based prime-zeroing gate S36/L13
+
+- Tested one specific interpretation of original attributed hint #8000,
+  which mentions both primes and zeroing characters: replace FAED's **own
+  one-based prime positions** with digit zero, other a-i -> 1..9, then apply
+  the page's demonstrated decimal-integer -> hex-byte codec. This is distinct
+  from L7's parsed DBBI prime-marker cells and preserves all 570 positions.
+  No alternative indexing, insertion/deletion or segment search.
+- Verified #8000's exact text and account attribution against the fingerprinted
+  export. The hint does not explicitly identify FAED, the positions or this
+  codec; those remain model choices. Trial division and an independent sieve
+  agree on **104 primes** through 570. An initial incorrect 105-count assertion
+  was corrected before candidate generation/AES testing. Both known numeric
+  page clues still reproduce their exact text.
+- The transformed integer is **237 bytes**, fails strict UTF-8, is about
+  39.2% ASCII-printable and contains zero recognized key candidates/matches.
+  Tested decimal and hex strings raw/one SHA-256, plus SHA-256 of integer
+  bytes: **5 distinct passwords / 30 decryptions**, all three unchanged targets,
+  SHA-256/MD5 EVP and strict PKCS#7. **Zero padding hits** or review candidates;
+  no positive output to reproduce independently, no confirmed solution.
+- Generator `research/generate-faed-prime-zero-batch.cjs`; source/hint,
+  position-list, generator and output fingerprints:
+  `research/faed-prime-zero-L13.json`; completed checkpoint:
+  `research/checkpoint-L13.json`. Exact bytes/candidates stay ignored at
+  `.gsmg-private/faed-zero-L13/`, candidate SHA-256
+  `a270f2b58e642c1e3f1fbb9eeb6449f854ebeb3c3d3450c99cee61d325955278`.
+- Sources reused locally by hash: [Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, and [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28. Account attribution in a mirror is not cryptographic
+  creator authentication. Artifact audit time is UTC; journal time is EST.
+- Zero overlap with L1-L12; worker/input changes none, v2 still 128,000.
+  Do not repeat FAED prime-zeroing or broaden indexing/representation choices
+  without another independent source constraint.
