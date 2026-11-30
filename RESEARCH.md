@@ -182,6 +182,10 @@ deriving new answer combinations; do not hash interpretive labels again.
    by defined row/column sum lists and one SHA256. Eight passwords yield one
    independently reproduced binary padding hit and no solution. Do not repeat
    these lists or expand formatting/sign variants without another constraint.
+   S33 checks whether the signed DBBI total 101 extends to ordered groups
+   matching original-grid row/column counts or URL-byte popcounts. Dynamic
+   programming covers all contiguous nonempty partitions: none works for
+   either parse. Do not try more contiguous regroupings of these count targets.
    S25 audits pixel information discarded by the original-grid majority model:
    37 uniform 5px blocks differ, all in the central overlay; its tight 14x13
    residual does not directly decode as UTF-8/key material in the fixed source
@@ -1501,3 +1505,37 @@ candidate requires verification without disclosing it.
   segmented data, changing keys, omitted separators or corruption. No automatic
   search of those repairs is justified. Zero AES candidates/decryptions,
   no confirmed solution or worker changes; v2 remains at 128,000.
+
+## 2026-11-29 19:28 EST: ordered DBBI/grid sum-link prediction S33
+
+- Tested a stronger prediction behind S3's scalar sum equality, before
+  proposing further matrix dimensions or password formatting. If the signed
+  DBBI addends directly encode the initial grid's bit counts, can consecutive
+  nonempty groups reproduce its 14 row counts, 14 column counts or 24 ordered
+  URL-byte popcounts? All three target sequences sum to 101 and come directly
+  from the verified source image/URL, rather than a guessed matrix shape.
+- Dynamic programming counts **all** contiguous partitions while preserving
+  source order, consuming every addend once, with no overlap or dropped tokens.
+  Reconstructed both signed models from S2 tokens and checked equality with
+  S3's values. Hand-derived unique, ambiguous, signed and impossible fixtures
+  passed before the source-data checks.
+- **Zero complete partitions** for all six parse/target combinations. The
+  84-cell total is 101, but even the first row/byte target cannot be reached
+  by a source prefix; the column sequence fails by its second target. The
+  83-cell total is 262 and also violates total conservation. Thus scalar
+  equality does not extend to this specific ordered contiguous-sum model.
+- Reproducer `research/audit-contiguous-sum-link.cjs`; target sequences,
+  possible boundary-placement counts, exact DP results and source/model hashes:
+  `research/contiguous-sum-link-S33.json`. No large boundary enumeration was
+  performed; DP covers the possibilities directly. This is separate from
+  L3/L10's specific sum-list password gates and does not repeat either batch.
+- Sources reused locally by hash: the
+  [Salphaseion page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  and [original grid](https://gsmg.io/img/follow_the_white_rabbit.png), retrieved
+  2026-11-27, together with S2/S3 artifacts. Audit time is recorded in UTC in
+  the artifact; this journal heading uses EST.
+- No new AES candidates/decryptions or worker/input changes; v2 remains at
+  128,000, no confirmed solution. Do not repeat contiguous regroupings of
+  these same target sequences. Noncontiguous assignments, reorderings or
+  another operator require an independent rule; this result does not disprove
+  every possible DBBI/grid relationship or establish randomness.

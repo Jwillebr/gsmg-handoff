@@ -1,0 +1,162 @@
+{
+  "id": "S33-2026-11-29",
+  "auditedAt": "2026-11-30T00:30:33.910Z",
+  "generatorSha256": "a6c04982cd3aa9e9c1f8b0829b4dcb3070d8785d8363698721439a9cc4e311a0",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "imageUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "imageRetrieved": "2026-11-27",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "s3ArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d"
+  },
+  "hypothesis": "S3 signed 84-cell DBBI sums to the grid one-bit total 101. Test the stronger prediction that contiguous nonempty groups of its addends reproduce original image row counts, column counts, or ordered URL-byte popcounts.",
+  "method": "Dynamic programming counts ALL contiguous partitions with the specified target sums. Preserve source order and consume every addend exactly once. No fixed matrix reshape, reordering, sign changes, overlapping windows or discarded tokens.",
+  "controls": "Hand-derived unique, ambiguous, signed and impossible partition fixtures all passed",
+  "targets": [
+    {
+      "name": "original-image-rows",
+      "values": [
+        6,
+        10,
+        8,
+        7,
+        6,
+        6,
+        5,
+        4,
+        9,
+        9,
+        7,
+        8,
+        7,
+        9
+      ]
+    },
+    {
+      "name": "original-image-columns",
+      "values": [
+        8,
+        10,
+        8,
+        10,
+        8,
+        7,
+        3,
+        6,
+        7,
+        5,
+        9,
+        6,
+        6,
+        8
+      ]
+    },
+    {
+      "name": "decoded-url-byte-popcounts",
+      "values": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        6,
+        5,
+        4,
+        3,
+        4,
+        5,
+        4,
+        4,
+        3,
+        4,
+        5,
+        3,
+        4,
+        3,
+        5,
+        4,
+        4,
+        3
+      ]
+    }
+  ],
+  "results": [
+    {
+      "cells": 84,
+      "target": "original-image-rows",
+      "groups": 14,
+      "sourceTotal": 101,
+      "targetTotal": 101,
+      "totalConserved": true,
+      "possibleBoundaryPlacements": "528955739755020",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 1
+    },
+    {
+      "cells": 84,
+      "target": "original-image-columns",
+      "groups": 14,
+      "sourceTotal": 101,
+      "targetTotal": 101,
+      "totalConserved": true,
+      "possibleBoundaryPlacements": "528955739755020",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 2
+    },
+    {
+      "cells": 84,
+      "target": "decoded-url-byte-popcounts",
+      "groups": 24,
+      "sourceTotal": 101,
+      "targetTotal": 101,
+      "totalConserved": true,
+      "possibleBoundaryPlacements": "183415235721398525520",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 1
+    },
+    {
+      "cells": 83,
+      "target": "original-image-rows",
+      "groups": 14,
+      "sourceTotal": 262,
+      "targetTotal": 101,
+      "totalConserved": false,
+      "possibleBoundaryPlacements": "446107250395800",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 1
+    },
+    {
+      "cells": 83,
+      "target": "original-image-columns",
+      "groups": 14,
+      "sourceTotal": 262,
+      "targetTotal": 101,
+      "totalConserved": false,
+      "possibleBoundaryPlacements": "446107250395800",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 2
+    },
+    {
+      "cells": 83,
+      "target": "decoded-url-byte-popcounts",
+      "groups": 24,
+      "sourceTotal": 262,
+      "targetTotal": 101,
+      "totalConserved": false,
+      "possibleBoundaryPlacements": "132589327027517006400",
+      "count": "0",
+      "firstImpossibleTargetOneBased": 1
+    }
+  ],
+  "conclusion": "No complete partition exists for either parse and any of the three source-derived count sequences. Scalar total equality alone does not extend to this ordered contiguous-sum model.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: independent structural prediction before proposing new matrix-sum passwords"
+  },
+  "limitations": "Does not disprove every DBBI/grid relation or imply the total match is random. Noncontiguous grouping, reordering or another operator would require an independent rule. No solution confirmed; worker inputs unchanged."
+}
