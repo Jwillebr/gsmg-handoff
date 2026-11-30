@@ -1,0 +1,47 @@
+{
+  "id": "S39-2026-11-30",
+  "auditedAt": "2026-11-30T06:38:34.559Z",
+  "generatorSha256": "3ee0d40597ba1e10236dccb48e652b5a4fcc864da6f83d1c3e809af1362e7ab4",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27",
+    "s5OutputSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "s37ArtifactSha256": "097dd2f12fdc397b518979b55d2a314e1bd20fe8325328c7357b816524bf84b2",
+    "rfcUrl": "https://www.rfc-editor.org/rfc/rfc20.html",
+    "rfcSnapshotSha256": "714d11bfcbc001f98cd8a92291a19e3f670c2236ad02771092e0eea826acd13a",
+    "rfcRetrieved": "2026-11-30 UTC"
+  },
+  "rationale": "S37 independently traced the explicit ASCII-127 remark. Test whether the fixed binary channel already reconstructed in S24 is packed as seven-bit ASCII rather than eight-bit bytes; do not change the alphabet, channel, origin or direction.",
+  "model": "Full 570-bit S24 coordinate channel, fixed row/column bit order, first bit as origin, consecutive seven-bit MSB-first values. Test residual bits as zero fill and count literal DEL codes; do not remove other control characters or trailing source bits to improve text.",
+  "controls": "Hand-derived AZ bit string, residual handling, DEL and NUL fixtures passed",
+  "result": {
+    "bits": 570,
+    "characters": 81,
+    "remainingBits": "011",
+    "zeroFillConditionSatisfied": false,
+    "delCharacters": 0,
+    "below32Characters": 20,
+    "allowedTabLfCr": 2,
+    "otherBelow32Characters": 18,
+    "graphicAsciiCharacters": 61,
+    "graphicFraction": 0.7530864197530864,
+    "payloadSha256": "42132b6ecdaf68a252b711a31df6c200d6864e48a9f88a3845c91efdf86ec9c5",
+    "deletingLiteralDelChangesPayload": false,
+    "keys": {
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    }
+  },
+  "conclusion": "The fixed seven-bit interpretation has 18 non-tab/LF/CR below-32 characters, no DEL to remove and nonzero remaining bits. It does not establish a direct printable instruction/key payload or the stated zero-fill framing.",
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: direct encoding prediction; no random-looking byte hash was promoted to a new password",
+    "targetFingerprintReference": "research/checkpoint-L14.json; no AES work or target change"
+  },
+  "limitations": "RFC 20 specifies seven-bit codes embedded in eight-bit bytes, not this packed-bit puzzle model. The remark motivates a test but does not prescribe this channel or packing. No offset, inversion or alternative channel search; other DEL meanings remain open. No confirmed solution."
+}

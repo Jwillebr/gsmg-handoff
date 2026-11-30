@@ -115,6 +115,10 @@ A DEL-based model needs a concrete rule/independent prediction, not a literal
    2x2 coordinates as bit pairs. Its 71 bytes fail UTF-8/key checks and leave
    trailing 11, contradicting a direct zero-filled byte model. Do not repeat
    this fixed mapping or expand bit-order/alphabet variants without a clue.
+   S39 uses the newly traced ASCII-127 remark to test seven-bit packing of
+   that same fixed channel: 81 characters, 18 non-whitespace controls, no DEL,
+   residual 011, no recognized key. Do not repeat seven/eight-bit packing or
+   expand offsets/alphabets without an additional instruction.
    L8 tests exact reuse of S21's Beaufort key on both full letter runs,
    uppercase/lowercase and raw/hashed: eight passwords, no padding-valid hit.
    Do not repeat that reuse family without another source constraint.
@@ -1728,3 +1732,31 @@ candidate requires verification without disclosing it.
   not an explicit creator instruction. No confirmed solution or worker/input
   changes; v2 stays at 128,000. Do not repeat this fixed codec or expand its
   alphabet/radix choices without independent evidence.
+
+## 2026-11-30 01:36 EST: seven-bit channel prediction from ASCII-127 lead S39
+
+- Used S37's newly verified ASCII-127 context as a reason to test one specific
+  change to S24's fixed binary channel: **seven-bit MSB-first ASCII packing**.
+  Kept the complete source, S5 key, even-index channel, row/column bit order,
+  and first-bit origin. No key, bit-offset, inversion or channel search.
+  This is a hypothesis motivated by the named code, not a stated creator rule.
+- The 570 bits yield **81 characters plus residual 011**. There are 61
+  printable/space codes, two line feeds, **18 other below-32 codes**, and
+  **zero DEL codes**. Removing literal DEL changes nothing; remaining bits
+  do not satisfy the proposed zero-fill framing. No recognized WIF/hex/raw
+  key or puzzle-address match. This does not establish a direct instruction
+  or key payload, and the bytes were not arbitrarily hashed into passwords.
+- Hand-derived AZ, residual, DEL and NUL fixtures passed. Reproducer:
+  `research/audit-sevenbit-channel.cjs`; exact mapping/source/reference hashes,
+  format counts and result fingerprint: `research/sevenbit-channel-S39.json`.
+  Full bytes stay ignored at `.gsmg-private/sevenbit-S39/payload.bin`, SHA-256
+  `42132b6ecdaf68a252b711a31df6c200d6864e48a9f88a3845c91efdf86ec9c5`.
+- Sources reused by hash: the [verified page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27, S5/S37 artifacts and
+  [RFC 20](https://www.rfc-editor.org/rfc/rfc20.html), retrieved 2026-11-30 UTC.
+  RFC 20 embeds seven-bit codes in eight-bit bytes; it does **not** prescribe
+  this packed puzzle stream. Valid ASCII range alone therefore proves nothing.
+- Zero AES candidates/decryptions or target changes (fingerprints remain in
+  checkpoint L14), no worker/input changes; v2 still 128,000, no confirmed
+  solution. Do not repeat this packing or vary alignment/alphabet without
+  another independent instruction. Other interpretations of DEL remain open.
