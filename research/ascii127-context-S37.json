@@ -1,0 +1,105 @@
+{
+  "id": "S37-2026-11-29",
+  "auditedAt": "2026-11-30T04:42:32.155Z",
+  "generatorSha256": "b29df3a88744e5b7ff82eafdab7396cab4cdbc3299f4056364f1c0414bf22c8b",
+  "sources": {
+    "exportUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "rfcUrl": "https://www.rfc-editor.org/rfc/rfc20.html",
+    "rfcRetrieved": "2026-11-30 UTC",
+    "rfcSnapshotSha256": "714d11bfcbc001f98cd8a92291a19e3f670c2236ad02771092e0eea826acd13a",
+    "discoverySource": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/104"
+  },
+  "context": [
+    {
+      "id": 25419,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2024-05-06T20:20:02.000Z",
+      "textSha256": "47f466972157c8c34f2cd850f761b2fdbcf46349bd9d0a5c46c0566c842fc3b8",
+      "edited": null
+    },
+    {
+      "id": 32598,
+      "attributedToCreator": false,
+      "replyToMessageId": 32593,
+      "utcFromUnix": "2024-11-29T10:42:56.000Z",
+      "textSha256": "9ca60eadd5cd301c46086209bb1aa311dfd52dbc88826380d24ddd89b13a8498",
+      "edited": null
+    },
+    {
+      "id": 32600,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2024-11-29T10:43:27.000Z",
+      "textSha256": "21012bd5706ac03ff390e3a1641978b8e426f35467ba5d80778ce281cb25e599",
+      "edited": "2024-11-29T05:48:58"
+    },
+    {
+      "id": 32610,
+      "attributedToCreator": false,
+      "replyToMessageId": null,
+      "utcFromUnix": "2024-11-29T10:46:36.000Z",
+      "textSha256": "74e9ac0afe0f49467567ac379f6304be5578a5ce323b9eb266db47630e7397c9",
+      "edited": null
+    },
+    {
+      "id": 32613,
+      "attributedToCreator": true,
+      "replyToMessageId": 32600,
+      "utcFromUnix": "2024-11-29T10:47:19.000Z",
+      "textSha256": "7c90587b9cefe48d72e04f3c2b5022ab11e5e53065602f0b48caff6bcd78022b",
+      "edited": "2024-11-29T05:51:15"
+    },
+    {
+      "id": 32615,
+      "attributedToCreator": false,
+      "replyToMessageId": 32613,
+      "utcFromUnix": "2024-11-29T10:48:11.000Z",
+      "textSha256": "47f466972157c8c34f2cd850f761b2fdbcf46349bd9d0a5c46c0566c842fc3b8",
+      "edited": "2024-11-29T05:48:25"
+    }
+  ],
+  "originalRemark": {
+    "record": 32613,
+    "directReplyTo": 32600,
+    "creatorAttributionPresent": true,
+    "questionContext": "Which character to imagine oneself as, in a puzzle discussion",
+    "explicitAsciiCode": 127,
+    "explicitFirstHintPhrase": false,
+    "scope": "This is an actual attributed reply, not merely a later screenshot caption or solver quote"
+  },
+  "externalCodeCheck": {
+    "rfcTableColumn": 7,
+    "rfcTableRow": 15,
+    "decimal": 127,
+    "hex": "7f",
+    "eightBitRepresentation": "01111111",
+    "name": "DEL / Delete",
+    "prime": true,
+    "note": "RFC 20 distinguishes DEL from control characters in its strict terminology; its code/name do not specify a puzzle data operation"
+  },
+  "chronology": {
+    "solverFirstHintLastCommandDelProposalPredatesRemark": true,
+    "earlierProposalRecord": 25419,
+    "earlierProposalUtc": "2024-05-06T20:20:02.000Z",
+    "remarkUtc": "2024-11-29T10:47:19.000Z",
+    "laterInterpretiveReplyRecord": 32615
+  },
+  "finding": "ASCII 127 is genuinely present in the attributed creator account, and the DEL identity is independently verified. Its link to the later first-hint directive is an interpretation already proposed by a solver months earlier; the reply does not explicitly identify a target, index, deletion count or password.",
+  "searchScope": {
+    "pattern": "127|ASCII",
+    "creatorAccountMatches": [
+      32613
+    ],
+    "limitation": "Keyword search does not exclude indirect references, other accounts, edits or missing records"
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "AESDecryptions": 0,
+    "KDF": "Not applicable: original-source/context and character-table audit"
+  },
+  "next": "If developing a DEL-based hypothesis, require a concrete data/operator rule or an independent decoding prediction. Do not treat literal 127/DEL or a first-answer label as an established password.",
+  "limitations": "Mirrored account attribution is not cryptographic authorship proof. Puzzle-related context is not equivalent to a confirmed instruction. No model is established for deleting position 127, all primes, or any ciphertext byte; no solution confirmed."
+}

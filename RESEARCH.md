@@ -82,6 +82,11 @@ the later directive's referent. L9 tests hashing that full hint in two defined
 forms: no hit. Do not repeat those forms or expand hint aliases without a new
 constraint. The first-hint referent still needs an independent link before
 deriving new answer combinations; do not hash interpretive labels again.
+S37 now traces ASCII 127 to a direct creator-attributed reply (#32613) and
+verifies DEL in RFC 20. The solver first-hint/last-command/DEL proposal (#25419)
+predates that reply by months; no explicit target or deletion rule follows.
+A DEL-based model needs a concrete rule/independent prediction, not a literal
+127/DEL password or an assumed instruction to delete index 127.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -1647,3 +1652,38 @@ candidate requires verification without disclosing it.
 - Zero overlap with L1-L12; worker/input changes none, v2 still 128,000.
   Do not repeat FAED prime-zeroing or broaden indexing/representation choices
   without another independent source constraint.
+
+## 2026-11-29 23:39 EST: original ASCII-127 reply and chronology S37
+
+- Used current original GitHub issue discussions to locate a cited ASCII-127
+  lead, then checked the full raw export rather than adopting later captions.
+  In #32613, the creator-attributed account directly replies to #32600's
+  puzzle-context question about which character to imagine oneself as:
+  "I think I'll be going for ASCII 127 myself. But not overly dramatic."
+  The reply is dated **2024-11-29 10:47:19 UTC** in the export.
+- Independently checked [RFC 20's original ASCII table](https://www.rfc-editor.org/rfc/rfc20.html):
+  column 7, row 15 is **DEL / Delete**, decimal 127, hex 7f, bits 01111111;
+  127 is prime. This verifies the code identity, not a puzzle operation. RFC
+  terminology also distinguishes DEL from a control character in its strict
+  sense; no modern keyboard shortcut or shell command was inferred.
+- Important chronology: solver #25419 already proposed the first-hint /
+  last-command / DEL interpretation on **2024-05-06**, months before the
+  attributed reply. Solver #32615 repeats it while explicitly replying to
+  #32613. Thus the interpretation is not an independently spelled-out creator
+  instruction; #32613 does not name a data object, an index, a deletion count
+  or the first-hint phrase. Its exact direct-reply context is still useful
+  evidence, without promoting it to a solved operator.
+- Reproducer `research/audit-ascii127-context.cjs`; exact record links,
+  timestamps, text hashes, bounded creator-account keyword search and RFC
+  table checks: `research/ascii127-context-S37.json`. Search 127/ASCII has one
+  creator-account match in this export; this does not exclude indirect hints
+  or missing records. All assertions passed.
+- Sources: [original public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28; RFC retrieved 2026-11-30 UTC. Discovery reference:
+  [original issue #104](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/104),
+  read 2026-11-30 UTC. This heading uses EST. Raw issue/RFC snapshots remain
+  ignored locally; other issue decryption/sweep claims were not adopted.
+- Zero AES passwords/decryptions, no confirmed solution or worker changes;
+  v2 remains at 128,000. Next DEL-based work requires a concrete rule or
+  independent decoding prediction. Do not treat a literal code name or an
+  assumed delete-position-127 operation as source-established.
