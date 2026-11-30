@@ -1,0 +1,135 @@
+{
+  "id": "S51-2026-11-30",
+  "auditedAt": "2026-11-30T19:59:10.809Z",
+  "generatorSha256": "eb2ce08c71a18ae712458a38fb0dc8a2e571819a5d316dec8f46991120236f5d",
+  "measurementHelperSha256": "154ebcf08104b5c76d6a20fcf2a8242857084dbc1565d7575c212d34c778d212",
+  "sources": {
+    "posterUrl": "https://gsmg.io/puzzle",
+    "posterSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "smallUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "smallSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "retrieved": "2026-11-27; verified cached images reused",
+    "smallPaletteArtifactSha256": "41aa38dd1715ee8b5df626cbc452fa2e50b568e87b8826ded1672610d5bd6b90"
+  },
+  "hypothesis": "If the single FEFEFE patch is preserved in the poster rather than confined to the small image, the same logical cell should contain FEFEFE across its interior.",
+  "measurement": {
+    "width": 1048,
+    "height": 1556,
+    "gridSide": 1047,
+    "gridPixels": 1096209,
+    "palette": {
+      "000000": 488934,
+      "ffffff": 467550,
+      "3f48cc": 83700,
+      "fff200": 50400,
+      "fefefe": 5625
+    },
+    "offWhiteBoundsInclusive": [
+      300,
+      525,
+      374,
+      599
+    ],
+    "cellsWithOffWhiteOrPredictedCell": [
+      {
+        "rowZeroBased": 7,
+        "columnZeroBased": 4,
+        "bounds": [
+          299,
+          523,
+          372,
+          597
+        ],
+        "pixels": 5550,
+        "offWhitePixels": 5329,
+        "interiorMargin": 8,
+        "interiorPixels": 3422,
+        "interiorOffWhitePixels": 3422,
+        "nonopaquePixels": 0
+      },
+      {
+        "rowZeroBased": 7,
+        "columnZeroBased": 5,
+        "bounds": [
+          373,
+          523,
+          447,
+          597
+        ],
+        "pixels": 5625,
+        "offWhitePixels": 146,
+        "interiorMargin": 8,
+        "interiorPixels": 3481,
+        "interiorOffWhitePixels": 0,
+        "nonopaquePixels": 0
+      },
+      {
+        "rowZeroBased": 8,
+        "columnZeroBased": 4,
+        "bounds": [
+          299,
+          598,
+          372,
+          672
+        ],
+        "pixels": 5550,
+        "offWhitePixels": 146,
+        "interiorMargin": 8,
+        "interiorPixels": 3422,
+        "interiorOffWhitePixels": 0,
+        "nonopaquePixels": 0
+      },
+      {
+        "rowZeroBased": 8,
+        "columnZeroBased": 5,
+        "bounds": [
+          373,
+          598,
+          447,
+          672
+        ],
+        "pixels": 5625,
+        "offWhitePixels": 4,
+        "interiorMargin": 8,
+        "interiorPixels": 3481,
+        "interiorOffWhitePixels": 0,
+        "nonopaquePixels": 0
+      }
+    ],
+    "method": "Exact RGB FEFEFE census in the same 1047-square bounds as S45; fixed floor bins; also count eight-pixel-inset interiors to exclude boundary overlap"
+  },
+  "checks": {
+    "predictedCellInteriorEntirelyFe": true,
+    "exactThreefoldPatchBounds": [
+      300,
+      525,
+      374,
+      599
+    ],
+    "matchesThreefoldBounds": true,
+    "pixelCountNineTimesSmall": true,
+    "filledBoundingRectangle": true
+  },
+  "finding": "The poster grid contains exactly one filled 75x75 FEFEFE rectangle, precisely the threefold bounds of the small 25x25 patch. The fixed cell interior is entirely FEFEFE; tiny counts in adjacent floor bins are boundary overlap, not extra gray cells. The anomaly is present in both files, not a small-file-only effect.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; cross-image pixel prediction",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Preservation supports treating the FE patch as shared source content; it does not specify a DEL operation. Seek an independent operator/payload prediction and do not repeat S43 bit deletion or S9 route mutations.",
+  "limitations": "The images may share an ancestor; they are not independent witnesses of author intent. Exact preservation is compatible with copying/resizing a preexisting color choice. No general absence-of-steganography or cipher solution claim follows. Only the top grid square is censused."
+}

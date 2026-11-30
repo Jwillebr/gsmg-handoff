@@ -104,6 +104,11 @@ S43 connects the marked FE gray channel to DEL by eight-bit reversal
 concrete marked-bit deletion test produces invalid UTF-8, not another URL.
 This does not establish an intended image/DEL operator or justify more route
 mutations; a different use of the relation needs an independent prediction.
+S51 tests a new cross-image prediction: the larger poster preserves the FE
+patch as one filled 75x75 rectangle, exactly three times the small image's
+25x25 bounds. The marked cell's inset interior is entirely FEFEFE. This rules
+out a small-file-only artifact, but shared image ancestry prevents treating
+the two files as independent evidence of intent or of a DEL operation.
 S45 checks the adjacent FE-guys remark: its context is frontend/backend route
 handling, and FEFE is supplied by a solver, not an explicit creator colour
 instruction. Current /puzzle poster and /PUZZLE linked grid have identical
@@ -2190,3 +2195,39 @@ candidate requires verification without disclosing it.
 - Next: seek an operator tied to another actual source constraint. Do not
   expand this fixed no-zero model with alphabet/radix permutations or convert
   unstructured output into arbitrary raw/hashed password variants.
+
+## 2026-11-30: cross-image prediction for the off-white patch S51
+
+- Tested a new prediction for S6's FEFEFE anomaly, distinct from S45's logical
+  colour-class comparison: does the full poster preserve the exact near-white
+  value in the same cell, or is it confined to the small image? Reused the
+  verified original poster and small-image palette artifact. No source pixels
+  were edited and no source images were refetched.
+- Exact RGB census of the poster's 1047x1047 top square gives **5,625 FEFEFE
+  pixels**, one **filled 75x75 rectangle**, inclusive bounds **x=300..374,
+  y=525..599**. These are exactly three times the small image's 25x25 patch
+  bounds (using exclusive right/bottom edges for scaling); count is nine times
+  its 625 pixels. The poster grid has the same five RGB values as the small
+  grid. The tested off-white value is preserved, not lost in coarse classes.
+- Fixed floor-divided cell bins put small edge strips into adjacent bins,
+  because the source square is 1047 rather than 1050 pixels. An eight-pixel
+  inset avoids that boundary overlap: only the predicted cell, zero-based
+  row 7 / column 4, has any FE interior pixels, and all **3,422/3,422** of its
+  interior pixels are FEFEFE. Neighboring bin counts are not additional gray
+  cells. Rectangle area equals the complete FE pixel count.
+- Reproducers `research/audit-poster-offwhite.cjs` and native pixel helper
+  `research/measure-poster-offwhite.ps1`; complete compact palette, affected
+  bins, bounds, source/helper/generator hashes and unchanged envelope hashes:
+  `research/poster-offwhite-S51.json`. Native measurement stays ignored in
+  `.gsmg-private/poster-offwhite-S51/`. Sources: [poster](https://gsmg.io/puzzle)
+  and [small grid](https://gsmg.io/img/follow_the_white_rabbit.png), retrieved
+  2026-11-27 and reused by verified fingerprints. Only the top grid square is
+  censused; no claim is made about the footer's palette or hidden data.
+- The successful preservation prediction rules out this being exclusive to
+  the small file. Both images may share an ancestor, so this is **not** two
+  independent witnesses of author intent. It identifies no DEL operator,
+  deletion index or new route. Zero passwords/AES decryptions/KDF operations;
+  worker and inputs unchanged, latest v2 checkpoint still 128,000.
+- Next: retain the shared FE patch as source evidence, but require a separate
+  operator/payload prediction. Do not repeat S43's failed marked-bit deletion
+  or S9's route mutations. No solution is confirmed.
