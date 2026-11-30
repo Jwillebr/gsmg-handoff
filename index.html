@@ -86,6 +86,7 @@ kQA4wg50hAJqTynOQ09ArRHEchtB/7uvWZSBGJ7+zlzRGKx99P3oDZD+Y5D8bmUs
 mzRYrGnz9eBtepkJXDRjD6yvhNfQMCSkm6l9zMWxKvFbv5g2ae2SLrEt/x3MP2/G
 </code></pre>
 <h3 id="b-salphaseion-small-blob-80-bytes-5-blocks-salt-3ab585348552415d">B) SalPhaseIon small blob — 80 bytes (5 blocks), salt <code>3ab585348552415d</code></h3>
+<p>Assembly caveat (S52): the source separates two 64-character Base64 fragments with binary <code>enter</code>. Joining them gives the target below; the first fragment alone is also a valid 48-byte envelope with 32 ciphertext bytes. Creator confirmation of the intended assembly is not established. L15 tests 617 prior distinct passwords on that short target: one binary padding hit, no structured text/key. See <a href="RESEARCH.md">research checkpoint S52</a>.</p>
 <pre><code>U2FsdGVkX186tYU0hVJBXXUnBUO7C0+X4KUWnWkCvoZSxbRD3wNsGWVHefvdrd9zQvX0t8v3jPB4okpspxebRi6sE1BMl5HI8Rku+KejUqTvdWOX6nQjSpepXwGuN/jJ
 </code></pre>
 <h3 id="c-phase-32-end-small-blob-80-bytes-5-blocks-salt-b45a5e3d827593ca">C) "phase 3.2 end" small blob — 80 bytes (5 blocks), salt <code>b45a5e3d827593ca</code></h3>

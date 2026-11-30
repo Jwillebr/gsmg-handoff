@@ -1,0 +1,123 @@
+{
+  "manifest": {
+    "id": "L15-short-salphaseion",
+    "generatorSha256": "a62d19318bbea11f4d2103d4b1ae976d5934936b391fbde85d9b3dab62038b0d",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "inputs": [
+      {
+        "batch": "L1",
+        "inputSha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c",
+        "uniqueCandidates": 162,
+        "oldManifestHash": "b890251745dece7ce9e1652150a3fe94a6951e0fe8b223ef9370cd8b0fd68c5f"
+      },
+      {
+        "batch": "L2",
+        "inputSha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f",
+        "uniqueCandidates": 240,
+        "oldManifestHash": "6ba812d36aa438f071d02d06db2b347726a46f12d4b01757a07cf4d6de965cba"
+      },
+      {
+        "batch": "L3",
+        "inputSha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d",
+        "uniqueCandidates": 56,
+        "oldManifestHash": "1be9d71b0572062cc0a0b58841662dec38d73540a1c9a7e0adf4ff8717f25953"
+      },
+      {
+        "batch": "L4",
+        "inputSha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd",
+        "uniqueCandidates": 48,
+        "oldManifestHash": "6861da08182ec786a31b15a70b1a8baf4537b1723bf872a1f100d4ca4adc866b"
+      },
+      {
+        "batch": "L5",
+        "inputSha256": "6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd",
+        "uniqueCandidates": 24,
+        "oldManifestHash": "f56b4fa16547332dfc460e1228f1d8f4c72087f7b3c0befe00f23d09d237257a"
+      },
+      {
+        "batch": "L6",
+        "inputSha256": "94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c",
+        "uniqueCandidates": 8,
+        "oldManifestHash": "f16181da73779ba8d212c18a55897e0e4f568a2f8fc2c048d901815c41d8f6a5"
+      },
+      {
+        "batch": "L7",
+        "inputSha256": "bea833cdd3f3259b9f689d130bdc80d55c9bb4f6aeda4e897775671e7a538998",
+        "uniqueCandidates": 10,
+        "oldManifestHash": "692e51dec7460d80e2379d3f07be8e67637d97d1b67e82bd27e7b27ec49dd1ba"
+      },
+      {
+        "batch": "L8",
+        "inputSha256": "7ee22e35c450c89df91bef0a0a647fa6ba4fdf501337d316169d182b6c03f498",
+        "uniqueCandidates": 8,
+        "oldManifestHash": "e11808bfb1de698aeed54b7743157b8b828bdf2b1bc351f520d812fb9a9aebf2"
+      },
+      {
+        "batch": "L9",
+        "inputSha256": "6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646",
+        "uniqueCandidates": 2,
+        "oldManifestHash": "30061e388d0c88c14b4a7cc237331edaba6c86eca1cf0643382e02d9e36ef2b2"
+      },
+      {
+        "batch": "L10",
+        "inputSha256": "63266018b0953e218ceb10f857a6d26286b4e516d10b59cca18cb75a1ad10d5c",
+        "uniqueCandidates": 8,
+        "oldManifestHash": "8f3e7bf45b925078a28f2790e76691132da020f42b5be3a011b02cc8eff45957"
+      },
+      {
+        "batch": "L11",
+        "inputSha256": "bc03459bc92fee02d531684c0b6095246a3d22c2437eb96db6d2a87fb2d765b9",
+        "uniqueCandidates": 10,
+        "oldManifestHash": "2e5a12bf710bc40d10610c62671d7e5bb3b2b11291429753503d03c66c2845d0"
+      },
+      {
+        "batch": "L12",
+        "inputSha256": "df40498054ea9dee9182aaff0a61de81dcb259d6b3cfa5645342ad3b2feab342",
+        "uniqueCandidates": 26,
+        "oldManifestHash": "0d2d5848a06f3c4c53de4187477f484b962e8ef68fc04e10d729abcdd2377316"
+      },
+      {
+        "batch": "L13",
+        "inputSha256": "a270f2b58e642c1e3f1fbb9eeb6449f854ebeb3c3d3450c99cee61d325955278",
+        "uniqueCandidates": 5,
+        "oldManifestHash": "2e7e872d688dff9604892f8f9865021563d628c484af1662182094cc84aff11f"
+      },
+      {
+        "batch": "L14",
+        "inputSha256": "bacc5a7b5f96bdd4d5309f699d4f9b9c6f2643b3d3838f50a5c5dd87008930c0",
+        "uniqueCandidates": 10,
+        "oldManifestHash": "90c0289cd5a4a29b0f62eff94cd01779921c84744d4c59fcdbccb55d1cab0a59"
+      }
+    ],
+    "uniqueCandidates": 617,
+    "exactCandidateLinesSha256": "49d8a47912114b2ccf67ce8e06a119d17c55557affd190d9a11e859bd9a46b88",
+    "target": {
+      "name": "salphaseion-prefix",
+      "envelopeBytes": 48,
+      "ciphertextBytes": 32,
+      "envelopeSha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b",
+      "original96ByteEnvelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+      "saltHex": "3ab585348552415d"
+    },
+    "algorithm": "AES-256-CBC; EVP_BytesToKey, one iteration; exact UTF-8 password lines; strict PKCS#7",
+    "digests": [
+      "sha256",
+      "md5"
+    ]
+  },
+  "manifestHash": "c31283a9ba8082019ada49b1e6415924f0474b799dddbf29ff3cde8dedfcc3b5",
+  "next": 617,
+  "decryptions": 1234,
+  "validPadding": 1,
+  "reviewCandidates": 0,
+  "independentlyVerified": 1,
+  "structuredKeyCandidates": 0,
+  "puzzleMatches": 0,
+  "complete": true,
+  "updatedAt": "2026-11-30T20:58:04.839Z",
+  "lastBatch": {
+    "begin": 0,
+    "end": 617
+  }
+}

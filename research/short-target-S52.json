@@ -1,0 +1,40 @@
+{
+  "id": "S52-2026-11-30",
+  "auditedAt": "2026-11-30T20:58:37.945Z",
+  "issue": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/122",
+    "retrievedAt": "2026-11-30T20:57:19.579Z",
+    "cacheSha256": "29acb4a450d64f8086f6c17026b6add0f33952dddd9f3f52505a5e85f2833525",
+    "bodySha256": "3acb62cfd93931026694dcb77678c78cf6b00017e1f81091521a4fbe58904c7a",
+    "comments": [
+      {
+        "id": 6757145825,
+        "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/122#issuecomment-6757145825",
+        "bodySha256": "40b9d75af40a2f13256f836b3f8a3962e57265dd865e56abb03db7b2bdaf36ea",
+        "authorAssociation": "CONTRIBUTOR"
+      }
+    ]
+  },
+  "sourceAssembly": "First exact 64-character base64 fragment only; keep its terminal z. Its decoded 48-byte Salted__ envelope is an exact prefix of the previously joined 96-byte envelope. The 40-letter binary enter marker separates the fragments in the source.",
+  "interpretation": "Issue 122 proposes both readings; contributor prefers joined reading by analogy, not a creator confirmation. The claimed 79-byte plaintext hash remains unverified here.",
+  "checkpoint": "research/checkpoint-L15.json",
+  "manifestHash": "c31283a9ba8082019ada49b1e6415924f0474b799dddbf29ff3cde8dedfcc3b5",
+  "target": {
+    "name": "salphaseion-prefix",
+    "envelopeBytes": 48,
+    "ciphertextBytes": 32,
+    "envelopeSha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b",
+    "original96ByteEnvelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+    "saltHex": "3ab585348552415d"
+  },
+  "uniquePasswords": 617,
+  "decryptions": 1234,
+  "validPadding": 1,
+  "binaryPaddingResults": 1,
+  "reviewCandidates": 0,
+  "independentlyVerified": 1,
+  "structuredKeyCandidates": 0,
+  "puzzleMatches": 0,
+  "complete": true,
+  "limitations": "Finite password set tested against a changed target; failure does not choose the intended assembly. The remaining 48 bytes were not assumed to be a separately salted ciphertext. No plaintext, password or resulting key material is published."
+}

@@ -37,6 +37,14 @@ See S8 below for version/input fingerprints and the completion-count audit.
 | salphaseion | 80 | 9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258 |
 | phase32end | 80 | 291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9 |
 
+S52/L15 additionally tests the source's first Salphaseion Base64 fragment
+alone: 48-byte envelope / 32-byte ciphertext, SHA-256
+`f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b`.
+The exact joined 96-byte source match above remains valid; author-intended
+assembly is a separate question. All 617 distinct L1-L14 passwords fail to
+yield structured text/key on the short target (1,234 decryptions, one binary
+padding hit independently matched by OpenSSL). Do not repeat that set/target.
+
 ## Next research run
 
 S11 now supplies the raw public Telegram export locally, with a verified Git
@@ -2231,3 +2239,48 @@ candidate requires verification without disclosing it.
 - Next: retain the shared FE patch as source evidence, but require a separate
   operator/payload prediction. Do not repeat S43's failed marked-bit deletion
   or S9's route mutations. No solution is confirmed.
+
+## 2026-11-30 15:58 EST: alternative short Salphaseion assembly S52 / L15
+
+- New source-backed target hypothesis from [original issue #122](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/122),
+  retrieved 2026-11-30 using the GitHub connector. The live-page snapshot's
+  first 64-character Base64 fragment alone decodes to **48 bytes**, including
+  Salted__ and salt, leaving **32 ciphertext bytes**. The source's binary
+  enter marker separates it from another 64-character fragment. Concatenating
+  those fragments gives the existing 96-byte envelope, but exact byte matching
+  that concatenation does not independently prove the intended assembly.
+- The [contributor response](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/122#issuecomment-6757145825)
+  prefers joining by analogy to another puzzle, rather than citing a creator
+  confirmation. Its unscoped test report and the issue's quoted 79-byte
+  plaintext hash are not authenticated solutions. No community code executed.
+  Creator page [source](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  was retrieved 2026-11-27 and reused by verified hash. Issue and comment cache
+  remains private; hashes and attribution scope are in the compact artifact.
+- Short-envelope SHA-256 is
+  `f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b`,
+  salt **3ab585348552415d**. Asserted exact equality to the first 48 bytes of
+  the existing 96-byte target, retaining the first fragment's terminal z.
+  Other three original target fingerprints and core tester remain unchanged.
+  The new padding boundary is after ciphertext block two rather than five;
+  old failures at block five do not exhaust this hypothesis.
+- Bounded batch L15 reuses exact, hash-checked completed L1-L14 input files,
+  deduplicated to **617 distinct UTF-8 passwords**, without inventing new
+  variants. Candidate-lines SHA-256:
+  `49d8a47912114b2ccf67ce8e06a119d17c55557affd190d9a11e859bd9a46b88`.
+  AES-256-CBC with EVP_BytesToKey, one iteration, SHA-256 and MD5, strict PKCS#7:
+  **1,234 decryptions, one valid-padding result, zero text-review candidates,
+  zero structured keys/address matches**. The one binary result independently
+  matches OpenSSL byte-for-byte. It is a padding coincidence, not a solved gate.
+- New bounded/resumable runner `research/test-short-salphaseion.cjs` imports
+  the unchanged validated core tester; manifest hashes all fourteen prior
+  input/checkpoint identities and refuses changed inputs on resume. Completed
+  checkpoint `research/checkpoint-L15.json`; source interpretation, fingerprints
+  and aggregate verification `research/short-target-S52.json`. All padding
+  plaintext/password records remain ignored under `.gsmg-private/short-L15/`.
+  The original dictionary worker/inputs and progress sync were untouched;
+  latest v2 checkpoint is still 128,000.
+- Next: keep both finite target assemblies explicit when testing a genuinely
+  new justified password. This finite negative batch does not choose between
+  the readings; do not repeat L1-L14 passwords on the short target. No rule
+  has been established for interpreting the remaining 48 bytes separately.
+  No solution is confirmed.
