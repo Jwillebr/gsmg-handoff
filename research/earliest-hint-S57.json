@@ -1,0 +1,108 @@
+{
+  "id": "S57-2026-12-01",
+  "auditedAt": "2026-12-01T17:50:49.152Z",
+  "generatorSha256": "4001104fbe947727f07a70d6668fcc9511d065ebf2129725c8fb22f3f40ab848",
+  "sources": {
+    "exportUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28; verified cached export reused",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cached snapshot reused",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "hypothesis": "The roses/additional-door message is the earliest creator-attributed hint visible in the export and therefore uniquely identifies the page first-hint referent.",
+  "keywordScope": {
+    "pattern": "hint (case insensitive)",
+    "creatorMatches": 42,
+    "earliestMatch": {
+      "id": 867,
+      "utcFromUnix": "2019-05-17T22:43:46.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "3c7a6141bfc94475abeb00aa65d35a93c7f47b0988ea4dff5045c2149c3b5da6",
+      "edited": "2025-04-30T18:53:20"
+    }
+  },
+  "context": [
+    {
+      "id": 867,
+      "utcFromUnix": "2019-05-17T22:43:46.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "3c7a6141bfc94475abeb00aa65d35a93c7f47b0988ea4dff5045c2149c3b5da6",
+      "edited": "2025-04-30T18:53:20"
+    },
+    {
+      "id": 879,
+      "utcFromUnix": "2019-05-18T16:26:26.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "2d92a9cc3c8228f9f521dd5402dd93a6e2a2a2570d15f65dde48770b12a67245",
+      "edited": "2025-04-30T18:57:00"
+    },
+    {
+      "id": 881,
+      "utcFromUnix": "2019-05-18T16:31:02.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "4285722f9cb635931d3fa6dea9a0f80b1d1a14d31f257db2f589b119dd739261",
+      "edited": "2026-01-03T18:38:08"
+    },
+    {
+      "id": 898,
+      "utcFromUnix": "2019-05-18T17:13:29.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "e9c7e3123aa637aba69153346177faa3eabe545cd52cba5baa6007aea1e0e0e6",
+      "edited": null
+    },
+    {
+      "id": 1703,
+      "utcFromUnix": "2020-01-13T16:40:54.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "3308c71a53d37dea6b7ce2c57e2d11d14bb9407e9dc40aae4d5f4bc57384f338",
+      "edited": "2025-04-30T19:12:11"
+    },
+    {
+      "id": 1710,
+      "utcFromUnix": "2020-01-14T10:38:06.000Z",
+      "attributedToCreator": true,
+      "replyToMessageId": null,
+      "textSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69",
+      "edited": "2024-04-24T02:58:18"
+    }
+  ],
+  "checks": {
+    "earlierTypoBypassHintPresent": true,
+    "laterTCorrectionAcknowledgmentPresent": true,
+    "promised2020HintPresent": true,
+    "rosesCreationTimeAfter2019Context": true,
+    "unedited2019TCorrectionAcknowledgment": true,
+    "sixContextRecordsWithEditMetadata": 5,
+    "explicitPageDirectivePresent": true,
+    "explicitLinkFromPageToOneRecordEstablished": false
+  },
+  "finding": "By record creation dates, the earliest current creator-account keyword match is a May 2019 typo-bypass announcement, before the January 2020 roses record. Five of six checked context records have later edit metadata, so their current wording cannot simply be dated to creation. The unedited May 2019 correction acknowledgment still supports earlier hint context. Neither chronological reading uniquely establishes the page referent.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; bounded source chronology and directive-context check",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Retain the first-hint referent as unresolved; require an explicit contextual link or independent prediction before deriving an answer. Do not generate typo-letter, correction-string or alternate-hint password variants.",
+  "limitations": "Keyword ordering uses creation timestamps and current edited text, not recovered original revisions. It covers this export/account only, not every source, implicit hint or prior missing record. Mirror attribution is not independent proof of authorship. The known correction does not authenticate unrelated Base64-edit claims."
+}

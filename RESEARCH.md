@@ -117,6 +117,12 @@ the later directive's referent. L9 tests hashing that full hint in two defined
 forms: no hit. Do not repeat those forms or expand hint aliases without a new
 constraint. The first-hint referent still needs an independent link before
 deriving new answer combinations; do not hash interpretive labels again.
+S57 checks earlier hint context: current creator-account keyword matches
+include a May 2019 typo-bypass record before the January 2020 roses record.
+Five of six context records have later edits, so creation time does not date
+their exact wording. An unedited May 2019 T-correction acknowledgment supports
+earlier hint context, but neither record is explicitly linked to the page's
+first-hint directive. Do not choose a referent or passwords by chronology alone.
 S37 now traces ASCII 127 to a direct creator-attributed reply (#32613) and
 verifies DEL in RFC 20. The solver first-hint/last-command/DEL proposal (#25419)
 predates that reply by months; no explicit target or deletion rule follows.
@@ -2477,3 +2483,41 @@ candidate requires verification without disclosing it.
   Next: require a source constraint or independently authenticated output rather
   than digit-range/length plausibility. Do not optimize frames, search controls
   for keys, or repeat these unchanged shuffles. No solution is confirmed.
+
+## 2026-12-01 12:50 EST: earliest-hint chronology and edit history S57
+
+- Tested whether chronology independently identifies the roses/additional-door
+  hint as the source page's first-hint referent. Unlike S23's first-piece reply
+  context, this check searches the **entire creator-account hint keyword set**
+  and the earlier mistake-correction announcements. No candidate was generated.
+- There are **42** current creator-account messages matching case-insensitive
+  hint. By record creation time the earliest is #867, **2019-05-17**, currently
+  describing a typo bypass. #879 mentions the preceding day's hint; #881
+  discusses a future 2020 hint. Record #898, **2019-05-18**, acknowledges a
+  T correction and has **no edit metadata**. The roses record #1710 has
+  creation time **2020-01-14**, after announcement #1703 on January 13.
+- Important qualification: **five of these six context records have later
+  edit metadata**. In particular #867 was edited in 2025, #881 in 2026, and
+  #1710 in 2024. Their current exact wording cannot simply be dated to record
+  creation; original revisions are not present. The unedited #898 supports
+  earlier correction/hint context, but no explicit reply or literal page link
+  establishes which record the first-hint directive names. Earliest current
+  keyword match is not proof of earliest-ever puzzle hint.
+- Thus neither assuming roses is the first-ever hint nor replacing it with
+  the typo announcement is justified by this chronology. The correction also
+  does not authenticate unrelated later Base64-edit claims. The exact source
+  directive is still present in the verified page snapshot; its referent
+  remains unresolved. No typo-letter or alternate-hint password family added.
+- Reproducer `research/audit-earliest-hint.cjs`; source/generator hashes,
+  exact keyword scope, timestamps, record text hashes, edit flags and unchanged
+  target envelope fingerprints: `research/earliest-hint-S57.json`. Sources:
+  [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, and [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; both cached inputs reused by verified hash, no refetch.
+  Mirror attribution/edit metadata do not independently prove authorship or
+  recover original wording. Zero AES decryptions/passwords/KDF operations;
+  original worker/inputs unchanged, latest checkpoint still 128,000.
+- Next: require an explicit contextual link or an independent operational
+  prediction before selecting a first-hint answer. Do not repeat S23/L9's
+  hashes, hash correction text, or infer an insertion/deletion operator from
+  these announcements alone. No solution is confirmed.
