@@ -84,6 +84,11 @@ Do not repeat that provenance search or optimize operands to fit an address.
 Return next to priority 1's DBBI/FAED structure, using the existing S2-S6
 artifacts to choose a new encoding constraint. H/X/Y and the sequence's
 downstream role remain unresolved; no complete tuple is established.
+S55 reproduces issue #103's specific XOR/MD5 and 103x103/base38 construction,
+including its four signed tail numbers, but this does not solve the riddles
+independently. Seven discarded bits are not all zero; 68 bytes is the maximum
+size implied by 103 base38 digits. Neither selected scalar matches the prize
+address. Do not adopt its X/H/Y/Q assignment or repeat that exact recipe.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -2387,3 +2392,47 @@ candidate requires verification without disclosing it.
   choices before treating the remainder as payload. Do not optimize keys for
   the same short words, sweep preprocessing or generate a mass password batch
   from the compatible keys. No solution or verified stage is confirmed.
+
+## 2026-11-30 19:03 EST: audit the claimed four-tail-byte table resolution S55
+
+- Independently reproduced the exact construction in [issue #103](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/103),
+  retrieved 2026-12-01 UTC (2026-11-30 EST) via the GitHub connector. This is
+  verification of one explicit public claim, not another subset/XOR search.
+  Its seven named token digests XOR to a 32-byte raw password; the duplicated
+  matrixsumlist cancels exactly. Interpretive labels remain interpretive.
+- Raw-byte password fingerprint:
+  `c8bf762e473d3d012c51d78eac67c049cfffe3f8c7c0f89f5d1d5f8822844fed`.
+  Unchanged Cosmic target, AES-256-CBC, EVP_BytesToKey MD5, one iteration,
+  strict PKCS#7: **1,327 binary bytes**, SHA-256
+  `4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081`,
+  matching the issue. Three separate OpenSSL MD5 invocations independently
+  reproduce the binary-password KDF, and OpenSSL AES then matches the complete
+  plaintext. It fails UTF-8/text triage; no semantic structure is authenticated.
+- Reproduced precisely the postulated row-major 103x103 MSB-first bit matrix,
+  row sums plus column sums shifted by seven, byte masking, ordinal-minus-80
+  base38 conversion and minimal big-endian output. All 103 digits are valid
+  (ordinals 80..117); output is **68 bytes**, with signed final bytes
+  **-4, 12, 27, 2**, exactly as claimed. Seven input bits are discarded and
+  **are not all zero**; they are not demonstrated zero padding. The output
+  size is at the **68-byte maximum** already implied by 103 base38 digits
+  (541-bit capacity), rather than independent evidence for two 32-byte keys
+  and four riddle values.
+- The selected first and second 32-byte chunks each form valid scalars, but
+  both compressed/uncompressed address checks give **zero prize matches**.
+  Assigning the tail to X/H/Y/Q is a later interpretation, not an independent
+  solution of the original riddles. This does not establish that assignment,
+  a meaningful key pair, or a creator-intended intermediate layer.
+- Reproducer `research/audit-issue103-construction.cjs`; parameters, source and
+  generator hashes, KDF/AES agreement, framing/size facts, tail values and key
+  check aggregates: `research/issue103-construction-S55.json`. Source issue
+  cache and complete binary artifacts remain ignored under `.gsmg-private/`.
+  No plaintext, scalar or raw derived password is published. Counts per audit
+  invocation: one Node decryption, three independent OpenSSL digest calls and
+  one independent AES reproduction; zero password, dimension or shift variants.
+  Original Cosmic envelope SHA-256 remains
+  `b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805`.
+- Next: require an independent source constraint before treating these signed
+  numbers as resolved operands or continuing a chain based on these bytes.
+  Do not repeat this exact construction or scan frames to manufacture keys.
+  Worker/inputs unchanged; latest checkpoint remains 128,000. No solution or
+  confirmed solved stage is established.

@@ -1,0 +1,75 @@
+{
+  "id": "S55-2026-11-30",
+  "auditedAt": "2026-12-01T00:04:05.026Z",
+  "generatorSha256": "42b5717d3d347601c499a16db34dd084d4fbfe48eb29ab7f39e9e0f60fd5571f",
+  "source": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/103",
+    "retrievedAt": "2026-12-01T00:02:29.741Z",
+    "cacheSha256": "366f18438ef4e1ce7832a4e45bb5393526c0a842987e5a71b19a4553fc4f32f9",
+    "bodySha256": "1b555c9381ab6e8fc15c22780eed00bef7ff008a6140024b862dd1232c33d9cf"
+  },
+  "parameters": "Exactly the issue seven-token XOR of SHA256 digests, duplicate matrixsumlist cancels; raw 32-byte password; EVP_BytesToKey MD5, one iteration; AES-256-CBC; strict PKCS#7",
+  "passwordFingerprint": "c8bf762e473d3d012c51d78eac67c049cfffe3f8c7c0f89f5d1d5f8822844fed",
+  "targetEnvelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805",
+  "decryption": {
+    "bytes": 1327,
+    "sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "assessment": {
+      "review": false,
+      "reason": "binary-valid-padding",
+      "binary": true
+    },
+    "opensslKdfMatches": true,
+    "opensslPlaintextMatches": true
+  },
+  "construction": {
+    "inputBits": 10616,
+    "rowMajorSide": 103,
+    "usedBits": 10609,
+    "discardedBits": 7,
+    "discardedBitsAllZero": false,
+    "discardedBitsSha256": "04e3187fa49f805ee5c23cd23c908b6080d006d303546ebcaf607872385557b2",
+    "columnSumShift": 7,
+    "ordinalMinimum": 80,
+    "ordinalMaximum": 117,
+    "base38AllDigitsValid": true,
+    "base38MaximumBitsFor103Digits": 541,
+    "base38MaximumBytesFor103Digits": 68,
+    "minimalBigEndianBytes": 68,
+    "outputSha256": "9c7bbaec63f8179c8b0fd014163adbd174920f05cfd4a7ddfd523e0b21cab6a6",
+    "finalSignedBytes": [
+      -4,
+      12,
+      27,
+      2
+    ],
+    "arbitrary32ByteChunkKeyChecks": [
+      {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 1,
+        "structuredKeyCandidates": 2,
+        "puzzleMatches": 0
+      },
+      {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 1,
+        "structuredKeyCandidates": 2,
+        "puzzleMatches": 0
+      }
+    ]
+  },
+  "counts": {
+    "exactPasswordNodeDecryptions": 1,
+    "independentOpenSSLDigestCalls": 3,
+    "independentOpenSSLAesDecryptions": 1,
+    "passwordVariantsSearched": 0,
+    "matrixDimensionsOrShiftsSearched": 0
+  },
+  "interpretation": "The binary fingerprint, matrix/base38 construction and four signed numbers reproduce exactly. Seven nonzero-containing bits are discarded; they are not demonstrated zero padding. Output numbers are arithmetic results, not independent solutions of the upstream riddles; neither selected 32-byte chunk matches the prize address. This does not authenticate the claimed table resolution or a solved layer.",
+  "next": "Do not repeat this exact recipe or treat its tail as independently justified X/H/Y/Q values. Any continuation needs a constraint not inferred from these same derived bytes.",
+  "limitations": "The recipe uses interpretive token labels and postulated framing. A padding hit, valid base38 digits, self-reported fingerprint and checksum-valid key encodings do not by themselves prove creator intent. All binary plaintext/key-like chunks remain private; no transactions or messages."
+}
