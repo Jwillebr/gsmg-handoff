@@ -123,6 +123,11 @@ Five of six context records have later edits, so creation time does not date
 their exact wording. An unedited May 2019 T-correction acknowledgment supports
 earlier hint context, but neither record is explicitly linked to the page's
 first-hint directive. Do not choose a referent or passwords by chronology alone.
+S58 supplies separate documentary context: the pinned community README,
+declared May 2021, exactly matches all 1,075 compact source characters and
+current roses wording, including the disputed small-blob J/s positions.
+Git object identity is verified; the date is declared metadata, not an
+independent timestamp or proof of every historical creator-page response.
 S37 now traces ASCII 127 to a direct creator-attributed reply (#32613) and
 verifies DEL in RFC 20. The solver first-hint/last-command/DEL proposal (#25419)
 predates that reply by months; no explicit target or deletion rule follows.
@@ -2521,3 +2526,39 @@ candidate requires verification without disclosing it.
   prediction before selecting a first-hint answer. Do not repeat S23/L9's
   hashes, hash correction text, or infer an insertion/deletion operator from
   these announcements alone. No solution is confirmed.
+
+## 2026-12-01 13:06 EST: pinned transcription versus later edit/typo claims S58
+
+- Tested a cross-source prediction prompted by S53/S57: does the pinned
+  community README already contain the current source characters and roses
+  wording? Used the existing clone at commit
+  `fb92dd15487c6e2d275adb8c923698b7166c328e`, with declared author/committer
+  dates **2021-05-25**. No network request, page refetch or decryption.
+- Verified README against its Git object, blob SHA-1
+  `3b75f64dc0394c3a7174bf5783a2d3b5db168600`. Object SHA-256 is
+  `442270a145641d6f75337bf0e12338889d22f029dc613d13f0a4d651875dae6a`;
+  the previously recorded working-copy hash differs solely through CRLF/LF
+  conversion. Normalized complete contents match exactly.
+- Removed only quote prefixes, Markdown bold markers and whitespace from the
+  first Salphaseion transcription. **All 1,075 compact characters exactly match
+  the verified 2026-11-27 creator-page snapshot**, including DBBI, FAED, numeric
+  fields, directives and both Base64 fragments. The small blob already has
+  **J at position 18 and s at 51**. The pinned roses quotation also exactly
+  matches current export record #1710 despite that record's 2024 edit metadata.
+- This supplies separate documentary corroboration for the wording/characters;
+  it does not establish the original wording of every edited chat record,
+  settle the first-hint referent, or authenticate any ciphertext correction.
+  Git hashes establish content identity; **declared commit dates are not
+  independently authenticated publication timestamps**. The README remains a
+  community transcription, not a historical creator-server response.
+- Reproducer `research/audit-pinned-transcription.cjs`; hashes, extraction rule,
+  exact comparisons, dates and unchanged target fingerprints:
+  `research/pinned-transcription-S58.json`. Source:
+  [pinned README](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md),
+  existing local clone reused; creator page retrieved 2026-11-27 and export
+  retrieved 2026-11-28. Zero AES decryptions/passwords/KDF operations. Worker
+  and inputs unchanged, latest checkpoint remains 128,000.
+- Next: retain these exact byte/text constraints when evaluating source-edit
+  claims. Do not infer arbitrary Base64 repairs or a unique hint referent from
+  the dates, and do not repeat this unchanged transcription comparison.
+  No solution is confirmed.

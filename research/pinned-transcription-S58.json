@@ -1,0 +1,65 @@
+{
+  "id": "S58-2026-12-01",
+  "auditedAt": "2026-12-01T18:06:38.442Z",
+  "generatorSha256": "1a1011b56311edd0db1fa8c3e74c5d4eed818a00ff4f1c6975ef49b127019201",
+  "source": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md",
+    "retrieval": "Existing pinned local clone reused; no network request",
+    "commit": "fb92dd15487c6e2d275adb8c923698b7166c328e",
+    "declaredAuthorDate": "2021-05-25T16:09:30-04:00",
+    "declaredCommitterDate": "2021-05-25T16:09:30-04:00",
+    "readmeGitBlobSha1": "3b75f64dc0394c3a7174bf5783a2d3b5db168600",
+    "gitObjectContentSha256": "442270a145641d6f75337bf0e12338889d22f029dc613d13f0a4d651875dae6a",
+    "workingCopySha256": "ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875",
+    "workingCopyDifference": "Only CRLF versus LF line endings; normalized contents exactly equal",
+    "creatorPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "creatorPageRetrieved": "2026-11-27",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "exportRetrieved": "2026-11-28"
+  },
+  "hypothesis": "A pinned community transcription with a declared 2021 commit date already contains the current source characters and roses wording, providing separate documentary context for later edit/typo claims.",
+  "comparison": {
+    "quoteExtraction": "First Salphaseion blockquote; remove Markdown bold markers, quote prefixes and whitespace only",
+    "compactCharacters": 1075,
+    "compactSha256": "26e37652067c549c0eee624356be9ffd40a243901197335a41f91fb6c78e6156",
+    "exactFirstTextareaMatch": true,
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "joinedSmallEnvelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+    "smallBase64Positions": [
+      {
+        "zeroBased": 18,
+        "character": "J"
+      },
+      {
+        "zeroBased": 51,
+        "character": "s"
+      }
+    ],
+    "rosesRecordId": 1710,
+    "rosesCurrentTextMatchesQuote": true,
+    "rosesTextSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69",
+    "rosesExportEditMetadata": "2024-04-24T02:58:18"
+  },
+  "finding": "The complete 1075-character first textarea and current roses hint match the pinned community text exactly. The quoted small envelope already has J and s at the two disputed positions. This is additional documentary corroboration, not proof that every historical creator-hosted response was identical or that the first-hint referent is resolved.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; pinned-object and exact-transcription audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Git object hashes authenticate content identity, not wall-clock publication time. Declared commit dates are not independently timestamped and the README is a community transcription. Exact roses wording does not identify the page directive referent; joining the Base64 fragments remains an interpretation."
+}
