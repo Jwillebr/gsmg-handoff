@@ -1,0 +1,119 @@
+{
+  "id": "S59-2026-12-01",
+  "auditedAt": "2026-12-01T19:09:14.696Z",
+  "generatorSha256": "4411d602f70d4fc3033aa1d27626606ec15bedbcb45ef08b8ded83f3085a8750",
+  "inputs": {
+    "parserArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+    "alignmentArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+    "gridArtifactSha256": "2dad4c87bc69571ab5eee06264f1cb29d66ad9a60b2f21a6769956adc8f0a11d",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "gridImageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f"
+  },
+  "hypothesis": "The 84-cell signed DBBI total equaling the original grid one-bit count identifies a unique or exceptionally constrained prime-marker assignment.",
+  "null": "For each fixed complete parse, keep every ordinary token/value and prime position fixed; assign its observed number of positive be signs to every possible subset of the 23 prime positions, all assignments equally weighted.",
+  "formula": "total = ordinarySum + 2*sum(positivePrimePositions) - sum(allPrimePositions)",
+  "results": [
+    {
+      "parsedCells": 84,
+      "ordinarySum": 341,
+      "markerPositions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "positiveMarkers": 7,
+      "negativeMarkers": 16,
+      "unsignedPrimeSum": 874,
+      "observedSignedTotal": 101,
+      "targetGridOneBits": 101,
+      "requiredPositiveSum": 317,
+      "totalSignAssignments": 245157,
+      "assignmentsMatchingGridTotal": 1948,
+      "exactMatchFraction": 0.00794592852743344,
+      "possibleTotalParity": 1,
+      "targetParity": 1,
+      "dynamicProgramMatchesExhaustiveEnumeration": true
+    },
+    {
+      "parsedCells": 83,
+      "ordinarySum": 336,
+      "markerPositions": [
+        2,
+        3,
+        5,
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        79,
+        83
+      ],
+      "positiveMarkers": 8,
+      "negativeMarkers": 15,
+      "unsignedPrimeSum": 874,
+      "observedSignedTotal": 262,
+      "targetGridOneBits": 101,
+      "requiredPositiveSum": 319.5,
+      "totalSignAssignments": 490314,
+      "assignmentsMatchingGridTotal": 0,
+      "exactMatchFraction": 0,
+      "possibleTotalParity": 0,
+      "targetParity": 1,
+      "dynamicProgramMatchesExhaustiveEnumeration": true
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; exact finite combinatorial audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The equality, numeric interpretation and target were noticed after exploration; these conditional frequencies are not a globally corrected significance test. Sign assignments do not randomize token lengths, parser existence or marker-order similarity. This audit does not negate the original equality or prove intended/unintended encoding; no alternative sign assignment is used to generate a password."
+}

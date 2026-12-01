@@ -168,6 +168,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    into matrixsumlist. The grammar permits a short extension, so it does not
    independently identify the precise 91-symbol endpoint. A missing-marker
    repair needs an independently specified source object or operator.
+   S59 audits the signed-sum equality without changing source values: 1,948
+   of 245,157 sign assignments with the 84-cell parse's seven positive markers
+   total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
+   This conditional, post-selection frequency does not identify a unique sign
+   rule or authenticate a layer. Do not use alternate assignments as passwords.
    Do not repeat the same suffix permutation test without a changed hypothesis.
    L4 has tested full FAED/prefix538/tail32 as literal or numeric password
    material, raw/hashed and forward/reversed, without a verified hit. Do not
@@ -2561,4 +2566,44 @@ candidate requires verification without disclosing it.
 - Next: retain these exact byte/text constraints when evaluating source-edit
   claims. Do not infer arbitrary Base64 repairs or a unique hint referent from
   the dates, and do not repeat this unchanged transcription comparison.
+  No solution is confirmed.
+
+## 2026-12-01 14:09 EST: exact sign-assignment audit for total 101 S59
+
+- Tested a remaining interpretation of S3's numerical observation: does the
+  84-cell signed DBBI total matching the original grid's **101 one bits**
+  identify a unique or strongly constrained sign arrangement? This is a new
+  statistic, distinct from S3's marker-order alignment/shuffle audit. No new
+  source, alternative parser, numeric mapping or password was introduced.
+- For each existing complete parse, held every ordinary value and all 23 prime
+  positions fixed. Enumerated every sign assignment with the observed number
+  of positive be markers. The total is ordinary sum plus twice the positive
+  prime sum minus the unsigned sum of all prime positions. Dynamic programming
+  and separate exhaustive subset enumeration agree on **every coefficient**;
+  a three-weight hand fixture also passes.
+- **84-cell parse:** ordinary sum 341, unsigned prime sum 874, seven positive
+  markers. Total 101 requires positive-prime sum 317. Exactly **1,948 of
+  245,157 assignments (0.7946%)** meet this condition. The observed equality
+  remains true and is relatively restrictive under this conditional model,
+  but it does not uniquely determine the marker sequence or an operator.
+- **83-cell parse:** ordinary sum 336, same prime positions, eight positives.
+  Every possible signed total is even, so **zero of 490,314 assignments** can
+  reach odd target 101. This is a parity obstruction, not a failed key search.
+- The mapping and equality were noticed after earlier exploration. These exact
+  conditional frequencies are **not** globally corrected significance values;
+  they hold token values/counts fixed and do not account for parser discovery,
+  variable-length tokenization or the selection of this grid statistic. No
+  alternative sign pattern was used to derive plaintext or a password.
+- Reproducer `research/audit-prime-sum-collision.cjs`; input/generator hashes,
+  formula, exact counts, parity and dual-enumeration checks:
+  `research/prime-sum-collision-S59.json`. Source inputs are the existing S2/S3
+  artifacts and extracted [creator grid](https://gsmg.io/img/follow_the_white_rabbit.png),
+  retrieved 2026-11-27, with DBBI from the verified
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  of the same retrieval date. No network request, AES decryption, password or
+  KDF operation. Original target fingerprints and worker inputs unchanged;
+  latest v2 checkpoint remains 128,000.
+- Next: retain the equality as a constrained observation while seeking an
+  independent explanation for its operands and downstream use. Do not treat
+  101 as a solved answer or sweep the matching sign patterns into passwords.
   No solution is confirmed.
