@@ -1,0 +1,54 @@
+{
+  "id": "S56-2026-11-30",
+  "auditedAt": "2026-12-01T00:57:06.706Z",
+  "generatorSha256": "12791d0a93135aa7110bdce330ae9572e8260629254a04a90b897ae9ba9467d6",
+  "inputs": {
+    "priorArtifactSha256": "8a0bba63354bf3bc33af11eadedd8cf2b7bfb233f3c65224da0613e7680fd629",
+    "binaryPlaintextSha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "usedBits": 10609,
+    "oneBits": 5193,
+    "hypothesisSource": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/103",
+    "sourceRetrievedAt": "2026-12-01T00:02:29.741Z"
+  },
+  "hypothesis": "All-valid base38 digits and a 68-byte result under the fixed 103x103/shift-seven recipe provide evidence of meaningful structure beyond generic bit data.",
+  "observed": {
+    "valid": true,
+    "bytes": 68,
+    "outputSha256": "9c7bbaec63f8179c8b0fd014163adbd174920f05cfd4a7ddfd523e0b21cab6a6"
+  },
+  "control": {
+    "model": "Fixed-seed Fisher-Yates bit-order shuffles preserving the exact 10609-bit one/zero counts; same matrix side, shift, ordinal offset, radix and framing on every control",
+    "seedHex": "5335364d",
+    "finalPrngStateHex": "52c63040",
+    "iterations": 2000,
+    "validBase38": 616,
+    "validAnd68Bytes": 615,
+    "decodedByteCounts": {
+      "67": 1,
+      "68": 615
+    },
+    "validFraction": 0.308,
+    "jointFraction": 0.3075
+  },
+  "complete": true,
+  "cryptography": {
+    "aesDecryptions": 0,
+    "passwords": 0,
+    "KDF": "Not applicable; cached binary and fixed structural controls only",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "This conditional bit-order null does not model every cipher, explain how the published recipe was selected, or yield a globally corrected significance test. It tests only valid digit range/length, not exact tail bytes or key semantics. No control output, key or password is published; no alternative frame is sought."
+}

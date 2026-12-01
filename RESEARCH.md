@@ -89,6 +89,10 @@ including its four signed tail numbers, but this does not solve the riddles
 independently. Seven discarded bits are not all zero; 68 bytes is the maximum
 size implied by 103 base38 digits. Neither selected scalar matches the prize
 address. Do not adopt its X/H/Y/Q assignment or repeat that exact recipe.
+S56 measures the fixed recipe against 2,000 bit-order controls with identical
+one/zero counts: 616 have valid base38 digits and 615 also yield 68 bytes.
+Those range/length properties are common under this conditional null, not
+independent authentication. Do not optimize the frame or search control keys.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -2436,3 +2440,40 @@ candidate requires verification without disclosing it.
   Do not repeat this exact construction or scan frames to manufacture keys.
   Worker/inputs unchanged; latest checkpoint remains 128,000. No solution or
   confirmed solved stage is established.
+
+## 2026-11-30 19:57 EST: fixed matrix/base38 bit-order controls S56
+
+- Tested a specific evidential claim arising from S55: does obtaining valid
+  base38 digits and 68 bytes distinguish the proposed construction from generic
+  data? Used the already verified private binary artifact, checking its full
+  SHA-256 before analysis. No AES operation or XOR/password recipe was rerun.
+- Preserved exactly the **10,609 used bits**, including their **5,193 ones**,
+  and generated **2,000 fixed-seed Fisher-Yates bit-order shuffles**. Applied
+  the exact same 103x103 row-major layout, column shift seven, byte mask,
+  ordinal-minus-80 digit rule and minimal big-endian base38 conversion to every
+  control. No dimensions, offsets, radices, shifts or output targets were varied.
+  Seed **5335364d**, final PRNG state **52c63040**; rejected out-of-range
+  random integers before choosing shuffle indices. A small hand-derived sum
+  fixture and all-zero/all-one rejection fixtures pass.
+- **616/2,000 (30.8%)** controls have all 103 base38 digits valid. **615/2,000
+  (30.75%)** also give a 68-byte result; the remaining valid control yields
+  67 bytes. The observed original output fingerprint exactly matches S55.
+  Valid digit range and that length therefore occur commonly under this
+  fixed conditional bit-order null; they do not independently authenticate
+  the proposed key pair or riddle operands. Exact tail numbers and prize-key
+  semantics were not scored or searched.
+- Reproducer `research/audit-base38-matrix-controls.cjs`; input/generator/prior
+  artifact hashes, complete counts, seed/state and scope:
+  `research/base38-matrix-controls-S56.json`. Hypothesis source:
+  [issue #103](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/103),
+  retrieved 2026-12-01 UTC in S55; no new network requests. Source binary remains
+  private; control outputs and keys were neither persisted nor published.
+  Completed bounded run, zero AES decryptions/passwords/KDF operations; original
+  envelope fingerprints, worker and inputs unchanged. Latest checkpoint remains
+  128,000.
+- This is a conditional structural baseline, not a globally corrected p-value
+  or a model of every encryption. It does not account for how the community
+  selected this recipe and does not prove that every feature is unintended.
+  Next: require a source constraint or independently authenticated output rather
+  than digit-range/length plausibility. Do not optimize frames, search controls
+  for keys, or repeat these unchanged shuffles. No solution is confirmed.
