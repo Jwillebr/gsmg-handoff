@@ -1,0 +1,65 @@
+{
+  "id": "S61-2026-12-02",
+  "auditedAt": "2026-12-02T18:27:43.084Z",
+  "generatorSha256": "90a2c6f7f619b1e848360452d87c00492c7a4d0eb39df434bc1bf282cd26ed0c",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27; verified cached snapshot reused",
+    "sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "motivation": "The source digit mapping and nearby hex-related numeric clues motivate checking direct byte framing before introducing another cipher. This differs from converting a whole decimal/base-nine integer or packing ternary coordinates.",
+  "model": "Keep a-i=1-9 in source order. Treat each resulting digit as one literal hexadecimal nibble and each consecutive pair as a byte. Complete fields only; no offsets, padding, truncation, reversal, relabeling or candidate hashing.",
+  "positiveFixture": "dadb -> hexadecimal 4142 -> ASCII AB, with exact inverse",
+  "results": [
+    {
+      "name": "dbbi",
+      "sourceSymbols": 91,
+      "sourceSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "completeWholeFieldByteFraming": false,
+      "unmatchedNibbles": 1,
+      "decoded": false,
+      "reason": "Odd whole-field nibble count; no padding or truncation allowed"
+    },
+    {
+      "name": "faed",
+      "sourceSymbols": 570,
+      "sourceSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "completeWholeFieldByteFraming": true,
+      "decoded": true,
+      "decodedBytes": 285,
+      "decodedSha256": "d7a4db56b402289498e7dfcd15634dc06fe8fc6b20300c18b8391095c41bf397",
+      "inverseMatchesExactSource": true,
+      "validUtf8": false,
+      "allowedAsciiBytes": 196,
+      "allowedAsciiFraction": 0.6877192982456141,
+      "keyInspection": {
+        "syntacticWifTokens": 0,
+        "validWifTokens": 0,
+        "hexKeyTokens": 0,
+        "rawKeyTokens": 0,
+        "structuredKeyCandidates": 0,
+        "puzzleMatches": 0
+      }
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; direct fixed-format encoding test",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Digit/hex conventions motivate a test, not creator authentication of this interpretation. Odd framing rejects only an unmodified whole-field byte model. Invalid UTF8/no recognized key does not exclude an intermediate binary layer. The original decimal-to-hex word decoding is a different operation. Derived bytes remain private."
+}

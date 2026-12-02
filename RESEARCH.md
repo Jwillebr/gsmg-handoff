@@ -197,6 +197,10 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    Both outputs fail UTF-8 and recognized-key checks. This exhausts that fixed
    direct model; do not add alphabet/radix variants or hash its binary output
    into password batches without a further source constraint.
+   S61 tests literal four-bit packing of the original a-i=1-9 digits,
+   distinct from whole-integer conversion: DBBI has an unmatched nibble and
+   full FAED yields 285 bytes, invalid UTF-8 and no recognized key. Do not
+   repair framing, vary labels or hash those bytes without a new constraint.
    S24 tests a distinct payload prediction: read that forced channel's actual
    2x2 coordinates as bit pairs. Its 71 bytes fail UTF-8/key checks and leave
    trailing 11, contradicting a direct zero-filled byte model. Do not repeat
@@ -2644,3 +2648,32 @@ candidate requires verification without disclosing it.
   offsets to force a parse. A transposition, relabeling or different additive
   rule requires a new independent source constraint and is not excluded by
   this audit. No solution is confirmed.
+
+## 2026-12-02 13:27 EST: literal hexadecimal-nibble framing S61
+
+- Tested one remaining fixed encoding interpretation using the established
+  a-i=1-9 values: each numeric digit is a literal hexadecimal nibble, and
+  consecutive pairs form bytes. This uses the whole unchanged fields. It is
+  distinct from the known whole-decimal-integer word decoding, S38/S50's
+  whole radix-nine integers, and S20's ternary-coordinate packing. The source
+  conventions motivate checking the format; they do not prescribe this model.
+- **DBBI:** 91 nibbles leave one unmatched nibble, so a complete byte-field
+  interpretation fails without editing the input. No zero padding, truncation,
+  offset or alternate alphabet was introduced.
+- **FAED:** 570 nibbles produce **285 bytes**, SHA-256
+  `d7a4db56b402289498e7dfcd15634dc06fe8fc6b20300c18b8391095c41bf397`.
+  Strict UTF-8 fails; **196/285 (68.77%)** bytes meet the existing ASCII/text
+  allowance, and there are no recognized WIF, hex-key or raw 32-byte key
+  candidates. The direct text/recognized-key prediction fails. This does not
+  exclude every possible intermediate binary layer.
+- Standard ASCII AB provides a positive encoding fixture, and decoding then
+  re-encoding all FAED bytes reconstructs its exact original symbols. Reproducer
+  `research/audit-literal-nibbles.cjs`; source/generator/output hashes, framing
+  checks and unchanged target fingerprints: `research/literal-nibbles-S61.json`.
+  Full derived bytes remain ignored in `.gsmg-private/nibble-S61/`.
+  Source: [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by verified hash; no network request.
+- Zero AES passwords/decryptions/KDF operations; worker and inputs unchanged,
+  latest checkpoint remains 128,000. Next: require a separate source constraint
+  for a different codec/operator; do not repair framing, permute the labels or
+  turn this binary output into arbitrary hashed passwords. No solution confirmed.
