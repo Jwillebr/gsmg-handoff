@@ -244,6 +244,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
    Do not repeat this complete direct-ASCII rectangle family or repair its
    rejected vectors with offsets/modulo operations without an independent clue.
+   S60 checks a distinct additive-square model: standard ACA Nihilist
+   substitution on the unchanged alphabetical digits. Both streams violate
+   necessary two-digit sum conditions (DBBI also has odd length); no square
+   or key-period search can repair that model. Do not search those keys or
+   add preprocessing merely to evade its obstruction.
    S54 audits issue #115's separate drop-FAE / nine-symbol sums / Vigenere /
    XOR / 6x5 spiral proposal as published, not as a source-validated new rule.
    Its YIN and BYTENPHASE fragments reproduce with period 12 (the written
@@ -2607,3 +2612,35 @@ candidate requires verification without disclosing it.
   independent explanation for its operands and downstream use. Do not treat
   101 as a solved answer or sweep the matching sign patterns into passwords.
   No solution is confirmed.
+
+## 2026-12-02 12:28 EST: additive Polybius-square obstruction S60
+
+- Tested a specific matrix-number addition model prompted by the literal
+  matrixsumlist clue and the established source a-i digit mapping: standard
+  Nihilist substitution, as defined by the [American Cryptogram Association](https://www.cryptogram.org/downloads/aca.info/ciphers/NihilistSubstitution.pdf),
+  retrieved 2026-12-02. This is a bounded hypothesis, not a claim that the clue
+  explicitly names this cipher. No new key or password family was searched.
+- The model adds two one-based 5x5 decimal row/column coordinates and writes
+  the result modulo 100 in two digits. Exhaustively generating the 25x25
+  coordinate pairs gives **81 possible ciphertext values**. Their ones digit
+  can never be 1: two column digits in 1..5 add to 2..10. The square's letter
+  order and repeating-key period cannot change this necessary condition.
+- The official twelve-pair worked example reproduces exactly under its given
+  square and key, including the wrapped pair. Applied the unchanged source
+  alphabetical digits, without dropping, reordering or relabeling anything.
+  **DBBI:** 45 complete pairs, three forbidden values and one unpaired final
+  digit. **FAED:** 285 pairs, **52 forbidden values**, with initial pair **61**
+  already impossible. Thus all square/key-period choices are excluded under
+  this specific standard model, without enumerating keys.
+- Reproducer `research/audit-nihilist-obstruction.cjs`; official PDF/source
+  hashes, complete allowed-value set, fixture result, violations and unchanged
+  AES envelope fingerprints: `research/nihilist-obstruction-S60.json`.
+  Creator [page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash. The reference PDF is cached
+  privately; only source definitions were read, no external code executed.
+  Zero AES passwords/decryptions/KDF operations; worker/inputs untouched,
+  latest v2 checkpoint still 128,000.
+- Next: do not optimize keys for this failed family or insert zeros/change
+  offsets to force a parse. A transposition, relabeling or different additive
+  rule requires a new independent source constraint and is not excluded by
+  this audit. No solution is confirmed.
