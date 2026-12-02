@@ -192,6 +192,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S64 tests the distinct first-occurrence nine-letter key DBIFHCEGA as a
+   3x3 Hill encryption matrix modulo 26. Both A=0/A=1 conventions are
+   noninvertible, and FAED has impossible ciphertext triples even if singular
+   maps are allowed (123/190 or 85/190); row/column notation does not repair it.
+   Do not permute that key or change the modulus merely to restore feasibility.
    S47 combines S4's fixed 538/32 boundary with the same Bifid square:
    decoding the two fields independently loses the BTCSEED header (only its
    first letter matches). Do not repeat that segmentation or sweep periods
@@ -2757,3 +2762,40 @@ candidate requires verification without disclosing it.
 - Next: retain first-hint and command semantics as unresolved. Do not repeat
   these two hash forms, expand punctuation/case variants or choose different
   hint lines merely because this conditional reading failed. No solution confirmed.
+
+## 2026-12-02 17:57 EST: source-derived 3x3 matrix image test S64
+
+- Tested a precise matrix model rather than another key search. First-occurrence
+  order across raw DBBI is **DBIFHCEGA**, nine letters suitable for a 3x3 matrix;
+  FAED's 570 symbols form **190 triples**. Together with matrixsumlist this
+  motivates a Hill-style hypothesis, without establishing author intent.
+  The key construction is fixed, distinct from the earlier 5x5 Bifid transform.
+- Consulted [Jay Daigle's primary course notes](https://jaydaigle.net/assets/courses/2021-spring/4981/2020-01-28_6-hill-cipher.pdf),
+  retrieved 2026-12-02, for matrix multiplication modulo 26 and the invertible
+  determinant requirement. Checked exactly two justified letter conventions:
+  ordinary Hill A=0 and the source's alphabetical A=1; each with row/column
+  vector notation. No key permutation, block offset, affine term or modulus
+  scan. The notes' worked modular product and a hand-derived 3x3 fixture pass.
+- **A=0:** determinant **-12**, gcd with 26 is 2; **A=1:** determinant **-16**,
+  same gcd. Both are noninvertible as standard Hill keys. Went beyond that
+  condition: even if a singular encryption map were allowed, is the actual
+  ciphertext in its image? Enumerated all **17,576** residue triples per fixed
+  model, without selecting any as plaintext.
+- For A=0 only **4,394** ciphertext triples are representable, and **123/190**
+  actual FAED triples are impossible. For A=1 the figures are **8,788** and
+  **85/190**. Both row/column conventions fail at the **first source triple**.
+  Separately enumerating all eight input parity triples gives exactly the
+  same rejection positions as full modulo-26 enumeration. Thus failure is
+  not merely inability to invert a valid-looking ciphertext.
+- Reproducer `research/audit-source-hill-key.cjs`; matrices, determinant/image
+  facts, source/reference/generator hashes, fixtures and unchanged AES envelope
+  fingerprints: `research/source-hill-key-S64.json`. Creator
+  [page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash. Reference PDF cached
+  privately; no external code executed. Four fixed models, zero passwords,
+  AES decryptions or KDF operations. No candidate plaintext published.
+- Scope: this excludes that source key as an encryption matrix for unchanged
+  FAED triples. It does not exclude every matrix cipher or independently
+  justified key/modulus. Next: do not repair this model by shuffling keys,
+  adding offsets or changing modulus without a new source constraint.
+  Worker/inputs unchanged; latest checkpoint remains 128,000. No solution confirmed.

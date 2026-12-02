@@ -1,0 +1,187 @@
+{
+  "id": "S64-2026-12-02",
+  "auditedAt": "2026-12-02T22:57:54.786Z",
+  "generatorSha256": "9d72406739d17cb27717f88ff8a51131ec70ecb892dc7c62fe0c0600afaf7f96",
+  "sources": {
+    "creatorPageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "creatorPageRetrieved": "2026-11-27; verified cache reused",
+    "creatorPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "lectureUrl": "https://jaydaigle.net/assets/courses/2021-spring/4981/2020-01-28_6-hill-cipher.pdf",
+    "lectureRetrieved": "2026-12-02",
+    "lecturePdfSha256": "058e885d30d296f174f2b4b2f638f3ca197c50d7eb16aa3856fa99547f7d182e"
+  },
+  "motivation": "DBBI first occurrences yield nine labels, enough for a 3x3 matrix; FAED length 570 is divisible by three; matrixsumlist motivates testing a precise matrix operation. None establishes this as the intended cipher.",
+  "model": "Row-major first-occurrence DBBI key, standard Hill multiplication modulo 26 on consecutive FAED triples. Check A=0 and the source alphabetical A=1 convention, each in row/column vector notation. No key permutations, affine shifts, block offsets or alternative moduli.",
+  "seed": "DBIFHCEGA",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "results": [
+    {
+      "letterOrigin": 0,
+      "vectorOrientation": "column",
+      "matrix": [
+        [
+          3,
+          1,
+          8
+        ],
+        [
+          5,
+          7,
+          2
+        ],
+        [
+          4,
+          6,
+          0
+        ]
+      ],
+      "determinant": -12,
+      "determinantGcd26": 2,
+      "invertibleModulo26": false,
+      "distinctRepresentableCipherBlocks": 4394,
+      "allPossiblePlaintextBlocks": 17576,
+      "representableParityTriples": [
+        "0,0,0",
+        "1,1,0"
+      ],
+      "sourceCipherBlocks": 190,
+      "impossibleSourceBlocks": 123,
+      "firstImpossibleBlockIndexZeroBased": 0,
+      "fullImageAndParityObstructionsAgree": true
+    },
+    {
+      "letterOrigin": 0,
+      "vectorOrientation": "row",
+      "matrix": [
+        [
+          3,
+          5,
+          4
+        ],
+        [
+          1,
+          7,
+          6
+        ],
+        [
+          8,
+          2,
+          0
+        ]
+      ],
+      "determinant": -12,
+      "determinantGcd26": 2,
+      "invertibleModulo26": false,
+      "distinctRepresentableCipherBlocks": 4394,
+      "allPossiblePlaintextBlocks": 17576,
+      "representableParityTriples": [
+        "0,0,0",
+        "1,1,0"
+      ],
+      "sourceCipherBlocks": 190,
+      "impossibleSourceBlocks": 123,
+      "firstImpossibleBlockIndexZeroBased": 0,
+      "fullImageAndParityObstructionsAgree": true
+    },
+    {
+      "letterOrigin": 1,
+      "vectorOrientation": "column",
+      "matrix": [
+        [
+          4,
+          2,
+          9
+        ],
+        [
+          6,
+          8,
+          3
+        ],
+        [
+          5,
+          7,
+          1
+        ]
+      ],
+      "determinant": -16,
+      "determinantGcd26": 2,
+      "invertibleModulo26": false,
+      "distinctRepresentableCipherBlocks": 8788,
+      "allPossiblePlaintextBlocks": 17576,
+      "representableParityTriples": [
+        "0,0,0",
+        "0,0,1",
+        "1,1,0",
+        "1,1,1"
+      ],
+      "sourceCipherBlocks": 190,
+      "impossibleSourceBlocks": 85,
+      "firstImpossibleBlockIndexZeroBased": 0,
+      "fullImageAndParityObstructionsAgree": true
+    },
+    {
+      "letterOrigin": 1,
+      "vectorOrientation": "row",
+      "matrix": [
+        [
+          4,
+          6,
+          5
+        ],
+        [
+          2,
+          8,
+          7
+        ],
+        [
+          9,
+          3,
+          1
+        ]
+      ],
+      "determinant": -16,
+      "determinantGcd26": 2,
+      "invertibleModulo26": false,
+      "distinctRepresentableCipherBlocks": 8788,
+      "allPossiblePlaintextBlocks": 17576,
+      "representableParityTriples": [
+        "0,0,0",
+        "0,0,1",
+        "1,1,0",
+        "1,1,1"
+      ],
+      "sourceCipherBlocks": 190,
+      "impossibleSourceBlocks": 85,
+      "firstImpossibleBlockIndexZeroBased": 0,
+      "fullImageAndParityObstructionsAgree": true
+    }
+  ],
+  "counts": {
+    "fixedModels": 4,
+    "fullPreimageEnumerationsPerModel": 17576,
+    "parityInputsPerModel": 8,
+    "passwordVariants": 0,
+    "keyPermutations": 0
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; linear-map image and invertibility audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "This excludes the specified source key as an encryption matrix for unmodified FAED triples, even if a noninvertible matrix were allowed. It does not exclude Hill with another independently justified key/modulus, a decryption-matrix hypothesis or other matrix ciphers. No plaintext candidate is selected or published."
+}
