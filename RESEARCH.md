@@ -128,6 +128,11 @@ declared May 2021, exactly matches all 1,075 compact source characters and
 current roses wording, including the disputed small-blob J/s positions.
 Git object identity is verified; the date is declared metadata, not an
 independent timestamp or proof of every historical creator-page response.
+S63/L16 tests one explicit conditional model rather than choosing a referent
+as fact: take the roses hint's terminal line as last command, then SHA256 its
+exact or lowercase-letters-only form. Both new passwords fail strict padding
+on all four documented target assemblies under both KDF digests (16 decryptions).
+Do not repeat these forms or broaden terminal-line variants without new evidence.
 S37 now traces ASCII 127 to a direct creator-attributed reply (#32613) and
 verifies DEL in RFC 20. The solver first-hint/last-command/DEL proposal (#25419)
 predates that reply by months; no explicit target or deletion rule follows.
@@ -2717,3 +2722,38 @@ candidate requires verification without disclosing it.
   sums with arbitrary offsets. Another operator needs an independent source
   constraint. Worker/inputs unchanged; latest checkpoint remains 128,000.
   No solution is confirmed.
+
+## 2026-12-02 16:02 EST: conditional terminal-command model S63 / L16
+
+- Made one explicit, falsifiable interpretation of the literal first-hint /
+  last-command directive: **if** the roses/additional-door hint is the referent,
+  its terminal nonempty line could supply the command to hash. This is a
+  conditional hypothesis, not a resolution of S57's ambiguity. S58 separately
+  corroborates that hint's exact wording in the pinned community transcript.
+  This differs from L9's hashing of the complete hint or an interpretive label.
+- Extracted the terminal line directly from verified record #1710; used only
+  its exact UTF-8 spelling/punctuation and its lowercase letters-only form.
+  Applied SHA-256 once, taking lowercase hexadecimal as the UTF-8 passphrase,
+  as in the known solved-stage convention. No raw phrase, double hash, synonyms,
+  other hints or terminal words were added.
+- Both candidate passwords are new against the hash-checked **617** prior
+  L1-L14 inputs and completed short-target coverage L15. Candidate-file SHA-256:
+  `400ed21334951c010bdaded2d3b1a9fb73167aa172310d31cd410f1623e1bf7a`.
+  Tested the three original envelopes plus the S52 short Salphaseion envelope,
+  AES-256-CBC, EVP_BytesToKey one iteration with SHA-256 and MD5, strict PKCS#7:
+  **two passwords, 16 decryptions, zero valid padding, zero review/key results**.
+  No output needed independent reproduction; the imported known-answer-validated
+  core tester is unchanged. No negative result is described as a verified solve.
+- Bounded resumable runner `research/test-terminal-hint-command.cjs`;
+  complete manifest/source/material hashes, deduplication scope, all four target
+  fingerprints and final counts: `research/checkpoint-L16.json`. Candidate file
+  remains ignored at `.gsmg-private/terminal-L16/candidates.txt`; any future
+  padding-valid outputs would be saved privately and checked with OpenSSL.
+- Sources: [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, with #1710 wording checked against S58's pinned transcript.
+  Verified caches reused without requests. No worker/input/sync changes;
+  latest checkpoint remains 128,000.
+- Next: retain first-hint and command semantics as unresolved. Do not repeat
+  these two hash forms, expand punctuation/case variants or choose different
+  hint lines merely because this conditional reading failed. No solution confirmed.
