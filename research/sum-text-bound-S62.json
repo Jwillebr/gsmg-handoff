@@ -1,0 +1,96 @@
+{
+  "id": "S62-2026-12-02",
+  "auditedAt": "2026-12-02T20:31:09.083Z",
+  "generatorSha256": "106deb389ee74e957ec91c05696d7587a96418757a7a68549db189ad2596bb5c",
+  "inputs": {
+    "signedModelArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "sourceUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27; existing verified S2/S3 artifacts reused"
+  },
+  "model": "Partition each full signed DBBI vector into nonempty contiguous groups; map each group sum directly to an ordinary ASCII character. No modulo, offset, omission, reordering, extra digits or guessed matrix shape.",
+  "conservation": "Every full partition preserves total 101 or 262. Printable ASCII codes are at least 32; ASCII letters are at least 65. Counts cannot exceed floor(total/minimumCode), independent of signed intermediate entries.",
+  "positiveAndSignedFixtures": 3,
+  "results": [
+    {
+      "parsedCells": 84,
+      "total": 101,
+      "signedValuesSha256": "e1b121c7ec2403aecb841015569e6f1163fb3856708ab4bede1ee41ef78c408f",
+      "conservationMaximumPrintableCharacters": 3,
+      "conservationMaximumAlphabeticCharacters": 1,
+      "completePrintablePartitionsByLength": [
+        {
+          "characters": 1,
+          "partitions": "1"
+        },
+        {
+          "characters": 2,
+          "partitions": "17"
+        },
+        {
+          "characters": 3,
+          "partitions": "3"
+        }
+      ],
+      "completeAlphabeticPartitionsByLength": [
+        {
+          "characters": 1,
+          "partitions": "1"
+        }
+      ],
+      "maximumAchievedPrintableLength": 3,
+      "maximumAchievedAlphabeticLength": 1,
+      "alphabeticPartitionAtLeastFourCharactersExists": false
+    },
+    {
+      "parsedCells": 83,
+      "total": 262,
+      "signedValuesSha256": "fce889aceac163edeb3f518ca6e273bb1af80018f0e628a213dd0e3dae1e083a",
+      "conservationMaximumPrintableCharacters": 8,
+      "conservationMaximumAlphabeticCharacters": 4,
+      "completePrintablePartitionsByLength": [
+        {
+          "characters": 3,
+          "partitions": "319"
+        },
+        {
+          "characters": 4,
+          "partitions": "1852"
+        },
+        {
+          "characters": 5,
+          "partitions": "912"
+        }
+      ],
+      "completeAlphabeticPartitionsByLength": [
+        {
+          "characters": 3,
+          "partitions": "141"
+        }
+      ],
+      "maximumAchievedPrintableLength": 5,
+      "maximumAchievedAlphabeticLength": 3,
+      "alphabeticPartitionAtLeastFourCharactersExists": false
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; exhaustive dynamic-program count and conservation bounds",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Exclusion covers the fixed signed-value model and complete contiguous partitions with direct ASCII sums. Interleaved matrix columns are not contiguous partitions, although the 101-total length bound covers any lossless grouping. This does not exclude short punctuation/digit strings, modular alphabets, numerical passwords or other operators. No decoded partitions or candidate passwords are emitted."
+}

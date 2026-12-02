@@ -173,6 +173,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
    This conditional, post-selection frequency does not identify a unique sign
    rule or authenticate a layer. Do not use alternate assignments as passwords.
+   S62 counts all complete contiguous partitions of those fixed signed
+   vectors into direct ASCII sums: neither parse can yield an all-letter
+   output of four or more characters. Total 101 also bounds any lossless
+   grouping to at most three printable characters. This is not a rejection
+   of numeric passwords or modular encodings; do not repair sums to force text.
    Do not repeat the same suffix permutation test without a changed hypothesis.
    L4 has tested full FAED/prefix538/tail32 as literal or numeric password
    material, raw/hashed and forward/reversed, without a verified hit. Do not
@@ -2677,3 +2682,38 @@ candidate requires verification without disclosing it.
   latest checkpoint remains 128,000. Next: require a separate source constraint
   for a different codec/operator; do not repair framing, permute the labels or
   turn this binary output into arbitrary hashed passwords. No solution confirmed.
+
+## 2026-12-02 15:31 EST: conservation bounds for direct group-sum text S62
+
+- Tested a shape-independent necessary condition for a literal matrixsumlist
+  interpretation of the existing signed DBBI models. Every complete grouping
+  preserves total **101** or **262**. A direct printable ASCII sum is at least
+  32 and a letter code is at least 65. Thus total 101 permits at most **three
+  printable characters or one letter**, regardless of grouping, even though
+  individual source values may be negative. Changing rectangle dimensions
+  cannot evade this conservation bound.
+- Counted **every nonempty contiguous partition** of each complete signed
+  vector with direct ASCII group sums using dynamic programming. No particular
+  matrix shape, desired word, offset, modulo rule or reordered data was chosen.
+  Three fixtures cover ordinary letters, multiple partition lengths and a
+  signed cancellation. This is distinct from S33's grid-popcount target lists
+  and L3's single 6x14 reshape/password variants.
+- **84-cell model:** printable partitions number **1, 17, 3** at lengths
+  **1, 2, 3** respectively; the only all-letter partition has length one.
+  **83-cell model:** printable partitions number **319, 1,852, 912** at lengths
+  **3, 4, 5**; all-letter partitions number **141**, all length three. Counts
+  are partitions, not necessarily distinct texts. Neither model produces a
+  complete all-letter string of at least four characters under this rule.
+- Reproducer `research/audit-sum-text-bound.cjs`; model/generator hashes,
+  conservation bounds, exact counts and unchanged AES target fingerprints:
+  `research/sum-text-bound-S62.json`. No decoded partition text, candidate list
+  or password was emitted. Source model: existing verified S2/S3 artifacts,
+  DBBI from the [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; no refetch, AES operation or KDF operation.
+- Scope matters: interleaved columns are not contiguous partitions, although
+  the total-101 bound applies to all lossless groupings. Short punctuation or
+  digit strings, numerical passwords and modular alphabets are not excluded.
+  Next: do not sweep grouping shapes for a long direct-ASCII word or repair
+  sums with arbitrary offsets. Another operator needs an independent source
+  constraint. Worker/inputs unchanged; latest checkpoint remains 128,000.
+  No solution is confirmed.
