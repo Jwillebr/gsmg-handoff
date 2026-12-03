@@ -1,0 +1,54 @@
+{
+  "id": "S73-2026-12-03",
+  "auditedAt": "2026-12-03T20:45:42.702Z",
+  "generatorSha256": "b77ccc0016af0987ed2075b2fef40a6919ba79c0eba790630238ba0a0933e185",
+  "source": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27; verified cached source reused",
+    "sha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "motivation": "The binary enter delimiter separates two 64-character Base64 fragments. The first is a complete short salted envelope; the second has exactly 48 raw bytes, the combined length of a 32-byte AES256 key and 16-byte IV. This size fit motivates one conditional interpretation, not creator authentication.",
+  "model": "First fragment is the 48-byte short envelope; second fragment is direct key||IV, first 32 then last 16 bytes. AES-256-CBC and strict PKCS7 on the short 32-byte ciphertext. No KDF, hash, key/IV reversal or extra decryption layout.",
+  "input": {
+    "shortEnvelopeSha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b",
+    "shortCiphertextBytes": 32,
+    "secondFragmentBytes": 48,
+    "secondFragmentSha256": "bab0c6d922a323c893f071b3b70885d00ae885914dbd70568dd6a032bc05ed70",
+    "headerSaltUsedForDerivation": false
+  },
+  "controls": {
+    "independentOpenSslEncryptionFixturePassed": true,
+    "deliberatelyInvalidFullBlockPaddingRejected": true
+  },
+  "result": {
+    "paddingValid": false,
+    "opensslAgrees": true,
+    "candidate": null
+  },
+  "counts": {
+    "sourceNodeDecryptions": 1,
+    "sourceOpenSslDecryptions": 1,
+    "fixtureOpenSslEncryptions": 1,
+    "fixtureNodeDecryptions": 2,
+    "sourceLayoutsOrVariants": 1
+  },
+  "cryptography": {
+    "passwords": 0,
+    "KDF": "None; exact source material split as key||IV",
+    "originalTargets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The header salt is unused in this hypothesis. No source explicitly identifies the second fragment as key material. Failure excludes this precise direct layout, not every interpretation of the fragments. All possible plaintext remains private; no source bytes changed or raw key/IV values published."
+}

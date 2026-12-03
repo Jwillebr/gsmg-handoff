@@ -44,6 +44,10 @@ The exact joined 96-byte source match above remains valid; author-intended
 assembly is a separate question. All 617 distinct L1-L14 passwords fail to
 yield structured text/key on the short target (1,234 decryptions, one binary
 padding hit independently matched by OpenSSL). Do not repeat that set/target.
+S73 separately tests the second 48-byte fragment as direct AES256 key||IV
+for the first short fragment. This one layout fails PKCS#7 in Node and the
+OpenSSL CLI. It uses no KDF/header salt and does not settle intended assembly;
+do not scan alternative key/IV layouts merely to bypass that failure.
 S53 independently reproduces issue #108's exact MD5 claim: 79 binary bytes,
 SHA-256 `1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf`.
 The issue's quoted fixed blob already equals our unedited source snapshot.
@@ -3126,3 +3130,34 @@ candidate requires verification without disclosing it.
   format. Require an independent validation criterion before expanding this
   chain, and do not infer a solved stage from the new envelope header.
   No solution is confirmed.
+
+## 2026-12-03 15:45 EST: direct material from the second Base64 fragment S73
+
+- Tested a specific alternative to S52's fragment assembly hypotheses. The
+  first 64-character Base64 fragment is a complete **48-byte envelope with
+  32 ciphertext bytes**. The binary enter delimiter separates it from a second
+  **48-byte raw fragment**, exactly the combined size of a 32-byte AES256 key
+  and 16-byte IV. That size fit motivates a conditional direct-material test;
+  it does not identify the intended source interpretation.
+- Used **only** second-fragment bytes 0..31 as key and 32..47 as IV, original
+  order, to decrypt the short first fragment's ciphertext with AES-256-CBC and
+  strict PKCS#7. **No KDF or header salt is used in this model.** No reversal,
+  alternative split, derived hash, altered data or additional target was tried.
+  Material fingerprint:
+  `bab0c6d922a323c893f071b3b70885d00ae885914dbd70568dd6a032bc05ed70`.
+- The one source decryption **fails padding**, and the separate OpenSSL CLI
+  decryption agrees. An OpenSSL-encrypted aligned positive fixture decrypts
+  exactly in Node; a preceding-block bit change deliberately makes the final
+  full-block padding invalid and is rejected. These check the direct-key
+  interface, rather than reusing the password/KDF assumption for validation.
+- Reproducer `research/audit-source-key-iv.cjs`; input/generator/material hashes,
+  precise layout/KDF statement, fixture checks, counts and original target
+  fingerprints: `research/source-key-iv-S73.json`. No raw key/IV or decrypted
+  output is published. Source: [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by verified hash. No source refetch.
+- Counts: one Node source decryption, one CLI source reproduction, one fixture
+  CLI encryption and two fixture Node decryptions; one source layout and zero
+  password variants. Worker/inputs unchanged, latest checkpoint remains 128,000.
+  Next: this excludes only the stated direct-material layout, not every meaning
+  of the two fragments. Do not swap fields, truncate material or add KDF guesses
+  without a separate source constraint. No solution is confirmed.
