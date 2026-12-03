@@ -112,6 +112,11 @@ S69 checks a literal nested-envelope reading of issue #88 in the reproduced
 4f7a1e4e binary: neither Salted__ nor its quoted salt occurs anywhere. The
 described span fits but is not that envelope. The issue leaves cc/extraction
 ambiguous, so require an exact artifact and rule before nested-password tests.
+S72 follows the separate explicit XOR rule in issue #108: the published
+eight-byte mask produces the claimed envelope/salt from that span, explaining
+S69's literal absence. The mask is exactly the header-forcing value, a property
+constructible for any such span; format alone does not authenticate a layer.
+Do not promote it to a canonical target or start a nested-password sweep.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -3084,3 +3089,40 @@ candidate requires verification without disclosing it.
 - Next: do not repeat these two forms, expand zeroing objects or repair rejected
   vectors just because this composition failed. Other interpretations require
   an independent source constraint. No solution is confirmed.
+
+## 2026-12-03 14:41 EST: published XOR envelope and header-forcing property S72
+
+- Followed the explicit extraction rule in [issue #108](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108),
+  cached 2026-11-30 for S53, rather than guessing a repair to S69's missing
+  literal header. The stated rule takes **1,168 bytes at offset 158** from the
+  reproduced Cosmic binary and repeats its published eight-byte XOR mask.
+  Checked cache and input hashes; no offsets, masks or lengths were varied.
+- This **does** yield a format-valid OpenSSL envelope: **1,152 ciphertext
+  bytes**, salt **5bbd88ac32481bca**, complete-envelope SHA-256
+  `f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add`.
+  The XOR inverse restores the exact source span. The published slice leaves
+  one original trailing byte outside the constructed envelope. This explains
+  why S69's literal search found neither marker nor salt; it does not contradict
+  that scoped result.
+- The published mask equals **exactly the unique eight-byte value obtained by
+  XORing the source prefix with Salted__**. Such a mask can force that header
+  on any suitably sized arbitrary span. Two extreme arbitrary-byte fixtures
+  also form parseable envelopes under the same header-forcing construction.
+  Parsing a marker/salt/block length is a format check, not authentication;
+  matching a salt reported from the same construction adds no independent gate.
+- This does not show how the mask was historically chosen or prove that the
+  transform is unintended. Known-header mask recovery can be legitimate, but
+  this model still needs an independent source constraint or authenticated
+  downstream result. No nested password was tested, and the constructed object
+  was not added to the canonical target list.
+- Reproducer `research/audit-header-forcing-mask.cjs`; exact source rule,
+  generator/input/cache hashes, constructed-object fingerprint and controls:
+  `research/header-forcing-mask-S72.json`. Constructed bytes remain ignored
+  in `.gsmg-private/header-mask-S72/`. Sources: issue #108/S53 cache and S55's
+  independently reproduced binary; no new requests or repeated AES decryption.
+  Zero passwords/AES decryptions/KDF operations; original target hashes,
+  worker and inputs unchanged, latest checkpoint remains 128,000.
+- Next: distinguish literal extraction from a transform that creates a known
+  format. Require an independent validation criterion before expanding this
+  chain, and do not infer a solved stage from the new envelope header.
+  No solution is confirmed.

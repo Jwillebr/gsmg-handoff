@@ -1,0 +1,53 @@
+{
+  "id": "S72-2026-12-03",
+  "auditedAt": "2026-12-03T19:41:25.523Z",
+  "generatorSha256": "880987177a7f462bd514f15184e7733b8e0187789e172dd02ec099ac7524e7fb",
+  "sources": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108",
+    "retrievedAt": "2026-11-30T21:57:07.747Z",
+    "cacheSha256": "7980e6b4da48c54eddace2a5e5db97357a125a45d46473a28eb8363bf7fdc0c1",
+    "bodySha256": "c3efb309ad32e8750de462d2f9337203a08c8f355486d2eeb558f27a5fc40de9",
+    "priorLiteralCheckArtifactSha256": "81772b53fbdb9c85456b3a9375924d1ed56c53ba360edeb3fb4429d845e54b95"
+  },
+  "input": {
+    "bytes": 1327,
+    "binarySha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "offset": 158,
+    "spanBytes": 1168,
+    "spanSha256": "80bde9cd496aab416ad6250a9490d73b96001e6d27aab8480218dd19056b7b9e"
+  },
+  "rule": "Exactly the published slice; repeat the published eight-byte XOR mask cyclically. No mask, offset or length variants searched.",
+  "checks": {
+    "maskEqualsUniqueFirstEightBytesXorSaltedMarker": true,
+    "maskSha256": "1b5967640dc1c5cd2098576f76005613c582e3f8a4476be4ec50bca4aed17419",
+    "literalInputHasMarkerAtOffset": false,
+    "transformedEnvelopeParses": true,
+    "transformedEnvelopeSha256": "f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add",
+    "saltMatchesQuotedCommunityValue": true,
+    "saltHex": "5bbd88ac32481bca",
+    "ciphertextBytes": 1152,
+    "inverseRestoresExactSpan": true,
+    "arbitraryFixtureEnvelopes": 2
+  },
+  "finding": "The published transform constructs a valid 1168-byte envelope with the quoted salt, explaining why S69 found no literal header/salt. Its mask is exactly the unique value mapping the first eight source bytes to Salted__. That format match can be constructed for any block-aligned span; neither it nor a salt reported from the same construction independently authenticates a nested layer.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; exact XOR extraction and format audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The arithmetic does not reveal how the mask was originally chosen or prove the transform unintended. Known-header masking could be part of a real scheme, but needs independent constraints or authenticated downstream output. The constructed object is not promoted to a canonical target; no password batch, source modification or solution claim."
+}
