@@ -234,6 +234,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    that same fixed channel: 81 characters, 18 non-whitespace controls, no DEL,
    residual 011, no recognized key. Do not repeat seven/eight-bit packing or
    expand offsets/alphabets without an additional instruction.
+   S67 separately joins both existing Bifid channels into fixed two-bit and
+   five-bit fields, preserving their order. The 285 resulting codes include
+   62 non-whitespace controls and no recognized key; seven-bit UTF-8 validity
+   is forced. Do not swap fields, add encodings or hash the unstructured output
+   into password variants without another source constraint.
    S41 separately tests raw FAED order as fixed one-bit-per-label data: all
    512 maps in 7/8-bit character framing, none wholly printable or >=95%.
    Every label occurs at an eight-bit MSB position, so strict ASCII forces
@@ -2881,3 +2886,39 @@ candidate requires verification without disclosing it.
   relating to the actual prize key, not signatures from the same unverified
   intermediate chunks. Do not repeat these unchanged signature checks.
   No solution is confirmed.
+
+## 2026-12-03 09:36 EST: joint Bifid-channel field representation S67
+
+- Tested a new, fixed direct-text prediction using **both** S5 alternating
+  channels, unlike S24/S39's even-channel-only bit framing. The four-state
+  channel needs two bits and the square's 25-state channel needs five. Coupled
+  with the attributed ASCII-127 context, this motivates one seven-bit field
+  interpretation; it does not establish the creator's intended operation.
+- Kept the original key and complete 570-symbol output. For each existing
+  even/odd pair, used S24's unchanged row/column bits as the high two bits,
+  and the odd letter's square position 0..24 as the low five bits. Exactly
+  **285 codes** result, with no removed prefix, offset, swapped fields, altered
+  alphabet or key search. Three hand-derived field fixtures pass.
+- Independently derived identical codes directly from the row/column values
+  of paired original FAED halves. Inverting the fields reconstructs the entire
+  original FAED string exactly. This checks implementation consistency and
+  confirms that the operation is a reversible recoding, not added evidence
+  that the Bifid output is a solved layer.
+- Output SHA-256:
+  `8092a08099c3eeb413535d2be75ff5b2732af1cf0146b48ab8b0fefff71f1ed3`.
+  Counts: **213 graphic ASCII**, **10 TAB/LF/CR**, **62 other control codes**;
+  **78.25%** meet the existing text allowance, and no recognized key is found.
+  This fails the direct readable-text/key prediction. UTF-8 validity is forced
+  by seven-bit packing. Code 127 is structurally unavailable (maximum 120),
+  so its absence is not independent evidence against the model.
+- Reproducer `research/audit-joint-bifid-fields.cjs`; exact field rule, source/
+  generator/reference hashes, inverse checks, counts and unchanged target
+  fingerprints: `research/joint-bifid-fields-S67.json`. Bytes remain ignored
+  in `.gsmg-private/joint-bifid-S67/`. Sources: verified S5/S37 artifacts,
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27, and [RFC 20](https://www.rfc-editor.org/rfc/rfc20.html)
+  previously retrieved 2026-11-30 UTC. No source refetch or community code run.
+- Zero AES passwords/decryptions/KDF operations; original worker/inputs unchanged,
+  latest checkpoint still 128,000. Next: do not swap fields, discard controls
+  or hash this output to manufacture candidates. Another binary/intermediate
+  role remains possible but requires a new source constraint. No solution confirmed.

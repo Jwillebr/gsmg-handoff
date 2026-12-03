@@ -1,0 +1,67 @@
+{
+  "id": "S67-2026-12-03",
+  "auditedAt": "2026-12-03T14:37:23.772Z",
+  "generatorSha256": "82717445efdb70205e1023a5eacadcc801a3ed18dfad0471158744cf1522214c",
+  "sources": {
+    "pageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; cached verified snapshot reused",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "bifidArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+    "bifidOutputSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "asciiContextArtifactSha256": "097dd2f12fdc397b518979b55d2a314e1bd20fe8325328c7357b816524bf84b2",
+    "asciiDefinition": "https://www.rfc-editor.org/rfc/rfc20.html",
+    "asciiReferenceRetrieved": "2026-11-30 UTC",
+    "asciiReferenceSha256": "714d11bfcbc001f98cd8a92291a19e3f670c2236ad02771092e0eea826acd13a"
+  },
+  "motivation": "S5 has alternating four-state and 25-state channels; their minimal fixed-width fields are two and five bits. The attributed ASCII-127 context motivates one explicit seven-bit direct-text prediction, using both channels rather than S39 even-channel-only framing.",
+  "model": "Each existing even/odd output pair becomes one value: even-square row/column bits form the high two bits in S24 order; the odd square position 0..24 forms the low five bits. Fixed key, full 570 symbols, 285 values; no swaps, offsets, inversions, prefix removal or alternate mappings.",
+  "controls": {
+    "handDerivedFieldFixtures": 3,
+    "independentlyDerivedFromOriginalHalvesMatches": true,
+    "fullInverseRestoresOriginalFaed": true
+  },
+  "result": {
+    "bytes": 285,
+    "payloadSha256": "8092a08099c3eeb413535d2be75ff5b2732af1cf0146b48ab8b0fefff71f1ed3",
+    "counts": {
+      "graphicAscii": 213,
+      "allowedTabLfCr": 10,
+      "otherBelow32": 62,
+      "del127": 0,
+      "above127": 0
+    },
+    "allowedAsciiFraction": 0.7824561403508772,
+    "keyInspection": {
+      "syntacticWifTokens": 0,
+      "validWifTokens": 0,
+      "hexKeyTokens": 0,
+      "rawKeyTokens": 0,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    },
+    "maximumPossibleCode": 120,
+    "structurallyCannotProduceDel127": true,
+    "sevenBitUtf8IsAutomaticNotEvidenceOfText": true
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; fixed direct-text representation hypothesis",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The field order and direct-text use are hypotheses, not instructions stated by the creator. A reversible recoding adds no information and does not authenticate the Bifid reading. Controls cannot be dropped to improve text. Encrypted/intermediate binary data is not excluded; no password variant is generated and derived bytes remain private."
+}
