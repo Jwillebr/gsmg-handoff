@@ -98,6 +98,10 @@ exactly the publicly reproducible S55 component keys, with tamper rejection
 and recovery-header checks. Neither signed address is the prize address.
 This does not prove the puzzle solved; do not confuse signature validity on
 those component addresses with possession of the prize key.
+S68 conditionally tests those exact public components as XOR shares or
+additive scalar shares. Neither reconstruction matches the prize in either
+public-key compression form. No source establishes a share scheme; do not
+expand arbitrary key combinations from these unverified intermediate bytes.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -2922,3 +2926,37 @@ candidate requires verification without disclosing it.
   latest checkpoint still 128,000. Next: do not swap fields, discard controls
   or hash this output to manufacture candidates. Another binary/intermediate
   role remains possible but requires a new source constraint. No solution confirmed.
+
+## 2026-12-03 10:37 EST: two conditional component-share reconstructions S68
+
+- Tested a narrow implication of the [component ownership claim](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/121)
+  verified in S66: **if** the two published/reproducible component scalars are
+  shares of the prize key, do either of two explicit reconstructions match?
+  No creator instruction establishes this share interpretation. This is a
+  conditional target test, not acceptance of the original component derivation.
+- Kept the exact first two 32-byte chunks from S55's verified cached 68-byte
+  output. Checked their compressed addresses against S66's signed addresses
+  before combining them. Used exactly **bytewise XOR** and **big-endian scalar
+  addition modulo the secp256k1 order**. No hashing, concatenation, offsets,
+  order permutations, repeated combinations or new source object was added.
+- Both results are valid scalars. Each was checked against the known prize
+  address with compressed and uncompressed public keys: **two reconstructions,
+  four address checks, zero matches**. Three fixtures check XOR, addition and
+  reduction at the order boundary. Separate OpenSSL CLI public derivation
+  agrees with native ECDH for both candidates; the interfaces can share
+  OpenSSL code, so this is not a claim of unrelated crypto implementations.
+- Reproducer `research/audit-two-share-models.cjs`; source/generator hashes,
+  candidate/public-key fingerprints, exact operation scope, verification checks
+  and unchanged ciphertext hashes: `research/two-share-models-S68.json`.
+  Scalar/key containers remain ignored in `.gsmg-private/share-models-S68/`;
+  no secret, nonce or newly derived address is published. No signatures made,
+  AES passwords/decryptions, transactions, KDF operation or external messages.
+- Sources: [issue #103](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/103),
+  retrieved 2026-12-01 UTC for S55, and issue #121, retrieved 2026-12-03 for S66.
+  Verified artifacts reused offline without refetching or repeating those
+  decryptions/signature checks. Original worker/inputs untouched; latest
+  checkpoint remains 128,000.
+- Next: these negatives exclude only the two exact operations, not every
+  combination. Require an independently sourced reconstruction rule before
+  expanding that space; valid component signatures alone do not supply one.
+  No solution is confirmed.
