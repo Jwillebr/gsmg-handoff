@@ -66,12 +66,13 @@ and any need for book contents remain unestablished. Do not pursue a game-name
 or book-text password without another source constraint. S15/L7 now tests
 zeroing prime-marker cells in both complete DBBI parses, then the known decimal
 codec and defined password representations: no text or AES gate opened. Do not
-repeat that family. S16 now authenticates X2SH in the actual live upstream
+repeat that family.
 S71/L17 composes that fixed prime-cell zeroing with matrixsumlist instead:
 all 14 exact rectangles across both parses give 28 sum vectors, one passing
 the existing printable/four-alphanumeric text filter. Its exact text and
 single SHA256 form both fail all four envelopes under both KDF digests.
 Do not repeat this composition or repair its rejected vectors into words.
+S16 now authenticates X2SH in the actual live upstream
 plaintext and reproduces the next solved gate without assigning X/Y. That
 shows the block can remain unused on the known route, not that it is irrelevant
 later. Before testing any numeric interpretation, independently justify each
