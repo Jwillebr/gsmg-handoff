@@ -1,0 +1,93 @@
+{
+  "id": "S66-2026-12-03",
+  "auditedAt": "2026-12-03T13:36:47.578Z",
+  "generatorSha256": "4600925aa970fc3b0fb1d1756fc0e93d9c76647ee9810e6b8a4d78905aec4c8b",
+  "sources": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/121",
+    "retrievedAt": "2026-12-03T13:35:32.155Z",
+    "issueCacheSha256": "1651a623f6bcda939d5faf7f7a61536bfa685ea70d3688783beb7b73f1bdd399",
+    "issueBodySha256": "554193cecffbd40d775ba5b6b3c63535a68f4176ed03dfe3c82b54905cf23992",
+    "specifications": [
+      {
+        "url": "https://github.com/bitcoin/bips/blob/master/bip-0137.mediawiki",
+        "retrievedAt": "2026-12-03T13:35:32.173Z",
+        "contentSha256": "a03954c83f15b17bd4940d1c0a6c5b7d863e41eb73e14c30c5f837533e5a647d",
+        "cacheSha256": "60c6308e6343666fb1c41219700280b8b0ccf8c6f5d792a2980c9c9005788ff3"
+      },
+      {
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/src/common/signmessage.cpp",
+        "retrievedAt": "2026-12-03T13:35:32.188Z",
+        "contentSha256": "bbcd1bf67aa4295e577b0ff9832e359dd2aaf8121e657df79a488278abad02f4",
+        "cacheSha256": "a9bdecd4b7090c779244dd82669047159a859cfcdcffcf45af6afdc9bbedd939"
+      },
+      {
+        "url": "https://github.com/bitcoin/bitcoin/blob/master/src/serialize.h",
+        "retrievedAt": "2026-12-03T13:35:32.202Z",
+        "contentSha256": "f855ab6e78b95b5a2c293183845e722ea822cd5d900404cf95330865d4c3b122",
+        "cacheSha256": "1031c55e9d68acd9fc9ba8f621aff381eb2f05fa7ff0cc55af9198d6ecb31ed2"
+      }
+    ],
+    "publicConstructionArtifactSha256": "8a0bba63354bf3bc33af11eadedd8cf2b7bfb233f3c65224da0613e7680fd629"
+  },
+  "method": "Bitcoin signed-message double-SHA256 of CompactSize-prefixed magic/message; verify compact r/s against the exact known source-derived secp256k1 public keys with prehashed OpenSSL, then validate the compressed P2PKH recovery header using the already-known scalar and native ECDH. Reject a changed message.",
+  "statementUtf8Sha256": "2cfa9d9c0ea6fb2b3b09a7d7096e281abe789ee39068c7eaefcb1a6dbbb6c5bb",
+  "statementBytes": 91,
+  "messageDigestSha256": "f6465fdc30c58f477cd84c8f85562cf67b4e6b1671a85a626f0353fa6ebddfe6",
+  "results": [
+    {
+      "component": 1,
+      "claimedAddress": "1JG648yaB7Wp2dpUfcZoRSD4q35oq47vCu",
+      "sourceDerivedAddressMatches": true,
+      "isPuzzlePrizeAddress": false,
+      "signatureBytes": 65,
+      "header": 31,
+      "signatureSha256": "fad2d8f751dbe56e630a6fd78bb932863e1ddadabc70186f4015d1d5fc4ce384",
+      "opensslExactMessageSignatureValid": true,
+      "tamperedMessageRejected": true,
+      "compressedP2pkhRecoveryHeaderMatches": true
+    },
+    {
+      "component": 2,
+      "claimedAddress": "145ZQ9siLrsXBKf465wjdyQYAP5dRwhRhQ",
+      "sourceDerivedAddressMatches": true,
+      "isPuzzlePrizeAddress": false,
+      "signatureBytes": 65,
+      "header": 31,
+      "signatureSha256": "e36ab4368dbdc71be1e141bf00d38f1b4bdfecfcfd58666ed1487b9d076f1ab8",
+      "opensslExactMessageSignatureValid": true,
+      "tamperedMessageRejected": true,
+      "compressedP2pkhRecoveryHeaderMatches": true
+    }
+  ],
+  "finding": "Both published signatures are valid for the two claimed component addresses, and both keys are exactly the publicly reproducible S55 binary chunks. Neither address is the puzzle prize address. This proves access to those component scalars, not knowledge of the prize key or a completed puzzle.",
+  "counts": {
+    "originalSignatures": 2,
+    "valid": 2,
+    "tamperRejections": 2,
+    "recoveryHeadersMatched": 2,
+    "prizeAddressSignaturesEstablished": 0,
+    "opensslVerifications": 4
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "newSignaturesMade": 0,
+    "transactions": 0,
+    "KDF": "Not applicable; offline public-claim signature verification",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "No Bitcoin Core RPC was run. Verification uses known public keys plus a separate recovery-header check, not a general-purpose recoverable-signature library. No exclusive identity, creator endorsement, ownership of the prize address or historical balance is established. Scalars/nonces are neither output nor published; no payout or external message is performed."
+}

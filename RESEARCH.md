@@ -93,6 +93,11 @@ S56 measures the fixed recipe against 2,000 bit-order controls with identical
 one/zero counts: 616 have valid base38 digits and 615 also yield 68 bytes.
 Those range/length properties are common under this conditional null, not
 independent authentication. Do not optimize the frame or search control keys.
+S66 verifies the ownership signatures in issue #121: both are valid for
+exactly the publicly reproducible S55 component keys, with tamper rejection
+and recovery-header checks. Neither signed address is the prize address.
+This does not prove the puzzle solved; do not confuse signature validity on
+those component addresses with possession of the prize key.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -2836,3 +2841,43 @@ candidate requires verification without disclosing it.
 - Next: do not search standard Playfair squares or repair pairs to evade the
   failure. This does not exclude multi-square variants, nonstandard handling
   or independently justified preprocessing; none was tested. No solution confirmed.
+
+## 2026-12-03 08:36 EST: verify the published ownership signatures S66
+
+- Checked [issue #121's ownership claim](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/121),
+  retrieved 2026-12-03 through the GitHub connector. This is a cryptographically
+  testable claim rather than an unexplained solved label. Did not adopt its
+  balance/payout assertions or contact anyone.
+- Both claimed compressed P2PKH component addresses exactly match the two
+  32-byte chunks of S55's already public/reproducible 68-byte construction,
+  whose cached hash was verified before use. Neither is the puzzle prize
+  address. No AES/XOR construction was rerun or scalar search performed.
+- Independently verified **both exact signed-message ECDSA signatures** with
+  OpenSSL against those known secp256k1 public keys. Used the
+  [Bitcoin Core message-hash format](https://github.com/bitcoin/bitcoin/blob/master/src/common/signmessage.cpp),
+  its [CompactSize string serialization](https://github.com/bitcoin/bitcoin/blob/master/src/serialize.h),
+  and [BIP 137's compact signature header](https://github.com/bitcoin/bips/blob/master/bip-0137.mediawiki),
+  retrieved 2026-12-03 and cached by content hash. Exact UTF-8 statement and
+  prefix lengths are below 253, within the explicit single-byte length case.
+- Both signatures have 65 bytes and compressed-P2PKH header 31. **Two original
+  verifications pass; both changed-message controls fail.** Separately checked
+  each recovery header using the already-known component scalar, modular
+  signature arithmetic and native secp256k1 ECDH; both match. Scalars and
+  computed nonce values were never emitted. This is known-public-key verification
+  plus header validation, not a Bitcoin Core RPC or general recovery library.
+- The signatures are **valid**, but prove access to those publicly reproducible
+  component scalars, not knowledge of the prize key or a completed puzzle.
+  Signature validity must not be confused with authentication of the component
+  derivation, exclusive identity or authority to receive the prize.
+- Reproducer `research/audit-issue121-signatures.cjs`; source/specification/
+  generator fingerprints, message/signature hashes, address correspondences,
+  verification controls and unchanged ciphertext target hashes:
+  `research/issue121-signatures-S66.json`. Issue/reference caches and verifier
+  artifacts stay ignored under `.gsmg-private/`. No plaintext/scalar/nonce,
+  payout destination or new signature is published by this research.
+- Four OpenSSL verification calls, zero passwords/AES decryptions/new signatures/
+  transactions/external messages. Original worker and inputs untouched, latest
+  checkpoint still 128,000. Next: any claimed completion requires evidence
+  relating to the actual prize key, not signatures from the same unverified
+  intermediate chunks. Do not repeat these unchanged signature checks.
+  No solution is confirmed.
