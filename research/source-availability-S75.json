@@ -1,0 +1,85 @@
+{
+  "id": "S75-2026-12-03",
+  "auditedAt": "2026-12-03T22:48:42.940Z",
+  "generatorSha256": "a3edbbf0da233def273f8a9917268d1de41f8834cc5cda396f07244cf57caa88",
+  "captureMetadataSha256": "9446142c5daa74c454bf5bfc2df554ba61b194e1a9d6cdd61ba3a820dee3fdbd",
+  "hypothesis": "The handoff creator-listing link still supplies live comments; if it fails, determine whether the direct puzzle inputs are also unavailable or changed.",
+  "directPuzzleSources": [
+    {
+      "name": "salphaseion",
+      "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+      "observedAtUtc": "2026-12-03T22:46:56.1588996Z",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 4536,
+      "finalUri": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+      "bodySha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+      "priorSnapshotSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+      "exactPriorSnapshotMatch": true
+    },
+    {
+      "name": "poster",
+      "url": "https://gsmg.io/puzzle",
+      "observedAtUtc": "2026-12-03T22:46:56.7492374Z",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 29931,
+      "finalUri": "https://gsmg.io/puzzle",
+      "bodySha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+      "priorSnapshotSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+      "exactPriorSnapshotMatch": true
+    },
+    {
+      "name": "grid",
+      "url": "https://gsmg.io/img/follow_the_white_rabbit.png",
+      "observedAtUtc": "2026-12-03T22:46:57.1041471Z",
+      "status": 200,
+      "contentType": "image/png",
+      "bytes": 1958,
+      "finalUri": "https://gsmg.io/img/follow_the_white_rabbit.png",
+      "bodySha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+      "priorSnapshotSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+      "exactPriorSnapshotMatch": true
+    }
+  ],
+  "creatorListing": {
+    "url": "https://gsmg-io.itch.io/puzzle",
+    "observedHttpStatus": 404,
+    "statusEvidence": "StatusCode printed by Invoke-WebRequest -SkipHttpErrorCheck capture in this run",
+    "captureMethod": "Decoded UTF8 Content saved without executing page scripts",
+    "recordedAtUtc": "2026-12-03T22:48:41.486Z",
+    "bodyFile": ".gsmg-private/sources/itch-puzzle-2026-12-03.html",
+    "bodyBytes": 8039,
+    "bodySha256": "dccd06a168f637d9423099866177efafca76f440106fad5d7bf9c5063e030d32",
+    "directGetAttempts": 2,
+    "metadataSha256": "fd7aa40115b6dc8c96fb42039da689294521bdadae59b583a67652eae2adaddd",
+    "notFoundBodyMessagePresent": true
+  },
+  "finding": "The historical itch.io listing returns HTTP 404 and a not-found page, so it cannot currently supply live comments. All three directly fetched puzzle resources return 200 and exactly match their prior source snapshots. The listing failure does not establish removal or alteration of the puzzle-specific inputs.",
+  "counts": {
+    "capturedResources": 4,
+    "directPowerShellGetAttempts": 5,
+    "additionalWebFetch": "One unsuccessful web-tool retrieval of the listing; search snippets were not treated as current response evidence",
+    "matchingOriginalPuzzleBodies": 3
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; source provenance/availability experiment",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Statuses are point-in-time observations, not permanent deletion claims. This capture establishes no new hints, domain ownership or history of the listing. No page scripts, sign-in, forms or comments were executed/submitted. Analysis replay uses cached captures only, and older source files are not overwritten."
+}

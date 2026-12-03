@@ -116,6 +116,11 @@ S69 checks a literal nested-envelope reading of issue #88 in the reproduced
 4f7a1e4e binary: neither Salted__ nor its quoted salt occurs anywhere. The
 described span fits but is not that envelope. The issue leaves cc/extraction
 ambiguous, so require an exact artifact and rule before nested-password tests.
+S75 checks a distinct source gap: the historical itch.io listing returns 404,
+while direct Salphaseion/poster/grid responses on December 3 return 200 and
+exactly match prior snapshots. The handoff no longer advertises live comments
+at that listing. Do not infer puzzle-path loss from the auxiliary link failure
+or repeat these unchanged source checks without new availability evidence.
 S72 follows the separate explicit XOR rule in issue #108: the published
 eight-byte mask produces the claimed envelope/salt from that span, explaining
 S69's literal absence. The mask is exactly the header-forcing value, a property
@@ -3197,3 +3202,36 @@ candidate requires verification without disclosing it.
   reading direction or substitute route characters merely to restore the host
   prefix. A different data/operator link needs independent source support.
   No solution is confirmed.
+
+## 2026-12-03 17:48 EST: creator-listing gap versus direct source continuity S75
+
+- Investigated a new provenance question rather than rerunning cipher tests:
+  could the handoff's claimed creator listing/live-comments link provide newer
+  primary hints? [That itch.io URL](https://gsmg-io.itch.io/puzzle) returns
+  **HTTP 404**, with an explicit not-found page. The historical link cannot
+  currently supply comments. This is not evidence of when or why it changed.
+- Tested whether that failure also affects the actual puzzle inputs. Fresh,
+  direct PowerShell GETs of [Salphaseion](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  [poster](https://gsmg.io/puzzle) and [small grid](https://gsmg.io/img/follow_the_white_rabbit.png)
+  all return **HTTP 200**, with matching content types and exact byte identity
+  to the verified 2026-11-27 snapshots. Body sizes are **4,536**, **29,931**
+  and **1,958** bytes. All three original fingerprints remain unchanged.
+- The listing failure therefore does not establish that the puzzle-specific
+  sources are unavailable or replaced. Search-index snippets were not treated
+  as current HTTP responses. Updated only the handoff's misleading live-comments
+  label to retain the historical link with its observed 404 status.
+- Capture date **2026-12-03**. Five direct PowerShell GET attempts total: two
+  for the listing (the first surfaced the HTTP error; the second saved its
+  decoded UTF-8 body) and three puzzle resources. One additional web-tool
+  listing retrieval was inaccessible. No page scripts, login, forms or comments
+  were executed/submitted. Previous snapshots were never overwritten.
+- Reproducer `research/audit-source-availability.cjs`; captured response/status
+  metadata, original/current body hashes, exact comparisons and target
+  fingerprints: `research/source-availability-S75.json`. Its replay reads cached
+  captures without refetching. Bodies/metadata remain ignored under
+  `.gsmg-private/source-availability-S75/` and `.gsmg-private/sources/`.
+- This is a point-in-time source verification, not a permanent-deletion or
+  domain-ownership claim. No new hint or solution was found. Zero passwords,
+  AES decryptions or KDF operations; worker/inputs unchanged, latest checkpoint
+  still 128,000. Next: continue from exact preserved inputs, and do not poll
+  unchanged availability again unless another source gap affects the research.
