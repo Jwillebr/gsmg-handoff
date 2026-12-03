@@ -1,0 +1,73 @@
+{
+  "id": "S65-2026-12-03",
+  "auditedAt": "2026-12-03T13:28:41.668Z",
+  "generatorSha256": "978823d120d98386af2f521b1bad4309f5e87f0fb7ae21cc5d93ef1c6d39b030",
+  "sources": {
+    "creatorPageUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "creatorPageRetrieved": "2026-11-27; verified cached snapshot reused",
+    "creatorPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "definitionUrl": "https://www.cryptogram.org/downloads/aca.info/ciphers/Playfair.pdf",
+    "definitionRetrieved": "2026-12-03 UTC",
+    "definitionPdfSha256": "b8c3b009d0b3766f23a9bffe49190663f4193fea4d3ade4a24d0610b411f763c"
+  },
+  "motivation": "The shared 5x5-square/key lead warrants checking the standard digraph square model before trying keys. No creator source explicitly names Playfair.",
+  "model": "Standard single-square 5x5 Playfair, original full streams grouped into consecutive pairs from index zero; no insertion, deletion, reversal or relabeling of ciphertext.",
+  "proof": "Same-row/column shifts preserve distinct coordinates; rectangle substitution also preserves distinctness. Thus a prepared unequal plaintext pair cannot encrypt to an identical-letter pair, for any relabeling of the 25 square positions.",
+  "implementationChecks": {
+    "handDerivedRuleAndWrapFixtures": 5,
+    "allElevenAcaWorkedPairsMatch": true,
+    "distinctCoordinatePairs": 600,
+    "distinctCipherPairs": 600,
+    "identicalOutputPairs": 0
+  },
+  "results": [
+    {
+      "name": "dbbi",
+      "sourceSymbols": 91,
+      "sourceSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+      "completePairs": 45,
+      "unpairedFinalSymbols": 1,
+      "identicalCipherPairs": 6,
+      "firstIdenticalCipherPair": {
+        "pairIndexZeroBased": 4,
+        "sourceOffsetZeroBased": 8,
+        "symbol": "C"
+      },
+      "allKeySquaresExcludedUnderModel": true
+    },
+    {
+      "name": "faed",
+      "sourceSymbols": 570,
+      "sourceSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+      "completePairs": 285,
+      "unpairedFinalSymbols": 0,
+      "identicalCipherPairs": 37,
+      "firstIdenticalCipherPair": {
+        "pairIndexZeroBased": 2,
+        "sourceOffsetZeroBased": 4,
+        "symbol": "G"
+      },
+      "allKeySquaresExcludedUnderModel": true
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; key-independent digraph obstruction",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Exclusion applies to standard single-square Playfair with unchanged framing. It does not cover arbitrary preprocessing, nonstandard double-letter handling, multi-square variants or other square ciphers. No key permutation or decryption output is searched/published."
+}

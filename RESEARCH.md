@@ -197,6 +197,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    noninvertible, and FAED has impossible ciphertext triples even if singular
    maps are allowed (123/190 or 85/190); row/column notation does not repair it.
    Do not permute that key or change the modulus merely to restore feasibility.
+   S65 excludes standard single-square Playfair on the unchanged streams,
+   independently of the key: DBBI has odd length and six identical aligned
+   pairs; FAED has 37, starting with GG in its third pair. Standard Playfair
+   cannot output identical-letter digraphs. Do not search its square keys or
+   repair ciphertext framing without a separate source constraint.
    S47 combines S4's fixed 538/32 boundary with the same Bifid square:
    decoding the two fields independently loses the BTCSEED header (only its
    first letter matches). Do not repeat that segmentation or sweep periods
@@ -2799,3 +2804,35 @@ candidate requires verification without disclosing it.
   justified key/modulus. Next: do not repair this model by shuffling keys,
   adding offsets or changing modulus without a new source constraint.
   Worker/inputs unchanged; latest checkpoint remains 128,000. No solution confirmed.
+
+## 2026-12-03: standard digraph-square obstruction S65
+
+- Tested a bounded alternative to the existing 5x5 square/key lead: standard
+  single-square Playfair on the complete unchanged streams. The creator does
+  not name that cipher; this is a necessary-condition check before any key
+  search, not evidence that the model is intended.
+- Read the [American Cryptogram Association definition](https://www.cryptogram.org/downloads/aca.info/ciphers/Playfair.pdf),
+  retrieved 2026-12-03 UTC. Its standard preparation separates identical
+  plaintext letters. Same-row/column shifts and rectangle substitution then
+  preserve distinct output coordinates. Hence **no key square** can yield an
+  identical-letter ciphertext digraph under those rules.
+- Five hand-derived fixtures cover row, column, rectangle and wrap behavior;
+  all **11 official worked pairs** reproduce. Enumerating the **600 unequal
+  coordinate pairs** gives 600 distinct outputs and zero identical outputs.
+  Relabeling square positions cannot change the geometric obstruction; this
+  does not require enumerating letter-key permutations.
+- Original-order pair framing gives **DBBI: six identical pairs**, first CC
+  at zero-based pair 4, plus one unpaired final symbol. **FAED: 37 identical
+  pairs**, first GG at pair 2. Both complete-field models therefore fail
+  independently of a guessed key. No ciphertext symbols were inserted,
+  dropped, reversed or relabeled.
+- Reproducer `research/audit-playfair-obstruction.cjs`; source/reference and
+  generator hashes, proof/checks, exact counts and unchanged target hashes:
+  `research/playfair-obstruction-S65.json`. Creator
+  [page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash. Reference PDF cached
+  privately, no external code executed. Zero passwords/AES decryptions/KDF
+  operations; original worker and inputs unchanged, latest checkpoint 128,000.
+- Next: do not search standard Playfair squares or repair pairs to evade the
+  failure. This does not exclude multi-square variants, nonstandard handling
+  or independently justified preprocessing; none was tested. No solution confirmed.
