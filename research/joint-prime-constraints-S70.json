@@ -1,0 +1,65 @@
+{
+  "id": "S70-2026-12-03",
+  "auditedAt": "2026-12-03T17:41:22.226Z",
+  "generatorSha256": "17edaba455f4c9178898111db7aa67a01b381c028d35b957a80b43619807e9cf",
+  "inputs": {
+    "parserArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+    "alignmentArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+    "sumArtifactSha256": "7dc241a85a53c7fbaf5c120a3fa2d0fa6e84dff7c9ab7637cc11ad726d2eadff",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "gridImageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f"
+  },
+  "hypothesis": "The approximate marker alignment and total-101 observations may be counted as independent evidence or may uniquely constrain the observed assignment within one fixed null.",
+  "null": "Conditional on the 84-cell parse, fixed ordinary values/prime positions and seven positive markers, enumerate all 23-choose-7 assignments. Hold the original grid fixed.",
+  "alignmentEvent": {
+    "threshold": 22,
+    "comparedMarkers": 23,
+    "nominalChoices": 96,
+    "uniqueTargetMasks": 48,
+    "family": "Exactly S3: omit one of 24 grid markers; either direction; either color assignment; retain best alignment score"
+  },
+  "counts": {
+    "total": 245157,
+    "alignmentAtLeastObserved": 86,
+    "sumEquals101": 1948,
+    "joint": 1,
+    "alignmentOnly": 85,
+    "sumOnly": 1947,
+    "neither": 243124
+  },
+  "probabilitiesConditionalOnThisNull": {
+    "alignment": 0.00035079561260743114,
+    "sum": 0.00794592852743344,
+    "joint": 0.0000040790187512492,
+    "productOfMarginals": 0.000002787396865515877,
+    "jointToMarginalProductRatio": 1.4633792560049665,
+    "sumGivenAlignment": 0.011627906976744186,
+    "exactlyIndependentUnderThisFiniteNull": false
+  },
+  "checks": {
+    "completeEnumerationMatchesS59PopulationAndSumCounts": true,
+    "directScoreAndHammingNeighborhoodAgreeForEveryAssignment": true,
+    "observedAssignmentSatisfiesJoint": true,
+    "observedIsSoleJointAssignment": true
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; exact joint conditional-count audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The two original audits used different nulls; this is a new common conditional population, not permission to multiply their reported frequencies. Mapping, statistics, target, parse and family were selected after exploration. Even a unique joint assignment is not a globally corrected significance result, encoding explanation or solved stage. No alternative assignment, source repair or password is generated."
+}

@@ -191,6 +191,11 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
    This conditional, post-selection frequency does not identify a unique sign
    rule or authenticate a layer. Do not use alternate assignments as passwords.
+   S70 evaluates color alignment and sum under one shared conditional null:
+   86 assignments reach the observed alignment score, 1,948 sum to 101, and
+   only the actual assignment satisfies both. The joint frequency differs
+   from multiplying marginals; selection of the model/statistics prevents
+   interpreting this as a globally corrected significance or a solved layer.
    S62 counts all complete contiguous partitions of those fixed signed
    vectors into direct ASCII sums: neither parse can yield an all-letter
    output of four or more characters. Total 101 also bounds any lossless
@@ -2995,3 +3000,42 @@ candidate requires verification without disclosing it.
   and extraction rule before a nested-password batch; do not manufacture the
   envelope from the claim's numbers. Original worker and inputs untouched,
   latest checkpoint remains 128,000. No solution confirmed.
+
+## 2026-12-03 12:41 EST: shared-null joint prime constraints S70
+
+- Tested how S3's approximate marker alignment and S59's sum-101 observation
+  relate, rather than treating their earlier frequencies as independent.
+  Those audits used different nulls. This run fixes the original grid, the
+  **84-cell parse**, ordinary values, prime positions and seven positive
+  markers, then enumerates the same **245,157** sign assignments as S59.
+- The alignment event uses exactly S3's existing family: omit one of 24 grid
+  markers, either direction, either color assignment, score at least **22/23**.
+  Its 96 nominal choices give **48 unique target masks**. No new alignment
+  frame, threshold, parser, sign rule or target total was optimized.
+- Exact counts: **86** assignments meet alignment, **1,948** sum to 101, and
+  **one** meets both: the observed source assignment. The remaining cells of
+  the contingency table are 85 alignment-only, 1,947 sum-only and 243,124 neither.
+  Thus the joint conditional frequency is **1/245,157**, while multiplying
+  the two marginal frequencies yields a different number (ratio about **1.46**).
+  Sum equality conditional on alignment is **1/86**. Do not multiply the
+  original two audits' reported frequencies or call either an independent solve.
+- Direct family scoring and a separately generated Hamming-neighborhood set
+  agree for every assignment. Population/sum counts reproduce the S59 exact
+  counts without rerunning its independent enumeration implementations.
+  This audit adds a joint constraint check, not a second sample of the same
+  original shuffle experiment.
+- The mapping, parse, statistics and target were selected after exploration.
+  Uniqueness under this conditional model is a constrained observation, **not
+  a globally corrected significance result**, a generation rule or plaintext.
+  The 83-cell model remains unable to sum to odd 101 by S59's parity argument;
+  this does not provide an unconditional probability over parser selection.
+- Reproducer `research/audit-joint-prime-constraints.cjs`; input/generator
+  hashes, family, exact table and checks: `research/joint-prime-constraints-S70.json`.
+  Sources: existing S2/S3/S59 artifacts, from [creator grid](https://gsmg.io/img/follow_the_white_rabbit.png)
+  and [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27. No source refetch, alternative assignment output,
+  candidate password, AES decryption or KDF operation. Original worker/inputs
+  unchanged; latest checkpoint remains 128,000.
+- Next: seek an independent explanation or operational prediction for this
+  constrained relationship. Do not repair source markers or promote 101 to
+  a password based on the joint count. No solution is confirmed.
