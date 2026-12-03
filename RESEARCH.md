@@ -102,6 +102,10 @@ S68 conditionally tests those exact public components as XOR shares or
 additive scalar shares. Neither reconstruction matches the prize in either
 public-key compression form. No source establishes a share scheme; do not
 expand arbitrary key combinations from these unverified intermediate bytes.
+S69 checks a literal nested-envelope reading of issue #88 in the reproduced
+4f7a1e4e binary: neither Salted__ nor its quoted salt occurs anywhere. The
+described span fits but is not that envelope. The issue leaves cc/extraction
+ambiguous, so require an exact artifact and rule before nested-password tests.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -2960,3 +2964,34 @@ candidate requires verification without disclosing it.
   combination. Require an independently sourced reconstruction rule before
   expanding that space; valid component signatures alone do not supply one.
   No solution is confirmed.
+
+## 2026-12-03 11:32 EST: literal nested-object claim check S69
+
+- Checked [original issue #88](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/88),
+  retrieved 2026-12-03 via the GitHub connector. It describes a hidden blob in
+  cc at offset **158**, with salt **5bbd88ac32481bca** and **1,152 ciphertext
+  bytes**. It calls the object a hidden blob without explicitly specifying a
+  Salted__ header or fully defining cc. Tested one precise interpretation:
+  a literal nested OpenSSL salted envelope in S55's reproduced Cosmic binary.
+- Verified cached binary identity:
+  `4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081`,
+  **1,327 bytes**, matching the issue's cited hash prefix. S55's decryption
+  was not repeated. Exact-byte and hexadecimal searches find **zero Salted__
+  markers and zero occurrences of the quoted salt anywhere** in this file.
+  Positive controls find the genuine source target's header and salt at
+  expected positions and accept its envelope format.
+- A hypothetical 16-byte-header/salt plus 1,152-byte ciphertext span at 158
+  ends at exclusive offset **1,326**, leaving one byte. It fits numerically,
+  but neither its header nor salt matches, and it fails literal envelope
+  parsing. Numeric fit does not identify a nested cryptographic object.
+- Reproducer `research/audit-nested-blob-claim.cjs`; source/input/generator
+  hashes, claimed versus inferred fields, exact searches and unchanged target
+  fingerprints: `research/nested-blob-claim-S69.json`. Issue cache and binary
+  remain ignored locally. No header/salt was inserted, source byte changed,
+  password guessed, AES operation or KDF operation performed.
+- Scope: this rejects the literal interpretation in the verified cached file,
+  not all possible meanings of cc. It does not exclude unsalted ciphertext,
+  obfuscation or another artifact/transform. Next: require an exact file hash
+  and extraction rule before a nested-password batch; do not manufacture the
+  envelope from the claim's numbers. Original worker and inputs untouched,
+  latest checkpoint remains 128,000. No solution confirmed.

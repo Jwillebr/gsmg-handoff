@@ -1,0 +1,57 @@
+{
+  "id": "S69-2026-12-03",
+  "auditedAt": "2026-12-03T16:33:31.783Z",
+  "generatorSha256": "d5dda1c2d00772270e0bfb7b53bfa2558dff043363d9be241921d647541f741b",
+  "source": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/88",
+    "retrievedAt": "2026-12-03T16:32:53.710Z",
+    "issueCacheSha256": "208cc5ad79a440585452a86d75d03767902bbc841b82ba5113ee379adcd59aed",
+    "bodySha256": "0fafdb2d0256ec427a389be6b4c242614f94f1e420a0b058a6023a55fe49bcd6"
+  },
+  "input": {
+    "bytes": 1327,
+    "sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "priorArtifactSha256": "8a0bba63354bf3bc33af11eadedd8cf2b7bfb233f3c65224da0613e7680fd629"
+  },
+  "hypothesis": "The reproduced 4f7a1e4e Cosmic binary contains a literal OpenSSL Salted__ envelope at the issue-described cc offset, with the quoted salt and ciphertext length.",
+  "claimedFields": {
+    "offset": 158,
+    "saltHex": "5bbd88ac32481bca",
+    "ciphertextBytes": 1152,
+    "inferredEnvelopeBytes": 1168
+  },
+  "checks": {
+    "literalSaltedMarkerOffsets": [],
+    "literalQuotedSaltOffsets": [],
+    "fixedHeaderMatches": false,
+    "fixedSaltMatches": false,
+    "proposedSpanFitsFile": true,
+    "proposedSpanEndExclusive": 1326,
+    "bytesLeftAfterSpan": 1,
+    "proposedSpanSha256": "80bde9cd496aab416ad6250a9490d73b96001e6d27aab8480218dd19056b7b9e",
+    "literalEnvelopeValid": false,
+    "genuineTargetHeaderAndSaltControlsPass": true,
+    "byteAndHexSearchAgreement": true
+  },
+  "interpretation": "Neither the literal Salted__ marker nor the quoted salt appears anywhere in this exact reproduced binary. The claimed-size span fits numerically but is not a literal OpenSSL envelope under this hypothesis. The issue calls the object a hidden blob without explicitly specifying such a header, and does not provide an unambiguous independently hashed cc file or extraction transform. Those distinctions matter before testing a purported nested object.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "Not applicable; exact marker/salt and framing check",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "This tests only a literal nested OpenSSL interpretation in the cached S55 binary. It does not prove absence of raw unsalted ciphertext, obfuscated data, a different cc artifact, or another extraction transform. No inferred header/salt was inserted and no nested password search was started."
+}
