@@ -1,0 +1,63 @@
+{
+  "manifest": {
+    "id": "L17-zeroed-matrix-sums",
+    "generatorSha256": "ac88040c82a1a0e85eaf6fa0255ee2ba8ca92ec5738a5ee9831dc56584691c42",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "parserArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+    "alignmentArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+    "hintRecord": 8000,
+    "hintTextSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8",
+    "model": "Zero the 23 parsed prime-marker cells; preserve ordinary a-i=1-9. All exact row-major factor rectangles; row/column sum vectors; direct ASCII only, requiring all printable and four consecutive alphanumeric characters. Exact resulting text and its one SHA256 hexadecimal form only.",
+    "rectangles": 14,
+    "sumVectors": 28,
+    "printableVectors": 6,
+    "acceptedVectors": [
+      {
+        "cells": 84,
+        "width": 21,
+        "height": 4,
+        "axis": "rows",
+        "printable": true,
+        "accepted": true,
+        "textSha256": "306fb517e83032f388705add38117d7cbdef58fa315f9ca3cd829117b088ad0d"
+      }
+    ],
+    "priorDistinctCandidates": 619,
+    "proposedPasswords": 2,
+    "duplicatesRemoved": 0,
+    "uniqueCandidates": 2,
+    "inputSha256": "740ce58712972f5f11452c283bdc8b812151e1602e178250846430d4290d371d",
+    "digests": [
+      "sha256",
+      "md5"
+    ],
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      },
+      {
+        "name": "salphaseion-prefix",
+        "envelopeSha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b"
+      }
+    ]
+  },
+  "manifestHash": "6275ba9718f537935d4013902c0a884d0ccd318c9e2951bb5873caa510e4892a",
+  "next": 2,
+  "decryptions": 16,
+  "validPadding": 0,
+  "reviewCandidates": 0,
+  "independentlyVerified": 0,
+  "structuredKeyCandidates": 0,
+  "puzzleMatches": 0,
+  "complete": true,
+  "updatedAt": "2026-12-03T18:36:27.718Z"
+}

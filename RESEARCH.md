@@ -67,6 +67,11 @@ or book-text password without another source constraint. S15/L7 now tests
 zeroing prime-marker cells in both complete DBBI parses, then the known decimal
 codec and defined password representations: no text or AES gate opened. Do not
 repeat that family. S16 now authenticates X2SH in the actual live upstream
+S71/L17 composes that fixed prime-cell zeroing with matrixsumlist instead:
+all 14 exact rectangles across both parses give 28 sum vectors, one passing
+the existing printable/four-alphanumeric text filter. Its exact text and
+single SHA256 form both fail all four envelopes under both KDF digests.
+Do not repeat this composition or repair its rejected vectors into words.
 plaintext and reproduces the next solved gate without assigning X/Y. That
 shows the block can remain unused on the known route, not that it is irrelevant
 later. Before testing any numeric interpretation, independently justify each
@@ -3039,3 +3044,42 @@ candidate requires verification without disclosing it.
 - Next: seek an independent explanation or operational prediction for this
   constrained relationship. Do not repair source markers or promote 101 to
   a password based on the joint count. No solution is confirmed.
+
+## 2026-12-03 13:37 EST: zero-prime cells followed by sum lists S71 / L17
+
+- Tested one source-motivated composition: interpret attributed #8000's prime /
+  zeroing statement as zeroing the parsed prime-marker cells, then apply the
+  literal matrixsumlist operation. The hint does not explicitly join these
+  operations; this remains a conditional model. It differs from L7's whole-
+  decimal decoding after zeroing, L3's signed 6x14 sums, and L12's raw FAED sums.
+- For **both** complete DBBI parses, zeroed exactly the 23 prime logical cells,
+  preserving ordinary a-i=1..9 values and original order. Enumerated all **14
+  exact factor rectangles**, with row and column sums: **28 vectors**. Totals
+  are 341 and 336 respectively. A separate nested-loop aggregation matches
+  every vector and its conserved total.
+- Six vectors are wholly printable ASCII; **one** passes the already-used
+  minimum four-consecutive-alphanumeric text filter: the 84-cell model's four
+  row sums in a 4x21 rectangle. No dimension was chosen to match a desired word,
+  no modulo/offset applied, and no case or punctuation was repaired. That
+  printable output is a hypothesis candidate, not semantic confirmation.
+- Tested only its exact ASCII text and one SHA-256 hexadecimal form, deduplicated
+  against **619** prior distinct inputs plus completed four-target coverage.
+  Candidate-file SHA-256:
+  `740ce58712972f5f11452c283bdc8b812151e1602e178250846430d4290d371d`.
+  Four documented target envelopes, AES-256-CBC, EVP_BytesToKey one iteration,
+  SHA-256 and MD5, strict PKCS#7: **two passwords, 16 decryptions, zero valid
+  padding, zero review/key results**. Core tester remains unchanged; no possible
+  plaintext output needed independent reproduction.
+- Reproducer `research/test-zeroed-matrix-sums.cjs`; complete manifest with
+  source/generator/material hashes, dimensions/filter counts, deduplication,
+  target fingerprints and final state: `research/checkpoint-L17.json`.
+  All numeric/text vectors and candidate strings stay ignored under
+  `.gsmg-private/zero-matrix-L17/`; no newly derived text/key published.
+- Sources: [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 via S2/S3 artifacts, and [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28, #8000 attribution/text checked against the cached export.
+  No source refetch. Original worker, inputs and sync untouched; latest
+  checkpoint remains 128,000.
+- Next: do not repeat these two forms, expand zeroing objects or repair rejected
+  vectors just because this composition failed. Other interpretations require
+  an independent source constraint. No solution is confirmed.
