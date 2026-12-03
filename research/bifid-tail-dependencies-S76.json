@@ -1,0 +1,77 @@
+{
+  "id": "S76-2026-12-03",
+  "auditedAt": "2026-12-03T23:49:47.074Z",
+  "generatorSha256": "a0f41a9709ad7018e75f34b913f6d41e32794f07905a47aca38963183ddebc75",
+  "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "source": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrieved": "2026-11-27; verified cache reused without requests",
+  "baselineArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+  "tailArtifactSha256": "1cad8f0b67045b5f5d2ef76347c0475599154728708cc4782a946c5c9ae07261",
+  "hypothesis": "The observed e/g-free tail might be algebraically forced by the noticed BTCSEED prefix under the existing S5 whole-period transform.",
+  "model": {
+    "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+    "period": 570,
+    "sourceTailStartZeroBased": 538,
+    "sourceTailLength": 32,
+    "dependencyFormula": "output i uses source floor(i/2) row-or-column and source floor((570+i)/2) row-or-column; parity selects the coordinate",
+    "headerSourceIndicesZeroBased": [
+      0,
+      1,
+      2,
+      3,
+      285,
+      286,
+      287,
+      288
+    ],
+    "tailAffectedOutputRangeZeroBasedInclusive": [
+      506,
+      569
+    ],
+    "tailAffectedOutputCount": 64,
+    "tailChangesOnlyOutputColumnCoordinates": true,
+    "omittedCoordinatePairs": [
+      {
+        "sourceLetter": "e",
+        "row": 1,
+        "column": 1
+      },
+      {
+        "sourceLetter": "g",
+        "row": 1,
+        "column": 2
+      }
+    ],
+    "missingPairsApplyTo": "consecutive output column-coordinate pairs (506,507), (508,509), ..., (568,569)"
+  },
+  "checks": {
+    "handDerivedFixture": true,
+    "baselineDecodedHashMatches": true,
+    "exhaustiveSingleTailSymbolSubstitutions": 256,
+    "headerPreservedInEverySubstitution": true,
+    "eOrGInsertionsBreakingTailRestrictionWhilePreservingHeader": 64,
+    "unionOfEmpiricalChangedOutputIndicesMatchesAnalyticDependencies": true
+  },
+  "result": "The prefix does not force the e/g-free tail. The tail restriction localizes to 32 consecutive column-coordinate pairs in the last 64 decoded symbols, not a separately decoded 32-symbol plaintext field.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; dependency tracing and classical-transform perturbations only",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Disjoint deterministic dependencies do not establish statistical independence under the count-preserving S4 null, global significance, intended Bifid, or plaintext. No changed source, alternative key/period or candidate output is saved or used as a password. Existing private plaintext is not published."
+}

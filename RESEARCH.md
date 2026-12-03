@@ -234,6 +234,13 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    is a verified solved stage. Further work on that reading must make an
    independent prediction or open a target; do not repeat the key-order scan
    or use its forced channel structure as independent confirmation.
+   S76 traces the fixed whole-period model's dependencies: the e/g-free final
+   32 source symbols constrain column-coordinate pairs in decoded positions
+   506-569 (zero-based), disjoint from every input to BTCSEED. All 256 single
+   tail-symbol substitutions preserve that header, including 64 that break
+   the e/g restriction. The prefix therefore does not algebraically force the
+   tail statistic. This is not statistical independence under S4's fixed-count
+   null or authentication of Bifid; do not turn these mutations into passwords.
    S64 tests the distinct first-occurrence nine-letter key DBIFHCEGA as a
    3x3 Hill encryption matrix modulo 26. Both A=0/A=1 conventions are
    noninvertible, and FAED has impossible ciphertext triples even if singular
@@ -3235,3 +3242,40 @@ candidate requires verification without disclosing it.
   AES decryptions or KDF operations; worker/inputs unchanged, latest checkpoint
   still 128,000. Next: continue from exact preserved inputs, and do not poll
   unchanged availability again unless another source gap affects the research.
+
+## 2026-12-03 18:49 EST: Bifid prefix/tail dependency test S76
+
+- Tested whether S4's e/g-free final 32 FAED symbols could be a deterministic
+  byproduct of S5's noticed BTCSEED prefix, rather than a separate source
+  constraint. Retained the exact verified 570-symbol source, existing square
+  `DBIFHCEGAKLMNOPQRSTUVWXYZ` and whole-message period. No key/period search.
+- Traced each decoded coordinate analytically. Output index i depends on
+  source indices floor(i/2) and floor((570+i)/2). The first seven output
+  symbols use only source indices **0-3 and 285-288**. The tail **538-569**
+  affects only output column coordinates at indices **506-569**, all zero-based.
+  Thus the source boundary maps to the last **64** decoded symbols, rather
+  than a separately decoded 32-symbol plaintext field.
+- Exhaustively changed each of the 32 tail positions to each of its eight
+  other a-i labels: **256** classical-transform perturbations. Every change
+  preserves the entire noticed header and changes only its predicted one or
+  two output positions. Their union exactly matches the analytic 64-position
+  support. **64** substitutions insert e or g, breaking the tail restriction
+  while preserving the header: the proposed deterministic explanation fails.
+- Under this fixed square, omitted e/g correspond to coordinate pairs (1,1)
+  and (1,2). Their absence constrains 32 consecutive pairs of output column
+  coordinates from (506,507) through (568,569). This localizes the restriction;
+  it does not provide plaintext, a password, or evidence that Bifid is intended.
+  Disjoint dependencies do not establish statistical independence under S4's
+  count-preserving null, and no new significance claim is made.
+- Reproducer `research/audit-bifid-tail-dependencies.cjs`; exact source,
+  generator and prior-artifact hashes, baseline/hand-derived fixture checks,
+  dependency ranges, counts and target fingerprints:
+  `research/bifid-tail-dependencies-S76.json`. Source:
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; verified cache reused without network requests. No
+  mutated source or derived plaintext is saved or published.
+- Zero password candidates, AES decryptions or KDF operations. Original worker
+  and inputs unchanged; latest checkpoint remains 128,000. Next: any proposed
+  Bifid tail interpretation must account for this coordinate-pair localization
+  and make an independent prediction. Do not repeat these perturbations or
+  promote them to password variants. No solution is confirmed.
