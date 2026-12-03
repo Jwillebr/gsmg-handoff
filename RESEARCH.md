@@ -171,6 +171,10 @@ S43 connects the marked FE gray channel to DEL by eight-bit reversal
 concrete marked-bit deletion test produces invalid UTF-8, not another URL.
 This does not establish an intended image/DEL operator or justify more route
 mutations; a different use of the relation needs an independent prediction.
+S74 tests a distinct direct-route model on the first piece: clear one-based
+prime indices in the existing URL spiral, preserving all framing. Its first
+byte becomes a non-whitespace control, so it is not a direct route. No URL
+request or password was generated; do not repair the bytes to force a path.
 S51 tests a new cross-image prediction: the larger poster preserves the FE
 patch as one filled 75x75 rectangle, exactly three times the small image's
 25x25 bounds. The marked cell's inset interior is entirely FEFEFE. This rules
@@ -3161,3 +3165,35 @@ candidate requires verification without disclosing it.
   Next: this excludes only the stated direct-material layout, not every meaning
   of the two fragments. Do not swap fields, truncate material or add KDF guesses
   without a separate source constraint. No solution is confirmed.
+
+## 2026-12-03 16:50 EST: prime-index zeroing in the original URL spiral S74
+
+- Tested one direct-route prediction combining the attributed return-to-first-
+  piece hint (#1710) with the prime/zeroing statement (#8000). These do not
+  explicitly prescribe a shared operator; the new source object is justified
+  conditionally by the first-piece reference, not by varying an earlier failed
+  zeroing model. The original image and established reading order were retained.
+- Reproduced the baseline **gsmg.io/theseedisplanted** from the original 14x14
+  grid in its known down-first inward spiral, with blue/black=1 and yellow/
+  white=0. Then cleared one-based **prime logical cell indices**, without
+  removing bits or changing byte boundaries, direction or origin. Trial division
+  and an independent sieve agree on all **44 primes through 196**.
+- Only **20** prime positions originally contain one and change. The result is
+  **24 bytes**, SHA-256
+  `63c5fe151d6bba3bdb5b4db7118f90d73bae3f78ce55a738008b50971bde8ab4`,
+  with a **non-whitespace control as its first byte**, so it fails the direct
+  original-host route prediction. No derived URL was requested or repaired.
+  Seven-bit/UTF-8 validity is automatic when only clearing bits of ASCII;
+  preservation of the original four zero residual bits is also forced.
+- Reproducer `research/audit-grid-prime-zero.cjs`; source/generator/hint hashes,
+  baseline and prime-generator checks, counts and unchanged target fingerprints:
+  `research/grid-prime-zero-S74.json`. Derived bytes remain ignored under
+  `.gsmg-private/grid-prime-zero-S74/`. Sources:
+  [creator grid](https://gsmg.io/img/follow_the_white_rabbit.png), retrieved
+  2026-11-27, and [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, #1710/#8000. Verified caches reused without requests.
+- Zero passwords/AES decryptions/KDF operations or route GETs. Original worker
+  and inputs untouched, latest checkpoint 128,000. Next: do not change indexing,
+  reading direction or substitute route characters merely to restore the host
+  prefix. A different data/operator link needs independent source support.
+  No solution is confirmed.

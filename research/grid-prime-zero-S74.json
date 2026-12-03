@@ -1,0 +1,64 @@
+{
+  "id": "S74-2026-12-03",
+  "auditedAt": "2026-12-03T21:51:00.571Z",
+  "generatorSha256": "1d3d188153bdccd05ac2509f4baa2b1c47f294e4bbea7e34967c6bbb62db21c0",
+  "sources": {
+    "gridUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "gridRetrieved": "2026-11-27",
+    "gridImageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "gridArtifactSha256": "2dad4c87bc69571ab5eee06264f1cb29d66ad9a60b2f21a6769956adc8f0a11d",
+    "hintExportUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28; verified cache reused",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "hintRecords": [
+      {
+        "id": 1710,
+        "textSha256": "0499da8d2eb85062b529a71eb7ab305a4c8c87e830538b14d1f2b42953fb5c69"
+      },
+      {
+        "id": 8000,
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8"
+      }
+    ]
+  },
+  "hypothesis": "Combine the attributed return-to-first-piece and prime/zeroing leads: zero one-based prime cell positions in the already established URL spiral, then read another direct route.",
+  "model": "Original 14x14 grid, original down-first inward spiral and bit mapping. Clear the bits at prime logical indices; keep every bit position, direction, origin, byte framing and all other values. No deletion, offset or URL repair.",
+  "controls": {
+    "originalUrlExactlyReproduced": true,
+    "trialDivisionAndSieveAgree": true
+  },
+  "result": {
+    "totalBits": 196,
+    "primePositions": 44,
+    "originallyOneBits": 101,
+    "bitsActuallyChanged": 20,
+    "decodedBytes": 24,
+    "decodedSha256": "63c5fe151d6bba3bdb5b4db7118f90d73bae3f78ce55a738008b50971bde8ab4",
+    "residualBits": "0000",
+    "originalZeroResidualPreservedByClearing": true,
+    "firstByteNonWhitespaceControl": true,
+    "directOriginalHostRouteShape": false,
+    "asciiValidityForcedByBitClearingNotEvidenceOfText": true
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "urlRequests": 0,
+    "KDF": "Not applicable; one direct grid-route prediction",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The two hints do not explicitly specify this joint operator, bit-index object or order. Failure excludes only that precise direct-route reading. Other preprocessing would need independent evidence; no route substitutions, requests or hashed password variants were attempted, and derived bytes remain private."
+}
