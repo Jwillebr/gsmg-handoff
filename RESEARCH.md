@@ -94,6 +94,12 @@ Do not repeat that provenance search or optimize operands to fit an address.
 Return next to priority 1's DBBI/FAED structure, using the existing S2-S6
 artifacts to choose a new encoding constraint. H/X/Y and the sequence's
 downstream role remain unresolved; no complete tuple is established.
+S78 checks issue #106's claim that the hash-delimited table was creator-
+confirmed unused. The two quoted February 2021 statements match export #5789,
+a solver summary from a different account; no direct creator-account match
+or explicit creator reply to it appears in the export. This does not settle
+the table's role or exclude missing evidence. Do not discard it as an author-
+confirmed red herring on this source alone, or assign its unresolved operands.
 S55 reproduces issue #103's specific XOR/MD5 and 103x103/base38 construction,
 including its four signed tail numbers, but this does not solve the riddles
 independently. Seven discarded bits are not all zero; 68 bytes is the maximum
@@ -3324,3 +3330,43 @@ candidate requires verification without disclosing it.
   Next: a tail-field interpretation needs a source-supported encoding rule or
   independent prediction, not the suffix-only frequency. Do not repeat these
   completed null families. No solution is confirmed.
+
+## 2026-12-03 20:53 EST: checking the table-dismissal attribution in issue #106 S78
+
+- Tested a concrete new provenance claim encountered while consulting the
+  repository's recently updated public discussions. [Issue #106](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/106)
+  labels two February 2021 statements as author-confirmed and infers that the
+  hash-delimited X2SH table is not part of the solution. Neither the label nor
+  that inference was adopted without checking original records.
+- Scanned all **61,798** records of the verified public Telegram export for
+  both statements, normalizing punctuation/spacing but preserving hash marks.
+  Both match only **#5789**, which explicitly starts with a summary label and
+  is from **user750026879**, distinct from the creator-attributed
+  **user9815232**. The summary has no explicit reply target. Its only explicit
+  reply in this export, **#5793**, is also from another account and asks about
+  Salphaseion; there is no explicit creator endorsement of the summary.
+- Unix timestamps place #5789 creation at **2021-02-13 04:43:22 UTC** and its
+  edit at **2021-02-13 13:24:12 UTC**. The export's unzoned display string shows
+  February 12 for creation; these are not interchangeable timestamps. Neither
+  timestamp makes the sender the creator or authenticates the summary's claims.
+- The direct-creator-statement hypothesis therefore fails for these available
+  records. The summary may accurately describe solver progress, or rely on
+  material not retained here. The claimed screenshot corpus is not supplied
+  in the issue body; missing/deleted or off-platform evidence is not ruled out.
+  The brief hash notation also does not itself spell out the complete table.
+  This is insufficient evidence to mark that table creator-confirmed irrelevant,
+  and equally does not prove it relevant or validate any proposed X/H/Y values.
+- Reproducer `research/audit-table-red-herring-attribution.cjs`; export/claim/
+  generator hashes, matching record identifiers, account comparison, explicit
+  reply audit, UTC dates and unchanged target fingerprints:
+  `research/table-red-herring-attribution-S78.json`. Issue/comments retrieved
+  **2026-12-04 UTC** (December 3 EST) through read-only GitHub calls and cached
+  privately. [Export source](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28, reused by verified hash. No external code executed or
+  external messages sent. Broad sweep and solution claims in other issues
+  were not treated as completed tests or evidence of a solution.
+- Zero passwords, AES decryptions or KDF operations. Original worker and inputs
+  unchanged, checkpoint 128,000. Next: retain S16-S19's unresolved table role;
+  require a specific attributed primary record/image before dismissing it or
+  selecting numeric operands. Do not repeat this attribution check unchanged.
+  No solution is confirmed.

@@ -1,0 +1,71 @@
+{
+  "id": "S78-2026-12-03",
+  "auditedAt": "2026-12-04T01:52:57.217Z",
+  "generatorSha256": "50fb340e384770556912d0d5479e6536b5e932c789899d7b3cd349ccedbd5860",
+  "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "claimCacheSha256": "338ca9de7a90dc252ee3e94e6d26490b4f1603fb125d97656ceca3261e7b060a",
+  "sources": {
+    "claim": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/106",
+    "claimRetrievedAt": "2026-12-04T01:52:24.635Z",
+    "export": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28; verified cache reused"
+  },
+  "hypothesis": "The two February 2021 statements labeled author-confirmed in issue #106 are direct creator-account statements in the available export.",
+  "method": "Full-export phrase match after removing punctuation/whitespace and lowercasing, preserving #; inspect matching record, sender ids, edits and explicit reply links. No inferred adjacency endorsement.",
+  "messagesScanned": 61798,
+  "creatorAttributedAccount": "user9815232",
+  "phraseMatches": [
+    {
+      "meaning": "hash-delimited object was not used",
+      "ids": [
+        5789
+      ],
+      "creatorAccountMatches": 0
+    },
+    {
+      "meaning": "second way from start not found/shared",
+      "ids": [
+        5789
+      ],
+      "creatorAccountMatches": 0
+    }
+  ],
+  "matchingRecord": {
+    "id": 5789,
+    "fromId": "user750026879",
+    "startsWithSummaryLabel": true,
+    "createdUtc": "2021-02-13T04:43:22.000Z",
+    "editedUtc": "2021-02-13T13:24:12.000Z",
+    "explicitReplyTarget": null,
+    "textSha256": "fbfc8414405fb0e478ec05ea5f31a15de91238925f1e3e800485780fe59674e5"
+  },
+  "explicitReplies": [
+    {
+      "id": 5793,
+      "fromId": "user274980096",
+      "isCreatorAttributedAccount": false
+    }
+  ],
+  "result": "The text matches a solver summary, not the creator-attributed account. No creator-account match or explicit creator reply to that summary appears in this export. It cannot by itself establish that the table is a creator-confirmed red herring.",
+  "limits": "Account attribution is not cryptographic identity proof. Missing/deleted messages, off-platform statements and the unavailable claimed screenshot corpus are not ruled out. A solver summary can be accurate, but is not a direct creator instruction; this audit does not prove the table relevant or irrelevant.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "not applicable; provenance check only",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Keep X/H/Y and the table role unresolved under S16-S19. Require an actual attributed primary record/image before removing the table or applying its numbers; do not repeat the unsupported solver-summary attribution as creator confirmation."
+}
