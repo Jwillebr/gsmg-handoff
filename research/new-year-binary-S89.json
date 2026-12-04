@@ -1,0 +1,70 @@
+{
+  "id": "S89-2026-12-04",
+  "auditedAt": "2026-12-04T13:09:09.265Z",
+  "generatorSha256": "74fa7e3c1b55daba2ac68103ce3acd320a0fb5c3c3800b4a755330470242d194",
+  "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "source": {
+    "url": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrieved": "2026-11-28; verified cache reused",
+    "record": 53342,
+    "creatorAttributedAccount": "user9815232",
+    "createdUtc": "2026-01-01T03:20:03.000Z",
+    "editedUtc": "2026-01-01T03:22:22.000Z",
+    "textSha256": "0ce2b9d0413961b6c41b57dcd52931b52b77aad3071251e79dedce8bf8025f22"
+  },
+  "hypothesis": "The later tiny-hint binary record might carry an additional unencoded formatting/Unicode channel or require the same whole-bitstream reversal as #8446.",
+  "representation": {
+    "groups": 77,
+    "bits": 616,
+    "decodedBytes": 77,
+    "decodedSha256": "da3ac62d1e72bee90936031b15435f2567b1e5bb8ca1313d6e57dabb67cf4bf5",
+    "exactCanonicalEightBitAsciiReencoding": true,
+    "sourceWhitespace": "one U+0020 between each 8-bit group; none at either end",
+    "unencodedUnicodeOrZeroWidthCharactersPresent": false,
+    "plainEntityExactlyDuplicatesSource": true,
+    "directSourceOrderGivesPrintableAscii": true,
+    "decodedTextContainsSpaces": true,
+    "wholeBitstreamReversalContainsNonAscii": true,
+    "quotedLabel": "tiny hint",
+    "terminalEncodedCharacters": "<3.",
+    "terminalByteHex": "3c332e"
+  },
+  "corroboration": {
+    "directSolverTranscriptRecord": 53345,
+    "normalizedFullTranscriptMatches": true,
+    "cyberchefLinkRecord": 62319,
+    "linkedInputExactlyEqualsSource": true,
+    "externalLinkExecuted": false,
+    "creatorReplies": [],
+    "directReplyIds": [
+      53344,
+      53345,
+      53353,
+      53380,
+      62319,
+      65813
+    ]
+  },
+  "result": "This is canonical source-order ASCII with encoded word spaces and a literal less-than/three emoticon. No extra unencoded formatting or Unicode payload exists in the exported text. It differs from #8446 and supplies no explicit target/indexing/cryptographic operation merely by saying tiny hint.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; exact source-message representation audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The semantic meaning of the quoted label/emoticon remains unresolved. Canonical exported text does not prove original Telegram transport bytes or exclude a clue in ordinary wording. Reactions are other users metadata and are not treated as creator instructions. The normalized transcript does not authenticate authorship or original edit history.",
+  "next": "Keep any new interpretation tied to this exact decoded form; do not infer an instruction to use numbers below three, declare a first-hint referent by date, or turn the greeting into password variants."
+}

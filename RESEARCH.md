@@ -132,6 +132,11 @@ eight-byte mask produces the claimed envelope/salt from that span, explaining
 S69's literal absence. The mask is exactly the header-forcing value, a property
 constructible for any such span; format alone does not authenticate a layer.
 Do not promote it to a canonical target or start a nested-password sweep.
+S89 audits the distinct New Year record #53342: 77 canonical source-order ASCII
+bytes, encoded word spaces, quoted tiny-hint label and literal terminal <3.
+There is no extra unencoded Unicode/spacing channel; #8446's reversal is not
+needed. The exact tiny-hint semantics remain unresolved; do not infer below-
+three indexing or hash greeting/date variants without a separate instruction.
 The #8446 binary hint is an unspaced 161-character string,
 not seven explicit fields; do not present a seven-key/XOR recipe as its text.
 S48 checks the separate door tuple {1},{4},{21}: it matches its April 1, 2021
@@ -3810,3 +3815,40 @@ candidate requires verification without disclosing it.
   128,000. Next: do not change key phase, reverse a field or alter the modulus
   merely to improve readability. Another relation needs a source constraint.
   No solution is confirmed and no user action is required.
+
+## 2026-12-04 08:08 EST: exact New Year tiny-hint representation S89
+
+- Audited a distinct creator-attributed binary record, **#53342**, which labels
+  a tiny hint within a New Year greeting. Tested whether it carries a separate
+  unencoded formatting/Unicode channel, or needs the whole-bitstream reversal
+  used for #8446. This is a different source record, not a re-decode of #8446.
+- The exact exported text is **77 eight-bit groups / 616 bits**, separated by
+  single ASCII spaces with no leading/trailing whitespace or other characters.
+  Direct source-order ASCII gives **77 printable bytes**, including encoded
+  word spaces; canonical binary re-encoding restores the entire source exactly.
+  Its sole plain-text entity duplicates the text, with no hidden entity payload.
+  Whole-bitstream reversal instead introduces non-ASCII values.
+- The decoded quoted label is **tiny hint**, and the final encoded characters
+  are literally **<3.**, hex **3c332e**, rather than an external Unicode heart.
+  There is no extra unencoded zero-width/Unicode/spacing channel in this text.
+  That does not settle whether the ordinary wording or emoticon has another
+  intended meaning, and does not prescribe indexing by numbers below three.
+- Solver **#53345** explicitly replies to the binary record with a full
+  normalized matching transcript. A later direct reply **#62319** links a
+  CyberChef input whose decoded Base64 exactly equals the source binary text;
+  verified that input locally without opening/executing the recipe. All six
+  explicit replies are from other accounts; none is a creator clarification.
+  Their interpretation and reaction metadata are not creator instructions.
+- UTC creation is **2026-01-01 03:20:03**, edited **03:22:22**; the export display
+  date is December 31. The later edit is retained and no first-hint referent is
+  chosen by chronology. Full decoded greeting remains ignored locally.
+- Reproducer `research/audit-new-year-binary.cjs`; export/source/generator/
+  decoded-text hashes, exact format checks, date/reply metadata, round-trip and
+  transcript/link-input comparisons, plus unchanged AES fingerprints:
+  `research/new-year-binary-S89.json`. Source [public export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28 and reused by verified hash. No network or external code.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: use the exact source form for any future
+  hypothesis; do not generate greeting/date/emoticon password variants or
+  assign an indexing rule without an independent source constraint. No solution
+  is confirmed and no user action is required.
