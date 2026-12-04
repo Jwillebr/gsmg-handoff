@@ -1,0 +1,192 @@
+{
+  "id": "S80-2026-12-03",
+  "auditedAt": "2026-12-04T03:53:44.013Z",
+  "generatorSha256": "16603925f95474e3f7c344a639db9d899f1ec41010d6bb7afa9d4ba463ba02b3",
+  "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "claimCacheSha256": "338ca9de7a90dc252ee3e94e6d26490b4f1603fb125d97656ceca3261e7b060a",
+  "sources": {
+    "claim": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/106",
+    "claimRetrievedAt": "2026-12-04T01:52:24.635Z",
+    "export": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28; verified cache reused"
+  },
+  "hypothesis": "The cited May 2020 half-prize remark records someone opening the second door, causing the prize to be split.",
+  "sourceChecks": {
+    "creatorAttributedAccount": "user9815232",
+    "remarkId": 3923,
+    "containsNextBitcoinHalvingContext": true,
+    "containsConditionalWhoKnowsFutureDoorWording": true,
+    "nearbyUneditedHalvingGreetingId": 3903,
+    "uneditedExplicitRecurringPrizePolicyIds": [
+      5069,
+      8364
+    ],
+    "explicitReplyEdges": [
+      [
+        3902,
+        3901
+      ],
+      [
+        8361,
+        8360
+      ],
+      [
+        8364,
+        8361
+      ]
+    ],
+    "remarkIsEdited": true
+  },
+  "records": [
+    {
+      "id": 3901,
+      "fromId": "user633059140",
+      "createdUtc": "2020-05-11T19:25:59.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "d18316e7ef3c1fce3ab0dee08c024b98dd9e084f863b2dfb33e859287059300f"
+    },
+    {
+      "id": 3902,
+      "fromId": "user9815232",
+      "createdUtc": "2020-05-11T19:26:40.000Z",
+      "editedUtc": null,
+      "replyTo": 3901,
+      "textSha256": "60067d04a1ad73fe904a6ecc8f79de8481f6afcedafcee3e6505425e0ed4e3ee"
+    },
+    {
+      "id": 3903,
+      "fromId": "user9815232",
+      "createdUtc": "2020-05-11T19:26:51.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "cebc1905113e996bf3ff2e88971863332e26b85616fa5b3d5af09f8dddb12e1b"
+    },
+    {
+      "id": 3905,
+      "fromId": "user9815232",
+      "createdUtc": "2020-05-11T19:31:00.000Z",
+      "editedUtc": "2026-02-02T10:54:13.000Z",
+      "replyTo": null,
+      "textSha256": "0115085ef560bbaa1080b500a064b8711660b45aa561d295d8231872de6961cc"
+    },
+    {
+      "id": 3922,
+      "fromId": "user508751898",
+      "createdUtc": "2020-05-11T20:21:05.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "9a16aae7ebe5debf54b1cd8d15e5d8a82c69bd1833bd073751c3f9e9d2a74dfc"
+    },
+    {
+      "id": 3923,
+      "fromId": "user9815232",
+      "createdUtc": "2020-05-11T20:31:25.000Z",
+      "editedUtc": "2024-12-23T09:22:01.000Z",
+      "replyTo": null,
+      "textSha256": "1e1a99e1d849aceb4598874a6038de8039bfffd627a25d716195f31971cb9618"
+    },
+    {
+      "id": 3924,
+      "fromId": "user231061724",
+      "createdUtc": "2020-05-11T20:38:44.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "86dac595eaebfce4312f731858b830c432bb1c395342fbcabfd9fac1c660daa5"
+    },
+    {
+      "id": 5069,
+      "fromId": "user9815232",
+      "createdUtc": "2020-11-24T18:02:48.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "d8ed1570a1bf6bcc81741d8bb4a2399d04c1b34d55a7c7445d7b325c52009934"
+    },
+    {
+      "id": 5362,
+      "fromId": "user231061724",
+      "createdUtc": "2021-01-07T19:43:33.000Z",
+      "editedUtc": "2021-01-07T19:43:41.000Z",
+      "replyTo": null,
+      "textSha256": "6fe537759538fe82f5b5ea036e8a0c8df3c1eb69c1cc4facfbbe4c214ca2a9c0"
+    },
+    {
+      "id": 5363,
+      "fromId": "user995205606",
+      "createdUtc": "2021-01-07T19:55:55.000Z",
+      "editedUtc": null,
+      "replyTo": 5362,
+      "textSha256": "15043a1b9d9ad8ba74e65a6ddfc50a857277a0c2b02668a46311546e8b8e42e1"
+    },
+    {
+      "id": 5364,
+      "fromId": "user231061724",
+      "createdUtc": "2021-01-07T19:56:46.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "fee18e7d703d886e3a8fdef1225e11a014109c8b5c7204de272e0ce834c7ab45"
+    },
+    {
+      "id": 5365,
+      "fromId": "user9815232",
+      "createdUtc": "2021-01-07T19:57:32.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "eec1ffc704c6b60394cdabf9468fee6f6cc51f4b71a1b17430da9be0748b5296"
+    },
+    {
+      "id": 8360,
+      "fromId": "user9815232",
+      "createdUtc": "2023-01-12T11:15:46.000Z",
+      "editedUtc": "2024-11-12T12:06:06.000Z",
+      "replyTo": null,
+      "textSha256": "df4559dcfafd88d365657bee9513c23eb4a946fdfa9fed66e4e3b09bfb3ce3dd"
+    },
+    {
+      "id": 8361,
+      "fromId": "user231061724",
+      "createdUtc": "2023-01-12T11:38:21.000Z",
+      "editedUtc": "2026-04-18T08:30:02.000Z",
+      "replyTo": 8360,
+      "textSha256": "908b2f9f5b8c11b756d4ee2bef8da5aa65a61b83290fe4536c154c0268c2a78c"
+    },
+    {
+      "id": 8364,
+      "fromId": "user9815232",
+      "createdUtc": "2023-01-12T16:05:16.000Z",
+      "editedUtc": null,
+      "replyTo": 8361,
+      "textSha256": "1c0fe42d8908e151bfbfae62ca13213851df622ac6890306c17fdd9b39b47023"
+    },
+    {
+      "id": 8365,
+      "fromId": "user231061724",
+      "createdUtc": "2023-01-12T16:10:29.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "35cdbd0c0f106c4a14001b151e88c30de1e348f3057b8b0669d0ac63d6779eaf"
+    }
+  ],
+  "result": "The remark is attributed to the creator account, but is conditional speculation about what might follow a future door, embedded in a prize-halving discussion. It does not report a completed door opening or prescribe splitting cryptographic key material. Separate unedited creator records explicitly tie prize reductions to Bitcoin halvings.",
+  "limitations": "The door can still have a separate intended role. Prize-policy context does not rule out wordplay or additional prizes. Later edits prevent dating the exact current door wording solely by creation time. No blockchain event, live balance, private-key split scheme or actual door solution is verified here.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; contextual provenance audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Keep the second door unresolved. Do not use this remark as evidence that a solver passed it, or as a rule for two-component key reconstruction; require a reproducible gate or independently specified operation."
+}

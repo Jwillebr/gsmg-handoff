@@ -140,6 +140,12 @@ invokes April first. Do not use that tuple as numerical cipher operands.
 The later primes/zeroing message has no explicit link to that tuple; the
 2026 hidden-door remark replies to a social/laptop conversation. Neither
 provides a new numeric instruction for DBBI/FAED.
+S80 separately checks the May 2020 half-prize/second-door remark (#3923): its
+wording is speculative, within a prize-halving discussion, not a report that
+someone opened the door or a rule splitting private-key material. Unedited
+creator-account records #5069/#8364 explicitly describe recurring prize
+reductions at Bitcoin halvings. Retain the door as unresolved; this context
+does not exclude additional wordplay, but supplies no cryptographic operator.
 S49 traces the explicit yin-yang milestone remarks: the 2025 attributed
 not-yet-reached assessment follows the 2022 cover acknowledgment. Recognizing
 that cover alone does not establish a solved yin-yang layer. Same-day/two-hour
@@ -3412,3 +3418,41 @@ candidate requires verification without disclosing it.
   for the existing hash-text instruction; do not repeat keyword/hash variants
   already covered or infer that the MP3 disturbances encode another layer.
   No solution is confirmed.
+
+## 2026-12-03 22:54 EST: half-prize context versus a claimed door event S80
+
+- Tested a stronger reading suggested by the abbreviated half-prize quotation
+  in [issue #106](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/106):
+  does that source record a completed second-door opening that triggers a
+  cryptographic split? This is a new claim check, separate from S78's sender
+  attribution audit of two February 2021 summary statements.
+- Located creator-attributed **#3923** and inspected **16** fixed contextual
+  records, including explicit reply links. #3923 discusses bitcoin's value at
+  the next halving and speculates about what one might find after opening a
+  second door. It does not report that anyone has already opened it, or give
+  a key-sharing operation. It has a later edit timestamp, so the exact present
+  wording cannot be dated solely from the original May 2020 creation time.
+- Monetary context is explicit: adjacent solver #3922 objects to removing part
+  of the prize; creator #3903 gives an unedited halving greeting. Separate
+  unedited creator-attributed records **#5069** and **#8364** state recurring
+  prize reductions at Bitcoin halvings. #8364 explicitly replies to #8361's
+  question about prize amounts, which itself replies to creator #8360. These
+  reply edges are checked; unrelated adjacency is not treated as endorsement.
+- Creator #3902 also explicitly acknowledges solver #3901's prize-half remark.
+  That preserves the primary source's wordplay context rather than assuming
+  every half reference is a key split. The available remarks do not settle
+  whether a further door, additional prize or second meaning exists; monetary
+  policy does not exclude such possibilities. They supply no reconstruction
+  rule for S68's already-tested component keys or any new numerical operands.
+- Reproducer `research/audit-half-prize-context.cjs`; exact export/claim/generator
+  hashes, 16 context identifiers/text hashes, sender attribution, edit/UTC dates,
+  reply edges and original target fingerprints:
+  `research/half-prize-context-S80.json`. Sources: the issue cached **2026-12-04
+  UTC** and [public Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  cached **2026-11-28**. Verified local copies reused without source refetches.
+  No current balance or blockchain event is inferred from these old records.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: keep the door unresolved and require a
+  reproduced gate or explicit operator before inferring a key split. Do not
+  repeat this context check or reinterpret the abbreviated quote as a recorded
+  solve event. No solution is confirmed.
