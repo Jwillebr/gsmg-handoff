@@ -208,6 +208,10 @@ expiry. The comment gives no numerical date; the named clip is omitted from
 the export and absent by exact filename from the checked complete archive tree.
 Do not guess a movie date or connect the adjacent Hope remark by inference.
 An identified copy of that specific scene is needed before a numerical test.
+S84 directly inspects a credited film-frame reproduction: its expiry field
+reads 11 SEP/SEP 01. This supplies a visible date in that reproduction, but
+does not recover or identify the exact omitted Telegram animation, authenticate
+a puzzle operand, or provide an operation. Do not start date-format guesses.
 
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
@@ -3594,3 +3598,38 @@ candidate requires verification without disclosing it.
   Next: only a specifically identified source scene/date would justify a new
   numerical test. Do not guess dates, infer an unsupported Hope reply, or run
   film-quote sweeps. No solution is confirmed and no user action is required.
+
+## 2026-12-04 02:52 EST: visible passport date in a film-frame reproduction S84
+
+- Followed S83's specific source gap with one bounded visual check: is the
+  referenced kind of passport date actually legible in an available film
+  image, rather than only a remembered movie fact? Discovery results led to
+  [Euronews' April 8, 2024 article](https://www.euronews.com/2024/04/08/the-matrix-25-years-on-and-a-new-viral-conspiracy-emerges)
+  and its [credited frame reproduction](https://static.euronews.com/articles/stories/08/35/93/32/808x454_cmsv2_65fc7d40-a0ab-53eb-953d-5a6776a5ff68-8359332.jpg).
+  Retrieved both on **2026-12-04 UTC**. The publisher credits the frame to
+  Warner Bros./YouTube; this is not a new capture from a rights-holder video.
+- Viewed the unchanged **808x454 JPEG**, **45,336 bytes**, SHA-256
+  `fb4893121e365be6a70b8e3cb68b0168932ec4b9ee937b6fc3d328a084f69222`.
+  Its printed expiry field is clearly **11 SEP/SEP 01**; the separate issue
+  field reads **12 SEP/SEP 91**. The September 11, 2001 interpretation fits
+  those two-digit years and film context, but the expiry field itself does not
+  print a four-digit year. The expected date was already known from discovery
+  results, so this was visual verification rather than a blind reading.
+- This supplies concrete numerical content in the reproduced film frame.
+  It does **not** recover the specific 13-second animation in Telegram #8515,
+  prove that animation contains this frame, or show that the creator's social
+  remark #8516 prescribes a puzzle operand. An image credited by a secondary
+  host is not independent authentication against the complete original film.
+  No claim about a real-world prediction or conspiracy is drawn from the prop.
+- Reproducer `research/audit-passport-film-frame.cjs`; frame/article/prior-audit/
+  generator hashes, exact visual transcription, unresolved source-link flags
+  and original AES fingerprints: `research/passport-film-frame-S84.json`.
+  Cached article and image stay ignored in `.gsmg-private/passport-S84/`.
+  The replay verifies hashes and the article's frame/attribution linkage; the
+  visual observation is documented explicitly and is not represented as OCR.
+- Zero passwords, AES decryptions or KDF operations. No date-format, number,
+  hash or quote candidates generated. Original worker/inputs unchanged, latest
+  checkpoint 128,000. Next: an explicit media/source link and a source-supported
+  date-to-operation rule are still required before using this date. Do not
+  repeat the frame check, infer a Hope reply, or launch date/quote sweeps.
+  No solution is confirmed and no user action is required.
