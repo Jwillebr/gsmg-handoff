@@ -1,0 +1,118 @@
+{
+  "id": "S91-2026-12-04",
+  "auditedAt": "2026-12-04T15:10:18.500Z",
+  "generatorSha256": "4570e707d428b5cbb04eff1739cfd7bcb1c763b31be03650ffeaad30ddbce3c3",
+  "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "sourceDerivationArtifactSha256": "3d1d31e72ea5555d0cedcf67923c39c84a7cd7cc30254318842d09ad4f6581d5",
+  "lectureSha256": "058e885d30d296f174f2b4b2f638f3ca197c50d7eb16aa3856fa99547f7d182e",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cache reused",
+    "proposedInterpretation": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-13_dbbi_accounting/REPORT.md",
+    "proposalRetrieved": "2026-12-04 UTC",
+    "lecture": "https://jaydaigle.net/assets/courses/2021-spring/4981/2020-01-28_6-hill-cipher.pdf",
+    "lectureRetrieved": "2026-12-02; verified cache reused"
+  },
+  "hypothesis": "Treat the eight letters after the conditional HILL prefix as two four-letter known-plaintext/ciphertext fields for a 2x2 Hill key; the key should be reversible and able to encrypt all complete FAED digraphs.",
+  "scope": "A=0 modulo 26, consecutive digraph column vectors. Both natural example directions only; no field permutations, affine shifts, alternate moduli or source edits.",
+  "checks": {
+    "plantedInvertibleKeyRecovered": true,
+    "heldOutFixturePairAndMutationChecked": true,
+    "completeRowEnumerationMatchesIndependentMod2Mod13Crt": true
+  },
+  "results": [
+    {
+      "direction": "written-order",
+      "plaintextFieldSha256": "654cd8e073e0fb47e7a744c4a79e1d2d8ef0db94771966e241b6561af1b19b65",
+      "ciphertextFieldSha256": "45aae3c3bf6166cce17751f96d8cec58fd25d1953f8902a30c9ec33b533515fc",
+      "rowSolutionCounts": [
+        2,
+        2
+      ],
+      "compatibleMatrices": 4,
+      "invertibleMatrices": 0,
+      "matricesRepresentingAllFaedPairs": 0,
+      "models": [
+        {
+          "matrixSha256": "a21a69ce7742052f600196448efbbe423020dd3f8e976b96d37b78f5205a9bc0",
+          "determinantMod26": 2,
+          "determinantGcd26": 2,
+          "invertibleModulo26": false,
+          "representableCipherPairs": 338,
+          "sourceCipherPairs": 285,
+          "impossibleSourcePairs": 116,
+          "firstImpossiblePairIndex": 1,
+          "fullImageAndIndependentParityObstructionsAgree": true
+        },
+        {
+          "matrixSha256": "785fd531649ed44accc64263d3bf1c8d29d9ce42842654acaee6d6d0c0ba61f1",
+          "determinantMod26": 2,
+          "determinantGcd26": 2,
+          "invertibleModulo26": false,
+          "representableCipherPairs": 338,
+          "sourceCipherPairs": 285,
+          "impossibleSourcePairs": 135,
+          "firstImpossiblePairIndex": 0,
+          "fullImageAndIndependentParityObstructionsAgree": true
+        },
+        {
+          "matrixSha256": "1d9194b457b0f8bcde710ace7052dd08eb207fc7709e8bad504ac1f14d774cdc",
+          "determinantMod26": 2,
+          "determinantGcd26": 2,
+          "invertibleModulo26": false,
+          "representableCipherPairs": 169,
+          "sourceCipherPairs": 285,
+          "impossibleSourcePairs": 174,
+          "firstImpossiblePairIndex": 0,
+          "fullImageAndIndependentParityObstructionsAgree": true
+        },
+        {
+          "matrixSha256": "01126c307470556643038651e897411d3ac6f848a7ba4e07ce1d5bcc324b9bd7",
+          "determinantMod26": 2,
+          "determinantGcd26": 2,
+          "invertibleModulo26": false,
+          "representableCipherPairs": 338,
+          "sourceCipherPairs": 285,
+          "impossibleSourcePairs": 97,
+          "firstImpossiblePairIndex": 0,
+          "fullImageAndIndependentParityObstructionsAgree": true
+        }
+      ]
+    },
+    {
+      "direction": "reverse-example",
+      "plaintextFieldSha256": "45aae3c3bf6166cce17751f96d8cec58fd25d1953f8902a30c9ec33b533515fc",
+      "ciphertextFieldSha256": "654cd8e073e0fb47e7a744c4a79e1d2d8ef0db94771966e241b6561af1b19b65",
+      "rowSolutionCounts": [
+        0,
+        4
+      ],
+      "compatibleMatrices": 0,
+      "invertibleMatrices": 0,
+      "matricesRepresentingAllFaedPairs": 0,
+      "models": []
+    }
+  ],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; exact linear constraints and representable images",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The HILL-name margin and worked-example interpretation remain conditional. A forced example match is not authentication. This rejects only the stated two-field 2x2/mod26 model; no full FAED plaintext is generated or selected by readability.",
+  "next": "Do not repair fields, append the already-used e or change conventions to make the worked example invertible. A different key interpretation needs an independent source rule."
+}

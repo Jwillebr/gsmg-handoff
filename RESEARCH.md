@@ -270,6 +270,12 @@ sweeps from this context alone.
    the final e in column 12's sum 42. Reserving it changes Q to L; it is not
    leftover material. Changing the known prime-73 sign mismatch to the poster
    value changes the leading H to X. Neither reuse nor sign repair is implied.
+   S91 tests the eight-letter remainder as two four-letter worked-example
+   fields for a standard 2x2 Hill key, A=0 modulo 26. Written order admits
+   four keys, all singular and each unable to represent the complete FAED;
+   reverse direction admits none. Full enumeration and mod2/mod13 constraints
+   agree. Do not append an extra e, shuffle fields or change conventions to
+   repair this failed interpretation.
    S59 audits the signed-sum equality without changing source values: 1,948
    of 245,157 sign assignments with the 84-cell parse's seven positive markers
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
@@ -3896,4 +3902,46 @@ candidate requires verification without disclosing it.
   Hill interpretation remain conditional. Do not append e as unused material
   or repair a sign silently; a key interpretation needs a source-supported
   operation and a complete authenticated result. No solution is confirmed
+  and no user action is required.
+
+## 2026-12-04 10:10 EST: two-field Hill worked-example constraint S91
+
+- Tested one new interpretation of S90's complete twelve-letter conditional
+  margin: treat its **HILL** prefix as an algorithm label and the remaining
+  **eight letters** as two four-letter known-plaintext/ciphertext fields for
+  a **2x2 Hill** key. This avoids appending the already-used final e or assuming
+  either four-letter field is itself an invertible key. The underlying margin
+  and worked-example reading remain hypotheses, not creator instructions.
+- Fixed **A=0**, **modulo 26**, consecutive digraphs as column vectors. Tested
+  both natural example directions, with no field permutation, extra character,
+  affine shift or alternative modulus. Exhaustively enumerated all 26x26 row
+  coefficients and independently solved the same constraints by CRT modulo
+  **2** and **13**; the complete row solution sets agree.
+- Written order has **two solutions per key row**, hence **four matrices**.
+  All have determinant **2 modulo 26**, gcd **2**, so none is invertible.
+  Reversed example direction has **zero matrices**: its parity constraints are
+  inconsistent. Merely finding matrices fitting a noticed example would not
+  authenticate them even if they had been invertible.
+- Checked whether singular keys could nevertheless produce the actual full
+  FAED ciphertext, rather than rejecting them solely by invertibility. Their
+  exact images over all **676 plaintext digraphs** exclude respectively
+  **116, 135, 174 and 97** of the source's **285** ciphertext pairs. Independent
+  parity-image constraints identify exactly the same impossible positions.
+  Thus none can represent the complete FAED under this model, even allowing
+  a many-to-one map. No partial plaintext or forced readable fragment is used.
+- A planted invertible example recovers its known key; a held-out pair agrees
+  and a one-value mutation fails the check. Reproducer
+  `research/audit-hill-example-pairs.cjs`; source/derivation/generator/reference
+  hashes, exact conventions, both row solution counts, matrix fingerprints,
+  determinants, image sizes, impossible-pair counts and AES fingerprints:
+  `research/hill-example-pairs-S91.json`. Candidate matrices and detailed failed
+  positions remain ignored under `.gsmg-private/hill-example-S91/`.
+- Sources: [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; [community interpretation report](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-13_dbbi_accounting/REPORT.md),
+  retrieved 2026-12-04; [instructor Hill notes](https://jaydaigle.net/assets/courses/2021-spring/4981/2020-01-28_6-hill-cipher.pdf),
+  retrieved 2026-12-02. Verified caches and S90's rendering hash reused.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: do not shuffle fields, append e or alter
+  conventions to manufacture an invertible worked example. A different key
+  interpretation requires an independent source rule. No solution is confirmed
   and no user action is required.
