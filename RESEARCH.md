@@ -374,6 +374,12 @@ sweeps from this context alone.
    (61/60 digits). No full field reconstructs. Copying markers was only a
    favorable necessary-condition test, not a claim to predict their signs.
    Do not pad, truncate or offset these margins to repair the length failure.
+   S87 completes the same proposal's separately declared whole-decimal-integer
+   byte branch, motivated by the page's solved codec. Its 237 bytes have four
+   exact rectangles and 32 ordered margin models; none matches 60/61 digits.
+   Node and Python independently agree on the integer-byte conversion. Both
+   declared forward-margin representations are now checked; do not add codecs
+   merely to force an ordinary DBBI payload.
    S34/L12 tests matrixsumlist as acting on the following FAED run: all exact
    factor rectangles, both sum axes, direct printable ASCII only. Five such
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
@@ -3723,3 +3729,41 @@ candidate requires verification without disclosing it.
   unchanged, checkpoint 128,000. Next: do not repair the failed length condition
   with padding, truncation, moduli or offsets; another construction requires an
   additional source constraint. No solution is confirmed or user action needed.
+
+## 2026-12-04 06:01 EST: declared integer-byte branch of forward margins S87
+
+- Completed the other representation explicitly declared in the community
+  forward-validation manifest already consulted before S86: apply the page's
+  independently solved decimal-integer codec to full FAED, then compute matrix
+  margins. This supplies a separate source constraint rather than padding or
+  truncating S86's failed raw-digit sums. No archive code was executed.
+- Fixed transformation: **a-i=1..9**, all **570** digits as one unsigned decimal
+  integer, then its minimal big-endian bytes. Result: **237 bytes**, SHA-256
+  **7f14db2d90301b8e1d16ff014ad3e84ba75350ef828ad9b8a8a26b1e69302de9**.
+  Node BigInt/hex conversion and an independent Python int/to_bytes conversion
+  agree byte-for-byte; the known page word codec and an elementary byte fixture
+  also pass. No output text interpretation or password is attempted.
+- Enumerated the **four** exact factor rectangles of 237 bytes, source-order
+  row-major, rows/columns/both orders and whole-list forward/reverse, with
+  unpadded decimal serialization. The **32 ordered models** give **23 distinct
+  lists**. Across both DBBI ordinary-payload targets, **64 comparisons** yield
+  **zero matching lengths** (60 or 61 digits) and zero complete payload matches.
+  No marker insertion can repair a wrong ordinary-payload length under this rule.
+- Together S86 and S87 cover both declared representations for these fixed
+  margin rules: **160 ordered models / 320 full-payload comparisons**, all
+  failing before AES. This is not an exclusion of other encodings, selected
+  margins, moduli or differently arranged inputs; those require new evidence.
+- Reproducer `research/audit-faed-byte-margins.cjs`; source/generator/proposal/
+  parser/prior-audit hashes, exact byte conversion, independent checks, counts,
+  ordinary-payload hashes and original AES fingerprints:
+  `research/faed-byte-margins-S87.json`. Derived bytes/comparison details remain
+  ignored under `.gsmg-private/faed-byte-margins-S87/`. Sources:
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27 and reused by verified hash, and
+  [community manifest](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-14_dbbi_forward_validation/manifest.json),
+  retrieved 2026-12-04 and reused from the cache saved for S86.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: do not add codecs, offsets, padding or
+  trimmed margins merely to force the DBBI length. Both declared branches are
+  complete; another forward model needs an independent source constraint.
+  No solution is confirmed and no user action is required.

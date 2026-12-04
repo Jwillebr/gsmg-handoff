@@ -1,0 +1,67 @@
+{
+  "id": "S87-2026-12-04",
+  "auditedAt": "2026-12-04T11:01:02.207Z",
+  "generatorSha256": "c935b49805fc50629803f7ef154b963358f1cd4641a94a6f0dab8c8637ddcf9a",
+  "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "parserArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+  "proposalManifestSha256": "abf47e07427a7a75d808f61100f078e2f06d17178822abe886f0c50d2bc015f5",
+  "earlierRawDigitAuditSha256": "4b8209a9faebc049fe6d6b2ece38c7b8da5ad581adc7532230b60321751aa81f",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cache reused",
+    "proposal": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-14_dbbi_forward_validation/manifest.json",
+    "proposalRetrieved": "2026-12-04 UTC; cached declared second branch"
+  },
+  "hypothesis": "Apply the already-solved page decimal-integer codec to full FAED, then matrixsumlist; complete decimal margins should reproduce one ordinary DBBI payload if this forward-generation branch is correct.",
+  "model": "a-i=1..9 decimal digits -> one unsigned integer -> minimal big-endian bytes; every exact row-major rectangle; row/column/both margin orders and whole-list reverse; unpadded decimal serialization. No text conversion, byte truncation, selected margins or modulus.",
+  "representation": {
+    "decimalDigits": 570,
+    "bytes": 237,
+    "byteSha256": "7f14db2d90301b8e1d16ff014ad3e84ba75350ef828ad9b8a8a26b1e69302de9",
+    "knownWordFixturePassed": true,
+    "independentPythonIntegerByteMatch": true
+  },
+  "counts": {
+    "rectangles": 4,
+    "orderedModels": 32,
+    "distinctSerializedLists": 23,
+    "targetPayloads": [
+      {
+        "cells": 84,
+        "digits": 61,
+        "sha256": "2c867055865d925338cdaa21741490158c4a39c71e07afee58f4fe0073f9b65f"
+      },
+      {
+        "cells": 83,
+        "digits": 60,
+        "sha256": "6087fbd65fc3273a456248fdc62465a2805373e277679a62c3168ecc01a15990"
+      }
+    ],
+    "matchingLengthComparisons": 0,
+    "completePayloadMatches": 0
+  },
+  "matchingLengthModels": [],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; source-codec forward reconstruction test",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "This second representation was declared in the consulted community manifest before S86, and the codec is independently known from the page; it is not a padding repair of S86. A payload equality would still need independent marker generation and authentication. No archive code executed or unknown plaintext interpreted.",
+  "next": "Together with S86 this covers both explicitly declared representations for these fixed margin rules. Do not add codecs or alter margins merely to force the DBBI length."
+}
