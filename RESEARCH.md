@@ -259,6 +259,11 @@ sweeps from this context alone.
    This is an exploratory numerical concordance, not a literal count mandate
    or a reason to test the counts as passwords. The two parses differ only
    in the final source be: one marker, versus b at cell 83 and e at cell 84.
+   S93 checks the screenplay provenance: 23/16/7 were already the original
+   film's selection counts; the rewrite replaces category nouns and adds
+   qualifiers. The prime word also predates the puzzle. These facts do not
+   negate the DBBI concordance, but prevent treating the numbers as newly
+   introduced or self-sufficient inventory/layout instructions.
    S82/L18 tests one explicit conditional use of seven with matrixsumlist:
    signed 84-cell DBBI as seven rows of 12, row sums concatenated in signed
    decimal, then one SHA256 hexadecimal password. The one new candidate fails
@@ -3987,3 +3992,43 @@ candidate requires verification without disclosing it.
   require a complete, independently authenticated operation; do not mine sign
   assignments for a preferred rendering or quote a four-independent-letter
   probability. No solution is confirmed and no user action is required.
+
+## 2026-12-04 12:08 EST: screenplay provenance of the 23/16/7 tuple S93
+
+- Tested a new provenance question behind S81's numerical concordance: were
+  those three numerals introduced for the puzzle, or inherited from its source
+  speech? Retrieved the [Matrix Reloaded screenplay scan](https://www.horrorlair.com/movies/scripts/matrixreloaded.pdf)
+  on **2026-12-04 UTC**, SHA-256
+  **713d1a593b8025b8a746059b8effe24e5b05f2ea785424b71c328e0468238d07**.
+  Its cover declares **October 27, 2001**; that is documentary metadata on a
+  third-party-hosted scan, not an independently authenticated timestamp.
+- The PDF has **142 pages** and no extractable page text in the pypdf check.
+  Used the PDF skill's Poppler rendering workflow and directly inspected the
+  cover plus **PDF page 128 / printed page 121**. The selection paragraph
+  visibly contains the numerals **23/16/7**, describing people and the female/
+  male subdivision. Those values are already present before the puzzle rewrite.
+- Compared that one paragraph with S21's hash-verified authenticated rewrite.
+  The numerals and order are unchanged; the creator replaces the three category
+  nouns with ciphers/encryptions/intertwined passwords and adds the over/and-or
+  qualifiers. The word prime is also already in the screenplay; the following
+  noun changes from program to basics. No whole-screenplay diff, new quote
+  password or reinterpretation of unrelated scenes was attempted.
+- The measured DBBI 23/16/7 match remains real. Inheritance does not prove it
+  accidental: the puzzle could be designed to echo the film. It does show why
+  the numbers cannot by themselves be cited as three newly introduced counts,
+  an exact current-puzzle inventory, seven mandatory recovered passwords, or
+  a prescribed matrix shape. The changed nouns/qualifiers need their own bridge.
+  Corrected the handoff's unsupported two-answer combination inference.
+- Reproducer `research/audit-architect-numeral-provenance.cjs`; exact PDF/page/
+  cover/rewrite/generator hashes, page numbering, manual-inspection method,
+  comparison fields and unchanged AES fingerprints:
+  `research/architect-numeral-provenance-S93.json`. The script binds the manual
+  readings to those exact captured bytes and does not claim automatic OCR.
+  PDF/renders remain ignored under `.gsmg-private/architect-provenance-S93/`.
+  Rewrite source: [upstream stage](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved 2026-11-28 and reproduced in S21. Verified local cache reused.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: separate inherited numerals from adapted
+  wording and require an independent source rule before a new layout/count
+  hypothesis. This does not identify which screenplay copy the author used.
+  No solution is confirmed and no user action is required.
