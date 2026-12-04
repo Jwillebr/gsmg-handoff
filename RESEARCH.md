@@ -229,6 +229,13 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    into matrixsumlist. The grammar permits a short extension, so it does not
    independently identify the precise 91-symbol endpoint. A missing-marker
    repair needs an independently specified source object or operator.
+   S81 compares the authenticated Architect numerals 23/16/7 with the two
+   complete DBBI parses. Only the 84-cell parse has 23 prime markers, 16 b
+   and 7 be; the 83-cell alternative has 23/15/8. However, the source says
+   over twenty-three and and/or, and never maps its categories to markers.
+   This is an exploratory numerical concordance, not a literal count mandate
+   or a reason to test the counts as passwords. The two parses differ only
+   in the final source be: one marker, versus b at cell 83 and e at cell 84.
    S59 audits the signed-sum equality without changing source values: 1,948
    of 245,157 sign assignments with the 84-cell parse's seven positive markers
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
@@ -3456,3 +3463,43 @@ candidate requires verification without disclosing it.
   reproduced gate or explicit operator before inferring a key split. Do not
   repeat this context check or reinterpret the abbreviated quote as a recorded
   solve event. No solution is confirmed.
+
+## 2026-12-03 23:52 EST: Architect numerals versus DBBI marker counts S81
+
+- Tested one new cross-source count prediction using authenticated source
+  text, without modifying the DBBI grammar or repeating its shuffle controls.
+  The previously reproduced Architect layer refers to **over twenty-three
+  ciphers, sixteen encryptions and/or seven intertwined passwords**, directly
+  after its prime-basics wording. Compared the numerals **23/16/7** with the
+  total and two category counts in S2's two complete prime-slot parses.
+- The **84-cell** parse has **23** prime markers, **16 b** and **7 be**, matching
+  that numeral tuple under the proposed total/b/be correspondence. The
+  **83-cell** alternative instead has **23/15/8**. Recomputed prime-slot counts
+  directly from the lossless token vectors and checked them against S2, with
+  both joined token streams exactly matching the verified source.
+- The alternatives share the first **82 logical cells**. All parsing ambiguity
+  is in the final source **be**: one be marker at cell 83, or b at cell 83
+  followed by ordinary e at cell 84. This makes the count distinction precise;
+  it is not a search over different earlier marker assignments.
+- The source's qualifiers matter: it says **over** twenty-three, and neither
+  parse has more than 23 prime markers. It also retains **and/or** and does not
+  explicitly identify ciphers/encryptions/passwords with all markers/b/be.
+  Therefore the numerical match is a real exploratory concordance, not a
+  literal creator-prescribed count rule, authenticated plaintext layer, or
+  seven recovered password values. No global significance is assigned to a
+  relation noticed after earlier exploration.
+- Reproducer `research/audit-architect-marker-counts.cjs`; source/generator/
+  prior-artifact hashes, exact phrase offset/hash, qualifier flags, both
+  recomputed count tuples, ambiguity description and unchanged AES fingerprints:
+  `research/architect-marker-counts-S81.json`. Sources:
+  [live upstream stage](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved 2026-11-28 and authenticated in S16/S21, and
+  [Salphaseion](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27. Verified caches reused; no solved AES gate rerun.
+- Zero passwords, AES decryptions or KDF operations. Derived historical text
+  remains private; only the relevant already-public clue is summarized here.
+  Worker and inputs unchanged, checkpoint 128,000. Next: a useful extension
+  needs an independently supported category-to-operation mapping or a target
+  decryption. Do not hash the count strings, remove the qualifiers, or treat
+  this as solving the missing grid marker and color mismatch. No solution is
+  confirmed.

@@ -1,0 +1,99 @@
+{
+  "id": "S81-2026-12-03",
+  "auditedAt": "2026-12-04T04:52:22.922Z",
+  "generatorSha256": "400a29b3c6a41dd4c36503780ca8104247ce38d232f971d45cd8e72f4a3752cb",
+  "sourcePageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "parseArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+  "architectArtifactSha256": "2e78af6572ee6436cc052476255d3ecfc552756f2d052a202993df5ed7d4e789",
+  "authenticatedArchitectPlaintextSha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241",
+  "sources": {
+    "upstream": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "upstreamRetrieved": "2026-11-28",
+    "salphaseion": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "salphaseionRetrieved": "2026-11-27",
+    "method": "Previously authenticated source caches; no solved gate or old batch rerun"
+  },
+  "hypothesis": "The Architect numeric phrase could identify which completed DBBI parse to use by its total and two marker-category counts.",
+  "phrase": {
+    "offsetZeroBased": 1089,
+    "sha256": "ee24074ab54367c366a73c4ffeb2ab31a1357b93397f300810cadd327e9e1897",
+    "contextMentionsReinsertingPrimeBasics": true,
+    "numeralsInOrder": [
+      23,
+      16,
+      7
+    ],
+    "firstNumeralHasOverQualifier": true,
+    "categoriesInOrder": [
+      "ciphers",
+      "encryptions",
+      "intertwined passwords"
+    ],
+    "explicitlyMapsCategoriesToPrimeMarkers": false
+  },
+  "conditionalMapping": "23 ciphers -> all prime markers; 16 encryptions -> b markers; 7 passwords -> be markers. This mapping is proposed here, not explicitly written in the source.",
+  "results": [
+    {
+      "cells": 84,
+      "counts": {
+        "allPrimeMarkers": 23,
+        "b": 16,
+        "be": 7
+      },
+      "numeralTupleMatches": true,
+      "literalOverTwentyThreeCondition": false
+    },
+    {
+      "cells": 83,
+      "counts": {
+        "allPrimeMarkers": 23,
+        "b": 15,
+        "be": 8
+      },
+      "numeralTupleMatches": false,
+      "literalOverTwentyThreeCondition": false
+    }
+  ],
+  "ambiguity": {
+    "commonInitialLogicalCells": 82,
+    "remainingSourceSuffix": "be",
+    "alternatives": [
+      {
+        "cells": 84,
+        "tailTokens": [
+          "b",
+          "e"
+        ]
+      },
+      {
+        "cells": 83,
+        "tailTokens": [
+          "be"
+        ]
+      }
+    ]
+  },
+  "finding": "The numeral tuple matches only the 84-cell parse (23/16/7); its alternative is 23/15/8. Neither satisfies a strict greater-than-23 reading of over. The numerical concordance is real but not a source-prescribed category mapping or proof of intended encoding.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; cross-source count prediction",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Exploratory post-selection cross-artifact observation, without a global significance estimate. Does not assign operations to b/be, establish seven password values, solve the missing marker/mismatch, or authorize trying count strings as passwords.",
+  "next": "A useful continuation must independently connect the three source categories to marker operations or reproduce a target. Preserve over and and/or when interpreting the wording; do not report an exact creator mandate for this tuple."
+}
