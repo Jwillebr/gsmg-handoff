@@ -167,6 +167,12 @@ the later directive's referent. L9 tests hashing that full hint in two defined
 forms: no hit. Do not repeat those forms or expand hint aliases without a new
 constraint. The first-hint referent still needs an independent link before
 deriving new answer combinations; do not hash interpretive labels again.
+S94 attempts an independent early source through the inherited itch.io link:
+two bounded CDX queries return empty arrays; the availability API returns 502.
+No historical content or first-hint referent is recovered. The pinned README
+does not contain an itch.io link, so the handoff now labels that URL inherited,
+with creator provenance unverified. Do not confuse an empty scoped index or
+gateway error with proof that no historical page/capture existed.
 S57 checks earlier hint context: current creator-account keyword matches
 include a May 2019 typo-bypass record before the January 2020 roses record.
 Five of six context records have later edits, so creation time does not date
@@ -4032,3 +4038,37 @@ candidate requires verification without disclosing it.
   wording and require an independent source rule before a new layout/count
   hypothesis. This does not identify which screenplay copy the author used.
   No solution is confirmed and no user action is required.
+
+## 2026-12-04 13:08 EST: bounded archive lookup for independent first-hint context S94
+
+- Tested a new historical-source path to resolve the first-hint ambiguity:
+  could an early capture of the handoff's inherited itch.io listing recover
+  context predating later Telegram edits? This differs from S75's current HTTP
+  availability check; the live listing and verified puzzle inputs were not
+  fetched again. The original first-hint referent remains unresolved.
+- Two Wayback CDX requests on **2026-12-04 UTC** returned **HTTP 200** and exact
+  empty JSON arrays: [exact listing, 2019-2020, successful HTML captures](https://web.archive.org/cdx/search/cdx?url=gsmg-io.itch.io%2Fpuzzle&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=digest&fl=timestamp%2Coriginal%2Cdigest&from=2019&to=2020),
+  and [listing-path prefix, 2019-2021, all statuses/types, limit 50](https://web.archive.org/cdx/search/cdx?url=gsmg-io.itch.io%2Fpuzzle%2A&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Cdigest&from=2019&to=2021&limit=50).
+  No capture timestamp or historical page content was recovered in those scopes.
+- A separate [nearest-capture availability request](https://archive.org/wayback/available?url=https%3A%2F%2Fgsmg-io.itch.io%2Fpuzzle&timestamp=20190518)
+  returned **HTTP 502**, not a usable availability result. It is recorded as
+  a failed request, not a negative snapshot finding. Exact endpoint queries,
+  request times, statuses and body hashes are preserved separately.
+- Also checked the verified [pinned community README](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md):
+  it contains no itch.io link. This does not prove that the URL never appeared
+  elsewhere, but supplies no affirmative creator provenance for it. Discovery
+  searches likewise supplied no original listing document; unrelated results
+  were not adopted as evidence. Corrected the handoff's stronger historical-
+  creator label to inherited link, creator provenance unverified.
+- Reproducer `research/audit-first-hint-archive.cjs`; exact request/status/body/
+  generator/reference hashes, query scopes, failure distinction and unchanged
+  AES fingerprints: `research/first-hint-archive-S94.json`. Replay reads captures
+  without requests. Captures remain ignored in
+  `.gsmg-private/first-hint-archive-S94/`. No page scripts or comments executed.
+- Empty scoped index results do not establish that no old page ever existed,
+  that no captures exist outside the queries, or that another archive lacks
+  content. No first-hint choice is made by chronology or absence. Zero passwords,
+  AES decryptions or KDF operations; original worker/inputs unchanged, checkpoint
+  128,000. Next: require an affirmatively sourced different link/capture before
+  another retrieval route, and do not repeat unchanged queries. No solution is
+  confirmed and no user action is required.
