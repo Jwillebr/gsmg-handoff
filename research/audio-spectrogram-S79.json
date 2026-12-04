@@ -1,0 +1,92 @@
+{
+  "id": "S79-2026-12-03",
+  "auditedAt": "2026-12-04T02:50:21.810361+00:00",
+  "generatorSha256": "4ef66c80d5bdefddcdef8cab53cc2022bd8f3247c0a0cf2cd1ca85779a3d8512",
+  "source": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/evidence/decentraland/puzzlepiece.mp3",
+  "retrieved": "2026-12-04 UTC",
+  "sourceBytes": 212031,
+  "gitBlobSha1": "5103e8f1d4b378a646548156ba23ed523b23e5a9",
+  "sourceSha256": "ef17a96dce37b4dd7cbf79f210c5cbaf37fcae60e5faf8004de4e0832bd0dfee",
+  "archiveConcordance": {
+    "secondRepository": "https://github.com/lelicopter/mp3hacker/blob/master/test.mp3",
+    "secondRepositoryReportedGitBlobSha1": "5103e8f1d4b378a646548156ba23ed523b23e5a9",
+    "checked": "GitHub contents API metadata, 2026-12-04 UTC; identical Git blob id and length, not a second download",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "context": [
+      {
+        "id": 5335,
+        "fromId": "user1173894700",
+        "createdUtc": "2021-01-06T14:52:44+00:00",
+        "editedUtc": null
+      },
+      {
+        "id": 6706,
+        "fromId": "user750026879",
+        "createdUtc": "2021-03-22T11:12:20+00:00",
+        "editedUtc": null
+      },
+      {
+        "id": 6707,
+        "fromId": "user750026879",
+        "createdUtc": "2021-03-22T11:13:26+00:00",
+        "editedUtc": "2023-12-18T11:28:23+00:00"
+      }
+    ],
+    "limitation": "The matching current archives and solver-linked context support continuity, not fresh creator provenance or independent historical timestamping; record 6707 was edited later."
+  },
+  "decoder": {
+    "imageioFfmpegVersion": "0.8.2",
+    "ffmpegVersion": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "ffmpegBinarySha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "output": "float32 little-endian stereo, 44100 Hz",
+    "samplesPerChannel": 229248,
+    "durationSeconds": 5.198367346938776,
+    "stderrSha256": "b6aa3d97b27992157fa24d05d45cb8b6d9a875d421c1c47d948bf4037d044c46"
+  },
+  "transform": {
+    "signals": [
+      "(L+R)/2 control",
+      "(L-R)/2 claimed extraction"
+    ],
+    "fftLength": 2048,
+    "hopSamples": 128,
+    "window": "numpy.hanning symmetric",
+    "displayFrequencyRangeHz": [
+      0,
+      12000
+    ],
+    "displayDynamicRangeDb": 75
+  },
+  "checks": {
+    "gitBlobIdentity": true,
+    "finitePcm": true,
+    "channelAlgebraFixtures": true
+  },
+  "privateFigureSha256": "a3f9e261bd93eeaade4ca484643528d1dae910ee2139aec37c30b50cbb4ba4da",
+  "visualInspection": {
+    "manualTranscriptionHex": "48 41 53 48 54 48 45 54 45 58 54",
+    "hexToAscii": "HASHTHETEXT",
+    "sumControl": "Noise obscures the glyph sequence; stereo difference exposes it.",
+    "caveat": "Visual reading with the inherited expected clue known; not blind OCR. Three vertical disturbances remain and are not interpreted as additional instructions."
+  },
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; audio source-clue audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limits": "Community-hosted audio archive, not a fresh creator/Decentraland retrieval. Decoder may conceal damaged MP3 frames; inspect saved log. Spectrogram needs visual reading; a known clue does not validate an unknown AES decryption. No embedded bytes, keys or password variants extracted."
+}

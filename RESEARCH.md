@@ -3370,3 +3370,45 @@ candidate requires verification without disclosing it.
   require a specific attributed primary record/image before dismissing it or
   selecting numeric operands. Do not repeat this attribution check unchanged.
   No solution is confirmed.
+
+## 2026-12-03 21:50 EST: reproducing the archived stereo-difference audio clue S79
+
+- Tested the handoff's previously inherited audio claim against actual audio
+  bytes, rather than hashing the already-known phrase again. Retrieved the
+  [community archive MP3](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/evidence/decentraland/puzzlepiece.mp3)
+  on **2026-12-04 UTC**, **212,031 bytes**, SHA-256
+  `ef17a96dce37b4dd7cbf79f210c5cbaf37fcae60e5faf8004de4e0832bd0dfee`.
+  Its Git blob identity is **5103e8f1d4b378a646548156ba23ed523b23e5a9**,
+  matching both that repository's tree and the contents metadata for
+  [lelicopter/mp3hacker test.mp3](https://github.com/lelicopter/mp3hacker/blob/master/test.mp3).
+  The latter metadata check is not a second download or historical timestamp.
+- Verified cached export records **#5335, #6706 and #6707**. They document the
+  solver-reported method and the link between the older repository's test file
+  and the parcel audio. #6707 is from a solver and has a later edit timestamp,
+  so neither its creation date nor matching current copies establish fresh
+  creator-hosted provenance. No Decentraland login, wallet connection or parcel
+  interaction was performed; the community archive's code was not executed.
+- Decoded locally with FFmpeg **9.0.2**, obtained through **imageio-ffmpeg 0.8.2**
+  in an ignored project-local tools directory. Original audio is stereo 44,100
+  Hz, decoded to **229,248 samples/channel**, about **5.198 seconds**. The log
+  warns duration is estimated from bitrate; no decode-error warning appears.
+- Compared **(L+R)/2** with **(L-R)/2**, using a symmetric Hann window, 2,048-point
+  FFT, hop 128 and a fixed 75 dB display range. Visual inspection shows the sum
+  obscured by noise and the difference exposing hexadecimal digit groups:
+  **48 41 53 48 54 48 45 54 45 58 54**, whose ASCII decoding is **HASHTHETEXT**.
+  Thus the inherited method reproduces on these archived bytes. The phrase was
+  already known during inspection; this is a visual reading, not blind OCR.
+  Three vertical disturbances remain and were not treated as extra instructions.
+- Reproducer `research/audit-audio-spectrogram.py`; source/generator/decoder hashes,
+  exact transform parameters, export context dates, channel-algebra fixtures,
+  visual transcription and original AES fingerprints:
+  `research/audio-spectrogram-S79.json`. Audio, decoder tools, log and comparison
+  figure stay ignored under `.gsmg-private/audio-S79/`. The script requires the
+  existing NumPy/Matplotlib installation plus the recorded local decoder package.
+  Updated the handoff to state the hexadecimal intermediate and archive caveat.
+- Zero password candidates, AES decryptions or KDF operations. Original worker
+  and inputs unchanged, latest checkpoint 128,000. This reproduces a historical
+  clue, not an unknown layer or a new password. Next: use it only as evidence
+  for the existing hash-text instruction; do not repeat keyword/hash variants
+  already covered or infer that the MP3 disturbances encode another layer.
+  No solution is confirmed.
