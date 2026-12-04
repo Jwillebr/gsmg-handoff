@@ -202,6 +202,13 @@ handling, and FEFE is supplied by a solver, not an explicit creator colour
 instruction. Current /puzzle poster and /PUZZLE linked grid have identical
 196 logical cell classes and URL payload; do not infer a new path from case.
 
+S83 identifies a distinct scene-specific source pointer: unedited creator-
+attributed #8516 explicitly replies to solver clip #8515 about a passport's
+expiry. The comment gives no numerical date; the named clip is omitted from
+the export and absent by exact filename from the checked complete archive tree.
+Do not guess a movie date or connect the adjacent Hope remark by inference.
+An identified copy of that specific scene is needed before a numerical test.
+
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
    Source authentication is complete for the two page blobs: direct PowerShell
@@ -3549,3 +3556,41 @@ candidate requires verification without disclosing it.
   not every meaning of seven or matrixsumlist. Next: do not vary separators,
   row order, signs or dimensions merely to bypass failure; another test needs
   an additional source constraint. No solution is confirmed.
+
+## 2026-12-04 01:55 EST: tracing the specific passport-scene remark S83
+
+- Investigated a new source pointer rather than repeating film-quote passwords:
+  does the passport-expiry reference have direct creator-record support, and
+  does it supply an exact operand? Creator-attributed **#8516** is an unedited
+  explicit reply to **#8515**, a solver-posted animation. Its UTC creation time
+  is **2023-05-02 19:12:43**. This specific film reference has documentary support;
+  it is separate from the inherited, unsupported Architect-monitor proposal.
+- The remark identifies a passport expiry but contains **no numeric date**.
+  The referenced file metadata names **matrix-keenu-reeves.mp4**, **137,842
+  bytes**, **13 seconds**, **166x102**. The export explicitly omitted its file
+  content. Its filename alone does not verify the actual scene or visible date.
+  The later adjacent creator **Hope** record #8518 has no explicit reply target;
+  no connection to the passport or a password is assumed from adjacency.
+- Audited all explicit replies to #8516: **#8517, #8521 and #17260** are solver
+  records, not a creator clarification supplying the date. The last is a
+  later pointer back to the earlier comment, not an attached original frame.
+- Checked the community archive's complete **1,502-entry** recursive tree,
+  **fe688de7fba9636e05dc78e5c28331f36699b569**, retrieved **2026-12-04 UTC**.
+  The listing is not truncated and has **zero exact filename matches**. Its
+  differently named Merovingian clip was not substituted as the reply target.
+  Filename absence does not exclude a renamed copy or an original elsewhere;
+  no arbitrary video downloading or famous-date substitution was attempted.
+- Reproducer `research/audit-passport-scene-context.cjs`; exact export/inventory/
+  generator hashes, reply edges, metadata, dates and unchanged target fingerprints:
+  `research/passport-scene-context-S83.json`. Sources: [Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28 and reused by verified hash, and
+  [archive tree](https://api.github.com/repos/AppleLamps/GSMG-CLEAN/git/trees/main?recursive=1),
+  retrieved 2026-12-04. Cached inventory stays ignored locally. No external code
+  executed, messages sent, or possible key/plaintext published.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Result: the direct scene-reference portion
+  is supported; the exact numerical-content portion remains unverified due to
+  missing media. A social comment also need not be a puzzle instruction.
+  Next: only a specifically identified source scene/date would justify a new
+  numerical test. Do not guess dates, infer an unsupported Hope reply, or run
+  film-quote sweeps. No solution is confirmed and no user action is required.

@@ -1,0 +1,95 @@
+{
+  "id": "S83-2026-12-04",
+  "auditedAt": "2026-12-04T06:55:44.378Z",
+  "generatorSha256": "51fec5bb0e2b6bda7f52ded1a8a9bb7cfa4fce92750e64926a6d4903322e36cc",
+  "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "inventorySha256": "74e705c6bf787b0deb6647e712ce8bc8eb336684a490fb01c7ab7b2f49bb5f70",
+  "sources": {
+    "export": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28; verified cache reused",
+    "inventoryUrl": "https://api.github.com/repos/AppleLamps/GSMG-CLEAN/git/trees/main?recursive=1",
+    "inventoryRetrieved": "2026-12-04T06:55:09.081Z"
+  },
+  "hypothesis": "A scene-specific passport-expiry remark might have a direct creator-attributed source and supply a concrete new numerical operand.",
+  "directLink": {
+    "from": 8516,
+    "to": 8515,
+    "creatorAttributedAccount": "user9815232",
+    "createdUtc": "2023-05-02T19:12:43.000Z",
+    "edited": false,
+    "textSha256": "06a55ac4ab8ea1c1c5350489cb7d0ccd891aeff2050072ecd73e5930a26d8484",
+    "mentionsPassportExpiry": true,
+    "containsWrittenNumericValue": false
+  },
+  "attachment": {
+    "record": 8515,
+    "postedBy": "user980067088",
+    "name": "matrix-keenu-reeves.mp4",
+    "bytes": 137842,
+    "durationSeconds": 13,
+    "width": 166,
+    "height": 102,
+    "fileOmittedFromExport": true,
+    "editedUtc": "2026-01-16T15:12:39.000Z",
+    "fileContentSha256": null,
+    "sceneIdentityVisuallyVerified": false
+  },
+  "nearbyHopeRemark": {
+    "record": 8518,
+    "textSha256": "3104571a2f4c74b308807970e1624da69202bf4103e564644cd891152425e53b",
+    "hasExplicitReplyTarget": false,
+    "cannotAssumeItAnswersPassportRemark": true
+  },
+  "directRepliesToPassportRemark": [
+    {
+      "id": 8517,
+      "fromId": "user980067088",
+      "textSha256": "5568268b50675c431c7c7544ceaa84cdeb81c5df4c59757a54ad924b65fd5222"
+    },
+    {
+      "id": 8521,
+      "fromId": "user419791047",
+      "textSha256": "082a2d815dcef0482b353e466e81239bb8a23aa8a1e49c6d048683d1d420dff5"
+    },
+    {
+      "id": 17260,
+      "fromId": "user5260693904",
+      "textSha256": "d86c88a9856c9457c96730abbba64f0bf2933fd4cfd341fa87266d844ee2850e"
+    }
+  ],
+  "mediaInventory": {
+    "treeSha": "fe688de7fba9636e05dc78e5c28331f36699b569",
+    "truncated": false,
+    "entries": 1502,
+    "exactFileNameMatches": 0,
+    "relatedDifferentNamedMp4s": [
+      {
+        "path": "newest-puzzle-9.15.26-creator-attachments/video_files/matrix-merowinger-aktion-reaktion.mp4",
+        "gitBlobSha": "60fafa01ac2361492aab27b26bb2a2bbbb6bc067",
+        "bytes": 71985
+      }
+    ]
+  },
+  "result": "A direct unedited creator-attributed passport-expiry remark exists, so this specific film reference has primary-record support. The numerical expiry date and exact scene remain unverified: the named solver-posted clip is omitted and its exact filename is absent from the checked archive tree. No operand or password follows from the available text.",
+  "limitations": "Filename-only archive search cannot exclude renamed copies or material elsewhere. A creator social comment is not automatically an intended puzzle instruction. No equivalence to the unrelated Architect-monitor proposal is established, and no standalone Hope reply link is invented.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; source-link and media-availability audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "next": "Only an identified copy of the specifically replied-to scene or an explicit source date would justify evaluating its numerical content. Do not guess a famous movie date, connect Hope by adjacency, or start film-quote/date sweeps."
+}
