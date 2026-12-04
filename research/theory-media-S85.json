@@ -1,0 +1,101 @@
+{
+  "id": "S85-2026-12-04",
+  "auditedAt": "2026-12-04T09:00:00.461051+00:00",
+  "generatorSha256": "18111da6525da24d69652cf55e974e8aa4bd714fd06ffd017a922b79c548ff5a",
+  "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+  "source": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/newest-puzzle-9.15.26-creator-attachments/video_files/animation%20(4).gif.mp4",
+  "retrieved": "2026-12-04 UTC",
+  "sourceBytes": 21797,
+  "gitBlobSha1": "bc563ef2684bf5841aa7dc1ee4674db51ba7f131",
+  "sourceSha256": "b0f69ac99881b2e0e9224cfd40f902e223cba5b2ab40500c9c2dbbb35a32d469",
+  "inventorySha256": "156c5b43424cc54b99247cab81991a2114af1030fadaff9b81d34597af0b5a3b",
+  "inventoryTreeSha": "fe688de7fba9636e05dc78e5c28331f36699b569",
+  "hypothesis": "A recoverable reply animation might disambiguate the creator-attributed theory-of-everything remark into a concrete physics/cipher instruction.",
+  "context": [
+    {
+      "id": 8308,
+      "fromId": "user690769341",
+      "replyTo": null,
+      "createdUtc": "2022-12-02T12:59:25+00:00",
+      "editedUtc": "2022-12-02T12:59:46+00:00"
+    },
+    {
+      "id": 8309,
+      "fromId": "user9815232",
+      "replyTo": 8308,
+      "createdUtc": "2022-12-02T22:45:40+00:00",
+      "editedUtc": null
+    },
+    {
+      "id": 8354,
+      "fromId": "user9815232",
+      "replyTo": null,
+      "createdUtc": "2023-01-12T11:09:14+00:00",
+      "editedUtc": "2025-09-03T00:00:34+00:00"
+    },
+    {
+      "id": 8357,
+      "fromId": "user690769341",
+      "replyTo": 8354,
+      "createdUtc": "2023-01-12T11:12:04+00:00",
+      "editedUtc": null
+    },
+    {
+      "id": 8358,
+      "fromId": "user9815232",
+      "replyTo": 8308,
+      "createdUtc": "2023-01-12T11:13:36+00:00",
+      "editedUtc": null
+    }
+  ],
+  "attachmentMatch": {
+    "exportFileName": "animation.gif.mp4",
+    "archivedPath": "newest-puzzle-9.15.26-creator-attachments/video_files/animation (4).gif.mp4",
+    "byteCountMatches": true,
+    "dimensionsMatch": true,
+    "exportDurationSeconds": 1,
+    "decodedFrames": 7,
+    "decodedDurationSeconds": 0.7,
+    "durationCaveat": "Export reports integer 1 second; decoder reports 0.70 seconds at 10 fps.",
+    "uniqueSameSizeArchiveEntry": true,
+    "identityCaveat": "Metadata-compatible candidate; export has no media-content hash or explicit mapping to this renamed archive path."
+  },
+  "decoder": {
+    "version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+    "binarySha256": "3256173f3f8bffd7df12227c68adf68025edb1832273a9530688a7bb1ed8edec",
+    "pixelFormat": "rgb24",
+    "dimensions": [
+      220,
+      302
+    ],
+    "privateContactSheetSha256": "9ae366a56ad4befafb8816026272581f1a7773c6a5b8cb173a9047e661cead0a"
+  },
+  "visualInspection": {
+    "framesInspected": 7,
+    "caption": "YOU DON'T SAY...",
+    "observation": "A reaction animation with the same caption across all seven frames; no displayed equation or cipher recipe identified.",
+    "method": "Direct inspection of a contact sheet; no OCR or media enhancement."
+  },
+  "result": "The recovered compatible media supplies reaction context, not a concrete scientific theory, parameter or transformation. The edited theory remark remains authentic only as an attributed current export record, with no specific physics algorithm established.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; source-context/media audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "The metadata match is strong but not cryptographic proof that this is exactly message 8358. Sarcasm and social context do not rule out a secondary hint. No particular physicist, book, equation or password can be selected from this evidence.",
+  "next": "Do not launch theory-of-everything keyword or physics-cipher sweeps; require an explicit operator or independently reproducible gate. Do not repeat this attachment inspection unchanged."
+}

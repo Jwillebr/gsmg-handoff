@@ -213,6 +213,13 @@ reads 11 SEP/SEP 01. This supplies a visible date in that reproduction, but
 does not recover or identify the exact omitted Telegram animation, authenticate
 a puzzle operand, or provide an operation. Do not start date-format guesses.
 
+S85 separately inspects a metadata-compatible archive animation for #8358's
+explicit reply to the theory-of-everything comparison. All seven frames show
+a reaction caption, not a scientific formula. The size/dimensions match, but
+no export hash proves the renamed file's identity. The edited #8354 remark
+does not identify a particular theory or cipher; do not launch physics-word
+sweeps from this context alone.
+
 1. Use the verified creator-hosted source snapshot to study the unexplained
    91-letter dbbi and 570-letter faed runs and their relation to decoded clues.
    Source authentication is complete for the two page blobs: direct PowerShell
@@ -3633,3 +3640,42 @@ candidate requires verification without disclosing it.
   date-to-operation rule are still required before using this date. Do not
   repeat the frame check, infer a Hope reply, or launch date/quote sweeps.
   No solution is confirmed and no user action is required.
+
+## 2026-12-04 04:00 EST: compatible animation and theory-of-everything context S85
+
+- Tested a new, specific source question: does media associated with the
+  creator-attributed theory-of-everything remark identify a concrete physics
+  or cipher operation? Solver **#8308** compares solving the puzzle with
+  discovering that theory; creator **#8309** explicitly replies. Later creator
+  **#8354** calls it a valid path, but that record is edited and has no explicit
+  reply link. Creator media **#8358** explicitly replies back to **#8308**.
+- The export omits #8358's bytes but retains **21,797 bytes**, **220x302**,
+  nominal **1 second**, with a generic animation filename. The complete cached
+  **1,502-entry** archive tree has exactly **one** entry of that byte size:
+  [animation (4).gif.mp4](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/newest-puzzle-9.15.26-creator-attachments/video_files/animation%20%284%29.gif.mp4).
+  Downloaded it **2026-12-04 UTC** and verified Git blob
+  **bc563ef2684bf5841aa7dc1ee4674db51ba7f131** and SHA-256
+  **b0f69ac99881b2e0e9224cfd40f902e223cba5b2ab40500c9c2dbbb35a32d469**.
+- FFmpeg reports **220x302**, **10 fps**, **0.70 seconds**, yielding **seven**
+  frames. Dimensions and bytes match the export; its integer-second duration
+  is compatible with rounding. This is a strong metadata-compatible candidate,
+  not cryptographic proof of identity: the export has no file hash or explicit
+  mapping to the renamed archive path. No other candidate media were tried.
+- Decoded and visually inspected all seven frames in a private contact sheet.
+  Each shows the same reaction caption, **YOU DON'T SAY...**, with minor actor
+  motion and no displayed equation or cipher recipe. This adds social/reaction
+  context rather than identifying a specific theory, physicist or algorithm.
+  It does not prove the phrase irrelevant or exclude secondary wordplay.
+- Reproducer `research/audit-theory-media.py`; source/export/generator/inventory/
+  decoder hashes, exact reply edges and edit dates, compatible metadata, decoded
+  frame count, visual record and unchanged AES fingerprints:
+  `research/theory-media-S85.json`. Source [Telegram export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28 and reused by hash; archive media retrieved 2026-12-04.
+  Media, decoder log, inventory and contact sheet remain ignored under
+  `.gsmg-private/theory-media-S85/`. Existing locally installed FFmpeg/Pillow
+  decode the bytes; no community repository code is executed.
+- Zero passwords, AES decryptions or KDF operations. Original worker and inputs
+  unchanged, checkpoint 128,000. Next: require an explicit transformation or
+  independent target reproduction before a physics/theory keyword batch; do
+  not repeat this attachment inspection unchanged. No solution is confirmed
+  and no user action is required.
