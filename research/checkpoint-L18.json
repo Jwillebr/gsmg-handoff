@@ -1,0 +1,124 @@
+{
+  "manifest": {
+    "id": "L18-seven-row-sum",
+    "generatorSha256": "fcefaf367f95187940164cf15e1216dc8eb4876d862065dd9fde30c68f680f34",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "keyInspectorSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b",
+    "sourcePageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "relationArtifactSha256": "988f932d6c3e335a0ca22468ad13a37d2eee7cc87a05d5fd3180494070e0a1ad",
+    "alignmentArtifactSha256": "e2abf26d8f4732174f8ded90a406d3b890fb773e08bd1610b44488c5e6f33e0d",
+    "model": "Keep the S3 signed 84-cell vector, row-major 7x12. Concatenate the seven signed decimal row sums without separators, then one SHA256 to ASCII lowercase hex as the EVP password.",
+    "rationale": "Conditional use of the authenticated seven-password numeral plus matrixsumlist; seven rows are a hypothesis, not an explicit source layout. Distinct from L3 6x14 and L17 zeroed/direct-ASCII matrices.",
+    "dimensions": {
+      "rows": 7,
+      "width": 12
+    },
+    "sum": 101,
+    "rowSumsSha256": "364302ea2ce5555254e4396ce208ae6752eaab99203b8795069cca33cbd02f87",
+    "materialSha256": "6e2901e2ad190bd607aa7834258709feff9e37c47cc36845f31cecf4d12f410f",
+    "priorDistinctCandidates": 621,
+    "priorInputs": [
+      {
+        "batch": 1,
+        "inputSha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c"
+      },
+      {
+        "batch": 2,
+        "inputSha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f"
+      },
+      {
+        "batch": 3,
+        "inputSha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d"
+      },
+      {
+        "batch": 4,
+        "inputSha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd"
+      },
+      {
+        "batch": 5,
+        "inputSha256": "6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd"
+      },
+      {
+        "batch": 6,
+        "inputSha256": "94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c"
+      },
+      {
+        "batch": 7,
+        "inputSha256": "bea833cdd3f3259b9f689d130bdc80d55c9bb4f6aeda4e897775671e7a538998"
+      },
+      {
+        "batch": 8,
+        "inputSha256": "7ee22e35c450c89df91bef0a0a647fa6ba4fdf501337d316169d182b6c03f498"
+      },
+      {
+        "batch": 9,
+        "inputSha256": "6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646"
+      },
+      {
+        "batch": 10,
+        "inputSha256": "63266018b0953e218ceb10f857a6d26286b4e516d10b59cca18cb75a1ad10d5c"
+      },
+      {
+        "batch": 11,
+        "inputSha256": "bc03459bc92fee02d531684c0b6095246a3d22c2437eb96db6d2a87fb2d765b9"
+      },
+      {
+        "batch": 12,
+        "inputSha256": "df40498054ea9dee9182aaff0a61de81dcb259d6b3cfa5645342ad3b2feab342"
+      },
+      {
+        "batch": 13,
+        "inputSha256": "a270f2b58e642c1e3f1fbb9eeb6449f854ebeb3c3d3450c99cee61d325955278"
+      },
+      {
+        "batch": 14,
+        "inputSha256": "bacc5a7b5f96bdd4d5309f699d4f9b9c6f2643b3d3838f50a5c5dd87008930c0"
+      },
+      {
+        "batch": 16,
+        "inputSha256": "400ed21334951c010bdaded2d3b1a9fb73167aa172310d31cd410f1623e1bf7a"
+      },
+      {
+        "batch": 17,
+        "inputSha256": "740ce58712972f5f11452c283bdc8b812151e1602e178250846430d4290d371d"
+      }
+    ],
+    "proposedPasswords": 1,
+    "duplicatesRemoved": 0,
+    "uniqueCandidates": 1,
+    "inputSha256": "ea9a85b4f0708bf0137aa0e71cab8cda817218f46e5381d7b692802c98fb7e8a",
+    "digests": [
+      "sha256",
+      "md5"
+    ],
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      },
+      {
+        "name": "salphaseion-prefix",
+        "envelopeSha256": "f35efe2236bf60310e7b645ad297b70c6fd1670e5717d7601f5319e69d489b1b"
+      }
+    ]
+  },
+  "manifestHash": "43aadf1da892adfb4dd6be0d21e34f946ecf9fb04e42ee384c66f56a0fda8866",
+  "next": 1,
+  "decryptions": 8,
+  "validPadding": 0,
+  "reviewCandidates": 0,
+  "independentlyVerified": 0,
+  "structuredKeyCandidates": 0,
+  "puzzleMatches": 0,
+  "complete": true,
+  "updatedAt": "2026-12-04T05:56:40.933Z"
+}

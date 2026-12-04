@@ -236,6 +236,12 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    This is an exploratory numerical concordance, not a literal count mandate
    or a reason to test the counts as passwords. The two parses differ only
    in the final source be: one marker, versus b at cell 83 and e at cell 84.
+   S82/L18 tests one explicit conditional use of seven with matrixsumlist:
+   signed 84-cell DBBI as seven rows of 12, row sums concatenated in signed
+   decimal, then one SHA256 hexadecimal password. The one new candidate fails
+   strict padding on all four assemblies under both digests (eight decryptions).
+   Seven rows remain an assumed interpretation; do not repeat this exact model
+   or vary formatting/dimensions merely to repair the negative result.
    S59 audits the signed-sum equality without changing source values: 1,948
    of 245,157 sign assignments with the 84-cell parse's seven positive markers
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
@@ -3503,3 +3509,43 @@ candidate requires verification without disclosing it.
   decryption. Do not hash the count strings, remove the qualifiers, or treat
   this as solving the missing grid marker and color mismatch. No solution is
   confirmed.
+
+## 2026-12-04 00:56 EST: one seven-row matrix-sum gate S82/L18
+
+- Tested one new, explicitly conditional matrixsumlist interpretation using
+  S81's authenticated seven-password numeral as a constraint on the number of
+  sum fields: retain the S3 signed **84-cell** DBBI vector and reshape in source
+  order as **7 rows x 12 columns**. This differs from L3's **6x14** model and
+  L17's zeroed-prime/direct-ASCII model. The source does not explicitly specify
+  seven rows; this hypothesis test does not promote the numeral match to fact.
+- Computed the seven signed row sums, concatenated their signed decimal values
+  without separators, then applied **exactly one SHA256**, using the lowercase
+  ASCII hex digest as the EVP password. The source's hash instruction motivates
+  that representation. No raw, comma, modular-letter, reordered, column-sum or
+  dimension variants were added. Material and password stay ignored locally.
+- Independent nested indexing agrees with the slice/reduce row sums, whose
+  conserved total is **101**. Source token reconstruction and the signed vector
+  exactly match the completed S2/S3 artifacts. Checked completed prior input
+  manifests and removed duplicates against **621** distinct prior passwords
+  from L1-L14/L16/L17; L15 tests the old union on another target and adds no new
+  password. This proposal is **one new password**, not a repeat of that union.
+- Tested AES-256-CBC, EVP_BytesToKey, one iteration, **SHA256 and MD5**, strict
+  PKCS#7, against the three original envelopes and S52's short Salphaseion
+  assembly: **8 decryptions, zero valid padding, zero text/key review results**.
+  No possible solution occurred, so no independent positive reproduction was
+  triggered. The retained OpenSSL verification path would compare every byte
+  of any padding-valid result before considering structure or key matches.
+- Reproducer `research/test-seven-row-sum.cjs`; completed, manifest-bound
+  `research/checkpoint-L18.json` records source/generator/core/key-inspector
+  hashes, all prior input hashes, row-material/input hashes, target fingerprints,
+  cursor and counts. Private files are under `.gsmg-private/seven-rows-L18/`.
+  No other research tester process was active before this bounded batch.
+- Sources: [Salphaseion](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, and [authenticated upstream stage](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved 2026-11-28 and reproduced in S21. Verified caches/artifacts reused;
+  the validated core tester is unchanged. Original worker/inputs untouched,
+  latest checkpoint 128,000.
+- Result excludes this one serialized row-sum password under the tested gates,
+  not every meaning of seven or matrixsumlist. Next: do not vary separators,
+  row order, signs or dimensions merely to bypass failure; another test needs
+  an additional source constraint. No solution is confirmed.
