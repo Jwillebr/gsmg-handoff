@@ -265,6 +265,11 @@ sweeps from this context alone.
    strict padding on all four assemblies under both digests (eight decryptions).
    Seven rows remain an assumed interpretation; do not repeat this exact model
    or vary formatting/dimensions merely to repair the negative result.
+   S90 verifies ownership in the separate 7x12 column-sum/mod26 construction
+   that starts HILL. All 91 source characters are already consumed, including
+   the final e in column 12's sum 42. Reserving it changes Q to L; it is not
+   leftover material. Changing the known prime-73 sign mismatch to the poster
+   value changes the leading H to X. Neither reuse nor sign repair is implied.
    S59 audits the signed-sum equality without changing source values: 1,948
    of 245,157 sign assignments with the 84-cell parse's seven positive markers
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
@@ -3852,3 +3857,43 @@ candidate requires verification without disclosing it.
   hypothesis; do not generate greeting/date/emoticon password variants or
   assign an indexing rule without an independent source constraint. No solution
   is confirmed and no user action is required.
+
+## 2026-12-04 09:04 EST: source ownership in the conditional Hill-name margin S90
+
+- Independently tested the source-accounting claim in a new
+  [community report](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-13_dbbi_accounting/REPORT.md),
+  retrieved **2026-12-04 UTC**: does the signed **84-cell**, row-major **7x12**
+  column-sum/modulo-26 construction leave a final e available to append to an
+  eight-character proposed key? This is distinct from L18's row-sum password
+  and S64's first-occurrence DBBI Hill matrix. No archive code was executed.
+- Recomputed all twelve column sums and the full rendered sequence, confirming
+  the report's noticed **HILL** prefix under A=0. Full candidate-bearing text
+  remains private. Tracked every physical source character through token ranges,
+  logical cells and columns: **all 91 characters are consumed exactly once**.
+  The final e, physical range **[90,91)**, is cell **84**, row **7**, column **12**,
+  value **5**, already contributing to the displayed result.
+- Column 12 contains **7+7+5+6+6+6+5 = 42**, rendering **Q** modulo 26.
+  Reserving the final cell changes that sum to **37**, rendering **L**.
+  Appending it while keeping the original remainder is reuse, not recovery of
+  an unconsumed character. Reuse may be a valid puzzle rule, but a separate
+  rationale is required; a nonexistent leftover cannot justify it.
+- Also tested one diagnostic tied to the independently measured source mismatch:
+  replacing DBBI's negative prime **73** by the poster's positive sign changes
+  only column **1**, by **146**, from **-45** to **101**. Its rendered initial
+  letter changes **H to X**, destroying the noticed cipher-name prefix. No
+  source was edited or normalized. This shows an exact dependency of that
+  lead on retaining the mismatch; it does not resolve which source role is right.
+- Reproducer `research/audit-dbbi-last-cell-ownership.cjs`; page/generator/parser/
+  alignment/proposal hashes, full ownership coverage, independent column
+  accumulation, endpoint arithmetic, diagnostic and original AES fingerprints:
+  `research/dbbi-last-cell-ownership-S90.json`. Detailed source ownership and
+  candidate renderings stay ignored under `.gsmg-private/dbbi-ownership-S90/`.
+  Original [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash. Community report cached
+  privately; its other constructions were not executed or ruled out here.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: the shape, sign convention, modulus and
+  Hill interpretation remain conditional. Do not append e as unused material
+  or repair a sign silently; a key interpretation needs a source-supported
+  operation and a complete authenticated result. No solution is confirmed
+  and no user action is required.
