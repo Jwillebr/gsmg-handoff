@@ -276,6 +276,11 @@ sweeps from this context alone.
    reverse direction admits none. Full enumeration and mod2/mod13 constraints
    agree. Do not append an extra e, shuffle fields or change conventions to
    repair this failed interpretation.
+   S92 quantifies the noticed HILL prefix within the fixed-frame sign model:
+   the last L is fixed, and the prefix is equivalent to +61 and negative
+   2/3/37/73; prime13 is invisible modulo 26. Exactly 18,564/245,157 assignments
+   preserve HILL, with 287 also summing to 101. This is not four independent
+   random letters or global significance; do not mine these sign assignments.
    S59 audits the signed-sum equality without changing source values: 1,948
    of 245,157 sign assignments with the 84-cell parse's seven positive markers
    total 101 (0.795%). The 83-cell model cannot total odd 101 by parity.
@@ -3945,3 +3950,40 @@ candidate requires verification without disclosing it.
   conventions to manufacture an invertible worked example. A different key
   interpretation requires an independent source rule. No solution is confirmed
   and no user action is required.
+
+## 2026-12-04 11:10 EST: structural dependence of the HILL prefix S92
+
+- Tested a new evidence question raised by S90: are the four noticed letters
+  four independent constraints in that fixed construction? Kept the 84-cell
+  model, 7x12 geometry, modulo-26 rendering and all ordinary digits unchanged;
+  the conditional family assigns exactly seven positive signs among the same
+  23 prime markers. No shape, word, alphabet or password search.
+- Only primes **2, 3, 13, 37, 61, 73** affect the first four columns. Column 4
+  has no prime marker and its **L is fixed** under this null. The **I** and the
+  first **L** each select the negative signs at **2** and **3**. The leading H
+  requires **+61**, **-37** and **-73**. Prime **13** is invisible in the entire
+  rendered sequence: flipping its sign changes one column sum by **26**.
+- Verified these five necessary/sufficient sign conditions against **every
+  one of 245,157** assignments. Exactly **18,564 = C(18,6)** preserve the noticed
+  prefix, a conditional frequency of **7.5723%**. The prior fixed total-101
+  count reproduces **1,948**; **287** assignments satisfy both, so **14.7331%**
+  of sum-101 assignments preserve HILL. The original full rendering matches
+  S90's hash and a prime-13 sign flip leaves that entire rendering unchanged.
+- This does not test whether the ordinary digits were authored to make the
+  word, and does not erase the observed prefix. It shows why treating the
+  four letters as independent uniform draws would exaggerate evidence in this
+  fixed-frame model. Shape, modulus, word and ordinary values were already
+  selected; these are exact conditional counts, not globally adjusted
+  significance or posterior probabilities of intent. No preferred alternative
+  assignment is selected, saved as a key or used for a password batch.
+- Reproducer `research/audit-hill-prefix-constraints.cjs`; source/generator/
+  prior-artifact hashes, prime-column dependencies, closed-form/enumeration
+  agreement, exact joint counts and unchanged AES fingerprints:
+  `research/hill-prefix-constraints-S92.json`. Source [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, reused by verified hash. This evaluates the new HILL
+  statistic, not another repetition of the completed sum-only or color null.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: keep these dependencies explicit and
+  require a complete, independently authenticated operation; do not mine sign
+  assignments for a preferred rendering or quote a four-independent-letter
+  probability. No solution is confirmed and no user action is required.

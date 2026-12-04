@@ -1,0 +1,98 @@
+{
+  "id": "S92-2026-12-04",
+  "auditedAt": "2026-12-04T16:10:19.349Z",
+  "generatorSha256": "7e4c00814ec4f633df2616ab24b1fa5037ae4142cf821e29aaa60052e6abce15",
+  "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "sourceDerivationArtifactSha256": "3d1d31e72ea5555d0cedcf67923c39c84a7cd7cc30254318842d09ad4f6581d5",
+  "earlierSumArtifactSha256": "7dc241a85a53c7fbaf5c120a3fa2d0fa6e84dff7c9ab7637cc11ad726d2eadff",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrieved": "2026-11-27; verified cache reused"
+  },
+  "hypothesis": "The noticed four-letter HILL prefix might impose four independent letter constraints within the fixed seven-positive-marker model.",
+  "fixedModel": "S90 signed 84-cell vector, row-major 7x12, column sums mod26 A=0; hold every ordinary digit fixed and choose exactly seven positive signs among the 23 prime markers.",
+  "dependencies": {
+    "prefixColumns": [
+      {
+        "prime": 2,
+        "column": 2
+      },
+      {
+        "prime": 3,
+        "column": 3
+      },
+      {
+        "prime": 13,
+        "column": 1
+      },
+      {
+        "prime": 37,
+        "column": 1
+      },
+      {
+        "prime": 61,
+        "column": 1
+      },
+      {
+        "prime": 73,
+        "column": 1
+      }
+    ],
+    "fourthColumnHasNoPrimeMarkers": true,
+    "fourthRenderedLetterFixed": "L",
+    "prefixEquivalentTo": {
+      "positive": [
+        61
+      ],
+      "negative": [
+        2,
+        3,
+        37,
+        73
+      ],
+      "allOtherPrimeSignsFreeSubjectToSevenPositiveTotal": true
+    },
+    "prime13SignInvisibleInWholeRenderedText": true,
+    "reason": "A sign flip changes its column sum by 2*13=26."
+  },
+  "exactCounts": {
+    "allAssignments": 245157,
+    "hillPrefixAssignments": 18564,
+    "sum101Assignments": 1948,
+    "bothAssignments": 287,
+    "neitherAssignments": 224932,
+    "hillConditionalFrequency": 0.07572290409819014,
+    "hillAmongSum101Frequency": 0.1473305954825462,
+    "sum101AmongHillFrequency": 0.01546003016591252
+  },
+  "checks": {
+    "observedFullRenderingMatchesPriorHash": true,
+    "everyAssignmentAgreesWithDerivedSignConditions": true,
+    "closedFormCountsMatchEnumeration": true,
+    "previousFixedSumCountMatches": true,
+    "prime13FlipPreservesFullRendering": true
+  },
+  "result": "The four noticed letters are structurally coupled: the final L is fixed, I and the first L select two signs, and H constrains three further signs while prime13 is invisible modulo26. Treating four independent random letters would exaggerate the evidence.",
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; exact conditional constraint count",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Exploratory fixed-frame sign null, not a global significance test or posterior probability of intent. Shape, modulus, word and ordinary values were already selected/fixed; this does not test whether the ordinary-digit layout itself was authored to make HILL. No alternative assignments are selected as password/key candidates.",
+  "next": "Keep the numerical dependency explicit; do not use a four-independent-letter probability or search these sign assignments for a preferred key."
+}
