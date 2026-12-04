@@ -1,0 +1,68 @@
+{
+  "id": "S77-2026-12-03",
+  "auditedAt": "2026-12-04T00:46:29.694Z",
+  "generatorSha256": "d8ab201562519694a91f9ba7bd43538e88136412b4aa418a084dcd4c5541510a",
+  "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "priorArtifactSha256": "1cad8f0b67045b5f5d2ef76347c0475599154728708cc4782a946c5c9ae07261",
+  "source": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrieved": "2026-11-27; verified cached source reused",
+  "hypothesis": "Does the suffix anomaly remain unusual after allowing selection of any window as well as any omitted letter pair?",
+  "statistic": "Maximum finite-population -log absence probability over all 36 omitted-letter pairs and every contiguous window; the longest absent interval suffices for each pair.",
+  "length": 570,
+  "counts": {
+    "a": 54,
+    "b": 49,
+    "c": 52,
+    "d": 49,
+    "e": 69,
+    "f": 57,
+    "g": 107,
+    "h": 58,
+    "i": 75
+  },
+  "observed": {
+    "startIndexZeroBased": 538,
+    "length": 32,
+    "score": 12.22431227520472,
+    "omittedLetters": "eg",
+    "endsAtSourceEnd": true,
+    "originalSuffixScore": 12.22431227520472,
+    "originalSuffixStartZeroBased": 538
+  },
+  "checks": {
+    "bruteForceSmallFixturePairs": 3,
+    "handDerivedProbability": true,
+    "sourceAndPriorHashesMatch": true
+  },
+  "control": {
+    "seedHex": "53373757",
+    "iterations": 10000,
+    "atLeastObservedWindow": 206,
+    "atLeastOriginalSuffixThreshold": 206,
+    "smoothedFrequencyObservedWindow": 0.0206979302069793,
+    "smoothedFrequencyOriginalSuffixThreshold": 0.0206979302069793,
+    "elapsedMs": 631,
+    "nullModel": "Fisher-Yates permutations preserving all nine symbol counts; each control rescans every pair and every interval."
+  },
+  "cryptography": {
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; fixed source-statistic audit",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Exploratory conditional randomization, not globally adjusted evidence across all puzzle statistics, encodings and prior searches. The smoothed Monte Carlo frequencies are estimates. No cipher, plaintext, intended field boundary or password follows. This changes the tested selection family from S4; it does not overwrite its suffix-only result."
+}

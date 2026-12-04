@@ -199,6 +199,13 @@ instruction. Current /puzzle poster and /PUZZLE linked grid have identical
    quantifies the restriction against all 36 omitted-pair alternatives. Keep
    the full prefix and tail; seek an encoding/generation explanation for that
    boundary rather than assuming the entire run is uniform noise or plaintext.
+   S77 extends that control family to every contiguous window as well as every
+   omitted pair. The original final 32-symbol e/g-free interval is still the
+   strongest observed window, but 206/10,000 count-preserving permutations
+   reach its score somewhere (about 2.07% smoothed), versus S4's suffix-only
+   0/10,000. This selection correction weakens the statistical argument for
+   an intentional boundary; neither control establishes intent or plaintext.
+   Do not repeat either fixed null or present S4's frequency as position-adjusted.
    S44 checks discarded source formatting: the entire first textarea is one
    hard line with exactly one ASCII space between every compact character.
    The 538/32 boundary has no special gap or row delimiter; both textareas
@@ -3279,3 +3286,41 @@ candidate requires verification without disclosing it.
   Bifid tail interpretation must account for this coordinate-pair localization
   and make an independent prediction. Do not repeat these perturbations or
   promote them to password variants. No solution is confirmed.
+
+## 2026-12-03 19:46 EST: allowing interior-window selection in the FAED null S77
+
+- Addressed a specific unresolved limitation of S4, rather than repeating its
+  suffix experiment: if the analyst may select **any contiguous interval**
+  and **any omitted pair**, how unusual is the final 32-symbol restriction?
+  Kept the verified 570-symbol source and all nine observed symbol counts.
+  For each pair, scored its longest absent interval with the same exact
+  finite-population negative-log absence probability as S4. Maximizing over
+  those 36 intervals is equivalent to scanning every pair and every window,
+  since that score increases with interval length for a fixed pair.
+- The strongest observed interval remains **indices 538-569**, zero-based,
+  the e/g-free final **32 symbols**, score **12.22431227520472**. No stronger
+  interior interval appears. This confirms its within-source location without
+  assigning a plaintext field or encoding to it.
+- In **10,000** independently seeded Fisher-Yates permutations preserving all
+  counts, **206** have an interval/pair score at least as large. The smoothed
+  Monte Carlo frequency is **207/10001 = 2.0698%**. The same 206 controls exceed
+  the original suffix threshold because the observed maxima coincide. S4's
+  suffix-only **0/10,000** result remains correct for its narrower family;
+  it should not be quoted as accounting for arbitrary window selection.
+- This weakens the statistical case for treating the boundary as intentional.
+  It does not prove noise, establish a posterior probability of intent, or
+  supply a global correction over all earlier puzzle searches. No changed
+  threshold, alternative null, extra seed or password family was optimized.
+- Reproducer `research/audit-faed-window-selection.cjs`; exact source/generator/
+  prior-artifact hashes, counts, seed `53373757`, observed interval, complete
+  Monte Carlo counts and unchanged target fingerprints:
+  `research/faed-window-selection-S77.json`. Gap handling is checked against
+  independent all-substring enumeration for three fixture pairs, plus a
+  hand-derived finite-population probability. Source:
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27; verified cache reused without network requests.
+- Zero passwords, AES decryptions or KDF operations; no candidate/plaintext
+  generated or published. Worker and inputs unchanged, checkpoint 128,000.
+  Next: a tail-field interpretation needs a source-supported encoding rule or
+  independent prediction, not the suffix-only frequency. Do not repeat these
+  completed null families. No solution is confirmed.
