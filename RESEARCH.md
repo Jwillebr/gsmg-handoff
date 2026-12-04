@@ -340,6 +340,12 @@ sweeps from this context alone.
    L8 tests exact reuse of S21's Beaufort key on both full letter runs,
    uppercase/lowercase and raw/hashed: eight passwords, no padding-valid hit.
    Do not repeat that reuse family without another source constraint.
+   S88 tests a different fixed cross-stream model: full raw DBBI digits as a
+   repeating key, full FAED digits as ciphertext, Beaufort modulo 10 from phase
+   zero, then the known decimal-integer byte codec. Independent Node/Python
+   implementations agree on 237 bytes, invalid UTF-8 and no recognized key.
+   No derived password is generated. Do not vary key phase, direction or modulus
+   to repair that result; DBBI's key role is still an unproven hypothesis.
    S20 tests the natural nine-symbol -> paired-trit -> five-trit-byte reading
    with alphabetic/DBBI key orders and both coordinate orientations: all four
    outputs fail strict UTF-8 and contain no recognized key material. Do not
@@ -3766,4 +3772,41 @@ candidate requires verification without disclosing it.
   unchanged, checkpoint 128,000. Next: do not add codecs, offsets, padding or
   trimmed margins merely to force the DBBI length. Both declared branches are
   complete; another forward model needs an independent source constraint.
+  No solution is confirmed and no user action is required.
+
+## 2026-12-04 07:04 EST: one decimal Beaufort cross-stream model S88
+
+- Tested a new fixed relation between the two unexplained runs: use full raw
+  **DBBI** as a repeating decimal key for full **FAED**, then apply the solved
+  page integer codec to the complete result. The page's decimal alphabet and
+  S21's authenticated Beaufort layer motivate this conditional composition.
+  They do not explicitly designate DBBI as a key; that is the tested hypothesis.
+- Exact rule: map a-i to **1..9** in both streams; key length **91**, ciphertext
+  length **570**, start at source offset zero. Compute **P_i=(K_(i mod 91)-C_i)
+  mod 10**, retaining every resulting digit, including zeros. Convert that
+  entire decimal integer to minimal unsigned big-endian bytes. No key period,
+  phase, orientation, prefix, alphabet or modulus search is performed.
+- The result is **237 bytes**, SHA-256
+  **6cab1b27f08cceb22a4e0f5f4e78fca25212fc1ba33f1ddc74a481de73e9666c**:
+  **invalid strict UTF-8**, no text-review flag, **zero recognized key candidates
+  and zero prize-address matches**. It is not a structured direct payload under
+  this fixed reading. These bytes were not hashed into a password batch.
+- Independently implemented the full arithmetic and integer-byte conversion in
+  Node and Python: exact byte match. Two hand-derived digit fixtures pass;
+  Beaufort's full involution recovers the original ciphertext digits, and the
+  integer-byte round trip restores the full digit width. These establish the
+  implementation, not author intent. This is one model in two implementations.
+- Reproducer `research/audit-decimal-beaufort-dbbi.cjs`; source/generator/prior-
+  artifact hashes, exact formula, phase and sizes, output fingerprints, checks,
+  result counts and unchanged AES fingerprints:
+  `research/decimal-beaufort-dbbi-S88.json`. Complete digits, bytes and key/text
+  inspection stay ignored in `.gsmg-private/decimal-beaufort-S88/`. Sources:
+  [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, and [upstream stage](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved 2026-11-28 and reproduced in S21. Verified caches reused.
+- This differs from L8's letter Beaufort with THEMATRIXHASYOU modulo 26 and
+  from S86/S87's complete margin generation. Zero password candidates, AES
+  decryptions or KDF operations. Original worker/inputs unchanged, checkpoint
+  128,000. Next: do not change key phase, reverse a field or alter the modulus
+  merely to improve readability. Another relation needs a source constraint.
   No solution is confirmed and no user action is required.

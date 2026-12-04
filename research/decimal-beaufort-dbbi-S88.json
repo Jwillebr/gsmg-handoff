@@ -1,0 +1,65 @@
+{
+  "id": "S88-2026-12-04",
+  "auditedAt": "2026-12-04T12:04:39.108Z",
+  "generatorSha256": "7784285c1282ccf77eec67d00e7ee41d48fbec9bc2a4d2a99326c4243db4ea14",
+  "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "architectArtifactSha256": "2e78af6572ee6436cc052476255d3ecfc552756f2d052a202993df5ed7d4e789",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cache reused",
+    "knownBeaufortStage": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "stageRetrieved": "2026-11-28"
+  },
+  "hypothesis": "Use the preceding raw DBBI stream as a repeating decimal Beaufort key for FAED, then apply the page decimal-integer byte codec to the complete result.",
+  "rationale": "The page explicitly supplies decimal digit encodings, and Beaufort is reproduced in the authenticated upstream stage. Assigning DBBI as the key is an unproven cross-stream hypothesis; no source explicitly prescribes it.",
+  "model": {
+    "key": "full raw DBBI a-i=1..9, repeated from offset zero",
+    "keyLength": 91,
+    "ciphertext": "full FAED a-i=1..9",
+    "ciphertextDigits": 570,
+    "formula": "P_i=(K_(i mod 91)-C_i) mod 10",
+    "output": "570 decimal digits -> one unsigned integer -> minimal big-endian bytes",
+    "searches": "One key, one phase, one direction, decimal alphabet only; no key permutations, prefix deletion, modulus variants or Vigenere-family expansion."
+  },
+  "checks": {
+    "handDerivedDigitFixtures": 2,
+    "fullBeaufortInvolution": true,
+    "integerByteRoundTripRestoresDigitWidth": true,
+    "independentPythonFullTransformByteMatch": true
+  },
+  "result": {
+    "decodedDigitSha256": "a1bd4311f10c97fd314eb69a7fc62a8aeb2df94be0f0c91e17a2c7a2f55c8e30",
+    "leadingZeroDigit": false,
+    "bytes": 237,
+    "payloadSha256": "6cab1b27f08cceb22a4e0f5f4e78fca25212fc1ba33f1ddc74a481de73e9666c",
+    "strictUtf8": false,
+    "reviewCandidate": false,
+    "structuredKeyCandidates": 0,
+    "puzzleMatches": 0
+  },
+  "cryptography": {
+    "classicalModels": 1,
+    "independentImplementations": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; numeric Beaufort and known integer codec only",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Distinct from L8 reuse of THEMATRIXHASYOU modulo 26 and from margin models S86/S87. A reversible transform is not evidence of intent; leading decimal zeros need the known digit width to invert. Unstructured bytes are not hashed into speculative password variants. Full output and inspection stay private.",
+  "next": "Accept only meaningful complete output or a matched prize key as a lead; do not change phase, reverse the key or alter modulus merely to improve readability."
+}
