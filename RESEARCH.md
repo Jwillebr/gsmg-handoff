@@ -367,6 +367,13 @@ sweeps from this context alone.
    prime positions (104), then the known integer codec: invalid UTF-8, five
    exact password representations, zero padding hits. This is separate from
    L7's parsed DBBI cells. Do not repeat or vary indexing without another clue.
+   S86 tests the distinct forward-generation prediction: serialize complete
+   FAED a-i=1..9 matrix margins as decimal digits, then insert observed DBBI
+   prime markers. All 16 exact rectangles, four margin orders and whole-list
+   reversal give 128 models; none even matches either ordinary payload length
+   (61/60 digits). No full field reconstructs. Copying markers was only a
+   favorable necessary-condition test, not a claim to predict their signs.
+   Do not pad, truncate or offset these margins to repair the length failure.
    S34/L12 tests matrixsumlist as acting on the following FAED run: all exact
    factor rectangles, both sum axes, direct printable ASCII only. Five such
    vectors yield 26 raw/hashed case variants; all 156 decryptions fail padding.
@@ -3679,3 +3686,40 @@ candidate requires verification without disclosing it.
   independent target reproduction before a physics/theory keyword batch; do
   not repeat this attachment inspection unchanged. No solution is confirmed
   and no user action is required.
+
+## 2026-12-04 04:56 EST: FAED margins as a forward DBBI payload S86
+
+- Tested a distinct structural prediction motivated by the page's matrixsumlist
+  instruction and a [community forward-validation proposal](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-14_dbbi_forward_validation/manifest.json),
+  retrieved **2026-12-04 UTC**. Independently implemented the explicit raw-digit
+  branch; no community code or claimed conclusion was adopted. The test asks
+  whether complete FAED-derived matrix margins supply DBBI's ordinary payload
+  before insertion of prime markers, rather than acting as passwords or text.
+- Fixed representation: original **570** FAED symbols, **a-i=1..9**, source-order
+  row-major exact rectangles. Enumerated all **16** factor widths, each with
+  row sums, column sums, rows-then-columns and columns-then-rows, in forward
+  and whole-list reverse order. Unpadded signed-free decimal serialization
+  gives **128 ordered models**, **119 distinct serialized lists**. No modulus,
+  selected margin, digit deletion, leading padding or alternative data codec.
+- Compared each whole list with both completed DBBI parses' ordinary payloads:
+  **61 digits** for 84 cells and **60 digits** for 83 cells. Of **256 comparisons**,
+  **none even matches the required length**, and none reconstructs the full
+  source field. Thus this exact forward model fails before a password/AES test.
+  The measured restriction is stronger than failing to notice a short word.
+- Prime-marker templates were copied from the observed parses solely as a
+  favorable necessary-condition test: even granting those markers, the payload
+  fails. This is not independent generation/authentication of marker signs.
+  A planted **2x2** fixture recovers its full encoded field and rejects a terminal
+  mutation; each actual ordinary payload also re-inserts to the exact source
+  and rejects a terminal mutation. Independent index accumulation verifies
+  row/column margins for every rectangle.
+- Reproducer `research/audit-faed-to-dbbi-margins.cjs`; verified source/generator/
+  parser/proposal hashes, counts, payload hashes and original AES fingerprints:
+  `research/faed-to-dbbi-margins-S86.json`. Detailed comparisons stay ignored in
+  `.gsmg-private/faed-to-dbbi-S86/`. Original [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32)
+  retrieved 2026-11-27 and reused by verified hash. The community manifest also
+  describes another representation; that was not executed or ruled out here.
+- Zero passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: do not repair the failed length condition
+  with padding, truncation, moduli or offsets; another construction requires an
+  additional source constraint. No solution is confirmed or user action needed.

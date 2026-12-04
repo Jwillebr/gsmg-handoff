@@ -1,0 +1,67 @@
+{
+  "id": "S86-2026-12-04",
+  "auditedAt": "2026-12-04T09:56:21.917Z",
+  "generatorSha256": "197bc1ae115aac093f75bb13d119f87fb5380be87df4f321a69d8fe445956dc9",
+  "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+  "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+  "parserArtifactSha256": "8513e39f5b9651a282c9995843f32f496869e16956cc743868812f131f8db156",
+  "communityManifestSha256": "abf47e07427a7a75d808f61100f078e2f06d17178822abe886f0c50d2bc015f5",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cache reused",
+    "proposal": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/runs/2026-09-14_dbbi_forward_validation/manifest.json",
+    "proposalRetrieved": "2026-12-04 UTC"
+  },
+  "hypothesis": "FAED a-i=1..9 matrix margins, serialized as ordinary decimal digits, supply the ordinary DBBI payload before insertion of prime markers.",
+  "scope": "One source representation; all exact row-major factor rectangles; rows, columns, rows-then-columns, columns-then-rows; each whole sum list forward/reversed; unpadded decimal serialization; complete-field equality only.",
+  "controls": {
+    "independentMarginIndexingForEveryRectangle": true,
+    "handDerivedPlantedForwardFixture": true,
+    "plantedTerminalMutationRejected": true,
+    "actualPayloadsReconstructOriginal": true,
+    "actualPayloadTerminalMutationsRejected": true
+  },
+  "counts": {
+    "rectangles": 16,
+    "orderedModels": 128,
+    "distinctSerializedLists": 119,
+    "targetPayloads": [
+      {
+        "cells": 84,
+        "digits": 61,
+        "sha256": "2c867055865d925338cdaa21741490158c4a39c71e07afee58f4fe0073f9b65f"
+      },
+      {
+        "cells": 83,
+        "digits": 60,
+        "sha256": "6087fbd65fc3273a456248fdc62465a2805373e277679a62c3168ecc01a15990"
+      }
+    ],
+    "matchingLengthComparisons": 0,
+    "exactPayloadComparisons": 0,
+    "completeForwardMatches": 0
+  },
+  "matchingLengthModels": [],
+  "cryptography": {
+    "passwords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; exact numerical forward-model check",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "Markers are copied from each observed parse solely to test a favorable necessary ordinary-payload condition; this does not independently predict marker signs. No archive code executed. Does not cover modular sums, padding, selected margins, transpositions, whole-integer byte representations, or other digit mappings. No partial substring or output-format success is accepted.",
+  "next": "Use the reported complete-field result only for this model. Do not repair margins with offsets/padding or expand representations without a separate source constraint."
+}
