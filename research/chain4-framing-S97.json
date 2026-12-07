@@ -1,0 +1,63 @@
+{
+  "id": "S97-2026-12-07",
+  "auditedAt": "2026-12-07T15:51:00.830Z",
+  "generatorSha256": "544f65597fc9db61dda78e5170230c8f28e0be68bab4b4ecd4cb0aa15ecd4d0d",
+  "sourceCacheSha256": "bae9d5c71506490feeea903b596b80fe8b780816481480b53340915a5ac55870",
+  "priorReproductionArtifactSha256": "535503bbb9ffe539db8e5ee56e8626a67d3c4348a26d59800f2b256248b6c5ac",
+  "payloadSha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b",
+  "payloadBytes": 1151,
+  "sources": {
+    "claim": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992",
+    "retrievedAt": "2026-12-07T14:57:26.278Z"
+  },
+  "hypothesis": "The reproduced Chain4 artifact has the specifically published ASCII marker and the reported 35x32-byte payload framing, rather than merely its checksum.",
+  "literalMarker": {
+    "expectedAscii": "+-",
+    "expectedHex": "2b2d",
+    "prefixMatches": true,
+    "completeStreamOccurrences": 1,
+    "offsetsZeroBased": [
+      0
+    ],
+    "markerSpecifiedInCachedSourceBeforeInspection": true
+  },
+  "layout": {
+    "claimedPayloadBlocks": 35,
+    "claimedPayloadBlockBytes": 32,
+    "requiredTotalPrefixBytes": 31,
+    "bytesAfterLiteralMarkerBeforeBlocks": 29,
+    "payloadBytes": 1120,
+    "wholeStreamReassemblyExact": true,
+    "sourceDefinesSeparateHeaderAndOperandWidths": false,
+    "arithmeticCaveat": "35 whole 32-byte blocks plus 31 remaining bytes follows automatically from the fixed 1151-byte length. That length is the 1152-byte ciphertext minus a one-byte padding suffix; the partition does not independently authenticate field boundaries."
+  },
+  "referenceOnly": {
+    "uniformIndependentTwoBytePrefixProbability": 0.0000152587890625,
+    "observedPlusBytes": 8,
+    "observedMinusBytes": 9,
+    "uniformCountPreservingPermutationPrefixProbability": 0.000054395044007101576,
+    "caveat": "These are mathematical reference baselines, not significance or false-positive probabilities for the published discovery. Its key/construction/search/marker selection history is not fixed or known."
+  },
+  "result": "The literal two-byte marker is present exactly at the start, once: a reproducible binary structural observation beyond padding/checksum. The 35-block count alone is length arithmetic, and the residual 29 bytes after the marker have no independently established header/operand schema in this cited comment.",
+  "cryptography": {
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "KDF": "none; read-only inspection of the previously reproduced frozen bytes",
+    "targets": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "limitations": "This neither dismisses a real binary layer nor authenticates creator intent or a prize key. The rest of the 32-byte password and header-forcing construction remain community-supplied/unauthenticated. No unknown header bytes, blocks or key material are published; no split field is interpreted or searched.",
+  "next": "Require independently specified header/operand fields or a complete authenticated result. Do not treat the forced size partition or a short marker as permission for new slicing/password/key combinations."
+}

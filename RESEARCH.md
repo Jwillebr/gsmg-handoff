@@ -143,6 +143,12 @@ yield 1,151 binary bytes, hash e4269ed5..., independently matched by CLI KDF
 and AES. The remaining 17 password bytes were supplied by the public recipe,
 not derived here; no structured text/key or prize match results. Reproducing
 that checksum does not authenticate the mask, upstream chain or solved layer.
+S97 separately confirms the published literal +- marker exactly at byte zero,
+once, in that frozen result. Its claimed 35x32-byte partition leaves 31 bytes
+automatically from the fixed length; the cited source supplies no independent
+header/operand width schema for the remaining 29 bytes after the marker.
+The marker is a real binary observation, but neither it nor the forced size
+partition authenticates a solved layer or justifies arbitrary block/key searches.
 S89 audits the distinct New Year record #53342: 77 canonical source-order ASCII
 bytes, encoded word spaces, quoted tiny-hint label and literal terminal <3.
 There is no extra unencoded Unicode/spacing channel; #8446's reversal is not
@@ -4172,3 +4178,40 @@ candidate requires verification without disclosing it.
   purported chain. Do not infer a solved layer from binary padding/checksum
   agreement or start a nested-password sweep. No solution is confirmed and
   no user action is required.
+
+## 2026-12-07: literal Chain4 marker versus size-only framing S97
+
+- Tested one specific structural claim in the [same published recipe](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992),
+  retrieved 2026-12-07: does the S96 artifact carry its stated **+- marker** and
+  **35x32-byte** payload structure? Reused the exact frozen **1,151 bytes**,
+  SHA-256 **e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b**;
+  no AES, KDF, password or construction step was rerun.
+- **The literal ASCII marker is present exactly at offset zero**, once in the
+  whole stream, bytes **2b2d**. That is a reproducible binary observation beyond
+  valid padding or a reported checksum; it should not be dismissed as though
+  only a byte count had matched. The marker was explicitly stated in the cached
+  source before inspection, rather than selected by this run from visible bytes.
+- The size claim supplies less independent information: **35 x 32 = 1,120**
+  bytes leaves a **31-byte** prefix, including the two marker bytes and **29**
+  other bytes. This follows from the known **1,151-byte** length, itself the
+  fixed 1,152-byte ciphertext minus its one-byte padding suffix. Splitting and
+  reassembling at that conditional boundary preserves all bytes, but cannot
+  authenticate that boundary. The cited comment gives no separate widths or
+  independently testable schema for its unspecified header and operand.
+- Recorded uniform two-byte and count-preserving prefix baselines as reference
+  arithmetic only. They are **not** significance or false-positive estimates
+  for the published discovery: its password, construction and marker-selection
+  search history is not fixed or known. Neither a real marker nor unknown
+  selection history proves or disproves the intended binary-layer hypothesis.
+- Reproducer `research/audit-chain4-framing.cjs`; source/prior/generator/payload
+  hashes, literal marker/occurrence check, conditional partition accounting,
+  full reassembly and original AES fingerprints:
+  `research/chain4-framing-S97.json`. Full payload remains ignored under
+  `.gsmg-private/chain4-claim-S96/`; no unknown header, operand, payload block
+  or key material was published, interpreted or selected for a search.
+- Zero new passwords, AES decryptions or KDF operations. Original worker/inputs
+  unchanged, checkpoint 128,000. Next: require independently specified binary
+  fields or a complete authenticated result; do not treat the short marker or
+  forced size partition as a rule for new slicing/key/password combinations.
+  The remaining password components and header-forcing construction retain
+  their existing provenance limits. No solution is confirmed or user action needed.
