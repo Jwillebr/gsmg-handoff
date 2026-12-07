@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S99 checks issue #56's claimed readable output against the exact S55 binary
+fingerprint it names: its three fully quoted lines are absent, including ASCII
+case folding, in independent Node/Python searches. The issue supplies no exact
+additional transform that reproduces them. This rejects direct inclusion only;
+it is not a general exclusion of further layers. Do not inherit its funding or
+solved-status narrative as cryptographic evidence.
+
 S11 now supplies the raw public Telegram export locally, with a verified Git
 blob hash, for bounded source-context checks. Prefer original record context
 over another recipe from a later digest. S12 has now checked #1837 and
@@ -4272,3 +4279,42 @@ candidate requires verification without disclosing it.
   not repeat these completed decryptions or start block/key combination searches.
   The public intermediate relations now reproduce computationally, but no prize
   key or confirmed puzzle solution has been found.
+
+## S99 — 2026-12-07: issue #56 readable-output claim, bounded necessary check
+
+- Retrieved the [original issue #56](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56)
+  and all five comments via the GitHub connector at **2026-12-07 18:49 UTC**.
+  Frozen source cache SHA-256:
+  `84657551c69abbc8d301c44fe11107d5fa4ed8de9550d1afe3fd09f5e2260559`.
+  The issue's current wording names exactly S55's **1,327-byte** binary output,
+  SHA-256 `4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081`,
+  then asserts several readable decoded lines and an unfunded-address narrative.
+  Creation and last-update timestamps are recorded separately; exact current
+  wording is not dated solely by creation. Comment reactions are not evidence.
+- Bounded hypothesis: that exact hash-named output directly contains the three
+  complete quoted lines. The script pins the bytes and verifies the phrases
+  occur in the source before searching. **Zero of three** occurs literally or
+  with ASCII case folding; the whole output also fails strict UTF-8 decoding.
+  Python independently matches Node's input hash and all six search outcomes.
+  This is a direct-inclusion exclusion, not proof against an unspecified
+  downstream transformation. No additional transformation is sufficiently
+  specified there to reproduce those asserted lines.
+- Read all six source records for the needed Chain4 field semantics. The body's
+  header mention describes the ordinary outer `Salted__` AES envelope; neither
+  it nor the five comments defines Chain4's residual header/operand widths.
+  This bounded source check does not establish that no schema exists elsewhere.
+  A comment supplies a different token/key claim; it has not been tested here
+  and is not adopted as a new recipe or a solved result.
+- Reproducer: `research/audit-issue56-plaintext.cjs`; completed artifact:
+  `research/issue56-plaintext-S99.json`. Source and raw binary remain ignored.
+  Counts: **three phrases, six Node searches, six independent Python searches,
+  six source records, zero AES decryptions and zero new passwords**. KDF: none
+  in this experiment; input is S55's frozen, independently reproduced
+  AES-256-CBC / EVP_BytesToKey MD5 result. Canonical ciphertext fingerprints
+  remain recorded in the artifact; no target or worker input changed.
+- No separate research batch was active before the check. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts. No worker or sync started.
+- Next: obtain an exact independently supported downstream transformation or
+  binary header/operand definition before further chain interpretation. Do not
+  treat narrative text, donation requirements or an unfunded-address story as
+  cryptographic evidence. No prize key or confirmed puzzle solution found.

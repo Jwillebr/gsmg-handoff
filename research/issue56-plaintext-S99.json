@@ -1,0 +1,94 @@
+{
+  "id": "S99-2026-12-07",
+  "complete": true,
+  "auditedAt": "2026-12-07T18:49:40.074Z",
+  "generatorSha256": "1046d3ee7ef303baf20600a30a2727975722ff3cd7954cca80b299028a4a9b82",
+  "sourceCacheSha256": "84657551c69abbc8d301c44fe11107d5fa4ed8de9550d1afe3fd09f5e2260559",
+  "sourceUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56",
+  "retrievedAt": "2026-12-07T18:49:03.626Z",
+  "sourceCreatedAt": "2025-08-31T08:17:20Z",
+  "sourceUpdatedAt": "2026-10-09T22:44:30Z",
+  "hypothesis": "The exact 1327-byte output fingerprint claimed by issue 56 directly contains its three fully quoted decoded lines.",
+  "input": {
+    "bytes": 1327,
+    "sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "origin": "S55 independently reproduced AES-256-CBC / EVP_BytesToKey MD5 output; no repeat decryption"
+  },
+  "checks": [
+    {
+      "phraseSha256": "034878c711fea52fbe069cb341c887d5a04b9ce0f6618f00fb9ee790b5e691e9",
+      "bytes": 38,
+      "literalOffset": -1,
+      "asciiCaseInsensitiveOffset": -1
+    },
+    {
+      "phraseSha256": "932d1da8c4e5bf0ff58bcf4fb607ee29dea824e5024200a95eaa6bc62acbf0cd",
+      "bytes": 37,
+      "literalOffset": -1,
+      "asciiCaseInsensitiveOffset": -1
+    },
+    {
+      "phraseSha256": "0d7acc597ac61df823fdaf9d8714731b71f005928fe0f95f388acfc98fec289f",
+      "bytes": 34,
+      "literalOffset": -1,
+      "asciiCaseInsensitiveOffset": -1
+    }
+  ],
+  "strictUtf8": false,
+  "independentPython": {
+    "sha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "exactSearchMatchesNode": true,
+    "asciiCaseInsensitiveSearchMatchesNode": true
+  },
+  "counts": {
+    "phrases": 3,
+    "nodeSearches": 6,
+    "pythonSearches": 6,
+    "sourceRecords": 6,
+    "aesDecryptions": 0,
+    "newPasswords": 0
+  },
+  "headerOperandSourceCheck": [
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56",
+      "headerOperandMentions": true
+    },
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-3240199819",
+      "headerOperandMentions": false
+    },
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-3240254917",
+      "headerOperandMentions": false
+    },
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-3365620162",
+      "headerOperandMentions": false
+    },
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-5285528019",
+      "headerOperandMentions": false
+    },
+    {
+      "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-6090526919",
+      "headerOperandMentions": false
+    }
+  ],
+  "canonicalTargets": [
+    {
+      "name": "cosmic",
+      "sha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+    },
+    {
+      "name": "salphaseion",
+      "sha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+    },
+    {
+      "name": "phase32end",
+      "sha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+    }
+  ],
+  "result": "None of the three fully quoted lines occurs literally or ignoring ASCII case in the exact named binary output. The output is not strict UTF-8. The issue does not reproduce its asserted readable decoded text directly from the hash-named result.",
+  "limitations": "This excludes direct literal/ASCII-case-folded inclusion only. No unspecified downstream decoding, compression, cipher, source date authenticity or creator intent is adjudicated. Reactions and other commenters are not evidence of cryptographic correctness. No funding or contact is warranted by this unsupported assertion.",
+  "next": "Require an exact independently specified downstream transformation or header/operand schema. Do not treat narrative text or donation claims as a solved layer or synthesize passwords from them."
+}
