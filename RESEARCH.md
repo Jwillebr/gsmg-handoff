@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S100 reproduces issue #56 comment 5285528019's alternative seven-token XOR
+exactly, replacing `yourlastcommand` with the actually observed audio text
+`HASHTHETEXT`. Its reported XOR value matches independent Node/Python derivation,
+but its raw 32-byte result fails Cosmic AES-256-CBC PKCS#7 under both supported
+EVP digests, independently checked with OpenSSL. Do not repeat this exact
+raw-password/target combination or expand it into an encoding sweep.
+
 S99 checks issue #56's claimed readable output against the exact S55 binary
 fingerprint it names: its three fully quoted lines are absent, including ASCII
 case folding, in independent Node/Python searches. The issue supplies no exact
@@ -4318,3 +4325,43 @@ candidate requires verification without disclosing it.
   binary header/operand definition before further chain interpretation. Do not
   treat narrative text, donation requirements or an unfunded-address story as
   cryptographic evidence. No prize key or confirmed puzzle solution found.
+
+## S100 — 2026-12-07: exact published alternative audio-token XOR claim
+
+- Tested one explicit [issue #56 comment recipe](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-5285528019),
+  using the source frozen on **2026-12-07 18:49:03 UTC** in S99, cache SHA-256
+  `84657551c69abbc8d301c44fe11107d5fa4ed8de9550d1afe3fd09f5e2260559`.
+  Its numbered tokens replace S55's `yourlastcommand` with **HASHTHETEXT**.
+  That audio text was independently observed in S79, giving a concrete source
+  constraint for this single substitution; its use here and `secondanswer`
+  remain community interpretations. This is an audit of the exact published
+  claim, not an endorsement of its final-result label.
+- Parsed all seven numbered tokens in order, hashed each UTF-8 token with
+  SHA-256 and XORed the 32-byte digests. The repeated `matrixsumlist` cancels.
+  **The supplied XOR value matches exactly**, independently derived by Python.
+  Raw password SHA-256:
+  `a7772dec233cfd8aecad045ef8b29b983392daa7b147ead48ff97f1c6e6750e2`.
+  No raw password/key bytes are published in the research artifacts.
+- Tested that one raw 32-byte password on the canonical **1,328-byte Cosmic
+  ciphertext**, complete envelope SHA-256
+  `b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805`.
+  AES-256-CBC, EVP_BytesToKey one iteration, separately MD5 and SHA256:
+  **both fail strict PKCS#7**. Independent OpenSSL digest calls reproduce both
+  key/IV pairs; independent CLI AES decryptions also reject both padding suffixes.
+  No readable plaintext, padding hit or possible solution resulted.
+- Reproducer `research/audit-alternative-token-S100.cjs`; completed
+  manifest-bound checkpoint `research/alternative-token-S100.json` pins exact
+  generator, tester, source, token-list, password and target hashes. A matching
+  completed replay exits without decrypting again. Counts: **one distinct raw
+  password, two Node AES attempts, two CLI AES attempts, five CLI digest calls,
+  one independent Python XOR derivation; zero token or encoding variants**.
+  Coverage is target-specific, not an addition to the 622-password all-target
+  candidate union. No other source recipes were executed.
+- No worker, sync or other research batch was active before this bounded test;
+  no new background process was started. Original inputs remain unchanged,
+  checkpoint 128,000 words / 1,538,994 attempts.
+- Next: require an independently justified binary-field transformation or
+  operand definition before continuing the reproduced chain. Do not repeat
+  this raw XOR/target/digest combination, scan encodings, or interpret a correct
+  reported XOR checksum as evidence of a decrypted gate. No confirmed puzzle
+  solution or prize key has been found.

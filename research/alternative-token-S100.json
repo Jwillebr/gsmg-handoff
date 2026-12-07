@@ -1,0 +1,52 @@
+{
+  "manifest": {
+    "id": "S100",
+    "generatorSha256": "21a856081f05dd301e6887fcf60c1cbaf483f4fbd6d907bdc303ff9ca398068c",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "sourceCacheSha256": "84657551c69abbc8d301c44fe11107d5fa4ed8de9550d1afe3fd09f5e2260559",
+    "sourceUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/56#issuecomment-5285528019",
+    "retrievedAt": "2026-12-07T18:49:03.626Z",
+    "commentCreatedAt": "2026-08-13T19:38:53Z",
+    "commentUpdatedAt": "2026-08-13T19:38:53Z",
+    "tokensSha256": "ec72202d445a1e41fbd21f04cf06f459d529aa5a8e7d74916f234ff051714a11",
+    "passwordSha256": "a7772dec233cfd8aecad045ef8b29b983392daa7b147ead48ff97f1c6e6750e2",
+    "passwordBytes": 32,
+    "encoding": "raw XOR of seven UTF-8 token SHA-256 digests; duplicate token cancels",
+    "targetEnvelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805",
+    "ciphertextBytes": 1328,
+    "digests": [
+      "md5",
+      "sha256"
+    ],
+    "KDF": "EVP_BytesToKey one iteration",
+    "cipher": "AES-256-CBC with strict PKCS#7"
+  },
+  "manifestSha256": "b698fbca207d534abb46c6fd18ccdb31e3544e6e33c0b5abcb4afeef6427fd53",
+  "complete": true,
+  "completedAt": "2026-12-07T19:58:34.966Z",
+  "publicXorClaimMatches": true,
+  "independentPythonXorMatches": true,
+  "results": [
+    {
+      "md": "md5",
+      "validPkcs7": false,
+      "independentCliPaddingResultMatches": true,
+      "independentCliKdfMatches": true
+    },
+    {
+      "md": "sha256",
+      "validPkcs7": false,
+      "independentCliPaddingResultMatches": true,
+      "independentCliKdfMatches": true
+    }
+  ],
+  "counts": {
+    "distinctRawPasswords": 1,
+    "nodeAesDecryptions": 2,
+    "cliAesDecryptions": 2,
+    "cliDigestCalls": 5,
+    "tokenVariants": 0
+  },
+  "limitations": "A community recipe reproduction only. Actual audio HASHTHETEXT was reproduced in S79, but its substitution here and secondanswer provenance are not creator-authenticated. Coverage is this single target and raw password, not hex encodings or other envelopes.",
+  "next": "Do not repeat this exact raw XOR/target/digest combination. Require an independent rule for further transformations; no recipe or encoding sweep."
+}
