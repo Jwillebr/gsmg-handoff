@@ -143,6 +143,12 @@ yield 1,151 binary bytes, hash e4269ed5..., independently matched by CLI KDF
 and AES. The remaining 17 password bytes were supplied by the public recipe,
 not derived here; no structured text/key or prize match results. Reproducing
 that checksum does not authenticate the mask, upstream chain or solved layer.
+S98 now reproduces the public WIF-password step on phase32end: MD5 yields
+79 bytes independently matched by CLI. Its final 15 bytes and the prescribed
+two bytes of S55's output complete all 32 bytes of the S96 password exactly.
+Thus those components are computationally reconstructed, not merely copied;
+their field meanings, selection rule and creator intent remain unverified.
+Neither of the two source-designated new scalar slices matches the prize.
 S97 separately confirms the published literal +- marker exactly at byte zero,
 once, in that frozen result. Its claimed 35x32-byte partition leaves 31 bytes
 automatically from the fixed length; the cited source supplies no independent
@@ -4215,3 +4221,54 @@ candidate requires verification without disclosing it.
   forced size partition as a rule for new slicing/key/password combinations.
   The remaining password components and header-forcing construction retain
   their existing provenance limits. No solution is confirmed or user action needed.
+
+## 2026-12-07: WIF-password step and full intermediate-password reconstruction S98
+
+- Reproduced the next specifically published component relation in the
+  [original recipe](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992),
+  retrieved **2026-12-07**. It explicitly uses the **uncompressed WIF of K_C1**
+  as the password to the small blob with salt **b45a5e3d827593ca**. This is one
+  source-identified password and one canonical target, not an encoding or key
+  combination search.
+- Took the source-designated first 32 bytes of S53's frozen output, encoded
+  uncompressed mainnet Base58Check WIF and matched the published string exactly.
+  Independently decoded its checksum/version/compression form and recovered
+  the same scalar. Verified completed prior input hashes: the exact WIF is
+  absent from the **622** distinct reproduced prior candidate lines. No other
+  research tester process was active before this bounded step.
+- Tested its **51 ASCII bytes** under the two supported EVP digests, AES-256-CBC,
+  one iteration and strict PKCS#7. **MD5 produces 79 bytes**, SHA-256
+  **b40fce72ef5638e4f79b3233e653f8a5dbdb0d4ae2009d2d3da2c98b70f4d004**;
+  SHA256 fails padding. Three independent CLI MD5 derivation calls and CLI AES
+  reproduce the key/IV and all output bytes. No text-review flag results.
+- Under the recipe's stated **32/32/15** field scheme, the final **15 bytes**
+  match the middle 15 bytes of S96's public password. The designated first two
+  E_B bytes, at **[64,66)** of S55's already-reproduced Cosmic output, match its
+  last two bytes. Concatenating S53's E_C, this E_S, and those two E_B bytes
+  therefore reconstructs **all 32 bytes**, SHA-256
+  **eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b**,
+  exactly equal to the supplied value used in S96. That earlier decryption was
+  not repeated; exact password identity closes this computational dependency.
+- This replaces S96's copied remaining-component assumption with a reproduced
+  relation. It does not authenticate the field scheme, upstream token choices,
+  constructed mask or creator intent. Also checked the two newly decrypted,
+  source-designated 32-byte scalar slices against the prize in both public-key
+  forms: **zero matches**. Arbitrary 32-byte slices are not scanned, and valid
+  scalar form itself is not evidence of an intended Bitcoin key.
+- Reproducer `research/audit-chain2-components.cjs`; completed manifest-bound
+  checkpoint `research/chain2-components-S98.json` includes source/core/generator/
+  prior-input/target hashes, exact WIF encoding, both KDF outcomes, independent
+  crypto checks, component fingerprints and full reconstruction equality.
+  Decrypted bytes and candidate-key inspections stay ignored under
+  `.gsmg-private/chain2-components-S98/`. No component secret, WIF, candidate
+  address or possible plaintext is published.
+- Counts: **two Node AES decryptions**, **one independent CLI AES decryption**,
+  **three CLI digest calls**, **one reconstructed-password match**, **two named
+  scalar slices checked / zero prize matches**. This is target-specific coverage;
+  it does not imply the WIF was tested on every other envelope. Original worker
+  and inputs unchanged, checkpoint 128,000; canonical target list unchanged.
+- Next: require independently supported binary-field/operand semantics or a
+  complete authenticated result before continuing the unverified chain; do
+  not repeat these completed decryptions or start block/key combination searches.
+  The public intermediate relations now reproduce computationally, but no prize
+  key or confirmed puzzle solution has been found.

@@ -1,0 +1,135 @@
+{
+  "manifest": {
+    "id": "S98-chain2-components",
+    "generatorSha256": "04d6f60ca4eb40c4fe4e9971af412b52ec26a3923cd0aca2047ca3ccf43a39ec",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "keyInspectorSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b",
+    "sourceCacheSha256": "bae9d5c71506490feeea903b596b80fe8b780816481480b53340915a5ac55870",
+    "sourceUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992",
+    "retrievedAt": "2026-12-07T14:57:26.278Z",
+    "outerPlaintextSha256": "1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf",
+    "cosmicPlaintextSha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "priorChain4AuditSha256": "535503bbb9ffe539db8e5ee56e8626a67d3c4348a26d59800f2b256248b6c5ac",
+    "target": {
+      "name": "phase32end",
+      "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+    },
+    "passwordEncoding": "ASCII uncompressed mainnet WIF of S53 first 32 bytes",
+    "passwordBytes": 51,
+    "passwordSha256": "596621aabb40e4f146edf70049be787abac0f895e408a39e3eb6a4c5f26ecc1f",
+    "wifEncodingMatchesPublishedValue": true,
+    "publishedKeySha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b",
+    "priorDistinctFullTargetCandidates": 622,
+    "oldInputs": [
+      {
+        "batch": 1,
+        "inputSha256": "fd2e4c794cbc2a5765e3e80e342fbe8aa96ad17e4fccbf4c1edd9ac500daf81c"
+      },
+      {
+        "batch": 2,
+        "inputSha256": "943906203be83b18b8de2b5db4d8ca75d333c3188a56cce9b0357795089d583f"
+      },
+      {
+        "batch": 3,
+        "inputSha256": "590ccec744e253a91df90fa8d92573b30b3e95d66425679efa0fdc78cc6a9e7d"
+      },
+      {
+        "batch": 4,
+        "inputSha256": "8b6ce75b979dbea1cecdee9b0c2f49946723a3397d8a96ad2fd21f2cd4c193cd"
+      },
+      {
+        "batch": 5,
+        "inputSha256": "6e765ed1f09efeb4310163693d8ce796a58b9b3ca5f41fd562c5f6e0297426cd"
+      },
+      {
+        "batch": 6,
+        "inputSha256": "94f17334ebf4521e8cefa8f995c18c8b024862b66a3bf397581836c689937b1c"
+      },
+      {
+        "batch": 7,
+        "inputSha256": "bea833cdd3f3259b9f689d130bdc80d55c9bb4f6aeda4e897775671e7a538998"
+      },
+      {
+        "batch": 8,
+        "inputSha256": "7ee22e35c450c89df91bef0a0a647fa6ba4fdf501337d316169d182b6c03f498"
+      },
+      {
+        "batch": 9,
+        "inputSha256": "6dcb6f4f5d7c7210934f0a6a435139dd0a30d9d4ef01e3502d6b32771306e646"
+      },
+      {
+        "batch": 10,
+        "inputSha256": "63266018b0953e218ceb10f857a6d26286b4e516d10b59cca18cb75a1ad10d5c"
+      },
+      {
+        "batch": 11,
+        "inputSha256": "bc03459bc92fee02d531684c0b6095246a3d22c2437eb96db6d2a87fb2d765b9"
+      },
+      {
+        "batch": 12,
+        "inputSha256": "df40498054ea9dee9182aaff0a61de81dcb259d6b3cfa5645342ad3b2feab342"
+      },
+      {
+        "batch": 13,
+        "inputSha256": "a270f2b58e642c1e3f1fbb9eeb6449f854ebeb3c3d3450c99cee61d325955278"
+      },
+      {
+        "batch": 14,
+        "inputSha256": "bacc5a7b5f96bdd4d5309f699d4f9b9c6f2643b3d3838f50a5c5dd87008930c0"
+      },
+      {
+        "batch": 16,
+        "inputSha256": "400ed21334951c010bdaded2d3b1a9fb73167aa172310d31cd410f1623e1bf7a"
+      },
+      {
+        "batch": 17,
+        "inputSha256": "740ce58712972f5f11452c283bdc8b812151e1602e178250846430d4290d371d"
+      },
+      {
+        "batch": 18,
+        "inputSha256": "ea9a85b4f0708bf0137aa0e71cab8cda817218f46e5381d7b692802c98fb7e8a"
+      }
+    ],
+    "scope": "One published password on the one canonical salt-identified envelope, both supported EVP digests, AES256CBC strict PKCS7. Source-designated 32/32/15 fields only; no slice, encoding, key-combination or password search.",
+    "componentScheme": "E_C=outer[64:79]; E_S=new79bytePlaintext[64:79]; E_B[:2]=existingCosmic[64:66]. The scheme is a community assertion, not independently established field semantics.",
+    "digests": [
+      "sha256",
+      "md5"
+    ]
+  },
+  "manifestHash": "e13593502565feef20446038ce97a216bb562c5017bd1486f9a10882846fad17",
+  "next": 2,
+  "complete": true,
+  "counts": {
+    "nodeDecryptions": 2,
+    "validPadding": 1,
+    "cliDigestCalls": 3,
+    "cliDecryptions": 1,
+    "reconstructedPasswordMatches": 1,
+    "namedScalarSlicesChecked": 2,
+    "namedScalarPrizeMatches": 0
+  },
+  "results": [
+    {
+      "md": "sha256",
+      "paddingValid": false
+    },
+    {
+      "md": "md5",
+      "paddingValid": true,
+      "bytes": 79,
+      "plaintextSha256": "b40fce72ef5638e4f79b3233e653f8a5dbdb0d4ae2009d2d3da2c98b70f4d004",
+      "independentCliMatch": true,
+      "reviewCandidate": false,
+      "eSBytes": 15,
+      "eSSha256": "5a40a4b940bc68bdf609ac747d8e4fed69bb58c70eadd391c9c4ba329dab54f8",
+      "eSMatchesPublishedPasswordMiddle": true,
+      "eBFirstTwoMatchPublishedSuffix": true,
+      "reconstructedPasswordBytes": 32,
+      "reconstructedPasswordSha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b",
+      "fullPublishedPasswordMatch": true,
+      "namedScalarPrizeMatches": 0
+    }
+  ],
+  "updatedAt": "2026-12-07T16:52:37.748Z"
+}
