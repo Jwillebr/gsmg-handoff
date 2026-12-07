@@ -44,6 +44,11 @@ The exact joined 96-byte source match above remains valid; author-intended
 assembly is a separate question. All 617 distinct L1-L14 passwords fail to
 yield structured text/key on the short target (1,234 decryptions, one binary
 padding hit independently matched by OpenSSL). Do not repeat that set/target.
+S95 tests the encoder-format explanation: default OpenSSL 64-column Base64
+reproduces both small fragments and all Cosmic lines. Any sufficiently long
+16-byte-header AES-CBC stream has a parseable 48-byte first line automatically.
+That alignment is not independent support for a short complete target; both
+assemblies remain documented hypotheses. Do not introduce more first-line targets.
 S73 separately tests the second 48-byte fragment as direct AES256 key||IV
 for the first short fragment. This one layout fails PKCS#7 in Node and the
 OpenSSL CLI. It uses no KDF/header salt and does not settle intended assembly;
@@ -4072,3 +4077,44 @@ candidate requires verification without disclosing it.
   128,000. Next: require an affirmatively sourced different link/capture before
   another retrieval route, and do not repeat unchanged queries. No solution is
   confirmed and no user action is required.
+
+## 2026-12-07: Base64 wrapping versus independent short-target evidence S95
+
+- Tested a new structural explanation for S52's assembly ambiguity: does the
+  first 64-character fragment forming a short salted CBC envelope favor that
+  interpretation independently, or is it forced by conventional encoding?
+  [OpenSSL's official enc documentation](https://docs.openssl.org/3.5/man1/openssl-enc/),
+  consulted **2026-12-07**, documents 64-character Base64 lines unless -A is
+  supplied. Verified the behavior directly with the installed CLI rather than
+  assuming the creator's particular tool/version.
+- Format arithmetic: **64 Base64 characters = 48 bytes**. Subtract **8 magic
+  bytes + 8 salt bytes** and **32 ciphertext bytes** remain, exactly two AES
+  blocks. Thus every sufficiently long salted AES-CBC stream with that header
+  yields this syntactically valid first-line prefix, independent of its actual
+  intended end. No decryption or authentic plaintext is needed for the property.
+- Tested **six synthetic format cases** with 1, 2, 3, 4, 5 and 83 arbitrary
+  ciphertext-sized blocks. All five cases long enough for a 64-character line
+  give that same 48-byte prefix shape; for two blocks it is the whole input,
+  while longer inputs continue. These fixtures test format, not encryption.
+- On the exact source bytes, default encoding reproduces the **two 64-character
+  small fragments** and all **28 Cosmic lines**. Both complete Base64 outputs
+  decode byte-for-byte to their original envelopes. Cosmic's first line also
+  parses as a 48-byte envelope, demonstrating the same forced property on a
+  separate long source object. It was not made a new target or decrypted.
+  The no-wrap -A control returns the small fragments concatenated as one
+  **128-character** string without newlines. Node's Base64 output agrees.
+- Binary enter is compatible with a line-break reading, but this is not proof
+  of author intent or a mandate to abandon the short assembly. The narrower
+  conclusion is that short-prefix syntax/block alignment supplies no separate
+  evidence of intentional completeness. Updated the handoff with that caveat;
+  existing targets, completed tests and assembly labels remain intact.
+- Reproducer `research/audit-base64-prefix-framing.cjs`; exact source/generator
+  hashes, installed OpenSSL version, per-fixture lengths, source-line matches,
+  no-wrap/round-trip controls and original target fingerprints:
+  `research/base64-prefix-framing-S95.json`. Source [creator page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved 2026-11-27, reused by verified hash. No page refetch.
+- **Nine Base64 encodings**, **two Base64 decodings**, **zero AES encryptions,
+  AES decryptions, passwords or KDF operations**. Original worker/inputs unchanged,
+  checkpoint 128,000. Next: retain both documented assemblies, seek independent
+  content or creator evidence, and do not introduce more targets merely from
+  first lines of other blobs. No solution is confirmed or user action needed.

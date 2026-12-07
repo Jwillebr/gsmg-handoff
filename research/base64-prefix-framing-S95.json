@@ -1,0 +1,205 @@
+{
+  "id": "S95-2026-12-07",
+  "auditedAt": "2026-12-07T13:58:53.877Z",
+  "generatorSha256": "1557593f08570d7cd20d43d82203cc059c3c3652daf1678a350cfc1e7a3ba6eb",
+  "sourcePageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+  "opensslVersion": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+  "sources": {
+    "page": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageRetrieved": "2026-11-27; verified cache reused",
+    "docs": "https://docs.openssl.org/3.5/man1/openssl-enc/",
+    "docsRetrieved": "2026-12-07"
+  },
+  "hypothesis": "Does the first 64-character fragment being a valid short salted CBC envelope independently favor the short assembly, or is that shape forced by conventional Base64 wrapping?",
+  "formatProof": "64 Base64 characters decode to 48 bytes. After eight magic bytes and eight salt bytes, 32 bytes remain: exactly two AES blocks. Every sufficiently long salted AES-CBC stream with this header has that first-line syntax, irrespective of the intended final ciphertext boundary.",
+  "fixtures": [
+    {
+      "syntheticCipherBlocks": 1,
+      "envelopeBytes": 32,
+      "lineLengths": [
+        44
+      ],
+      "firstLineBytes": 32,
+      "firstLineCipherBytes": 16,
+      "firstLineIsWholeInput": true,
+      "fixed48BytePrefix": false
+    },
+    {
+      "syntheticCipherBlocks": 2,
+      "envelopeBytes": 48,
+      "lineLengths": [
+        64
+      ],
+      "firstLineBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineIsWholeInput": true,
+      "fixed48BytePrefix": true
+    },
+    {
+      "syntheticCipherBlocks": 3,
+      "envelopeBytes": 64,
+      "lineLengths": [
+        64,
+        24
+      ],
+      "firstLineBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineIsWholeInput": false,
+      "fixed48BytePrefix": true
+    },
+    {
+      "syntheticCipherBlocks": 4,
+      "envelopeBytes": 80,
+      "lineLengths": [
+        64,
+        44
+      ],
+      "firstLineBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineIsWholeInput": false,
+      "fixed48BytePrefix": true
+    },
+    {
+      "syntheticCipherBlocks": 5,
+      "envelopeBytes": 96,
+      "lineLengths": [
+        64,
+        64
+      ],
+      "firstLineBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineIsWholeInput": false,
+      "fixed48BytePrefix": true
+    },
+    {
+      "syntheticCipherBlocks": 83,
+      "envelopeBytes": 1344,
+      "lineLengths": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "firstLineBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineIsWholeInput": false,
+      "fixed48BytePrefix": true
+    }
+  ],
+  "sourceResults": [
+    {
+      "name": "salphaseion",
+      "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258",
+      "envelopeBytes": 96,
+      "lineCount": 2,
+      "lineLengths": [
+        64,
+        64
+      ],
+      "firstLineEnvelopeBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineSyntacticallyParseable": true,
+      "firstLineIsWholeInput": false,
+      "base64DecodeRestoresAllBytes": true,
+      "emittedLinesExactlyMatchSourceFragmentsOrLines": true
+    },
+    {
+      "name": "cosmic",
+      "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805",
+      "envelopeBytes": 1344,
+      "lineCount": 28,
+      "lineLengths": [
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64,
+        64
+      ],
+      "firstLineEnvelopeBytes": 48,
+      "firstLineCipherBytes": 32,
+      "firstLineSyntacticallyParseable": true,
+      "firstLineIsWholeInput": false,
+      "base64DecodeRestoresAllBytes": true,
+      "emittedLinesExactlyMatchSourceFragmentsOrLines": true
+    }
+  ],
+  "controls": {
+    "nodeBase64MatchesCliForAllInputs": true,
+    "smallNoWrapControlLength": 128,
+    "smallNoWrapControlMatchesConcatenatedFragments": true
+  },
+  "result": "Default 64-column Base64 encoding reproduces both small source fragments and all 28 Cosmic source lines. The 48-byte short-prefix syntax occurs automatically in long synthetic and Cosmic streams too; it is not independent evidence that the first line is the intended complete target. Enter can be consistent with a line break, but creator intent remains unverified.",
+  "counts": {
+    "syntheticFormatCases": 6,
+    "sourceEncodings": 2,
+    "noWrapControlEncodings": 1,
+    "sourceBase64Decodings": 2,
+    "aesEncryptions": 0,
+    "aesDecryptions": 0,
+    "passwords": 0,
+    "KDF": "none; existing bytes encoded/decoded only"
+  },
+  "targets": [
+    {
+      "name": "cosmic",
+      "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+    },
+    {
+      "name": "salphaseion",
+      "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+    },
+    {
+      "name": "phase32end",
+      "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+    }
+  ],
+  "limitations": "Synthetic fixture bytes test format only, not encryption validity. Current CLI formatting does not prove which encoder/version the creator used. This neither invalidates the short target nor authenticates the joined assembly. No new prefix target, password family or padding trial is introduced.",
+  "next": "Keep both documented assembly hypotheses, but do not count short-prefix block alignment as separate support or create more targets from other first lines."
+}
