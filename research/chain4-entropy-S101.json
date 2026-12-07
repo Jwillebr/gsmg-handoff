@@ -1,0 +1,54 @@
+{
+  "id": "S101-2026-12-07",
+  "complete": true,
+  "auditedAt": "2026-12-07T20:57:12.245Z",
+  "generatorSha256": "111af8d570d7096e75353533027ca1153f81675c0898cf461a1e67ba9b364805",
+  "sourceCacheSha256": "6020bce3f00fa0f1c46e0b830dceb5f00687641a57ebfdd4a8bbc8a380dcc9f3",
+  "sourceUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-4321970110",
+  "retrievedAt": "2026-12-07T20:56:36.433Z",
+  "input": {
+    "bytes": 1151,
+    "sha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b",
+    "source": "Frozen independently reproduced S96 output"
+  },
+  "model": "Empirical byte Shannon entropy in bits/byte, exact source-prescribed split 246/905; no split optimization",
+  "observed": {
+    "headBytes": 246,
+    "tailBytes": 905,
+    "headEntropy": 7.150104127262467,
+    "tailEntropy": 7.789932993686314,
+    "difference": 0.639828866423847,
+    "tailSha256": "9f06936a48d393c858a6fdce281540946e8f5365d632ad756c280b400c9d632c",
+    "reportedRoundedEntropiesMatch": true
+  },
+  "independentPython": {
+    "entropyAgreementTolerance": 1e-12,
+    "tailHashMatches": true
+  },
+  "iidUniformReference": {
+    "headExpectedEntropy": 7.144425982728581,
+    "tailExpectedEntropy": 7.781141654879329,
+    "expectedDifference": 0.6367156721507481,
+    "explanation": "Finite-sample empirical entropy is downward biased; unequal lengths alone create a gap even for IID uniform bytes."
+  },
+  "countPreservingReference": {
+    "iterations": 10000,
+    "algorithm": "xorshift32 seed 0x10124635; rejection-sampled Fisher-Yates; restart from identical source bytes each draw",
+    "fixedSplit": 246,
+    "meanDifference": 0.6388946877706956,
+    "quantile025": 0.5311980401250622,
+    "quantile975": 0.7524476089116563,
+    "atLeastObservedDifference": 4900,
+    "smoothedOneSidedFraction": 0.49005099490050996,
+    "caveat": "Conditional reference for this fixed statistic, not a global discovery p-value. Published split selection and earlier searches are unknown."
+  },
+  "counts": {
+    "sourceSpecifiedSplits": 1,
+    "bytePermutationReplicates": 10000,
+    "aesDecryptions": 0,
+    "newPasswords": 0
+  },
+  "result": "The exact tail checksum and reported entropy values reproduce. Their difference must be assessed against unequal sample sizes and count-preserving reference before calling the boundary structural.",
+  "limitations": "This does not authenticate a 246-byte header, a 905-byte semantic field, a key operand or creator intent; nor does it exclude a binary structure established by other evidence. Raw bytes and any key-like fields remain private.",
+  "next": "Do not adopt the entropy gap alone as an operand gate. Require an independently specified format or transformation; no boundary or key search."
+}

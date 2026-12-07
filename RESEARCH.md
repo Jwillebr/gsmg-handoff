@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S101 reproduces the published Chain4 246/905-byte split checksum and entropy
+numbers, but controls their unequal sample sizes: the observed 0.63983-bit gap
+is typical of count-preserving shuffled bytes (4,900/10,000 at least as large).
+IID uniform bytes already predict a 0.63672-bit empirical entropy gap at those
+lengths. Do not treat this entropy difference alone as a structural boundary
+or key-operand gate; independently specified field semantics are still needed.
+
 S100 reproduces issue #56 comment 5285528019's alternative seven-token XOR
 exactly, replacing `yourlastcommand` with the actually observed audio text
 `HASHTHETEXT`. Its reported XOR value matches independent Node/Python derivation,
@@ -4365,3 +4372,47 @@ candidate requires verification without disclosing it.
   this raw XOR/target/digest combination, scan encodings, or interpret a correct
   reported XOR checksum as evidence of a decrypted gate. No confirmed puzzle
   solution or prize key has been found.
+
+## S101 — 2026-12-07: the published 246/905 entropy boundary, with length controls
+
+- Followed the binary-field source lead in [PR #68's original comment](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-4321970110),
+  retrieved **2026-12-07 20:56:36 UTC**. Source cache SHA-256
+  `6020bce3f00fa0f1c46e0b830dceb5f00687641a57ebfdd4a8bbc8a380dcc9f3`.
+  It calls the 246/905 partition of the 1,151-byte Chain4 artifact a structural
+  anchor, citing a lower prefix entropy and a higher tail entropy. Its earlier
+  source excerpt supplies no separate header/operand widths. No community
+  script was executed; only this precisely stated numerical claim was tested.
+- Pinned frozen S96 output SHA-256
+  `e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b`.
+  The exact prescribed suffix **[246,1151)** has the claimed SHA-256
+  `9f06936a48d393c858a6fdce281540946e8f5365d632ad756c280b400c9d632c`.
+  Empirical Shannon byte entropies reproduce: **7.1501041** for 246 prefix
+  bytes and **7.7899330** for 905 suffix bytes, difference **0.6398289 bits/byte**.
+  Python independently verifies the suffix hash and both entropies within 1e-12.
+- That comparison has a substantial sample-size confound: plug-in byte entropy
+  is downward biased at small sample sizes. Under IID uniform bytes, exact
+  binomial expectations are **7.1444260** at n=246 and **7.7811417** at n=905,
+  already predicting a **0.6367157** gap without a structural boundary.
+- Independently of the uniform-byte model, shuffled the actual 1,151 bytes
+  **10,000** times, preserving every byte count and using the same fixed split.
+  Seeded xorshift32 / rejection-sampled Fisher-Yates; no boundary optimization.
+  Mean gap **0.6388947**, central 95% reference interval **[0.5311980,0.7524476]**.
+  **4,900/10,000** shuffled gaps are at least as large as observed (smoothed
+  fraction **0.490051**). The observed difference is ordinary under this
+  conditional reference. This is not a global discovery p-value: the original
+  selection history is unknown. It neither proves nor excludes other structure.
+- Result: the checksum and numeric observation reproduce, but the cited entropy
+  gap does **not** independently support an intended 246-byte header, a 905-byte
+  semantic payload, or a key-operand acceptance gate. Do not convert this
+  arithmetic partition into new key slices or password combinations.
+- Reproducer `research/audit-chain4-entropy.cjs`; completed artifact
+  `research/chain4-entropy-S101.json` pins source/input/generator hashes, reference
+  model and seed. Counts: **one source-prescribed split, 10,000 byte permutations,
+  zero passwords, zero AES decryptions**. KDF: none; read-only analysis of S96's
+  already independently reproduced bytes. Canonical ciphertexts unchanged.
+- Original dictionary worker remains stopped at 128,000 / 1,538,994 attempts;
+  no tester/worker/sync batch was active at orientation and none was started.
+  Raw binary and possible key-like material remain private.
+- Next: require an exact independently supported binary format or downstream
+  transformation; do not repeat this entropy control or search for a better
+  boundary. No confirmed puzzle solution or prize key has been found.
