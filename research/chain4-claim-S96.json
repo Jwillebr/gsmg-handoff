@@ -1,0 +1,96 @@
+{
+  "manifest": {
+    "id": "S96-chain4-published-claim",
+    "generatorSha256": "4c5969b22456231a1b7b062c479bd8960f87eb906b2fd897c84f8b93d5d6e2c4",
+    "coreTesterSha256": "442c49ef658688c5ce78d5908869d5c46c91025345338b48b014ead593422dd5",
+    "keyInspectorSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b",
+    "sourceCacheSha256": "7980e6b4da48c54eddace2a5e5db97357a125a45d46473a28eb8363bf7fdc0c1",
+    "sourceBodySha256": "c3efb309ad32e8750de462d2f9337203a08c8f355486d2eeb558f27a5fc40de9",
+    "recipeCacheSha256": "bae9d5c71506490feeea903b596b80fe8b780816481480b53340915a5ac55870",
+    "recipeCommentUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992",
+    "recipeRetrievedAt": "2026-12-07T14:57:26.278Z",
+    "pilotRecordSha256": "0c52850995645183d811e7c06c4418860d4361be1cccf0138a737d5c33ad7eb7",
+    "outerSmallPlaintextSha256": "1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf",
+    "constructedEnvelopeSha256": "f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add",
+    "envelopeBytes": 1168,
+    "ciphertextBytes": 1152,
+    "passwordMaterialBytes": 32,
+    "passwordMaterialSha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b",
+    "reproducedOuterPrefixBytes": 15,
+    "reproducedOuterPrefixSha256": "f3dd4933d2687ee3fa4b6a77b1de91ce0a1e1305e35cfd2ed1c0152d48cfc2ab",
+    "expectedClaim": {
+      "bytes": 1151,
+      "sha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b"
+    },
+    "scope": "One full published 32-byte password on the exact S72 constructed envelope, EVP SHA256 or MD5 only. The final 17 bytes are taken from the public recipe, not independently derived here. No new word, offset, mask, target, mode or derived-key combination search.",
+    "algorithm": "AES-256-CBC, EVP_BytesToKey one iteration, strict PKCS7. Independent CLI digest-by-digest KDF and raw-key CBC comparison for every padding-valid result.",
+    "trials": [
+      {
+        "id": "published-raw-32-byte-password",
+        "md": "sha256",
+        "passwordBytes": 32,
+        "passwordSha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b"
+      },
+      {
+        "id": "published-raw-32-byte-password",
+        "md": "md5",
+        "passwordBytes": 32,
+        "passwordSha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b"
+      }
+    ],
+    "opensslVersion": "OpenSSL 3.5.5 27 Jan 2026 (Library: OpenSSL 3.5.5 27 Jan 2026)",
+    "canonicalTargetsUnchanged": [
+      {
+        "name": "cosmic",
+        "envelopeSha256": "b18950551a4dd0cb8a9378f0906ba18c03a15f0ee83eb98c6bc90165c5f79805"
+      },
+      {
+        "name": "salphaseion",
+        "envelopeSha256": "9e2831e1b34b5f34796df47ccaf6530d48d371c61a6bff84d60db1064fa7a258"
+      },
+      {
+        "name": "phase32end",
+        "envelopeSha256": "291dfd6f3e759ec2e272b35a00c24907da70c3e7a9291b4c13605c7b0b4f3de9"
+      }
+    ]
+  },
+  "manifestHash": "f699ff0a1b521e5f60d46949a4df8ca729bcf9092b8396ec4d0d6b86f893ef4a",
+  "next": 2,
+  "complete": true,
+  "preliminaryCorrection": {
+    "nodeDecryptions": 4,
+    "validPadding": 0,
+    "reason": "Initial E_C-only raw/hex trials used only the first 15 bytes. The source specifies a full 32-byte concatenation; those preliminary negatives do not test or refute that claim. Pilot code/checkpoint retained privately."
+  },
+  "counts": {
+    "nodeDecryptions": 2,
+    "validPadding": 1,
+    "independentCliDigestCalls": 3,
+    "independentCliDecryptions": 1,
+    "publishedChecksumMatches": 1,
+    "reviewCandidates": 0,
+    "structuredKeyCandidates": 0,
+    "puzzleMatches": 0
+  },
+  "results": [
+    {
+      "id": "published-raw-32-byte-password",
+      "md": "sha256",
+      "paddingValid": false
+    },
+    {
+      "id": "published-raw-32-byte-password",
+      "md": "md5",
+      "paddingValid": true,
+      "bytes": 1151,
+      "plaintextSha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b",
+      "strictUtf8": false,
+      "publishedChecksumMatch": true,
+      "independentCliKdfAndPlaintextMatch": true,
+      "reviewCandidate": false,
+      "structuredKeyCandidates": 0,
+      "puzzleMatches": 0
+    }
+  ],
+  "updatedAt": "2026-12-07T14:58:15.210Z"
+}

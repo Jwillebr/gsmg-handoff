@@ -137,6 +137,12 @@ eight-byte mask produces the claimed envelope/salt from that span, explaining
 S69's literal absence. The mask is exactly the header-forcing value, a property
 constructible for any such span; format alone does not authenticate a layer.
 Do not promote it to a canonical target or start a nested-password sweep.
+S96 reproduces one specifically published downstream checksum using the full
+32-byte community password, whose first 15 bytes match S53. Raw bytes/MD5
+yield 1,151 binary bytes, hash e4269ed5..., independently matched by CLI KDF
+and AES. The remaining 17 password bytes were supplied by the public recipe,
+not derived here; no structured text/key or prize match results. Reproducing
+that checksum does not authenticate the mask, upstream chain or solved layer.
 S89 audits the distinct New Year record #53342: 77 canonical source-order ASCII
 bytes, encoded word spaces, quoted tiny-hint label and literal terminal <3.
 There is no extra unencoded Unicode/spacing channel; #8446's reversal is not
@@ -4118,3 +4124,51 @@ candidate requires verification without disclosing it.
   checkpoint 128,000. Next: retain both documented assemblies, seek independent
   content or creator evidence, and do not introduce more targets merely from
   first lines of other blobs. No solution is confirmed or user action needed.
+
+## 2026-12-07: reproducing the specific published Chain4 checksum S96
+
+- Audited one exact public downstream claim, using the already reproduced S72
+  constructed envelope; no new target, offset, XOR mask or nested-password
+  search. [Issue #108](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/108)
+  reports a 1,151-byte result with SHA-256
+  **e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b**.
+  The original [recipe comment](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/pull/68#issuecomment-3704010992),
+  retrieved **2026-12-07**, supplies the complete **32-byte raw password**.
+- Corrected an initial truncated reading before drawing a conclusion: four
+  preliminary raw/hex, SHA256/MD5 trials used **E_C alone**, only the first
+  **15 bytes**. None padded, but those negatives do not test or refute the
+  full published claim. Re-reading the source showed that it explicitly
+  concatenates E_C with further components. Pilot code/checkpoint remain
+  private and their hashes/counts are preserved in the final audit.
+- Used the exact full 32-byte public value, checking that its first 15 bytes
+  equal S53's reproduced outer-small-blob field. The final **17 bytes** are
+  supplied by the recipe, not independently derived in this run. Tested only
+  the two already-supported EVP digests, AES-256-CBC, one iteration, strict
+  PKCS#7, against the exact S72 **1,168-byte envelope / 1,152-byte ciphertext**.
+- **Raw bytes with MD5 reproduce the stated 1,151-byte SHA-256 exactly**.
+  SHA256 fails padding. Separately derived the MD5 EVP material through **three
+  CLI digest calls**, then decrypted with CLI AES: key/IV and every output byte
+  match Node. The output fails strict UTF-8 and has **zero text-review flags,
+  recognized key candidates or prize-address matches**. Full bytes stay private.
+- This establishes computational reproducibility of that published artifact.
+  It does not establish creator intent, prove the constructed header/mask or
+  the preceding unverified chain correct, or turn a published matching checksum
+  into independent semantic authentication. No claimed internal block layout
+  or further decryption recipe is adopted from the source.
+- Reproducer `research/audit-chain4-claim.cjs`; completed, manifest-bound checkpoint
+  `research/chain4-claim-S96.json` includes source/recipe/core/generator/input
+  hashes, raw-password fingerprint, exact encodings, both final results,
+  independent reproduction and preliminary correction. All recipe bytes,
+  possible plaintext, pilot records and inspections stay ignored under
+  `.gsmg-private/chain4-claim-S96/` and `.gsmg-private/sources/`. Replays refuse
+  changed inputs and do not repeat completed decryptions. Core tester unchanged.
+- Counts: **four preliminary + two full-recipe Node decryptions**, **one
+  independent CLI AES decryption**, **three CLI digest calls**, **one reproduced
+  published checksum**, **zero structured/prize results**. The constructed
+  object remains outside canonical targets. Original worker/inputs unchanged,
+  latest checkpoint 128,000; no other research tester was active before the audit.
+- Next: require independent evidence for the remaining password components and
+  construction rule, or a complete authenticated result, before continuing a
+  purported chain. Do not infer a solved layer from binary padding/checksum
+  agreement or start a nested-password sweep. No solution is confirmed and
+  no user action is required.
