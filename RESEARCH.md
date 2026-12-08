@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S107 is the current unfinished bounded experiment: an exact count-preserving
+reference for the DBBI prime grammar, using a determinized parser so ambiguous
+strings are counted once. All 3,280 short ternary fixtures agree with an
+independent recursive parser. Two bounded slices saved 499,920 completed DP
+states privately; the full count is still pending. Resume only
+`node research/audit-prime-grammar-exact-null.cjs` with its unchanged manifest
+and private memo; do not rerun S2 shuffles or start duplicate enumerations.
+
 S106 traces issue #87's two quoted anchors to the already reproduced upstream
 Architect text. They occur there at normalized offsets 1089 and 472, and are
 absent directly in Chain4 under the stated normalization. The issue's L4 label
@@ -4680,3 +4688,55 @@ candidate requires verification without disclosing it.
   new output before using familiar quotes as a gate. Return to independently
   justified source/encoding constraints; do not repeat this quote audit or turn
   its anchors into password candidates. No confirmed solution found.
+
+## S107 — 2026-12-08: exact prime-grammar reference, checkpointed incomplete
+
+- S2's count-preserving controls found zero complete prime-grammar parses in
+  10,000 shuffled DBBI strings. That is a finite simulation result, not an exact
+  probability or a proof of intended encoding. Started a different bounded
+  experiment: compute the exact fraction of multiset permutations admitting
+  **any** complete parse under the frozen S2 grammar, without repeating shuffles.
+- Reused the [original page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, SHA-256
+  `a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77`;
+  DBBI SHA-256
+  `71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca`.
+  The model remains: one-based prime cells consume b or be; all other cells
+  consume one letter; every source symbol must be consumed. No token/sign,
+  source boundary, grid or plaintext interpretation is added.
+- Derived a count-preserving reduction to three categories: **25 b, 18 e,
+  48 other**. The grammar treats all seven other letters identically. Every
+  collapsed category string has the same number of refinements with the
+  original seven individual counts, so the category acceptance fraction equals
+  the full nine-letter multiset fraction. Total collapsed strings exactly:
+  **109668447404090348782869003607466102100**.
+- Implemented a determinized nondeterministic parser: completed logical-cell
+  states plus pending optional-e states. Memoized DP counts each source string
+  once even if it has multiple parses; summing parse paths would overcount.
+  Exhaustively compared all **3,280** category strings of lengths 0 through 7
+  with a separately written recursive existential parser. Every result agrees.
+  The actual source also yields exactly the known complete cell counts 83/84.
+- Ran **two bounded slices of at most 250,000 new DP state visits each**.
+  Reached the explicit state cap both times and saved **499,920 completed
+  memo states**, preserving progress. **The final accepted count and fraction
+  are not yet computed**; no estimate is substituted for that missing result.
+  This is a controlled incomplete calculation, not an external-access blocker.
+- Reproducer `research/audit-prime-grammar-exact-null.cjs`; public checkpoint
+  `research/prime-grammar-exact-null-S107.json` binds generator/source/model hashes
+  and records `complete: false`. Private resumable memo:
+  `.gsmg-private/prime-grammar-S107-memo.json`, **13,112,568 bytes**, SHA-256
+  `52a8e3a7f8c7af4b13e0fcd1371989db40a2b3f420d97b5186db5454d434fd4e`.
+  No process remains running; the next slice loads completed states rather than
+  starting over. Completed final checkpoints short-circuit future enumeration.
+- Counts: **3,280 exhaustive short fixtures**, **499,920 completed saved DP
+  states**, **zero passwords, zero AES decryptions**. KDF/ciphertexts: none
+  applied or changed. No worker/sync/tester was active at orientation and none
+  was started in the background. Dictionary log remains 128,000 / 1,538,994
+  attempts, with original inputs preserved.
+- Limit: the grammar was chosen after prior exploration. Even a final exact
+  fixed-model reference will not be a global discovery p-value, creator-intent
+  proof, decoded message or prize key.
+- Next: resume only the same manifest with
+  `node research/audit-prime-grammar-exact-null.cjs`, using another bounded slice
+  and the saved memo. Monitor saved-state growth; do not duplicate enumeration
+  or repeat S2 shuffles. No confirmed solution found.

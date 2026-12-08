@@ -1,0 +1,43 @@
+{
+  "manifest": {
+    "id": "S107",
+    "generatorSha256": "fbe8047168519f1a3e0a847b2ae336619ef35ef91ff4e7272a56cb91a2180c3f",
+    "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "categoryCounts": [
+      25,
+      18,
+      48
+    ],
+    "model": "One-based prime cells consume b or be; other cells consume one source letter. Uniform permutations of original multiset; accept existence of any full parse, counted once per source string.",
+    "maxMemoStates": 250000
+  },
+  "manifestSha256": "25a595143085575793b900615c5831db33bcc3765f9a7ee1c5f9c83cf8a1559a",
+  "complete": false,
+  "auditedAt": "2026-12-08T22:30:55.834Z",
+  "sourceUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+  "retrievedDate": "2026-11-27",
+  "verification": {
+    "exhaustiveTernaryStringsThroughLength7": 3280,
+    "independentRecursiveParserAgreement": true,
+    "observedFullParseCellCounts": [
+      83,
+      84
+    ]
+  },
+  "combinatorialReduction": "All seven non-b/e symbols are equivalent for this grammar. Every collapsed b/e/other word has the same number of distinct refinements with the original individual counts, so their ratio equals the full nine-letter count-preserving reference.",
+  "states": {
+    "newVisits": 250001,
+    "completedMemoStates": 499920
+  },
+  "totalCategoryStrings": "109668447404090348782869003607466102100",
+  "acceptedCategoryStrings": null,
+  "exactReferenceFraction": null,
+  "blocker": "bounded-state-limit",
+  "counts": {
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "Model was chosen after exploration. Even an exact fixed-grammar multiset reference is not a global discovery p-value or evidence of a particular sign mapping, field boundary, grid, plaintext or creator intent. Determinization counts each accepted source word once even when it has multiple parses.",
+  "next": "Resume only the same manifest from the private completed-state memo; do not start duplicate enumeration."
+}
