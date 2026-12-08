@@ -62,6 +62,12 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S106 traces issue #87's two quoted anchors to the already reproduced upstream
+Architect text. They occur there at normalized offsets 1089 and 472, and are
+absent directly in Chain4 under the stated normalization. The issue's L4 label
+is ambiguous: do not equate it with Chain4 or use familiar upstream wording as
+independent evidence of a newly decoded layer. No further quote/password sweep.
+
 S105 derives exact source conditions for the noticed Bifid BTCSEED header:
 leading FAE, midpoint AIE, and two first-row memberships. The already visible
 FAE accounts for three required letters. A fixed-model, count-preserving
@@ -4632,3 +4638,45 @@ candidate requires verification without disclosing it.
   whole-period output or an original decoding instruction. Do not repeat this
   header audit, mine alternative squares or count the FAE prefix twice.
   No confirmed puzzle solution has been found.
+
+## S106 — 2026-12-08: known upstream quotes are not independent later-stage gates
+
+- Followed the source behind the 905-byte interpretation audited in S101:
+  [original issue #87](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/87),
+  retrieved **2026-12-08 21:28:29 UTC**, source cache SHA-256
+  `b2397d6ad0062eabda629e68521c9d6449bfb0fc310979f94ad818aa1a91f545`.
+  Rather than inherit its solved-chain narrative, tested the provenance of two
+  quoted anchors: “REINSERTING THE PRIME BASICS” and the invitation to take the
+  private key because it has been earned.
+- Both anchors already occur in S21's independently reproduced **1,539-letter
+  upstream Architect text**, SHA-256
+  `56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241`.
+  Uppercase ASCII-letter normalization, preserving order and removing punctuation/
+  spaces, locates them at **1089** and **472** respectively. The latter anchor
+  excludes the introductory word please; no synonyms or substitutions are used.
+  Exact normalized-anchor fingerprints are recorded instead of publishing more
+  possible plaintext.
+- Neither anchor occurs directly under that normalization in S96's frozen
+  **1,151-byte** output, SHA-256
+  `e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b`.
+  Independent Python confirms all four stream-search results and offsets.
+  Earlier upstream AES envelope fingerprint and verification lineage are pinned
+  in the artifact; no completed AES layer was decrypted again.
+- Conclusion: the issue's recognizable wording does not independently establish
+  a newly decoded layer, because those anchors are already available upstream.
+  Its label **L4 is not unambiguously defined**; this audit does not assume L4
+  equals our Chain4, claim dishonesty, or exclude an unspecified future decoding
+  that repeats the wording. The 905-byte claim still lacks a reproduced semantic
+  transformation; its entropy argument was separately controlled in S101.
+- Reproducer `research/audit-issue87-quote-provenance.cjs`; completed artifact
+  `research/issue87-quote-provenance-S106.json` pins source/generator/input hashes,
+  normalization and all offsets. **Two anchors, two input streams, four Node
+  searches, four independent Python searches, zero AES decryptions and zero
+  passwords.** KDF: none. No new binary slices, keys or outputs are generated.
+- Original worker log remains 128,000 / 1,538,994 attempts; no duplicate worker,
+  sync or research tester was active at orientation. Inputs and private material
+  remain preserved.
+- Next: require an exact downstream transformation and independently reproduced
+  new output before using familiar quotes as a gate. Return to independently
+  justified source/encoding constraints; do not repeat this quote audit or turn
+  its anchors into password candidates. No confirmed solution found.

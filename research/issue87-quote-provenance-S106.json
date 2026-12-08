@@ -1,0 +1,50 @@
+{
+  "id": "S106-2026-12-08",
+  "complete": true,
+  "auditedAt": "2026-12-08T21:29:02.142Z",
+  "generatorSha256": "d69c78f42dfe4d239451d7e8dab7685d142af49020084ff739bc68ca6283fcf0",
+  "source": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/87",
+    "retrievedAt": "2026-12-08T21:28:29.949Z",
+    "cacheSha256": "b2397d6ad0062eabda629e68521c9d6449bfb0fc310979f94ad818aa1a91f545",
+    "createdAt": "2026-03-13T16:10:06Z",
+    "updatedAt": "2026-04-26T12:01:14Z"
+  },
+  "inputs": {
+    "upstreamArchitectBytes": 1539,
+    "upstreamArchitectSha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241",
+    "upstreamVerification": "S21 authenticated phase 3.2 AES then CP1141/Beaufort; frozen output reused",
+    "upstreamEnvelopeSha256": "9d172dc017034564b40eb381fa61e31421f509a08430864c77ccf86cfc8fe784",
+    "chain4Bytes": 1151,
+    "chain4Sha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b"
+  },
+  "model": "Two explicitly quoted semantic anchors from issue 87; uppercase ASCII letters only, preserving order and removing spacing/punctuation; no cipher, offsets or synonym substitutions",
+  "results": [
+    {
+      "anchorSha256": "abbd5f2969a194c7ea3587be68d6e6e095477a3c200b6aeeedbc483d15c15eda",
+      "letters": 25,
+      "normalizedIssueOffset": 214,
+      "normalizedUpstreamOffset": 1089,
+      "normalizedChain4Offset": -1
+    },
+    {
+      "anchorSha256": "c72fa703fb91876a36444eb2f5e8ef8789084222ffd0e271d975a6775076a765",
+      "letters": 30,
+      "normalizedIssueOffset": 513,
+      "normalizedUpstreamOffset": 472,
+      "normalizedChain4Offset": -1
+    }
+  ],
+  "independentPythonOffsetsMatch": true,
+  "counts": {
+    "quotedAnchors": 2,
+    "inputStreams": 2,
+    "nodeStreamSearches": 4,
+    "pythonStreamSearches": 4,
+    "aesDecryptions": 0,
+    "newPasswords": 0
+  },
+  "result": "Both quoted anchors already occur in the authenticated earlier Architect text, and neither occurs directly under this normalization in the reproduced Chain4 binary. Recognizing these quotes supplies no independent evidence that another layer was decoded.",
+  "limitations": "The issue does not define L4 unambiguously. This does not assume L4 means our Chain4, accuse its author of fabrication, or exclude an unspecified downstream transformation or a future repeated quote. The quoted invitation is not a recovered prize key. The separate 905-byte claim remains unauthenticated; S101 already controls its entropy argument.",
+  "next": "Keep upstream text attribution explicit. Require a specified transformation and independently reproduced new output before treating known quotes as a later-stage gate. Do not repeat this quote audit or make new passwords from these anchors."
+}
