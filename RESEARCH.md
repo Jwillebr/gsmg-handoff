@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S104 establishes a conditional constraint on the existing Bifid reading: with
+the frozen source-derived S5 square and source offset zero, only period 570
+among 1..570 preserves the noticed BTCSEED prefix. Python independently agrees;
+all 570 models round-trip exactly. Larger periods are the same single-block
+case. This narrows that model's period but neither authenticates intended
+Bifid nor supplies the remaining plaintext; do not repeat the period audit.
+
 S103 independently scans all 61,798 exported message texts for `secondanswer`
 and `second answer`: six matching records, none creator-attributed. The earliest
 observed current text is an edited 2025 solver critique, with an explicit reply
@@ -4522,3 +4529,51 @@ candidate requires verification without disclosing it.
 - Next: return to a new source-backed DBBI/FAED encoding constraint instead of
   repeating this provenance search, hashing interpretive labels or extending
   community block/key combinations. No confirmed solution or prize key found.
+
+## S104 — 2026-12-08: does the noticed Bifid header identify its period?
+
+- Returned to the source-backed DBBI/FAED relation instead of extending the
+  unverified binary chain. S5 reproduces a Bifid output starting BTCSEED using
+  the DBBI-derived square and whole-message period; it had not established
+  whether the header distinguishes that period from shorter standard blocks.
+  This run tests exactly that conditional identifiability question, without
+  scoring English or creating new password candidates.
+- Reused the [creator-hosted page snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, pinned SHA-256
+  `a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77`.
+  Exact DBBI/FAED hashes and baseline S5 artifact hash are in the new artifact.
+  Confirmed that deduplicating the complete DBBI followed by the J-omitted
+  alphabet yields exactly the frozen S5 square; no alternative key was chosen.
+- Fixed source start at zero and used standard Bifid per-block coordinate
+  splitting, including a final short block at its actual length. Exhausted
+  periods **1..570**, the complete set of distinct period lengths for this
+  570-symbol input. A period above 570 is equivalent to the same one-block
+  case, not an additional identifiable value.
+- **Only period 570 preserves the full noticed BTCSEED header.** Counts of
+  periods preserving its first 1 through 7 letters are respectively
+  **219, 32, 16, 5, 3, 1, 1**. Thus even its first six letters already isolate
+  the single-block case within this fixed-square, fixed-start model.
+- Validated the hand-derived BA -> AF two-character fixture and its inverse,
+  reproduced the complete S5 output fingerprint, and re-encoded all **570**
+  decoded variants back to the exact original ciphertext. Independent Python
+  evaluates all periods and confirms the sole header-preserving value.
+  No full alternative decoded stream is saved or published; none is tested
+  as a password. This is a model constraint, not a new solved plaintext.
+- The result supports a precise conditional statement: **if** the prior
+  source-derived square and noticed header are meaningful, this standard
+  model requires whole-message fractionation. It does not independently
+  establish those premises, intended Bifid, global statistical significance,
+  an English continuation or a prize key. Joint square/offset selection lies
+  outside this experiment and is not justified as a next search.
+- Reproducer `research/audit-bifid-period-identifiability.cjs`; completed artifact
+  `research/bifid-period-identifiability-S104.json` pins source/generator/baseline
+  hashes, fixed model, all header matches and verification counts. **570 period
+  models, 570 full re-encoding checks, 570 independent Python period checks,
+  zero new passwords and zero AES decryptions.** KDF: none. Canonical target
+  envelopes remain unchanged.
+- No duplicate worker/sync/tester was active at orientation; original dictionary
+  log remains 128,000 / 1,538,994 attempts. Inputs and private outputs preserved.
+- Next: require a source-backed interpretation of the remaining whole-period
+  output or another independent encoding constraint before generating candidates.
+  Do not repeat this period audit or search other squares/offsets just to improve
+  words. No confirmed puzzle solution found.

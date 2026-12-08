@@ -1,0 +1,52 @@
+{
+  "id": "S104-2026-12-08",
+  "complete": true,
+  "auditedAt": "2026-12-08T19:27:03.858Z",
+  "generatorSha256": "e98e7b9ca6cafef0e225808216310fea2525dc4b77b4a48a1a512460f3d1f947",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrievedDate": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+  },
+  "baselineArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+  "hypothesis": "Under the frozen S5 key square, the observed BTCSEED prefix uniquely identifies whole-message Bifid period 570 among standard periods 1..570.",
+  "model": {
+    "squareSha256": "2d08df3d8f929d02699f9f683240b031e9732995d945c9a71fb9cf0c22968e96",
+    "fixedSquare": true,
+    "firstBlockStartsAtSourceZero": true,
+    "periodMinimum": 1,
+    "periodMaximum": 570,
+    "shortFinalBlock": "standard actual-length coordinate split",
+    "targetHeaderSha256": "c7de5b8cdf300a6e4f7711b98daeea966b8f92a5dcf488713fd1cb63284e7642"
+  },
+  "results": {
+    "headerMatchingPeriods": [
+      570
+    ],
+    "headerMatches": 1,
+    "countsMatchingFirstKHeaderLetters": [
+      570,
+      219,
+      32,
+      16,
+      5,
+      3,
+      1,
+      1
+    ],
+    "allPeriodsCiphertextRoundTrip": true,
+    "baselineWholePeriodHashMatches": true,
+    "pythonMatchesAllHeaderPassingPeriods": true
+  },
+  "counts": {
+    "periodModels": 570,
+    "fullCiphertextRoundTrips": 570,
+    "independentPythonPeriodModels": 570,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "A finite identifiability audit of an already noticed header and fixed source-derived square. This is not a password/English search, significance estimate or creator instruction for a period. Other key squares, offsets, reversals and arbitrary candidate outputs are neither selected nor published; no derived text is used as an AES password.",
+  "next": "Use this result to delimit what the existing header does and does not identify; require an independently supported decoding rule before candidate generation. Do not repeat this fixed-square period audit."
+}
