@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S102 audits issue #123's unspecified BIP39 checksum rejection. Standard 32-byte
+entropy has no stored checksum; encoding adds 8 checksum bits to make 24 words
+(264 bits). All 70 source-offset blocks round-trip as entropy by construction,
+verified against 24 published vectors and independent Python encodings. Neither
+that encodability nor the issue's unspecified 0/35 test authenticates or rejects
+an intended seed. Require an explicit representation before further key work.
+
 S101 reproduces the published Chain4 246/905-byte split checksum and entropy
 numbers, but controls their unequal sample sizes: the observed 0.63983-bit gap
 is typical of count-preserving shuffled bytes (4,900/10,000 at least as large).
@@ -4416,3 +4423,49 @@ candidate requires verification without disclosing it.
 - Next: require an exact independently supported binary format or downstream
   transformation; do not repeat this entropy control or search for a better
   boundary. No confirmed puzzle solution or prize key has been found.
+
+## S102 — 2026-12-07/08: distinguish raw entropy from a BIP39 mnemonic checksum
+
+- Followed [issue #123's exact block claim](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/123):
+  “0/35 checksums” at offsets 207 and 31. Retrieved the issue, the
+  [original BIP39 specification](https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki),
+  [English wordlist](https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt)
+  and [published Trezor vectors](https://github.com/trezor/python-mnemonic/blob/master/vectors.json)
+  on **2026-12-07 22:02:40 UTC**; execution completed **2026-12-08 18:29:27 UTC**
+  after the session resumed. Exact source/cache hashes are in the artifact;
+  cached contents were read as data and no community script was executed.
+- The specification distinguishes **256-bit raw entropy** from its checksum-
+  bearing representation: append **8 SHA256 checksum bits**, then group the
+  resulting **264 bits into 24 word indices**. Thus a raw 32-byte entropy block
+  has no pre-existing BIP39 checksum to fail. A complete packed 24-word encoding
+  requires 33 bytes. This dimensional fact is independent of puzzle framing.
+- Implemented just entropy/mnemonic encoding and checked **all 24 published
+  English known-answer vectors**, including exact mnemonic and entropy recovery.
+  No PBKDF2 seed or wallet derivation was performed. Read the source-prescribed
+  35 consecutive 32-byte blocks from S55 offset 207 and S96 offset 31:
+  **all 70 entropy blocks encode and round-trip correctly**. Independent Python
+  using an integer/bit-index implementation matches all 70 encodings through
+  an aggregate fingerprint; no mnemonic words or raw entropy were published.
+- Frozen parent input hashes:
+  S55 `4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081`;
+  S96 `e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b`.
+  Each prescribed suffix is exactly 35×32 bytes. This arithmetic does not prove
+  either offset is an intended boundary. All arbitrary entropy can acquire a
+  correct checksum by encoding; these successful round trips do not identify
+  intended seeds, Bitcoin keys, plaintext or a solved layer.
+- The issue does not specify the codec used for its checksum test or what
+  “both orientations” means. Its precise 0/35 procedure is **not reproduced or
+  falsified** here. The audit prevents adopting it as a rejection of standard
+  raw entropy. No 33-byte reinterpretation, alternate boundary, orientation,
+  seed passphrase, derivation path or prize-address search was added.
+- Reproducer `research/audit-bip39-block-claim.cjs`; completed artifact
+  `research/bip39-block-claim-S102.json` records source/generator/parent hashes,
+  fixtures and counts. **Two specified offsets, 70 raw-entropy round trips,
+  70 independent Python encodings, zero AES decryptions, zero seed/key
+  derivations, zero addresses checked.** KDF: none; frozen binary input only.
+- At orientation no duplicate worker, sync or research batch was active. The
+  original dictionary checkpoint was unchanged at 128,000 / 1,538,994 attempts;
+  its inputs were preserved. All possible key-like bytes remain local.
+- Next: obtain a source-backed binary representation and downstream semantics;
+  do not accept or reject blocks using generic BIP39 encodability or an
+  unspecified checksum test. No confirmed solution or prize key found.

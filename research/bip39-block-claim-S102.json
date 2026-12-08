@@ -1,0 +1,82 @@
+{
+  "id": "S102-2026-12-07",
+  "complete": true,
+  "auditedAt": "2026-12-08T18:29:27.528Z",
+  "generatorSha256": "82f84741e5b865721b99ee3a5a82bc668b83a44b17c3de032612a4cca31ef577",
+  "sources": [
+    {
+      "url": "https://api.github.com/repos/puzzlehunt/gsmgio-5btc-puzzle/issues/123",
+      "retrievedAt": "2026-12-07T22:02:40.835Z",
+      "cacheSha256": "ed94a70c95d54d46a988f250f22d67dfc6248a2c4d0d2776fa6365318c2aee77",
+      "contentSha256": "02f82d5eb199633a28f9670fe7399d0d31baf2b6ec4f26b5d51a4437e82b8c57"
+    },
+    {
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki",
+      "retrievedAt": "2026-12-07T22:02:40.944Z",
+      "cacheSha256": "85b286f447593fa4c043455af5fffb6e8758a3123770823201aea9cadfad30d1",
+      "contentSha256": "afcbcbed36fe9eb734bd607398a8c124683ded2a75c3830e1b16c47b043a9134"
+    },
+    {
+      "url": "https://github.com/trezor/python-mnemonic/blob/master/vectors.json",
+      "retrievedAt": "2026-12-07T22:02:40.969Z",
+      "cacheSha256": "e3c87f2a112f563c0b0ff6ed5bf7e6f0477add7d210d4f313f4346188d9c59b1",
+      "contentSha256": "fa3b937b7cff9c9b8ecd3aa011faeb8d6dd67993174b72326e83f4de8fdb30f8"
+    },
+    {
+      "url": "https://github.com/bitcoin/bips/blob/master/bip-0039/english.txt",
+      "retrievedAt": "2026-12-07T22:02:40.996Z",
+      "cacheSha256": "37c58db1450dca5b350e00f7688e02a0f610c355028fab9889f7efc6b4d6ad99",
+      "contentSha256": "2f5eed53a4727b4bf8880d8f3f199efc90e58503646d9ff8eff3a2ed3b24dbda"
+    }
+  ],
+  "claimUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/123",
+  "standard": {
+    "entropyBits": 256,
+    "checksumBits": 8,
+    "totalMnemonicBits": 264,
+    "words": 24,
+    "rawEntropyHasChecksum": false,
+    "packed256BitsCanBeCompleteStandardMnemonic": false
+  },
+  "knownAnswerFixtures": {
+    "englishVectors": 24,
+    "entropyAndMnemonicRoundTrips": true,
+    "seedDerivations": 0
+  },
+  "results": [
+    {
+      "inputSha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+      "offset": 207,
+      "blocks": 35,
+      "entropyBytesPerBlock": 32,
+      "wordCount": 24,
+      "encodedBitsPerMnemonic": 264,
+      "roundTrips": 35
+    },
+    {
+      "inputSha256": "e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b",
+      "offset": 31,
+      "blocks": 35,
+      "entropyBytesPerBlock": 32,
+      "wordCount": 24,
+      "encodedBitsPerMnemonic": 264,
+      "roundTrips": 35
+    }
+  ],
+  "independentPython": {
+    "entropyToMnemonicChecks": 70,
+    "aggregateEncodingDigestMatches": true
+  },
+  "counts": {
+    "specifiedOffsets": 2,
+    "rawEntropyBlocks": 70,
+    "nodeRoundTrips": 70,
+    "pythonEncodings": 70,
+    "aesDecryptions": 0,
+    "keyDerivations": 0,
+    "addressesChecked": 0
+  },
+  "result": "All 70 raw 32-byte blocks can be encoded as checksum-valid 24-word BIP39 mnemonics by construction. A complete packed 24-word encoding requires 33 bytes, so a 32-byte block has no built-in BIP39 checksum to fail. These representation facts cannot authenticate any block as an intended seed.",
+  "limitations": "The issue gives neither its checksum-test codec nor what both orientations means. Its exact 0/35 procedure is therefore not reproduced or falsified here. This audits only standard raw entropy versus full packed mnemonic representations; no alternative chunk widths, windows, derivation paths, seed passwords or Bitcoin keys are searched. Mnemonic strings and raw entropy are never published.",
+  "next": "Do not use generic BIP39 encodability or an unspecified 0/35 checksum claim to accept/reject these fields. Require source-backed representation and downstream semantics before any wallet/key interpretation."
+}
