@@ -1,0 +1,85 @@
+{
+  "id": "S105-2026-12-08",
+  "complete": true,
+  "auditedAt": "2026-12-08T20:32:56.424Z",
+  "generatorSha256": "9d294ed238bb5d3c8cc4e74393e64538378cc0f90f24b729cb607601bfc732d5",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrievedDate": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "model": "Frozen S5 key square, whole-message period 570, source offset zero, noticed header BTCSEED",
+  "necessaryAndSufficientSourceConditions": [
+    {
+      "indexZeroBased": 0,
+      "allowed": "f"
+    },
+    {
+      "indexZeroBased": 1,
+      "allowed": "a"
+    },
+    {
+      "indexZeroBased": 2,
+      "allowed": "e"
+    },
+    {
+      "indexZeroBased": 3,
+      "allowed": "bdfhi"
+    },
+    {
+      "indexZeroBased": 285,
+      "allowed": "a"
+    },
+    {
+      "indexZeroBased": 286,
+      "allowed": "i"
+    },
+    {
+      "indexZeroBased": 287,
+      "allowed": "e"
+    },
+    {
+      "indexZeroBased": 288,
+      "allowed": "bdfhi"
+    }
+  ],
+  "checks": {
+    "originalSatisfiesAllConditions": true,
+    "independentSingleSymbolPerturbations": 72,
+    "allPerturbationsMatchAnalyticConditions": true,
+    "independentPythonRationalProbabilitiesMatch": true
+  },
+  "references": {
+    "null": "Uniform permutations of original FAED symbol multiset at fixed square/period/header; conditional reference additionally fixes literal leading fae",
+    "unconditional": {
+      "fixedPrefixBytes": 0,
+      "constrainedSourcePositions": 8,
+      "exactLetters": 6,
+      "remainingRowMembershipConditions": 2,
+      "numerator": "4679232718446000",
+      "denominator": "10606470649585062134400",
+      "fraction": 4.4116774307286256e-7
+    },
+    "conditionalOnLeadingFAE": {
+      "fixedPrefixBytes": 3,
+      "constrainedSourcePositions": 5,
+      "exactLetters": 3,
+      "remainingRowMembershipConditions": 2,
+      "numerator": "22032153000",
+      "denominator": "57575197544760",
+      "fraction": 0.0003826674321503075
+    }
+  },
+  "counts": {
+    "headerLetters": 7,
+    "dependentSourcePositions": 8,
+    "exactSourceLetters": 6,
+    "rowMembershipConditions": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "result": "The seven-letter header is exactly six required source letters and two row-membership conditions across eight positions. Three required letters are the already conspicuous leading FAE; conditioning on that prefix leaves five constrained positions. Exact fixed-model permutation references quantify the remaining constraint, not global discovery significance.",
+  "limitations": "The header and square were noticed after earlier exploration. These are mathematical conditional reference fractions, not false-positive probabilities for the whole puzzle search, a ranking of new outputs, or proof of intended Bifid. No alternative square, offset, period or header is selected. Tail dependence remains as established separately in S76.",
+  "next": "Use these constraints to avoid counting the known FAE prefix twice as independent evidence. Require independently interpretable remainder structure or an original decoding instruction; do not mine new keys or headers."
+}

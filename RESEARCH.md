@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S105 derives exact source conditions for the noticed Bifid BTCSEED header:
+leading FAE, midpoint AIE, and two first-row memberships. The already visible
+FAE accounts for three required letters. A fixed-model, count-preserving
+reference conditioned on that prefix is 0.0003826674, versus 4.41168e-7 without
+conditioning; neither is a global discovery probability. Do not count the FAE
+prefix twice as independent evidence or repeat this header audit.
+
 S104 establishes a conditional constraint on the existing Bifid reading: with
 the frozen source-derived S5 square and source offset zero, only period 570
 among 1..570 preserves the noticed BTCSEED prefix. Python independently agrees;
@@ -4577,3 +4584,51 @@ candidate requires verification without disclosing it.
   output or another independent encoding constraint before generating candidates.
   Do not repeat this period audit or search other squares/offsets just to improve
   words. No confirmed puzzle solution found.
+
+## S105 — 2026-12-08: exact source information behind the Bifid header
+
+- Following S104's conditional whole-period constraint, asked how much of the
+  noticed BTCSEED header is already imposed by the conspicuous source prefix
+  FAE, rather than treating seven letters as seven independent observations.
+  Fixed the existing S5 square, period 570 and source start zero; no candidate
+  key, offset, period, output word or English score was searched.
+- Reused the [verified creator-hosted page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, source SHA-256
+  `a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77`;
+  FAED SHA-256
+  `066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2`.
+- Algebraically translated the seven output letters into necessary and sufficient
+  source conditions, all indices zero-based: **[0,1,2] = fae**, **[285,286,287]
+  = aie**, and **positions 3 and 288 each in bdfhi** (the allowed source
+  symbols occupying the square's first row). Thus eight source positions carry
+  six exact-letter constraints and two row-membership constraints. All are
+  satisfied by the frozen source.
+- Independently varied each of those eight source positions over its nine-symbol
+  alphabet (**72** checks), confirming exactly which changes preserve the
+  header. This is a necessary-condition verification, not a search for new
+  plaintext. No changed source or decoded stream is used as a password.
+- Computed exact rational reference fractions under uniform permutations of the
+  original FAED symbol multiset with square/period/header fixed. Unconditioned:
+  **4.4116774e-7**. Conditioning on the original leading **fae**, subtracting
+  those counts and fixing those three positions: **0.0003826674**. Three exact
+  source letters and two row memberships remain. Python's independent Counter/
+  Fraction calculation agrees exactly by rational cross-multiplication.
+- These fractions describe specified conditional models; **neither is a global
+  discovery p-value or an intended-decoding probability**. The square/header
+  were noticed during earlier exploration. The calculation quantifies what is
+  being counted and prevents presenting the known FAE prefix and all seven
+  output letters as independent confirmations. It neither dismisses the
+  observation nor authenticates a meaningful continuation or a prize key.
+- Reproducer `research/audit-bifid-header-information.cjs`; completed artifact
+  `research/bifid-header-information-S105.json` records source/generator hashes,
+  all constraints, unreduced rational counts and independent verification.
+  Counts: **seven header letters, eight dependent source positions, 72 direct
+  perturbation checks, two exact reference models, zero new passwords and zero
+  AES decryptions**. KDF: none; canonical ciphertexts remain unchanged.
+- Original worker checkpoint remains 128,000 / 1,538,994 attempts; no duplicate
+  tester/worker/sync was active at orientation and none was started. Worker
+  inputs and private material remain preserved.
+- Next: require an independently interpretable structure in the remaining
+  whole-period output or an original decoding instruction. Do not repeat this
+  header audit, mine alternative squares or count the FAE prefix twice.
+  No confirmed puzzle solution has been found.
