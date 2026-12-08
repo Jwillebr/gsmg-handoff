@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S103 independently scans all 61,798 exported message texts for `secondanswer`
+and `second answer`: six matching records, none creator-attributed. The earliest
+observed current text is an edited 2025 solver critique, with an explicit reply
+correctly distinguishing concatenation hashing from per-token digest XOR.
+The linked solver announcement identifies the shared community repository;
+this is no creator instruction. Return to a new source-backed DBBI/FAED encoding
+constraint; do not repeat this corpus search or the completed recipe audits.
+
 S102 audits issue #123's unspecified BIP39 checksum rejection. Standard 32-byte
 entropy has no stored checksum; encoding adds 8 checksum bits to make 24 words
 (264 bits). All 70 source-offset blocks round-trip as entropy by construction,
@@ -4469,3 +4477,48 @@ candidate requires verification without disclosing it.
 - Next: obtain a source-backed binary representation and downstream semantics;
   do not accept or reject blocks using generic BIP39 encodability or an
   unspecified checksum test. No confirmed solution or prize key found.
+
+## S103 — 2026-12-08: corpus-bounded origin of the secondanswer label
+
+- S22 established that the literal page suffix does not itself contain the
+  label `secondanswer`. This run checks a different source and question: who
+  actually uses that label in the full frozen public Telegram export?
+  [Export source](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+- Case-insensitive literal search for **secondanswer** and **second answer**
+  across all **61,798** message text fields, flattening entity arrays without
+  changing whitespace: **six matching records**, **zero attributed to
+  user9815232**, the account used for creator-attributed records in this export.
+  Independent Python scanning reproduces all six IDs in chronological order.
+  Export account attribution is not cryptographic identity authentication.
+- Earliest matching current text is solver record **#47765**, created
+  **2025-08-23 13:16:10 UTC**, edited 13:17:37 UTC. It challenges the claimed
+  recipe by comparing SHA256 of the concatenation to a quoted XOR value.
+  Explicit reply **#47766 -> #47765** correctly distinguishes the two operations.
+  Recomputed both: each matches its quoted value, and they differ. This resolves
+  that local arithmetic dispute without validating the recipe or repeating AES.
+- Traced the explicit earlier question edge **#47763 -> #47717**. The linked
+  solver announcement #47717, created 06:57:54 UTC and edited 06:59:20 UTC,
+  shares **jackdevs66/GSMG5_CDuality**. No creator instruction is supplied by
+  these records. The adjacency of other responses is not treated as a reply
+  edge or proof of their referent. The six matches are #47765, #62295, #65496,
+  #65882, #68249 and #68261; metadata and text fingerprints are in the artifact.
+- Scope: earliest **observed current text in this export**, not the historical
+  first use. Edits, omitted/deleted messages, attachments, aliases, alternate
+  spellings and external sources remain outside this literal search. Zero
+  creator-attributed exact matches is not proof that the creator never referred
+  to a second answer in another form. The community discussion does not fill
+  the missing source-backed operand instruction.
+- Reproducer `research/audit-secondanswer-provenance.cjs`; completed artifact
+  `research/secondanswer-provenance-S103.json` pins corpus/generator/text hashes,
+  exact searches, UTC creation/edit dates and explicit reply edges. Counts:
+  **one 61,798-record corpus, two literal queries, six matched records, two
+  digest-construction checks, zero new passwords and zero AES decryptions**.
+  KDF/ciphertext: none newly applied; S55's prior XOR fingerprint matches the
+  recomputed historical value. All target ciphertexts unchanged.
+- At orientation no duplicate worker/sync/research batch was active; original
+  worker log remains 128,000 / 1,538,994 attempts and inputs were preserved.
+- Next: return to a new source-backed DBBI/FAED encoding constraint instead of
+  repeating this provenance search, hashing interpretive labels or extending
+  community block/key combinations. No confirmed solution or prize key found.

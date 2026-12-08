@@ -1,0 +1,140 @@
+{
+  "id": "S103-2026-12-08",
+  "complete": true,
+  "auditedAt": "2026-12-08T18:32:09.087Z",
+  "generatorSha256": "fdcaf5d7d673d9af3d89de52974f10ddacabcf5b98d360cf38cd5081f3b82e9f",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "messageCount": 61798
+  },
+  "search": {
+    "caseInsensitiveLiteralNeedles": [
+      "secondanswer",
+      "second answer"
+    ],
+    "scope": "All exported message text, string and entity-array flattening; no attachments, aliases, transcription or whitespace normalization",
+    "matchingRecords": 6,
+    "creatorMatchingRecords": 0,
+    "creatorAttributedId": "user9815232",
+    "creatorAttributionCaveat": "Export attribution, not cryptographic account authentication"
+  },
+  "matches": [
+    {
+      "id": 47765,
+      "authorId": "user7461961976",
+      "createdUtc": "2025-08-23T13:16:10.000Z",
+      "editedUtc": "2025-08-23T13:17:37.000Z",
+      "replyTo": null,
+      "textSha256": "0feb87ce9a1557d1e3ea1addcefe5c2c2907571d7b3bcade0f902b86f50b2797",
+      "creatorAttributed": false
+    },
+    {
+      "id": 62295,
+      "authorId": "user629705238",
+      "createdUtc": "2026-05-02T20:09:45.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "9baf632e7dae7881b6d2d8716fc0d0a9b73c75da71f92edcf53fa4fb88dd95c8",
+      "creatorAttributed": false
+    },
+    {
+      "id": 65496,
+      "authorId": "user105340151",
+      "createdUtc": "2026-06-17T06:06:04.000Z",
+      "editedUtc": "2026-06-17T07:04:06.000Z",
+      "replyTo": null,
+      "textSha256": "238005b545e2f48c12b7038e505f3a3d2f303afbb3116501b56fc3ec940ab70e",
+      "creatorAttributed": false
+    },
+    {
+      "id": 65882,
+      "authorId": "user6953442626",
+      "createdUtc": "2026-06-23T17:09:32.000Z",
+      "editedUtc": "2026-06-23T17:17:28.000Z",
+      "replyTo": null,
+      "textSha256": "b9d42e623bf0bb7b966b641b940fc65523eeb9f64ab8e65a275e9b67f8f3c8e4",
+      "creatorAttributed": false
+    },
+    {
+      "id": 68249,
+      "authorId": "user6789043700",
+      "createdUtc": "2026-08-08T19:11:07.000Z",
+      "editedUtc": "2026-08-08T19:13:40.000Z",
+      "replyTo": null,
+      "textSha256": "04b4d623c88cd64b8832ecfe795658eee57112daa9a951fc4b6344b6d958cfb5",
+      "creatorAttributed": false
+    },
+    {
+      "id": 68261,
+      "authorId": "user8486172795",
+      "createdUtc": "2026-08-08T19:30:05.000Z",
+      "editedUtc": "2026-08-10T04:46:01.000Z",
+      "replyTo": null,
+      "textSha256": "21e1d5cc28cb864cdca10b723ca55fff557b69b392ddb75fdcedb22e13b7f528",
+      "creatorAttributed": false
+    }
+  ],
+  "linkedContext": [
+    {
+      "id": 47717,
+      "authorId": "user5786345276",
+      "createdUtc": "2025-08-23T06:57:54.000Z",
+      "editedUtc": "2025-08-23T06:59:20.000Z",
+      "replyTo": null,
+      "textSha256": "8bc7db23914472d605d93f680dbf9435a93b12d05aadeb9896d3bf820a51c5b8",
+      "creatorAttributed": false
+    },
+    {
+      "id": 47763,
+      "authorId": "user5786345276",
+      "createdUtc": "2025-08-23T12:54:14.000Z",
+      "editedUtc": null,
+      "replyTo": 47717,
+      "textSha256": "c8b40e477f715ac6f5f054d7a39155cfb17132e6ea7eeccfde3777787f8379a0",
+      "creatorAttributed": false
+    },
+    {
+      "id": 47766,
+      "authorId": "user7363495849",
+      "createdUtc": "2025-08-23T13:17:45.000Z",
+      "editedUtc": null,
+      "replyTo": 47765,
+      "textSha256": "239c273c4cce48e7d3fb652369103c7f64581602a4ed0673ac8cf3a284c13534",
+      "creatorAttributed": false
+    },
+    {
+      "id": 47767,
+      "authorId": "user5786345276",
+      "createdUtc": "2025-08-23T13:17:50.000Z",
+      "editedUtc": "2025-08-23T13:19:14.000Z",
+      "replyTo": null,
+      "textSha256": "82ff2276a0bc593728203d5d1d067b84df2ee6a66666cfd6ec58ecdb4d52091c",
+      "creatorAttributed": false
+    }
+  ],
+  "explicitReplyEdges": [
+    [
+      47763,
+      47717
+    ],
+    [
+      47766,
+      47765
+    ]
+  ],
+  "arithmeticCheck": {
+    "concatenatedSha256MatchesQuotedValue": true,
+    "xorOfIndividualSha256MatchesQuotedValue": true,
+    "valuesDiffer": true,
+    "concatenatedDigestFingerprint": "665ddae6b539eeaf61c49632d2bd381740d6210e3bfba0431a5a323b0b2e838d",
+    "xorDigestFingerprint": "c8bf762e473d3d012c51d78eac67c049cfffe3f8c7c0f89f5d1d5f8822844fed",
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "independentPythonRecordIdsMatch": true,
+  "result": "No creator-attributed record in this frozen corpus contains either exact label. The earliest matching current text is a 2025 solver critique; its explicit reply distinguishes SHA256(concatenation) from XOR(SHA256(each token)). An earlier linked solver announcement identifies jackdevs66/GSMG5_CDuality as the shared recipe. This traces a community discussion, not a creator token instruction.",
+  "limitations": "Earliest observed match is not first historical utterance. Edits, missing/deleted records, media, different spellings and external sources remain outside this bounded search. Correct XOR arithmetic or solver repetition does not authenticate secondanswer or creator intent. The original outputs were not decrypted again.",
+  "next": "Treat secondanswer as a community operand until a primary linked instruction establishes its value. Do not repeat this corpus search or completed recipe; return to source-backed DBBI/FAED encoding constraints."
+}
