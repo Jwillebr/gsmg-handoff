@@ -14,7 +14,7 @@
   },
   "manifestSha256": "25a595143085575793b900615c5831db33bcc3765f9a7ee1c5f9c83cf8a1559a",
   "complete": false,
-  "auditedAt": "2026-12-08T22:30:55.834Z",
+  "auditedAt": "2026-12-09T13:13:57.683Z",
   "sourceUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
   "retrievedDate": "2026-11-27",
   "verification": {
@@ -28,7 +28,7 @@
   "combinatorialReduction": "All seven non-b/e symbols are equivalent for this grammar. Every collapsed b/e/other word has the same number of distinct refinements with the original individual counts, so their ratio equals the full nine-letter count-preserving reference.",
   "states": {
     "newVisits": 250001,
-    "completedMemoStates": 499920
+    "completedMemoStates": 999788
   },
   "totalCategoryStrings": "109668447404090348782869003607466102100",
   "acceptedCategoryStrings": null,

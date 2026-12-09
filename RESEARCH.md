@@ -66,7 +66,8 @@ S107 is the current unfinished bounded experiment: an exact count-preserving
 reference for the DBBI prime grammar, using a determinized parser so ambiguous
 strings are counted once. All 3,280 short ternary fixtures agree with an
 independent recursive parser. Two bounded slices saved 499,920 completed DP
-states privately; the full count is still pending. Resume only
+states privately initially; the 2026-12-09 continuation now has **999,788**
+completed states (27.6 MB memo), with the full count still pending. Resume only
 `node research/audit-prime-grammar-exact-null.cjs` with its unchanged manifest
 and private memo; do not rerun S2 shuffles or start duplicate enumerations.
 
@@ -4740,3 +4741,32 @@ candidate requires verification without disclosing it.
   `node research/audit-prime-grammar-exact-null.cjs`, using another bounded slice
   and the saved memo. Monitor saved-state growth; do not duplicate enumeration
   or repeat S2 shuffles. No confirmed solution found.
+
+## S107 continuation — 2026-12-09: resume unchanged exact-count manifest
+
+- Resumed the existing calculation after verifying the saved memo SHA-256
+  `52a8e3a7f8c7af4b13e0fcd1371989db40a2b3f420d97b5186db5454d434fd4e`.
+  Public checkpoint and generator/model manifest remain unchanged in meaning:
+  manifest SHA-256
+  `25a595143085575793b900615c5831db33bcc3765f9a7ee1c5f9c83cf8a1559a`.
+  No duplicate process was active before starting the first slice.
+- Executed **two sequential bounded slices**, each capped at 250,000 new-state
+  visits, loading prior completed states. Saved-state count increased from
+  **499,920 to 749,859 to 999,788**: **499,868 additional completed states**.
+  The complete accepted-language count remains pending; checkpoint correctly
+  remains `complete: false`, with no probability or significance claim.
+- New private memo: **27,561,806 bytes**, SHA-256
+  `0eccc1cb124f02c478db132a64d592103338a022ff5bd644b98a62cd16078ddc`.
+  The source, grammar, multiset counts, finite-state construction and existing
+  3,280-fixture verification remain as documented in S107. This was continuation
+  of one experiment, not a new hypothesis or a repeat shuffle batch. Both
+  foreground processes exited; no enumeration remains running.
+- Checkpoint completion timestamps are **2026-12-09 13:13:40/57 UTC**, after
+  the scheduled session resumed. Raw source cache and all ciphertexts remain
+  unchanged; zero AES decryptions, new passwords, keys or transactions.
+  Original dictionary log remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: continue only this manifest with at most two comparable sequential
+  slices per run while monitoring memo growth. Reassess the state representation
+  before exceeding **100 MB** of saved memo; do not increase bounds blindly or
+  start a parallel duplicate. The exact reference is unfinished and is not a
+  puzzle solution. No user action is needed.
