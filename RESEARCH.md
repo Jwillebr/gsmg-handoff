@@ -66,8 +66,8 @@ S107 is the current unfinished bounded experiment: an exact count-preserving
 reference for the DBBI prime grammar, using a determinized parser so ambiguous
 strings are counted once. All 3,280 short ternary fixtures agree with an
 independent recursive parser. Two bounded slices saved 499,920 completed DP
-states privately initially; the 2026-12-09 continuation now has **999,788**
-completed states (27.6 MB memo), with the full count still pending. Resume only
+states privately initially; the 2026-12-10 continuation now has **1,499,663**
+completed states, with the full count still pending. Resume only
 `node research/audit-prime-grammar-exact-null.cjs` with its unchanged manifest
 and private memo; do not rerun S2 shuffles or start duplicate enumerations.
 
@@ -4770,3 +4770,29 @@ candidate requires verification without disclosing it.
   before exceeding **100 MB** of saved memo; do not increase bounds blindly or
   start a parallel duplicate. The exact reference is unfinished and is not a
   puzzle solution. No user action is needed.
+
+## S107 continuation — 2026-12-10: saved-state count reaches 1,499,663
+
+- Verified the previous 27,561,806-byte memo against recorded SHA-256
+  `0eccc1cb124f02c478db132a64d592103338a022ff5bd644b98a62cd16078ddc`.
+  Read current handoff/research/status and original worker progress; no duplicate
+  worker, sync or exact-count process was active. Resumed the unchanged S107
+  source/model/generator manifest; no source refetch or repeated shuffle test.
+- Two sequential bounded slices at the existing 250,000-new-visit cap each
+  advanced completed saved states **999,788 -> 1,249,712 -> 1,499,663**,
+  adding **499,875** completed states. Both reached the explicit cap and exited.
+  The final accepted-string count and reference fraction remain **uncomputed**;
+  the public checkpoint still correctly records `complete: false`.
+- Updated private memo: **42,715,168 bytes**, SHA-256
+  `e73d2f3175e6ebf64ab1af6f0e0a85674b823785d90aa6eb48323d415273bf1c`.
+  Current state is saved rather than left running. The public checkpoint records
+  the latest completion time **2026-12-10 18:30:37 UTC**, manifest and fixture
+  verification; no exact probability or puzzle outcome is inferred from progress.
+- **Zero new passwords, AES decryptions, keys or transactions**. Original worker
+  checkpoint remains 128,000 / 1,538,994 attempts and its inputs are unchanged.
+  Source and ciphertext fingerprints remain the frozen S107 values.
+- Next: resume this same calculation for at most two bounded slices per run;
+  reassess representation before the saved memo exceeds 100 MB. If state growth
+  remains costly, use a justified equivalent representation or proven bound,
+  preserving the completed memo. No duplicate batch or automatic budget increase.
+  The mathematical reference remains unfinished; no confirmed solution found.
