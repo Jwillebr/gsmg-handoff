@@ -1,0 +1,16 @@
+{
+  "id": "S107-independent-recurrence-verification",
+  "complete": true,
+  "verifiedAt": "2026-12-11T04:40:15Z",
+  "generatorSha256": "02e821c7a27c489ec335cdd85c6495159a77606cd356d3687a33ed8f33f64591",
+  "inputMemoSha256": "e73d2f3175e6ebf64ab1af6f0e0a85674b823785d90aa6eb48323d415273bf1c",
+  "completedNodeArtifactSha256": "621d3b25feaaa628ed6c3f10b208391dcb962d997f54dde1c8385c74913ecb84",
+  "savedStatesWithEveryChildRecurrenceVerified": 1499663,
+  "originalSavedStates": 1499663,
+  "additionalRootCompletionStates": 5314,
+  "acceptedCategoryStrings": "1700591092742755895300",
+  "totalCategoryStrings": "109668447404090348782869003607466102100",
+  "agreesWithNode": true,
+  "method": "Independent Python integer arithmetic and set transitions; verify every saved recurrence, then finish root without using its claimed count.",
+  "limitation": "Verification of the same mathematical model and saved dependency graph, not an independent puzzle-model justification or new decryption."
+}

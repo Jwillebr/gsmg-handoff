@@ -62,14 +62,15 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
-S107 is the current unfinished bounded experiment: an exact count-preserving
-reference for the DBBI prime grammar, using a determinized parser so ambiguous
-strings are counted once. All 3,280 short ternary fixtures agree with an
-independent recursive parser. Two bounded slices saved 499,920 completed DP
-states privately initially; the 2026-12-10 continuation now has **1,499,663**
-completed states, with the full count still pending. Resume only
-`node research/audit-prime-grammar-exact-null.cjs` with its unchanged manifest
-and private memo; do not rerun S2 shuffles or start duplicate enumerations.
+S107 is complete: the exact count-preserving reference for the DBBI prime
+grammar is **1700591092742755895300 / 109668447404090348782869003607466102100**,
+approximately **1.5506658e-17**. Determinization counts ambiguous source strings
+once. Independent Python verifies all 1,499,663 saved recurrences and finishes
+the final 5,314 states with the same count; short exhaustive fixtures also pass.
+This is strong fixed-model evidence of structure, not a global discovery
+p-value, sign mapping, message or prize key. Do not repeat the completed count
+or S2 shuffles. Next require a separate source-backed semantic constraint on
+the prime-coded values or the remaining FAED encoding.
 
 S106 traces issue #87's two quoted anchors to the already reproduced upstream
 Architect text. They occur there at normalized offsets 1089 and 472, and are
@@ -4796,3 +4797,51 @@ candidate requires verification without disclosing it.
   remains costly, use a justified equivalent representation or proven bound,
   preserving the completed memo. No duplicate batch or automatic budget increase.
   The mathematical reference remains unfinished; no confirmed solution found.
+
+## S107 completion — 2026-12-11: exact prime-grammar count independently verified
+
+- Verified the last saved memo SHA-256
+  `e73d2f3175e6ebf64ab1af6f0e0a85674b823785d90aa6eb48323d415273bf1c`
+  and resumed the same unchanged source/model/generator manifest. This final
+  bounded slice completed with only **5,314 additional states**, reaching
+  **1,504,977 total memoized states**. No second counting slice was necessary.
+  Completion time: **2026-12-11 04:38:56 UTC**, after the scheduled session resumed.
+- Exact number of collapsed multiset strings admitting at least one complete
+  prime-slot parse: **1700591092742755895300**, out of
+  **109668447404090348782869003607466102100**. Their exact ratio is approximately
+  **1.550665786738701e-17**. The completed checkpoint records both integers,
+  `complete: true`, and no blocker. A string with two parses is counted once;
+  this is not a count of parse paths. Equal refinement multiplicity makes the
+  ratio identical for the original nine-letter symbol counts.
+- Added an independent **Python recurrence verifier** rather than trusting the
+  accumulated cache. Using Python integer arithmetic, its own set transitions
+  and a sieve-defined prime set, it checked the child recurrence of **every
+  one of 1,499,663 saved states**, then independently completed the remaining
+  **5,314** root-dependency states. Only after computing its result did it compare
+  to Node's final count; both numerator and denominator match exactly.
+  Verification completed **04:40:15 UTC**. Existing exhaustive short-fixture
+  checks also remain valid. This verifies the dependency graph/count, not the
+  historical selection of the puzzle model.
+- Artifacts: completed `research/prime-grammar-exact-null-S107.json`, independent
+  `research/prime-grammar-independent-S107.json`, verifier
+  `research/verify-prime-grammar-exact-null.py`. The independent artifact binds
+  the private input memo hash and completed Node artifact SHA-256
+  `621d3b25feaaa628ed6c3f10b208391dcb962d997f54dde1c8385c74913ecb84`.
+  The unchanged prior private memo is preserved; the verifier needs no secret
+  plaintext or key material. Both foreground processes exited.
+- Interpretation: this supplies a much tighter exact reference than S2's finite
+  zero-in-10,000 shuffle result. Under the **fixed grammar and source-count
+  shuffle model**, the observed prime-slot arrangement is very unusual. The
+  model was selected after earlier research, so this is **not a global discovery
+  p-value or proof of creator intent**. It does not choose between the 83/84-cell
+  parses or validate signs, matrix dimensions, totals, plaintext or an AES key.
+  Statistical structure and decoded meaning remain separate questions.
+- Source remains the verified creator-hosted page retrieved 2026-11-27, with
+  unchanged source/DBBI fingerprints recorded in the original S107 manifest.
+  No current-source poll, dictionary restart, password generation or AES
+  decryption occurred. No duplicate worker/sync/tester was active at orientation;
+  original log remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not resume this completed enumeration or repeat S2 shuffles. Require
+  an independent semantic constraint on the prime-coded values or remaining
+  FAED encoding before new candidate generation. No plaintext, prize key or
+  confirmed puzzle solution has been recovered by this calculation.
