@@ -1,0 +1,269 @@
+{
+  "id": "S119-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T22:30:53.869Z",
+  "generatorSha256": "df7df7cfb7f2c68b378bbbca8923b73b1766ab0965d0019a34e222dca24a9c8c",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "corpusSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "records": 61798,
+    "creatorAttributedId": "user9815232",
+    "identityCaveat": "Community export account attribution, not cryptographic authentication"
+  },
+  "search": {
+    "creatorAttributedRecords": 492,
+    "caseInsensitiveWordBoundaryTerms": [
+      "delete",
+      "remove",
+      "erase",
+      "ignore",
+      "skip",
+      "discard",
+      "zeroed",
+      "zeroing",
+      "input",
+      "output"
+    ],
+    "matchingRecords": [
+      {
+        "id": 8000,
+        "authorId": "user9815232",
+        "creatorAttributed": true,
+        "replyTo": null,
+        "createdUtc": "2021-12-26T20:18:32.000Z",
+        "editedUtc": "2026-02-16T00:29:51.000Z",
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8"
+      }
+    ],
+    "noAliasOrEncodedMediaSearch": true
+  },
+  "replyGraph": {
+    "root": 8000,
+    "directReplyIds": [
+      8004,
+      8024,
+      17270,
+      28220,
+      30225,
+      39821,
+      44170,
+      54337,
+      67004,
+      67558
+    ],
+    "allExplicitDescendants": [
+      {
+        "id": 8004,
+        "authorId": "user750026879",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2021-12-27T03:11:01.000Z",
+        "editedUtc": "2025-10-14T04:05:50.000Z",
+        "textSha256": "58f0dcdc8d77ac7f0ef1b402da377f08c324a83479bde793bdb25d2862bcefd5"
+      },
+      {
+        "id": 8024,
+        "authorId": "user980067088",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2021-12-29T13:52:33.000Z",
+        "editedUtc": null,
+        "textSha256": "ec256e731cc300f37b27795299486aa04cf5e3440a974211c9ee2b898610f4d3"
+      },
+      {
+        "id": 17270,
+        "authorId": "user5260693904",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2023-12-06T11:37:24.000Z",
+        "editedUtc": null,
+        "textSha256": "63f76462984e0b344586361b3a161cc058ebdd21f1671bd891f652e315e94f2e"
+      },
+      {
+        "id": 28220,
+        "authorId": "user6846774719",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2024-10-26T07:11:26.000Z",
+        "editedUtc": null,
+        "textSha256": "cdb4ee2aea69cc6a83331bbe96dc2caa9a299d21329efb0336fc02a82e1839a8"
+      },
+      {
+        "id": 30225,
+        "authorId": "user6846774719",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2024-11-15T05:55:28.000Z",
+        "editedUtc": null,
+        "textSha256": "fab621cd6a2d01b0574aaa6966e8165027b6f1518c5659928e6c2703465629fe"
+      },
+      {
+        "id": 30383,
+        "authorId": "user5730436650",
+        "creatorAttributed": false,
+        "replyTo": 30225,
+        "createdUtc": "2024-11-15T20:45:48.000Z",
+        "editedUtc": null,
+        "textSha256": "290af03294d24a6fb94eb1d1f86510a2f9a80fa2a16ba6f8dc6f6e9a5d5064dc"
+      },
+      {
+        "id": 30387,
+        "authorId": "user98738179",
+        "creatorAttributed": false,
+        "replyTo": 30383,
+        "createdUtc": "2024-11-15T20:52:20.000Z",
+        "editedUtc": null,
+        "textSha256": "469771d2e034ea8a513305edba25a5532b418f01f2f29979f3aaf25e7158c0ed"
+      },
+      {
+        "id": 30388,
+        "authorId": "user1192227610",
+        "creatorAttributed": false,
+        "replyTo": 30383,
+        "createdUtc": "2024-11-15T20:54:04.000Z",
+        "editedUtc": null,
+        "textSha256": "d6b76766302e2235c8554bd5b59d749a629437ce5f7848710edd839a6c722bea"
+      },
+      {
+        "id": 39821,
+        "authorId": "user394589394",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2025-04-30T12:57:28.000Z",
+        "editedUtc": null,
+        "textSha256": "ae2ca1f413d2384794a886e307242a370adbeb6e0553bf798788fbd0310fab67"
+      },
+      {
+        "id": 39823,
+        "authorId": "user398109413",
+        "creatorAttributed": false,
+        "replyTo": 39821,
+        "createdUtc": "2025-04-30T14:51:59.000Z",
+        "editedUtc": "2025-04-30T14:53:35.000Z",
+        "textSha256": "db90f637d5e554e53568f2989f933ae173e9802eb04e280c9d3f26936f1cb869"
+      },
+      {
+        "id": 39824,
+        "authorId": "user5661053313",
+        "creatorAttributed": false,
+        "replyTo": 39823,
+        "createdUtc": "2025-04-30T14:53:56.000Z",
+        "editedUtc": null,
+        "textSha256": "d4dd0da80ba3eb81b2c3b70b14ee3d08ae5316c4ef80b14e9765a9be507f54cb"
+      },
+      {
+        "id": 39825,
+        "authorId": "user398109413",
+        "creatorAttributed": false,
+        "replyTo": 39824,
+        "createdUtc": "2025-04-30T14:55:06.000Z",
+        "editedUtc": "2025-04-30T14:55:42.000Z",
+        "textSha256": "adb26568dc88c2d082dcb89ffeb48fa4b14a5e57078904bae62ef6887dad6e77"
+      },
+      {
+        "id": 44170,
+        "authorId": "user2104527981",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2025-07-01T04:55:24.000Z",
+        "editedUtc": null,
+        "textSha256": "b5494bd6de4fef6e08450c3662029ab9ccdf1cda58d015258d092a6712eb4776"
+      },
+      {
+        "id": 54337,
+        "authorId": "user8574453747",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2026-01-04T00:41:46.000Z",
+        "editedUtc": null,
+        "textSha256": "5ec1f7e700f37c3d0b2981d04855fc34b94aaa15457b05ca571817442d228f81"
+      },
+      {
+        "id": 67004,
+        "authorId": "user6974890380",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2026-07-17T08:37:58.000Z",
+        "editedUtc": null,
+        "textSha256": "eb6ea5d54a9b0db909112ce5e565e0c36a6252216eea9d3a1349fea8d088f5cd"
+      },
+      {
+        "id": 67013,
+        "authorId": "user8497270442",
+        "creatorAttributed": false,
+        "replyTo": 67004,
+        "createdUtc": "2026-07-17T09:15:32.000Z",
+        "editedUtc": null,
+        "textSha256": "5452f06058daf6e1f7e5b540a50a040b1c4df8f207096a421ce4d3fb880c558c"
+      },
+      {
+        "id": 67014,
+        "authorId": "user6974890380",
+        "creatorAttributed": false,
+        "replyTo": 67013,
+        "createdUtc": "2026-07-17T09:18:58.000Z",
+        "editedUtc": null,
+        "textSha256": "b5ffb30a2437e461c5f9a7ec36c17985f57a216d8c11eaf2463e7db47cc4e7e9"
+      },
+      {
+        "id": 67017,
+        "authorId": "user8497270442",
+        "creatorAttributed": false,
+        "replyTo": 67014,
+        "createdUtc": "2026-07-17T09:24:54.000Z",
+        "editedUtc": "2026-07-17T09:31:44.000Z",
+        "textSha256": "beccefcb50eb5516819e5b09c0fdf7248b0a4e7104903b724070c85d6ef0a628"
+      },
+      {
+        "id": 67019,
+        "authorId": "user7184569562",
+        "creatorAttributed": false,
+        "replyTo": 67017,
+        "createdUtc": "2026-07-17T09:48:15.000Z",
+        "editedUtc": "2026-07-17T10:52:35.000Z",
+        "textSha256": "b58ee2cc2fac64103ae8938b9b2b578b917ef9395b3ec72f2ae1b614644e0063"
+      },
+      {
+        "id": 67558,
+        "authorId": "user6974890380",
+        "creatorAttributed": false,
+        "replyTo": 8000,
+        "createdUtc": "2026-07-30T07:19:48.000Z",
+        "editedUtc": null,
+        "textSha256": "eacf9453f056fdc1636471cc32268b390abeabfa4e1081e5b12f5a3e5f82f251"
+      },
+      {
+        "id": 70039,
+        "authorId": "user7804514378",
+        "creatorAttributed": false,
+        "replyTo": 67019,
+        "createdUtc": "2026-08-27T02:23:25.000Z",
+        "editedUtc": null,
+        "textSha256": "ec556a515245e421922f1e17cc48da7d41c000240e7989bce7c9d992a336593a"
+      },
+      {
+        "id": 70045,
+        "authorId": "user7184569562",
+        "creatorAttributed": false,
+        "replyTo": 70039,
+        "createdUtc": "2026-08-27T09:15:55.000Z",
+        "editedUtc": "2026-08-27T09:23:37.000Z",
+        "textSha256": "c47d8c6b266ee8932eda12d8b47fbdf8797ff8115b910138f71cbba6610d49cf"
+      }
+    ],
+    "descendantCount": 22,
+    "creatorAttributedDescendants": 0,
+    "independentPythonRecordAndGraphMatch": true
+  },
+  "result": "The literal creator-record search finds only the known prime/zeroing hint. It does not name I/O, Bifid, Base58, a source object or a deletion/zero representation. None of its 22 exported explicit reply descendants adds a creator-attributed clarification. Solver questions and guesses cannot supply that missing authority.",
+  "limitations": "These exact words and exported reply edges are a bounded source test, not proof that no creator instruction exists. Other wording, non-reply comments, attachments, deleted/missing posts and external sources are not excluded. The hint was edited after its creation, so its current wording is not dated solely by the creation timestamp. This does not refute the I/O filter or any intentionally lossy consumer.",
+  "counts": {
+    "creatorRecordsSearched": 492,
+    "literalTerms": 10,
+    "explicitReplyDescendants": 22,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "next": "The source-backed consumer/deletion rule remains a specific evidence gap. Do not repeat this literal or reply-tree search; new work should supply a different primary record or a separately justified encoding rule, rather than another unconstrained consumer."
+}

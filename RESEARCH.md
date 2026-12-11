@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S119 searches the 492 creator-attributed export records for ten literal deletion/
+input/output terms and traverses all explicit descendants of the sole match,
+the known #8000 prime/zeroing hint. Ten direct replies and 22 total descendants
+contain no creator-attributed clarification. The hint names no I/O, source
+object, Bifid/Base58 consumer or zero representation. This bounded evidence gap
+is not proof of absence elsewhere; do not repeat this literal/reply-tree search
+or invent another consumer without a different primary record or justified rule.
+
 S118 tests one conditional consumer of the filtered object: source-order 16x16
 A1Z26 rows/columns followed by direct printable ASCII. All 32 margin values
 exceed 127 (rows 134..237, columns 156..259), independently confirmed in Python.
@@ -5454,3 +5462,51 @@ candidate requires verification without disclosing it.
 - Next: require a source-backed numeric/output rule before another consumer.
   Do not repeat this direct-ASCII composition or add modular arithmetic simply
   to turn failed margins into letters. No confirmed puzzle solution found.
+
+## S119 — 2026-12-11: bounded primary-record search for a deletion instruction
+
+- After S116-S118 distinguished a reproducible filtered object from an undefined
+  consumer, investigated its specific evidence gap: whether the original
+  creator-attributed records specify which characters/object to alter or clarify
+  the known zeroing hint through explicit replies. This is a new source-scope
+  check, not another ungrounded codec or a repeat of the raw-page token audit.
+- Searched all **492** creator-attributed records in the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, corpus SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  Exact case-insensitive word-boundary terms: delete, remove, erase, ignore,
+  skip, discard, zeroed, zeroing, input, output. Flattened string/entity-array
+  text without changing whitespace; no aliases or media decoding.
+- Sole matching record is the already known **#8000**. Creation timestamp:
+  **2021-12-26 20:18:32 UTC**; edited **2026-02-16 00:29:51 UTC**. Its current
+  wording acknowledges primes and unspecified character zeroing but identifies
+  no I/O, Bifid, Base58, source object or zero/deletion representation. Current
+  wording must not be dated solely by creation. Exact text fingerprint is in
+  the artifact; attribution is from the community export, not authenticated
+  account ownership.
+- Followed actual reply edges, rather than treating adjacent posts as answers:
+  **10 direct replies**, **22 total explicit descendants**, **zero attributed
+  to the creator**. Solver questions and character guesses in those branches
+  therefore add no creator-attributed clarification. Record IDs, author IDs,
+  creation/edit dates, parents and fingerprints are preserved in the artifact.
+- Independent Python scanning and fixed-point reply traversal reproduce both
+  the match ID and full 23-record root-plus-descendants set. Its initial embedded
+  word-boundary escaping failed verification; corrected to explicit boundary
+  classes before recording the final agreeing results. No failed verifier
+  output is treated as a source finding.
+- Conclusion: the source-backed I/O deletion/consumer remains a **specific
+  unresolved evidence gap** within this scope. This does not establish that no
+  instruction exists: differently worded or unlinked comments, attachments,
+  deleted/missing posts and outside sources remain untested. It neither rejects
+  the filtered object nor prohibits an intentionally lossy consumer.
+- Reproducer `research/audit-zeroing-instruction-provenance.cjs`; completed
+  artifact `research/zeroing-instruction-provenance-S119.json` pins corpus/
+  generator/record hashes, terms, explicit graph and limits. **492 attributed
+  records, ten literal terms, 22 explicit reply descendants, independent Python
+  verification, zero passwords and zero AES decryptions**. KDF: none; target
+  ciphertexts and private outputs unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with its inputs preserved.
+- Next: do not repeat this literal/reply-tree search. A new experiment should
+  supply a different primary record or a separately justified encoding rule;
+  do not keep extending arbitrary consumers merely because an object has an
+  attractive length. No confirmed puzzle solution found.
