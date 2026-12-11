@@ -62,6 +62,12 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S108 tests a distinct codec on L11's already-defined prime-stripped payloads:
+concatenated per-character decimal printable ASCII, rather than whole-integer
+bytes. Both 60/61-digit streams have zero complete parses and stop at digit
+offset 28; independent Python agrees. No passwords or decryptions were added.
+Do not repair the failed prefix or repeat this composition.
+
 S107 is complete: the exact count-preserving reference for the DBBI prime
 grammar is **1700591092742755895300 / 109668447404090348782869003607466102100**,
 approximately **1.5506658e-17**. Determinization counts ambiguous source strings
@@ -4845,3 +4851,42 @@ candidate requires verification without disclosing it.
   an independent semantic constraint on the prime-coded values or remaining
   FAED encoding before new candidate generation. No plaintext, prize key or
   confirmed puzzle solution has been recovered by this calculation.
+
+## S108 — 2026-12-11: printable decimal ASCII after prime-marker removal
+
+- S107 establishes strong fixed-model structure in the prime grammar, but does
+  not determine payload semantics. Tested one narrowly defined composition:
+  L11's complete prime-token removal followed by **concatenated per-character
+  decimal ASCII**, rather than L11's whole decimal integer -> byte codec.
+  S35 only excluded this ASCII grammar on the unstripped raw runs; it did not
+  cover this transformed payload. This is a conditional codec test, not a
+  creator-prescribed deletion rule or a general interpretation search.
+- Reused the [verified source page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, SHA-256
+  `a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77`.
+  For each complete S2 parse, remove all 23 prime-position b/be tokens, retain
+  every ordinary a-i symbol as digit 1..9 in original order. Exact resulting
+  hashes match L11's existing 61/60-digit inputs; none was regenerated with a
+  different parse, sign, symbol deletion, boundary or source edit.
+- Dynamic programming counts every full tokenization as canonical decimal
+  codes **32..126**, width 2 or 3, without leading zeroes. **Both payloads have
+  zero complete parses**, with furthest reachable digit offset **28**. A
+  separately written recursive Python suffix parser independently agrees for
+  both. Two positive and two truncated/leading-zero negative fixtures pass.
+- This rules out direct printable ASCII, including direct ASCII-only Base64/WIF
+  text, under this exact prior transformation and codec. It does not exclude
+  a prior cipher, control-code encoding, Unicode, a different source-backed
+  representation or the whole-integer model already tested in L11. No partial
+  output was interpreted as text, repaired, saved as a candidate or hashed into
+  a password. No actual prize key was inspected.
+- Reproducer `research/audit-stripped-decimal-ascii.cjs`; completed artifact
+  `research/stripped-decimal-ascii-S108.json` pins source/generator/prior-input
+  hashes and full scope. **Two whole payload grammar checks, two independent
+  Python checks, zero new passwords, zero AES decryptions.** KDF: none;
+  canonical ciphertext envelopes unchanged.
+- No duplicate worker/sync/tester was active at orientation; original worker
+  remains at 128,000 / 1,538,994 attempts and its inputs are preserved.
+- Next: require a new source-backed encoding or semantic constraint before
+  candidate generation. Do not repeat this composition, add offsets/control
+  codes just to repair its failed prefix, or restart completed experiments.
+  No confirmed puzzle solution found.

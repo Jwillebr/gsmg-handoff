@@ -1,0 +1,49 @@
+{
+  "id": "S108-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T04:43:35.738Z",
+  "generatorSha256": "6d2be6b94307c3fb28449f49a73d8b7507d78218296071ad76346bff9eff75ca",
+  "source": {
+    "url": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "retrievedDate": "2026-11-27",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca"
+  },
+  "priorArtifactSha256": "1a960a4cfa72ec8006f415575fdc23e6f3d6300bf71dcc88c3d0c8c9be9f8c1e",
+  "hypothesis": "After removing the prime-slot control tokens as in L11, the ordinary digits might be concatenated per-character decimal ASCII rather than L11 whole-integer bytes.",
+  "model": "Both unchanged full 83/84-cell parses; remove complete b/be prime tokens; a-i=1..9; consume every remaining digit as canonical unpadded decimal ASCII 32..126; no offsets, separators, zero filling, control codes or ordering changes.",
+  "results": [
+    {
+      "logicalCells": 84,
+      "strippedPrimeTokens": 23,
+      "decimalDigits": 61,
+      "decimalSha256": "2c867055865d925338cdaa21741490158c4a39c71e07afee58f4fe0073f9b65f",
+      "completeParses": "0",
+      "furthestReachableDigitOffset": 28,
+      "independentPythonCountMatches": true
+    },
+    {
+      "logicalCells": 83,
+      "strippedPrimeTokens": 23,
+      "decimalDigits": 60,
+      "decimalSha256": "6087fbd65fc3273a456248fdc62465a2805373e277679a62c3168ecc01a15990",
+      "completeParses": "0",
+      "furthestReachableDigitOffset": 28,
+      "independentPythonCountMatches": true
+    }
+  ],
+  "checks": {
+    "positiveFixtures": 2,
+    "negativeFixtures": 2,
+    "priorTransformedInputHashesMatch": true
+  },
+  "counts": {
+    "wholePayloads": 2,
+    "nodeGrammarChecks": 2,
+    "independentPythonGrammarChecks": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "Marker deletion remains conditional, not a creator instruction. This tests a distinct codec not covered by raw-run S35 or L11 integer decoding. It neither excludes a prior cipher, control-byte model, Unicode nor a different source-backed transformation. Failed prefixes are not repaired.",
+  "next": "If no full parse exists, do not repeat this codec or synthesize text from partial prefixes. Require a new source-backed encoding/semantic constraint before candidate generation."
+}
