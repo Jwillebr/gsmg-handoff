@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S115 completes S114's numerical follow-up: 40 new padding-class representatives
+fail PKCS#7 in both Node and independent OpenSSL; the remaining class reuses
+S96. Thus **only drop 1168** (the already verified drop-last case) pads among
+all 1,161 header-valid variants. The numerical claim reproduces, but S114's
+dependencies still limit the uniqueness inference. No new plaintext or key.
+Do not repeat these representatives or their class members; return to a new
+independently supported source/encoding constraint.
+
 S114 audits a newly sourced single-byte-drop claim for the constructed Chain4
 envelope. Its 1,161 header-valid deletions have only **41 distinct padding
 dependencies**; 1,121 share the same salt/final two CBC blocks. For 1,137 late
@@ -5237,4 +5245,52 @@ candidate requires verification without disclosing it.
   of each padding signature and reuse the verified S96 class. This requires at
   most 40 new class tests, not 1,161 duplicate decryptions. Do not expand the
   family or infer creator intent from uniqueness in a previously fitted family.
+  No confirmed puzzle solution found.
+
+## S115 — 2026-12-11: complete the deduplicated drop-family padding verification
+
+- Completed the finite numerical claim identified in S114, from
+  [Discovery #30 of the community research log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, cached content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  Kept the same 1,169 deletion positions, mystery bytes, fixed mask, published
+  raw password and MD5 EVP algorithm. No other mask, mode, position or key family.
+- Reconstructed the existing 32-byte password from S53's E_C, S98's E_S and
+  S55's first two E_B bytes. Verified SHA-256
+  `eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b`.
+  These are previously reproduced components, **zero new passwords**. Their raw
+  values remain private. S114 binds the exact mystery/mask/input fingerprints.
+- Tested one representative of each of the **40 previously untested padding
+  dependency classes**, AES-256-CBC / EVP_BytesToKey MD5 / one iteration / strict
+  PKCS#7. **All 40 reject padding**. Independent OpenSSL CBC checks reject the
+  same 40 representatives; **27 separate CLI MD5 calls** derive and verify key/
+  IV for the nine distinct salts. No positive-result plaintext or potential
+  new key was generated or published.
+- Reused the **41st class** from completed S96, checking its input/output hashes
+  and existing independent verification rather than repeating it. This is
+  drop-last, **index 1168**, known 1,151-byte output SHA-256
+  `e4269ed5fbb202a81e5e1aa6b5190fdd1ea126b2c8547ea7cdbdf45387ea135b`.
+  Its envelope hash is
+  `f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add`.
+- S114 proves equal salt/final-two-block dependencies give identical padding
+  decisions. The **41 class results therefore cover all 1,161 header-valid
+  variants**, with **exactly one padding-valid deletion, index 1168**. The
+  source's numerical uniqueness claim reproduces. This does not remove the
+  dependency caveats: a prefix marker is automatically preserved for 1,137 late
+  deletions, and 1,121 variants share one padding decision. Uniqueness in this
+  fitted family alone does not authenticate intended framing, mask/key origins
+  or a solved layer. No new readable plaintext or prize key results.
+- Reproducer `research/verify-chain4-drop-classes.cjs`; completed per-class
+  resumable checkpoint `research/chain4-drop-classes-S115.json` binds generator,
+  core tester, private group metadata, source, inputs and prior verification.
+  Each class is checkpointed, completed replay exits without repeating AES.
+  Counts: **40 new Node decryptions, 40 independent CLI decryptions, 27 CLI
+  digest calls, one cached S96 class, zero new passwords and zero new
+  padding-valid representatives**. Public canonical target list unchanged.
+- At orientation no duplicate worker/sync/tester was active. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts, inputs preserved. No process
+  was left running in background and no transaction/message was sent.
+- Next: do not repeat these 40 representatives or the 1,161 class members;
+  retain the reproduced fact with its limited interpretation. Return to a new
+  independently supported source/encoding constraint before candidate generation.
   No confirmed puzzle solution found.
