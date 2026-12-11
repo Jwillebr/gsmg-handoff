@@ -1,0 +1,56 @@
+{
+  "id": "S116-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T19:21:40.191Z",
+  "generatorSha256": "f4a512e1399cac6d45d2eb1a353a8bbe0930cab136929dc41bc0217253e5f5bb",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "cacheSha256": "30ace472846de46b717d4bc5e1f5ed76b34ede2a568dee9f63d2ceffc3ba9425",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "scope": "Published even256 I/O removal and its size/alphabet/hash claims; creator-intent interpretation not adopted"
+  },
+  "inputs": {
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "model": "Full existing S5 output, no header deletion. Zero-based odd indices are the 285-character carrier; remove uppercase I and O only, preserve every other letter/order. The zero-based even forced stream has no I/O.",
+  "results": {
+    "forcedStreamSymbols": 285,
+    "forcedStreamIOCount": 0,
+    "carrierStreamSymbols": 285,
+    "carrierAlphabet": 25,
+    "removedI": 13,
+    "removedO": 16,
+    "remainingSymbols": 256,
+    "remainingAlphabet": 23,
+    "filteredSha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "publishedHashMatches": true,
+    "independentPythonMatches": true,
+    "base58AlphabetMembership": true,
+    "base58MembershipForcedByUppercaseIODeletion": true
+  },
+  "identifiability": {
+    "fullFixedAlphabetPairsCompared": 300,
+    "pairsRemovingExactly29Symbols": [
+      "AP",
+      "DP",
+      "EG",
+      "GK",
+      "GU",
+      "IO",
+      "PR"
+    ],
+    "matchingPairs": 7,
+    "interpretation": "This is a finite ambiguity check of the length criterion, not a candidate-generation search or global significance test. Pair alternatives are reported only as labels; no alternate filtered streams are generated or tested."
+  },
+  "counts": {
+    "sourceDefinedFilteredObjects": 1,
+    "frequencyPairComparisons": 300,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "A correct 256-symbol object is not a 256-bit seed. A 16x16 reshape is arithmetic, not evidence of sixteen encryptions. The 23/16/7 wording already has screenplay provenance in S93; numerical agreement alone does not authenticate its mapping here. No Base58 numeric decode, checksum, wallet, key, transposition or password search is performed.",
+  "next": "Retain the exact reproduced object privately. Require an independently sourced consumer or I/O deletion rule before any seed/key interpretation; do not repeat the filter or select an alternative pair by a better-looking result."
+}

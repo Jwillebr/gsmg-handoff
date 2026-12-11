@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S116 reproduces the published I/O-filtered Bifid carrier exactly: 285 letters
+minus 13 I and 16 O gives 256 symbols over 23 letters, SHA-256 1740b55b...9f35.
+Length alone does not select I/O: seven letter pairs remove 29 symbols. Base58
+membership follows from deleting its two excluded uppercase letters; using that
+as a rule still needs an independent encoding clue. This is a 256-symbol object,
+not an established 256-bit seed. Keep it private and do not repeat the filter
+or launch a reshape/Base58/key sweep without a source-backed consumer.
+
 S115 completes S114's numerical follow-up: 40 new padding-class representatives
 fail PKCS#7 in both Node and independent OpenSSL; the remaining class reuses
 S96. Thus **only drop 1168** (the already verified drop-last case) pads among
@@ -5293,4 +5301,53 @@ candidate requires verification without disclosing it.
 - Next: do not repeat these 40 representatives or the 1,161 class members;
   retain the reproduced fact with its limited interpretation. Return to a new
   independently supported source/encoding constraint before candidate generation.
+  No confirmed puzzle solution found.
+
+## S116 — 2026-12-11: reproduce the I/O-filtered 256-symbol Bifid object
+
+- Tested one explicit additional claim from the [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  It proposes deleting I/O from the full carrier half of the already reproduced
+  Bifid result and connects the resulting sizes with the upstream 23/16/7 text.
+  Tested the object and the identifiability of the size criterion, without
+  inheriting that semantic interpretation or its alleged later search coverage.
+- Pinned S5's complete 570-letter output and original source/FAED fingerprints.
+  Use unambiguous parity: **zero-based odd positions** are the 285-letter
+  carrier. The other 285-letter forced BCDE stream contains **zero I/O** and
+  cannot be the claimed deletion input. No header, marker or offset was removed.
+- Carrier counts are exactly **I=13, O=16**. Deleting those letters yields
+  **256 symbols over 23 distinct letters**, SHA-256
+  `1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35`,
+  exactly matching the published full fingerprint. Independent Python confirms
+  both counts, length, alphabet size and complete filtered-object hash.
+- Checked the ambiguity of **length alone**, using only frequency arithmetic
+  over all 300 unordered pairs of the fixed 25-letter square: **seven** pairs
+  remove exactly 29 symbols and therefore also leave 256 symbols over 23 letters:
+  AP, DP, EG, GK, GU, IO and PR. No alternative filtered stream was produced or
+  scored. This finite identifiability check is not a global statistical test.
+- The specified I/O deletion also leaves only Base58-alphabet characters. That
+  syntactic property follows because I and O are exactly the excluded uppercase
+  letters in the standard Base58 alphabet. If an independently supported rule
+  required Base58, that extra requirement would distinguish I/O from the other
+  length-matching pairs; merely noticing syntax after selecting this filter
+  does not supply such a rule. No Base58 integer/bytes, checksum or wallet key
+  was generated in this experiment.
+- A **256-character** object is not thereby a **256-bit** seed. A 16x16 reshape
+  is a size identity, not evidence of sixteen encryptions. S93 already traces
+  the 23/16/7 numbers to the screenplay antecedent; their appearance in the
+  rewritten puzzle remains potentially relevant but does not independently
+  authenticate this deletion/reshape/XOR interpretation.
+- Reproducer `research/audit-bifid-io-filter.cjs`; completed artifact
+  `research/bifid-io-filter-S116.json` records source/generator/input/output hashes,
+  fixed parity, exact deletion, count-only alternatives and independent checks.
+  The single reproduced object is ignored at
+  `.gsmg-private/bifid-io-S116/filtered.txt`. **One specified filtered object,
+  300 frequency-pair comparisons, zero passwords and zero AES decryptions**.
+  KDF: none; original target ciphertexts unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts and its inputs are preserved.
+- Next: require an independently sourced I/O-deletion rule or consumer of this
+  exact object before seed/key interpretation. Do not repeat the filter,
+  select another pair for a nicer output, or launch a reshape/encoding sweep.
   No confirmed puzzle solution found.
