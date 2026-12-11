@@ -1,0 +1,63 @@
+{
+  "id": "S111-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T13:28:08.210Z",
+  "generatorSha256": "317aa3eb18a49fe9c5c11a78f71f7748821ed622c5f5d525dab203840c5e7704",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "recordId": 66722,
+    "recordTextSha256": "c31ef6749d25c9f74fb6cd0eb309cf63de9c0e05d80136ae6e2e1cfa600fa703",
+    "createdUtc": "2026-07-13T17:43:39.000Z",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "upstreamStageSha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+    "vicInstructionLowercaseSha256": "2fbfbef7442558f17ecc866a0b89ed491c41abc042df4d41452835adff09e9d3",
+    "inputLengths": [
+      91,
+      91
+    ]
+  },
+  "model": "Exact source step 1 subtraction A=DBBI-M91 mod26 A0, then its underflow bit rail and historical VIC code-width rail. Source-selected target/window only; no downstream recipe or candidate selection.",
+  "results": {
+    "publishedHashesMatch": {
+      "A": "f17857308a886531637b33c9ddb92952206c286519412278ba9f836ffc69336e",
+      "borrow": "ccf4c906024ce25a4cad66f2a78deecc216a39a791d5c1402f30374ee749ac0e",
+      "vic": "2d3b44885d39ccc2471ef0e67bab18ce8f087d816ea4cbb07cf21be77d5baee3"
+    },
+    "claimedSixLetterTargetSha256": "76cfbb84534596b090385b3c19eb2c3720efc3d08e7dfaa32bae47b4cac62655",
+    "targetOccurrences": 1,
+    "targetOffsetZeroBased": 21,
+    "borrowRunsAtLeast7": [
+      {
+        "startZeroBased": 21,
+        "length": 7
+      }
+    ],
+    "vicLongestRun": {
+      "length": 9,
+      "starts": [
+        21
+      ]
+    },
+    "independentPythonHashesMatch": true
+  },
+  "dependenceCheck": {
+    "alphabetPairsExhausted": 234,
+    "outputIndexAtLeast9WithoutBorrowExceptions": 0,
+    "sixTargetCharactersAllIndexAtLeast9": true,
+    "sixBorrowBitsForcedByTarget": true,
+    "explanation": "Since DBBI values are only 0..8, a subtraction result 9..25 requires wraparound. Every letter of the noticed six-letter target lies in that range; six ones in the borrow rail are therefore entailed, not an independent confirmation."
+  },
+  "counts": {
+    "exactCrossStreamModels": 1,
+    "bitRails": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "Reproduces a community construction, not a creator instruction or AES decryption. Target and window were noticed after exploration. The two rails depend on the same M91 text. The seventh borrow bit and longest-run coincidence are observations, not global significance. Source step 4 explicitly admits an interpretive reach and is not executed; no final phrase or key is claimed.",
+  "next": "Require a separately supported semantic rule before continuing the 7x7/reversal/coordinate interpretation. Do not hash the noticed word or final narrative as passwords, and do not count its forced borrow bits twice."
+}

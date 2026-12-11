@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S111 reproduces record #66722's exact DBBI minus historical VIC-instruction
+construction and both bit-rail hashes. Its claimed six-letter phrase appears
+at offset 21; a seven-one borrow run and longest nine-one VIC-width run also
+start there. Six borrow bits are mathematically forced by the noticed phrase
+and the source alphabet, so they are not independent confirmation. No final
+phrase, password or key is authenticated; require a separate rule before the
+source's admitted interpretive 7x7/reversal/coordinate continuation.
+
 S110 reproduces only the final positional link in the claimed RX/1169/CIPHERS
 chain: CIPHERS starts at one-based character 1169 of S21's known upstream text.
 Literal RX in the paired known ciphertext occurs at 68 and 1237, not 1169.
@@ -5009,3 +5017,55 @@ candidate requires verification without disclosing it.
   before treating this claim as a decoding instruction. Do not repeat literal
   location checks or interpret CIPHERS alone as a seed consumer. No confirmed
   puzzle solution found.
+
+## S111 — 2026-12-11: reproduce a declared DBBI / VIC-text subtraction claim
+
+- Tested the exact first two steps of **Telegram record #66722**, created
+  **2026-07-13 17:43:39 UTC**, from the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved 2026-11-28. Record text SHA-256
+  `c31ef6749d25c9f74fb6cd0eb309cf63de9c0e05d80136ae6e2e1cfa600fa703`.
+  This is a solver-attributed explicit, finite recipe connecting two genuine
+  91-character puzzle objects; it is not a creator instruction or new search.
+- Reconstructed the historical VIC instruction from S21's frozen stage bytes
+  using the S10 verified checkerboard, rather than trusting the post's text.
+  Lowercase instruction SHA-256
+  `2fbfbef7442558f17ecc866a0b89ed491c41abc042df4d41452835adff09e9d3`;
+  raw DBBI SHA-256
+  `71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca`.
+  Both lengths are exactly 91. The known upstream byte fingerprint is bound in
+  the artifact; its completed AES decryption is not repeated.
+- Subtract the instruction letters from raw DBBI, A=0 modulo 26, in source
+  order. The resulting 91-letter hash matches the published value exactly:
+  `f17857308a886531637b33c9ddb92952206c286519412278ba9f836ffc69336e`.
+  The source's noticed six-letter phrase occurs once at **zero-based offset 21**.
+  No plaintext/key status is assigned to a short noticed phrase; full derived
+  text is kept private and no password is generated from it.
+- Independently reproduce both declared bit rails: underflow bit from the same
+  subtraction, and VIC codeword width (one-digit top-row letters 0, other letters
+  1). Both full 91-bit hashes match the post. The only borrow run of at least
+  seven ones is **length 7 at 21**; the unique longest VIC-width run is
+  **length 9 at 21**. Python independently reproduces all three full hashes.
+- Derived an important dependence: DBBI letter values range only **0..8**.
+  Any subtraction output value **9..25** must have wrapped around, hence requires
+  underflow. All six letters of the noticed phrase fall in that interval, so
+  **six ones in its borrow rail are forced by the phrase itself**. Exhaustive
+  checks of all **9×26 = 234** input-value pairs have zero exceptions. Those
+  six bits cannot count as independent confirmation. The seventh bit and run
+  alignment remain observations, not globally assessed statistical evidence;
+  the VIC-width rail also depends on the same instruction text.
+- The post's later 7x7/reversal/coordinate narrative is not executed. Its author
+  explicitly acknowledges an interpretive reach in the final step. A reproduced
+  arithmetic claim and a short word do not authenticate that conclusion or
+  supply a prize key. No copied claims of creator endorsement are adopted.
+- Reproducer `research/audit-dbbi-vic-subtraction.cjs`; completed artifact
+  `research/dbbi-vic-subtraction-S111.json` records source/generator/input/output
+  hashes, scope, full run descriptors and dependence proof. **One exact
+  cross-stream model, two bit rails, 234 finite dependence cases, zero passwords
+  and zero AES decryptions.** KDF: none; canonical target envelopes unchanged.
+  Full arithmetic outputs remain ignored under `.gsmg-private/dbbi-vic-S111/`.
+- Original worker checkpoint remains 128,000 / 1,538,994 attempts; no duplicate
+  worker/sync/tester was active at orientation. Inputs and private bytes preserved.
+- Next: require a separately supported semantic rule before continuing the
+  narrative or generating candidates. Do not repeat the first two recipe steps,
+  count forced underflow bits twice, or hash the phrase/final story as passwords.
+  No confirmed puzzle solution found.
