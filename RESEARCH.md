@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S112 quantifies S111's residual local rail evidence: conditioned on its noticed
+six-letter target at 21 and the original DBBI symbol counts, a borrow run of
+exactly seven starting there has exact reference **189906/592620 = 0.3204516**.
+The VIC-width rail is entirely fixed by M91. This does not quantify uniqueness
+of the long run elsewhere or global discovery significance; do not treat the
+word and rails as independent confirmations or repeat this conditional count.
+
 S111 reproduces record #66722's exact DBBI minus historical VIC-instruction
 construction and both bit-rail hashes. Its claimed six-letter phrase appears
 at offset 21; a seven-one borrow run and longest nine-one VIC-width run also
@@ -5069,3 +5076,45 @@ candidate requires verification without disclosing it.
   narrative or generating candidates. Do not repeat the first two recipe steps,
   count forced underflow bits twice, or hash the phrase/final story as passwords.
   No confirmed puzzle solution found.
+
+## S112 — 2026-12-11: residual local evidence after conditioning on the noticed word
+
+- S111 reproduced a source-declared cross-stream construction but showed that
+  six of its seven underflow bits are forced by the noticed six-letter target.
+  This run asks a bounded follow-up: after that target is fixed at offset 21,
+  how surprising is the **local run of exactly seven** at that same position?
+  The sole-long-run property elsewhere is deliberately outside this statistic.
+- Inputs and provenance are inherited by hash from S111's completed artifact
+  and the [public export record #66722](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**. Reused its frozen arithmetic output hashes; no AES
+  layer or completed recipe was run again. Original 91-character DBBI and VIC
+  instruction hashes are pinned in the new artifact.
+- Reference model: fix the six source positions producing the noticed target;
+  uniformly permute the other **85** source symbols while preserving all nine
+  remaining counts. The target already entails borrow bits 21..26 equal one.
+  A maximal local seven-one run starting at 21 then requires only three other
+  conditions: source value **>=2 at index20**, **<7 at index27**, and **>=4 at
+  index28**, under the original A=0 alphabet. These impose the left boundary,
+  seventh one and right boundary respectively.
+- Exhausted all **9^3 = 729** ordered symbol triples with without-replacement
+  multiset weights. Exact favorable weight **189,906**, total weight **592,620**:
+  conditional fraction **0.3204515541**. Independent Python integer counting
+  agrees exactly. The actual original string satisfies those three conditions.
+  This roughly 32% reference is conditional on the selected target/start and
+  is not a global discovery p-value or a probability for the full narrative.
+- The second, VIC-width rail depends **only on fixed M91**, not on DBBI. Its
+  longest-run location therefore remains 21 under every one of these conditional
+  source permutations. It cannot count as a separately randomized corroborating
+  event in this model. This does not claim the inputs are historically random,
+  disprove intended meaning, or assess the untested global run-uniqueness event.
+- Reproducer `research/audit-subtraction-rail-conditioning.cjs`; completed artifact
+  `research/subtraction-rail-conditioning-S112.json` records prior/input/generator
+  hashes, exact conditioning, counts and scope. **729 ordered triples, one local
+  conditional statistic, zero new passwords and zero AES decryptions.** KDF:
+  none; canonical ciphertexts unchanged and no new decoded output is published.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: require a source-backed semantic continuation. Do not repeat this local
+  reference, multiply the target/forced bits/fixed VIC rail as independent
+  evidence, or turn the short narrative into password candidates. No confirmed
+  puzzle solution found.

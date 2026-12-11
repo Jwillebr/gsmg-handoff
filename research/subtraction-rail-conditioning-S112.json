@@ -1,0 +1,74 @@
+{
+  "id": "S112-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T14:37:37.139Z",
+  "generatorSha256": "2aaa2d5cdb64db0f9812135721ee3c4674b23ca3b3cdd8e2ae8327db20ea293b",
+  "priorArtifactSha256": "0c9a6e806553236558c8dec6ecf162c93282d2a5cfe51280a3516dbcc7cc0f6d",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "recordId": 66722,
+    "recordTextSha256": "c31ef6749d25c9f74fb6cd0eb309cf63de9c0e05d80136ae6e2e1cfa600fa703",
+    "createdUtc": "2026-07-13T17:43:39.000Z",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "dbbiSha256": "71fe46259e270c113529dfaded4b59c59a9dffd826a7202ab07fc498b6a2c5ca",
+    "upstreamStageSha256": "b82afeb86f9e50848220f9b64b744b821400308aea273a1c949b9d2d0e408a34",
+    "vicInstructionLowercaseSha256": "2fbfbef7442558f17ecc866a0b89ed491c41abc042df4d41452835adff09e9d3",
+    "inputLengths": [
+      91,
+      91
+    ]
+  },
+  "model": "Uniform multiset permutations of DBBI conditioned on its six source positions that produce the noticed target at 21; M91 fixed. Test only a borrow run of exactly seven starting at 21, not its global uniqueness.",
+  "conditioning": {
+    "fixedTargetStart": 21,
+    "fixedTargetLength": 6,
+    "remainingSymbols": 85,
+    "remainingNineSymbolCounts": [
+      3,
+      24,
+      8,
+      4,
+      17,
+      10,
+      8,
+      7,
+      4
+    ],
+    "forcedBorrowBits": 6
+  },
+  "localRunEvent": {
+    "otherPositionsZeroBased": [
+      20,
+      27,
+      28
+    ],
+    "thresholds": [
+      2,
+      7,
+      4
+    ],
+    "conditions": [
+      "source value >=2 at position20",
+      "source value <7 at position27",
+      "source value >=4 at position28"
+    ],
+    "numerator": "189906",
+    "denominator": "592620",
+    "exactConditionalFraction": 0.32045155411562215,
+    "admissibleOrderedCategoryTriples": 245,
+    "originalEventMatches": true,
+    "independentPythonExactCountMatches": true
+  },
+  "vicRailDependence": "The entire VIC-width rail is a function only of fixed M91. Its longest-run location remains 21 under every conditional DBBI permutation, so it is not a separately randomized corroborating event in this model.",
+  "counts": {
+    "orderedSymbolTriplesExhausted": 729,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "A source-selected word/start/rail statistic, not a globally corrected significance test or an assertion that the entire narrative is random. Only the exact local run is quantified; being the sole long run elsewhere is not included. No new plaintext, sign rule or seed/key follows.",
+  "next": "Do not multiply the noticed target, its six forced borrow bits and the fixed VIC rail as independent evidence. Require a source-backed semantic continuation; do not repeat this local conditional count."
+}

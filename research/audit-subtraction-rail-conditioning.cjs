@@ -1,0 +1,22 @@
+// S112: quantify only the residual local borrow-run evidence, conditioned on the noticed word.
+const fs=require('node:fs'),assert=require('node:assert/strict');const {spawnSync}=require('node:child_process');const {digest}=require('./tester.cjs'),{extract}=require('./audit-live-page.cjs');
+const priorRaw=fs.readFileSync('research/dbbi-vic-subtraction-S111.json'),prior=JSON.parse(priorRaw.toString());
+const page=fs.readFileSync('.gsmg-private/sources/salphaseion-2026-11-27.html'),{dbbi}=extract(page.toString());assert.equal(digest(dbbi),prior.inputs.dbbiSha256);
+const M='incaseyoumanagetocrackthistheprivatekeysbelongtohalfandbetterhalfandtheyalsoneedfundstolive';assert.equal(digest(M),prior.inputs.vicInstructionLowercaseSha256);
+const saved=JSON.parse(fs.readFileSync('.gsmg-private/dbbi-vic-S111/arithmetic.json'));for(const name of ['A','borrow','vic'])assert.equal(digest(saved[name]),prior.results.publishedHashesMatch[name]);
+const start=prior.results.targetOffsetZeroBased,width=6;assert.equal(digest(saved.A.slice(start,start+width)),prior.results.claimedSixLetterTargetSha256);assert.equal(saved.borrow.slice(start,start+width),'111111');
+const alphabet='abcdefghi',counts=[...alphabet].map(c=>[...dbbi].filter(x=>x===c).length);
+for(const c of dbbi.slice(start,start+width))counts[alphabet.indexOf(c)]--;
+const N=counts.reduce((a,b)=>a+b,0);assert.equal(N,85);
+const offsets=[start-1,start+width,start+width+1],thresholds=offsets.map(i=>M.charCodeAt(i)-97);assert.deepEqual(thresholds,[2,7,4]);
+const allowed=(a,b,c)=>a>=thresholds[0]&&b<thresholds[1]&&c>=thresholds[2];
+let numerator=0n,admissibleTriples=0;
+for(let a=0;a<9;a++)for(let b=0;b<9;b++)for(let c=0;c<9;c++){
+ const available=[...counts];let weight=1n;for(const x of [a,b,c]){weight*=BigInt(available[x]);available[x]--;}
+ if(allowed(a,b,c)&&weight>0n){numerator+=weight;admissibleTriples++;}
+}
+const denominator=BigInt(N*(N-1)*(N-2));const actual=offsets.map(i=>dbbi.charCodeAt(i)-97);assert.ok(allowed(...actual));
+assert.equal(saved.borrow.slice(start-1,start+8),'0'+'1'.repeat(7)+'0');
+const py=spawnSync('py',['-c','import sys,json,itertools,math; cnt=json.loads(sys.argv[1]); n=sum(cnt); total=0\nfor xs in itertools.product(range(9),repeat=3):\n d=cnt.copy(); w=1\n for x in xs: w*=d[x]; d[x]-=1\n if xs[0]>=2 and xs[1]<7 and xs[2]>=4: total+=w\nprint(json.dumps({"n":str(total),"d":str(n*(n-1)*(n-2))}))',JSON.stringify(counts)],{encoding:'utf8'});assert.equal(py.status,0,py.stderr);assert.deepEqual(JSON.parse(py.stdout),{n:numerator.toString(),d:denominator.toString()});
+const report={id:'S112-2026-12-11',complete:true,auditedAt:new Date().toISOString(),generatorSha256:digest(fs.readFileSync(__filename)),priorArtifactSha256:digest(priorRaw),source:prior.source,inputs:prior.inputs,model:'Uniform multiset permutations of DBBI conditioned on its six source positions that produce the noticed target at 21; M91 fixed. Test only a borrow run of exactly seven starting at 21, not its global uniqueness.',conditioning:{fixedTargetStart:21,fixedTargetLength:6,remainingSymbols:N,remainingNineSymbolCounts:counts,forcedBorrowBits:6},localRunEvent:{otherPositionsZeroBased:offsets,thresholds,conditions:['source value >=2 at position20','source value <7 at position27','source value >=4 at position28'],numerator:numerator.toString(),denominator:denominator.toString(),exactConditionalFraction:Number(numerator)/Number(denominator),admissibleOrderedCategoryTriples:admissibleTriples,originalEventMatches:true,independentPythonExactCountMatches:true},vicRailDependence:'The entire VIC-width rail is a function only of fixed M91. Its longest-run location remains 21 under every conditional DBBI permutation, so it is not a separately randomized corroborating event in this model.',counts:{orderedSymbolTriplesExhausted:729,newPasswords:0,aesDecryptions:0},limitations:'A source-selected word/start/rail statistic, not a globally corrected significance test or an assertion that the entire narrative is random. Only the exact local run is quantified; being the sole long run elsewhere is not included. No new plaintext, sign rule or seed/key follows.',next:'Do not multiply the noticed target, its six forced borrow bits and the fixed VIC rail as independent evidence. Require a source-backed semantic continuation; do not repeat this local conditional count.'};
+fs.writeFileSync('research/subtraction-rail-conditioning-S112.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
