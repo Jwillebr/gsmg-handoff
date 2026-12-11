@@ -62,6 +62,15 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S114 audits a newly sourced single-byte-drop claim for the constructed Chain4
+envelope. Its 1,161 header-valid deletions have only **41 distinct padding
+dependencies**; 1,121 share the same salt/final two CBC blocks. For 1,137 late
+deletions the entire first plaintext block, hence its marker, is fixed. A joint
+padding-plus-marker independence argument is therefore invalid in that family.
+The claimed count of successful drops is not yet tested. If following up, test
+only one representative per signature and reuse S96 for its verified class;
+do not repeat 1,161 full decryptions or expand masks/passwords/offsets.
+
 S113 reproduces record #66722's first-98-letter / seven-by-seven extraction;
 its published reversed-row hash uses lowercase ASCII. That row depends only
 on original decoded positions 1,3,...13, including three noticed-header letters.
@@ -5176,4 +5185,56 @@ candidate requires verification without disclosing it.
 - Next: require an independently justified operation using the remaining grid
   information, rather than deriving a final narrative from the selected row.
   Do not repeat this framing/dependency audit or hash the row/story as passwords.
+  No confirmed puzzle solution found.
+
+## S114 — 2026-12-11: dependency audit of a published single-byte-drop experiment
+
+- A bounded public-source lookup for the missing hint found a new community
+  research log: [discoveries.md, Discovery #30](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11** through the GitHub connector. Frozen content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  No log code was executed or claimed prior coverage adopted. Its source-defined
+  experiment varies the single deleted byte in the 1,169-byte mystery while
+  holding the S96 key/mask fixed, and argues for uniqueness from padding plus a
+  prefix marker. This run tests the dependencies in that inference, not new keys.
+- Used S55's frozen output, slice [158,end), original mystery SHA-256
+  `018e1dc4967accb53f51e267c0cb6be46e335cb209b1cd7aaf97d744d5728456`.
+  Exactly each one-byte deletion is followed by the previously specified repeating
+  mask, reset at output index zero. Removing the last byte reproduces S72/S96's
+  envelope SHA-256
+  `f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add`.
+  This keeps the published family and ordering explicit; no new mask or offset.
+- Reproduced **1,161 header-valid drops** among the 1,169 transformations.
+  Grouped each by **salt + final two ciphertext blocks**. There are only
+  **41 distinct padding-dependency signatures**, and one class contains all
+  **1,121 deletions at positions 16..1136 inclusive**. Independent Python
+  reconstruction confirms all class counts. This conclusion needs no AES call:
+  final CBC plaintext is D_K(C_last) XOR C_previous; fixed password/salt gives
+  fixed K, and the same final two blocks give the exact same padding decision.
+- Separately, all **1,137 deletions at positions 32..1168** preserve the first
+  32 envelope bytes: salt and first ciphertext block remain identical. With
+  fixed EVP key/IV, their first plaintext block and its marker are therefore
+  identical. **1,105 deletions at 32..1136 share both prefix and padding
+  dependencies**, regardless of their changed intermediate ciphertext.
+- The published joint-padding/marker reference does not get an extra independent
+  marker probability for those late deletions after the known-marker key is
+  fixed. Padding trials are also strongly correlated. Dependence does **not**
+  itself invalidate n/256 as an unconditional random-output mean (linearity
+  needs no independence); it does invalidate treating their distribution as
+  independent trials or treating a fixed prefix as fresh evidence per drop.
+  The source's claim about exactly one padding-valid drop remains **untested**
+  here, so it is neither endorsed nor declared false.
+- Reproducer `research/audit-chain4-drop-dependencies.cjs`; completed artifact
+  `research/chain4-drop-dependencies-S114.json` binds source/generator/mystery/
+  mask/baseline/S96 hashes and all counts. Private grouping metadata is saved
+  at `.gsmg-private/drop-dependencies-S114/groups.json`. **1,169 source-defined
+  byte transformations, independent Python grouping, zero new passwords and
+  zero AES decryptions.** Fixed KDF is EVP_BytesToKey MD5 as in S96, not applied
+  in this experiment. Canonical target envelopes remain unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts, with inputs and private bytes preserved.
+- Next: if reproducing the remaining numerical claim, test only one representative
+  of each padding signature and reuse the verified S96 class. This requires at
+  most 40 new class tests, not 1,161 duplicate decryptions. Do not expand the
+  family or infer creator intent from uniqueness in a previously fitted family.
   No confirmed puzzle solution found.

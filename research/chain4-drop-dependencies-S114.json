@@ -1,0 +1,61 @@
+{
+  "id": "S114-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T16:43:55.429Z",
+  "generatorSha256": "eca4ebd8bdb7d16265d3afed79a5bfa843149bc86ce9778435b65f832ca95fb3",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "section": "Discovery #30, drop-dimension uniqueness claim",
+    "retrievedDate": "2026-12-11",
+    "cacheSha256": "30ace472846de46b717d4bc5e1f5ed76b34ede2a568dee9f63d2ceffc3ba9425",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500"
+  },
+  "inputs": {
+    "cosmicSha256": "4f7a1e4efe4bf6c5581e32505c019657cb7b030e90232d33f011aca6a5e9c081",
+    "mysteryOffset": 158,
+    "mysteryBytes": 1169,
+    "mysterySha256": "018e1dc4967accb53f51e267c0cb6be46e335cb209b1cd7aaf97d744d5728456",
+    "maskSha256": "1b5967640dc1c5cd2098576f76005613c582e3f8a4476be4ec50bca4aed17419",
+    "baselineEnvelopeSha256": "f0bd54d102d8d930fbbd0c5f8e4d7b7ffd64cab5d192a3751374d688c5115add",
+    "priorS96ArtifactSha256": "535503bbb9ffe539db8e5ee56e8626a67d3c4348a26d59800f2b256248b6c5ac",
+    "fixedPasswordSha256": "eb68a2fb466b6c00a5b54ea30ca4f4965f272be67046613085ec08958e196f7b",
+    "KDF": "Fixed published password, EVP_BytesToKey MD5; not executed here"
+  },
+  "model": "Exactly each one-byte deletion in the 1169-byte mystery, then XOR repeating mask anchored at index0; source-defined family only. Group final-CBC-padding dependencies and first-block dependencies.",
+  "results": {
+    "singleByteDrops": 1169,
+    "headerValidDrops": 1161,
+    "distinctPaddingSignatures": 41,
+    "paddingSignature": "SHA256(salt8 || final32 ciphertext bytes)",
+    "largestPaddingClass": {
+      "members": 1121,
+      "minDrop": 16,
+      "maxDrop": 1136
+    },
+    "distinctFirstBlockSignatures": 25,
+    "baselineFirst32EnvelopeBytesPreserved": 1137,
+    "guaranteedBaselinePrefixDropRange": [
+      32,
+      1168
+    ],
+    "guaranteedSamePaddingDropRange": [
+      16,
+      1136
+    ],
+    "guaranteedSamePrefixAndPaddingDropRange": [
+      32,
+      1136
+    ],
+    "guaranteedSamePrefixAndPaddingMembers": 1105,
+    "independentPythonCountsMatch": true
+  },
+  "proof": "For CBC blocks >=2, final plaintext block = AES-decrypt(K,lastCipherBlock) XOR penultimateCipherBlock; K is fixed by password and salt. Thus equal salt and final32 ciphertext bytes give exactly the same PKCS7 decision. Equal salt and first ciphertext block also give the same first plaintext block, so late deletions cannot independently retest its marker.",
+  "interpretation": "The published family contains strongly dependent padding decisions and a largely unchanged prefix marker. Treating successful-marker coincidence as an additional independent 1/256 event after fixing a key that already yields the marker is unwarranted. Linearity still permits n/256 as an unconditional mean under an appropriate random-output model; dependence alone does not invalidate that mean, but it changes the outcome distribution.",
+  "counts": {
+    "sourceDefinedTransformations": 1169,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "This verifies dependency classes, not the source claim that exactly one deletion has valid padding. It neither authenticates nor rejects the constructed chain or its key/mask provenance. No alternate masks, offsets, passwords or parsed key fields are searched.",
+  "next": "If auditing the remaining numerical claim, test at most one representative per distinct padding signature, reusing S96 for its already verified class; then infer padding counts for the whole family without duplicate AES work. Marker persistence supplies no extra late-drop evidence."
+}
