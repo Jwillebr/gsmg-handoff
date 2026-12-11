@@ -1,0 +1,65 @@
+{
+  "id": "S109-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T05:43:38.806Z",
+  "generatorSha256": "352fc4d9359a37ecdc6eb5bba0b23f131d517d2ad109b8f8d380d133fdb758f3",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "recordId": 69939,
+    "recordTextSha256": "9c6c4995ca0a7ceee7e6242f8a5313e8caf3b25c6109e979313146eaf0da3a3b",
+    "authorId": "user1475840553",
+    "createdUtc": "2026-08-26T04:42:10.000Z",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "model": "Remove noticed BTCSEED header and sole literal Z; segment before marker as carrier/control pairs, after marker as control/carrier pairs. Controls BCDE, carriers frozen square excluding Z; no key or semantic interpretation.",
+  "results": {
+    "markerOriginalOffsetZeroBased": 97,
+    "markerPayloadOffsetAfterHeader": 90,
+    "before": {
+      "pairs": 45,
+      "distinctRolePairs": 38,
+      "outsideOriginalAlignedPairAlphabet": 4
+    },
+    "after": {
+      "pairs": 236,
+      "distinctRolePairs": 74,
+      "outsideOriginalAlignedPairAlphabet": 0
+    },
+    "all570OutputCharactersAccountedFor": true,
+    "cartesianRoleContainerStates": 96,
+    "actuallyReachableOriginalAlignedSourcePairStates": 81,
+    "reachableOriginalAlignedNonZStates": 80,
+    "sourceHHMatches": 1,
+    "soleZDerivedFromOriginalHHAtHalfIndex": 48,
+    "independentPythonCountsMatch": true
+  },
+  "parityExplanation": "The Bifid transform already forces every original even output position into BCDE. Removing an odd-length seven-character header starts carrier/control pairing; treating the odd-position Z as a standalone marker flips parity back to control/carrier. Thus the role switch reproduces but follows from indexing and is not an independent instruction.",
+  "referenceScope": "The 80-state constraint applies to pairs aligned with original even/odd positions, including the post-marker segment. Pre-marker role pairs straddle original pairs and need not belong to that 80-state set.",
+  "literalProvenanceCheck": {
+    "needles": [
+      "word RX",
+      "1169"
+    ],
+    "matchingRecordIds": [
+      69939
+    ],
+    "creatorMatchingRecords": 0,
+    "limitation": "Exact literal search of exported text only. Does not decode attachments, aliases or symbolic references, and cannot disprove a missing creator hint."
+  },
+  "counts": {
+    "sourceInputPairsEnumerated": 81,
+    "formatSegments": 2,
+    "rolePairs": 281,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "A community format description can reproduce without authenticating its intended control/carrier meanings. The 96-state Cartesian container is not a proof of 96 independently available states. No base-96 integer, seed, password, wallet or key is generated; no alleged previous exhaustive searches are adopted.",
+  "next": "Do not repeat this framing or turn role labels into a base-96/password search. Require an independently sourced consumer or operation that explains the remaining information."
+}
