@@ -1,0 +1,75 @@
+{
+  "id": "S113-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T15:39:34.062Z",
+  "generatorSha256": "95ae2ce8ea8b972009f650675586125b2d3da164cf9f973ca086d8f0c741c359",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "recordId": 66722,
+    "recordTextSha256": "c31ef6749d25c9f74fb6cd0eb309cf63de9c0e05d80136ae6e2e1cfa600fa703",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "sourceSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "model": "Exactly source step 3: first 98 existing Bifid letters including BTCSEED header; take second character of each original digraph, arrange 49 as 7x7, reverse first row. No final coordinate/removal narrative.",
+  "results": {
+    "windowCharacters": 98,
+    "carrierCharacters": 49,
+    "firstRowCharacters": 7,
+    "firstRowReversedSha256": "8a2326722bfbf4e9fce8ee69dfb097830fc18f0bddb4ff7fce20cdb9c49eda58",
+    "publishedLowercaseReversedSha256": "7782502c6a6ad8b6b33f3d517b0ee217a15fef516e4e4d0f2f921ffa66c33974",
+    "publishedHashEncoding": "lowercase ASCII",
+    "publishedHashMatches": true,
+    "selectedOriginalOutputIndicesZeroBased": [
+      1,
+      3,
+      5,
+      7,
+      9,
+      11,
+      13
+    ],
+    "dependentRawSourceIndicesZeroBased": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291
+    ],
+    "firstThreeRowCharactersComeFromNoticedHeader": true,
+    "independentPythonExtractionMatches": true
+  },
+  "markerIndependence": {
+    "originalMarkerZeroBased": 97,
+    "markerRawDependenciesZeroBased": [
+      48,
+      333
+    ],
+    "disjointFromFirstRowDependencies": true,
+    "validSingleSourceSymbolChangesTested": 16,
+    "allRemoveSoleMarker": true,
+    "allPreserveFirst14OutputLettersAndReversedRow": true
+  },
+  "counts": {
+    "exactSourceWindowRules": 1,
+    "sourcePerturbations": 16,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "The seven-letter row value depends only on the first 14 decoded letters; the far-away marker can select a 98-character window but does not independently force that row value. Disjoint dependencies do not establish statistical independence. This is not a significance test or proof against an intended window. Grid dimension, row choice and reversal still need source justification; the post admits its final semantic reach, which is not executed. No new seed, phrase or key is published.",
+  "next": "Do not treat the marker as a rule selecting the first row or reversal, and do not hash the noticed row/final story as passwords. Require an independent rule that uses the remaining grid information."
+}

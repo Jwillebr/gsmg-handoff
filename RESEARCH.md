@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S113 reproduces record #66722's first-98-letter / seven-by-seven extraction;
+its published reversed-row hash uses lowercase ASCII. That row depends only
+on original decoded positions 1,3,...13, including three noticed-header letters.
+Sixteen valid source changes remove the sole Z while preserving the row, so
+the marker is not a rule selecting the row or reversal. This does not disprove
+an intended 98-character window or establish statistical independence; require
+a source-backed operation using the remaining information, not another hash.
+
 S112 quantifies S111's residual local rail evidence: conditioned on its noticed
 six-letter target at 21 and the original DBBI symbol counts, a borrow run of
 exactly seven starting there has exact reference **189906/592620 = 0.3204516**.
@@ -5118,3 +5126,54 @@ candidate requires verification without disclosing it.
   reference, multiply the target/forced bits/fixed VIC rail as independent
   evidence, or turn the short narrative into password candidates. No confirmed
   puzzle solution found.
+
+## S113 — 2026-12-11: claimed seven-by-seven window and first-row dependence
+
+- Continued the finite source-declared recipe at **step 3 only**, after S111/112
+  separated its reproduced arithmetic from correlated evidence. Source is
+  [export record #66722](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, record hash pinned in the artifact. Its author specifies
+  the first 98 existing Bifid letters, 49 digraphs, second-letter extraction,
+  a seven-by-seven arrangement, and reversal of the first row. Its admitted
+  final semantic deletion/coordinate step is not executed.
+- The exact formatting and selected row reproduce. An initial comparison against
+  our uppercase S5 representation failed; the published fingerprint instead
+  matches **lowercase ASCII of the reversed row**, SHA-256
+  `7782502c6a6ad8b6b33f3d517b0ee217a15fef516e4e4d0f2f921ffa66c33974`.
+  Uppercase has fingerprint
+  `8a2326722bfbf4e9fce8ee69dfb097830fc18f0bddb4ff7fce20cdb9c49eda58`.
+  This is recorded as a casing distinction, not a failed arithmetic claim or
+  a new password representation. Independent Python confirms the exact
+  extraction, row length, source indices and lowercase hash.
+- Derived the selected row's actual dependency: original output indices
+  **1,3,5,7,9,11,13** only. The first three selected characters come from the
+  already noticed seven-character header. Whole-period Bifid maps this selection
+  to raw FAED positions **0..6 and 285..291**. Thus the row value uses only the
+  first 14 decoded characters, not the remaining 84 characters of the window.
+- The sole Z at original output offset 97 arises from raw input positions
+  **48 and 333**, disjoint from those row dependencies. For each of those two
+  input positions, replace its h with each of the other eight a-i symbols:
+  **all 16 distinct valid single-symbol changes remove the sole Z while
+  preserving the entire first 14 output letters and reversed-row fingerprint**.
+  These are sensitivity checks, not candidate-generation or source repairs;
+  no altered stream or row value is used as a password.
+- Interpretation: a Z endpoint can select a 98-character window and its size
+  can motivate a 7x7 view, but it does not supply a separate rule choosing the
+  first row, reversal or final semantic deletion. Preserving the row after
+  removing the marker does **not** disprove an intended window, and disjoint
+  dependencies alone do **not** establish statistical independence. No global
+  significance, decoded instruction or prize-key claim follows from this audit.
+- Reproducer `research/audit-seven-row-bifid-window.cjs`; completed artifact
+  `research/seven-row-bifid-window-S113.json` pins corpus/record/source/output/
+  generator hashes, casing, indices and perturbation results. Source page was
+  retrieved 2026-11-27; frozen S5 input fingerprints are checked before analysis.
+  **One exact source window rule, 16 distinct source perturbations, independent
+  Python extraction verification, zero passwords and zero AES decryptions**.
+  Final verification reruns preserve the same finite input scope. KDF: none;
+  canonical ciphertexts and original private output remain unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts and its inputs are preserved.
+- Next: require an independently justified operation using the remaining grid
+  information, rather than deriving a final narrative from the selected row.
+  Do not repeat this framing/dependency audit or hash the row/story as passwords.
+  No confirmed puzzle solution found.
