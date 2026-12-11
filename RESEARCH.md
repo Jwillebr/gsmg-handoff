@@ -62,6 +62,13 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S110 reproduces only the final positional link in the claimed RX/1169/CIPHERS
+chain: CIPHERS starts at one-based character 1169 of S21's known upstream text.
+Literal RX in the paired known ciphertext occurs at 68 and 1237, not 1169.
+The original attributed RX hint and derivation remain missing; no consumer rule
+for the Bifid payload follows from recognizing this upstream word. Do not repeat
+literal-location tests or sweep numeric interpretations of RX.
+
 S109 reproduces the community control/carrier framing of the existing Bifid
 output: remove BTCSEED and the sole Z at original offset 97 to obtain 45
 carrier/control pairs followed by 236 control/carrier pairs. The orientation
@@ -4956,3 +4963,49 @@ candidate requires verification without disclosing it.
   remaining information. Do not repeat this framing, treat induced parity as a
   decoded instruction, or turn the role labels into a base-96/password sweep.
   No confirmed puzzle solution found.
+
+## S110 — 2026-12-11: delimit the RX / 1169 / CIPHERS positional claim
+
+- Followed S109's missing provenance bridge rather than treating community
+  record #69939 as a creator instruction. Its stated chain includes RX, 1169
+  and CIPHERS. Source remains the [frozen Telegram export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, with corpus and record hashes pinned in the artifact.
+- Verified the last link directly: **CIPHERS occurs once, beginning at
+  one-based character 1169** (zero-based offset 1168), in S21's established
+  1,539-letter Architect output. It does not begin at zero-based offset 1169.
+  This supplies a precise reproduced fact rather than dismissing the entire
+  community claim because another link remains unsupported.
+- Tested only the simplest direct locator reading in its paired, already
+  reproduced 1,539-letter Beaufort ciphertext: case-insensitive literal **RX**
+  occurs at one-based positions **68 and 1237**, not 1169. Independent Python
+  confirms both occurrence lists and positions. This excludes that particular
+  literal-locator interpretation; it does not assume the original hint had to
+  be a literal substring or disprove an unprovided encoded interpretation.
+- Input hashes: known ciphertext
+  `6d66e0e0e2dfdb812d5ecee2be6f54c1f3b8c84b0d74580686cf2053d76a200e`;
+  known plaintext
+  `56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241`.
+  Their existing S21 CP1141/Beaufort lineage is reused; no solved layer was
+  decrypted again and no transformed output was treated as a new password.
+- One bounded [GitHub issue search](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues)
+  on **2026-12-11**, query `repo:puzzlehunt/gsmgio-5btc-puzzle is:issue "RX"`,
+  returns zero matching issues. Exact query, cache timestamp and hash are in
+  the artifact. Search absence is limited to that service/query; comments,
+  attachments, forks, alternate text and missing records remain outside it.
+  The original creator-attributed RX record and its exact derivation are still
+  required. S109's literal archive query is not repeated.
+- Reproducer `research/audit-rx-position-claim.cjs`; completed artifact
+  `research/rx-position-claim-S110.json` pins source/generator/input/search hashes
+  and results. **Two fixed streams, two literal needles, one issue-search query,
+  independent Python occurrence verification, zero passwords and zero AES
+  decryptions.** KDF: none; canonical target ciphertexts unchanged.
+- A correct upstream index does not by itself authenticate the claimed Bifid
+  control/carrier format or explain an operation consuming its remaining data.
+  No alphabet/base conversion sweep, RX alias, index adjustment or password
+  guess was added to manufacture a missing bridge.
+- Original worker remains at 128,000 / 1,538,994 attempts; no duplicate worker,
+  sync or tester was active at orientation. Inputs and private bytes preserved.
+- Next: require the original attributed hint and exact source-backed operation
+  before treating this claim as a decoding instruction. Do not repeat literal
+  location checks or interpret CIPHERS alone as a seed consumer. No confirmed
+  puzzle solution found.

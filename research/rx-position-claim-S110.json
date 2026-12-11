@@ -1,0 +1,51 @@
+{
+  "id": "S110-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T13:22:54.991Z",
+  "generatorSha256": "c1e9ff29aeed9bde1d91ce7468d4d82f90edead5814818e049d087f0cfb442e2",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrievedDate": "2026-11-28",
+    "corpusSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "claimRecord": 69939,
+    "claimTextSha256": "9c6c4995ca0a7ceee7e6242f8a5313e8caf3b25c6109e979313146eaf0da3a3b",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "ciphertextLetters": 1539,
+    "ciphertextSha256": "6d66e0e0e2dfdb812d5ecee2be6f54c1f3b8c84b0d74580686cf2053d76a200e",
+    "plaintextLetters": 1539,
+    "plaintextSha256": "56c43a300e28b86bb43b8dcbae74c43c76bde90b3e1190620fb656f2c94b2241",
+    "lineage": "Frozen S21 CP1141 then Beaufort known layer; no re-decryption"
+  },
+  "results": {
+    "ciphersPositionsOneBased": [
+      1169
+    ],
+    "ciphersAtOneBased1169": true,
+    "ciphersAtZeroBased1169": false,
+    "literalRxCipherPositionsOneBased": [
+      68,
+      1237
+    ],
+    "literalRxAtOneBased1169": false,
+    "independentPythonMatches": true
+  },
+  "sourceLookup": {
+    "query": "repo:puzzlehunt/gsmgio-5btc-puzzle is:issue \"RX\"",
+    "retrievedAt": "2026-12-11T13:22:53.337Z",
+    "cacheSha256": "78b9ebd2cdffa14eb121902849acaf3fa21f745e5b5c15dc9f504f4fec5d092c",
+    "returnedIssues": 0,
+    "scope": "Single GitHub issue-search query; not an exhaustive search of comments, attachments, forks or all public sources"
+  },
+  "counts": {
+    "fixedInputStreams": 2,
+    "literalNeedles": 2,
+    "githubIssueQueries": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "result": "The last positional link reproduces exactly with one-based indexing: CIPHERS begins at character 1169 of the already known upstream plaintext. A direct literal RX locator in its paired ciphertext does not reproduce that index. The source and intended meaning of RX remain unestablished.",
+  "limitations": "This neither disproves an encoded RX hint nor assumes RX must be a literal substring. A correctly pointed-to upstream word is not creator authentication of the Bifid product format or a consumer rule for its payload. No alphabet/numeral conversion sweep or new password is attempted.",
+  "next": "Require the original attributed RX record and exact derivation before using this claim as a decoding instruction. Do not repeat the literal-location checks or infer a new seed consumer from the word CIPHERS."
+}
