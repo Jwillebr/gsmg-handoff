@@ -58,9 +58,17 @@ SHA-256 `1449a2178eea7c0e3fabac8c1ad2afa294be4fc1800c594a025a056e88c626bf`.
 The issue's quoted fixed blob already equals our unedited source snapshot.
 Its selected 32-byte chunks match its own quoted fields/WIF but neither yields
 the prize address. This is a verified binary decryption result, not an
-authenticated solved layer; no downstream chain is verified.
+authenticated solved layer. S96/S98 now reproduce its published downstream
+relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
+
+S118 tests one conditional consumer of the filtered object: source-order 16x16
+A1Z26 rows/columns followed by direct printable ASCII. All 32 margin values
+exceed 127 (rows 134..237, columns 156..259), independently confirmed in Python.
+This excludes that codec even under row/column permutations or rotations, not
+the object or all matrixsumlist readings. No passwords were generated; do not
+add modular repairs or repeat the direct-ASCII composition without a new clue.
 
 S117 translates the I/O filter back to source columns: I removes CD×GI half-
 pairs, O removes GI×AF. Even fixing the full control stream, header and deletion
@@ -91,9 +99,9 @@ envelope. Its 1,161 header-valid deletions have only **41 distinct padding
 dependencies**; 1,121 share the same salt/final two CBC blocks. For 1,137 late
 deletions the entire first plaintext block, hence its marker, is fixed. A joint
 padding-plus-marker independence argument is therefore invalid in that family.
-The claimed count of successful drops is not yet tested. If following up, test
-only one representative per signature and reuse S96 for its verified class;
-do not repeat 1,161 full decryptions or expand masks/passwords/offsets.
+S115 has now completed the count using one representative per signature and
+the cached S96 class. Do not repeat those tests, expand masks/passwords/offsets,
+or treat the prefix as a new independent observation in the late-drop family.
 
 S113 reproduces record #66722's first-98-letter / seven-by-seven extraction;
 its published reversed-row hash uses lowercase ASCII. That row depends only
@@ -5404,3 +5412,45 @@ candidate requires verification without disclosing it.
   information before interpreting the object as a reversible encoding. Do not
   enumerate the counted preimages or infer a 256-bit seed from 256 characters.
   No confirmed puzzle solution found.
+
+## S118 — 2026-12-11: one direct matrixsumlist consumer of the filtered object
+
+- Tested a precise new composition rather than assuming the published 256-symbol
+  object is already a key. The creator-hosted page supplies the actual
+  **matrixsumlist** directive; independently decoded its original 104 binary
+  symbols from the fingerprinted page before applying this conditional model.
+  [Primary page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, SHA-256
+  `a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77`.
+- Candidate consumer: the **one 16x16 shape** suggested by the published object's
+  size, source-order fill, conventional **A=1..Z=26**, ordinary row/column sums,
+  and **direct printable ASCII 32..126**. Shape, numeric mapping and output codec
+  are explicit hypotheses, not creator-prescribed meanings. No other matrix
+  shape, route, mapping, shift or modulus was searched.
+- Input is S116's frozen filtered object, SHA-256
+  `1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35`,
+  derived from the [community-specified filter](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md)
+  retrieved 2026-12-11. This input is distinct from S34's original FAED margins;
+  that old family was not repeated.
+- Result: row sums range **134..237**, column sums **156..259**. **All 32**
+  values exceed 127, so none is a direct printable ASCII code. Row and column
+  totals independently equal the source numeric total **3,167**. Python's
+  separate matrix/zip implementation reproduces every margin; a hand-derived
+  four-by-four fixture also checks row/column indexing.
+- Row/column permutations, rotation or transposition only permute/exchange these
+  margins, so those rearrangements cannot rescue this exact codec. This is a
+  necessary-condition exclusion of one model, not all matrixsumlist consumers,
+  an intended-filter rejection or a randomness claim. No partial text, modular
+  repair, raw/hash password list or key material was generated.
+- Reproducer `research/audit-filtered-matrix-sums.cjs`; completed artifact
+  `research/filtered-matrix-sums-S118.json` pins source/prior/generator/input hashes,
+  model and aggregate results. **One shape, one numeric mapping, 32 margin values,
+  independent Python verification, zero passwords and zero AES decryptions**.
+  KDF: none; canonical target ciphertexts unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts with inputs preserved. Updated stale
+  Next-run prose to point to S115's completed drop verification and distinguish
+  S96/S98 computational reproduction from authenticated puzzle meaning.
+- Next: require a source-backed numeric/output rule before another consumer.
+  Do not repeat this direct-ASCII composition or add modular arithmetic simply
+  to turn failed margins into letters. No confirmed puzzle solution found.

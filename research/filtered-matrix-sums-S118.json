@@ -1,0 +1,66 @@
+{
+  "id": "S118-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T21:22:55.334Z",
+  "generatorSha256": "53379f9ad081eef936a4bc73179a7bf3977ab50d9f66e2988ef4809a99c0b4dd",
+  "priorArtifactSha256": "2b3aa9c36603dc4d7bf04bf0dc657dc280222368aabd0e8ecdf17106a378b63b",
+  "source": {
+    "primaryUrl": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "primaryRetrievedDate": "2026-11-27",
+    "primarySha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "verifiedDirective": "matrixsumlist",
+    "filterRecipe": {
+      "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+      "retrievedDate": "2026-12-11",
+      "cacheSha256": "30ace472846de46b717d4bc5e1f5ed76b34ede2a568dee9f63d2ceffc3ba9425",
+      "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+      "scope": "Published even256 I/O removal and its size/alphabet/hash claims; creator-intent interpretation not adopted"
+    }
+  },
+  "input": {
+    "symbols": 256,
+    "sha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35"
+  },
+  "hypothesis": "Compose the published 256-symbol object with the actual matrixsumlist directive: one row-major 16x16 A1Z26 matrix, direct row/column sums interpreted as printable ASCII code values.",
+  "model": {
+    "rows": 16,
+    "columns": 16,
+    "mapping": "A=1..Z=26",
+    "sourceOrderUnchanged": true,
+    "selectedOperations": [
+      "row sums",
+      "column sums"
+    ],
+    "outputCodec": "direct canonical printable ASCII 32..126; no modulo, subtraction, offsets, base conversion, digit-string reinterpretation or hashing"
+  },
+  "results": {
+    "rowStats": {
+      "count": 16,
+      "min": 134,
+      "max": 237,
+      "printableAsciiValues": 0,
+      "above127": 16
+    },
+    "columnStats": {
+      "count": 16,
+      "min": 156,
+      "max": 259,
+      "printableAsciiValues": 0,
+      "above127": 16
+    },
+    "sourceNumericTotal": 3167,
+    "rowAndColumnTotalsMatch": true,
+    "fullDirectPrintableAsciiCondition": false,
+    "independentPythonMarginsMatch": true,
+    "exclusion": "Any row/column ordering or geometric rotation/transposition preserves the multiset of these margins, so rearrangement alone cannot repair this exact direct-ASCII interpretation."
+  },
+  "counts": {
+    "matrixShapes": 1,
+    "numericMappings": 1,
+    "marginValues": 32,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "Shape, A1Z26 and direct ASCII are conditional hypotheses, not creator prescriptions. This excludes only the stated composition, not all matrixsumlist interpretations or the filtered object. No speculative raw/hash password list is generated from failed numeric output.",
+  "next": "Do not repeat this direct-ASCII composition or repair it by adding modular arithmetic without an independent clue. Any further consumer needs a source-backed numeric/encoding rule."
+}
