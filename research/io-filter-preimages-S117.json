@@ -1,0 +1,61 @@
+{
+  "id": "S117-2026-12-11",
+  "complete": true,
+  "auditedAt": "2026-12-11T20:25:17.277Z",
+  "generatorSha256": "4e3458b57b00b2662f60f51138eef16a2d3a220a6135b0db57bf3eb2aea92ddf",
+  "priorArtifactSha256": "2b3aa9c36603dc4d7bf04bf0dc657dc280222368aabd0e8ecdf17106a378b63b",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "cacheSha256": "30ace472846de46b717d4bc5e1f5ed76b34ede2a568dee9f63d2ceffc3ba9425",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "scope": "Published even256 I/O removal and its size/alphabet/hash claims; creator-intent interpretation not adopted"
+  },
+  "inputs": {
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2"
+  },
+  "filteredSha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+  "directSourceMeaning": {
+    "patterns": [
+      {
+        "removed": "I",
+        "firstHalfLetters": "CD",
+        "secondHalfLetters": "GI"
+      },
+      {
+        "removed": "O",
+        "firstHalfLetters": "GI",
+        "secondHalfLetters": "AF"
+      }
+    ],
+    "meaning": "At half-index k, carrier I/O is selected solely by the two raw FAED column-coordinate classes. The corresponding control row-coordinate pair is not consulted by deletion."
+  },
+  "preimageModel": {
+    "fixedSquare": true,
+    "fixedOriginal285ControlLetters": true,
+    "fixedFirstThreeCarrierLettersPreservingNoticedHeader": true,
+    "fixedFiltered256Letters": true,
+    "onlyInsert29SymbolsFrom": "IO",
+    "originalRawNineLetterFrequenciesFixed": false,
+    "sourceAlphabet": "A-I",
+    "exactCountDefinition": "Every expansion must pair with fixed controls to lie in the 81 reachable original Bifid pair states; hence each expansion maps bijectively to one valid 570-symbol raw source."
+  },
+  "results": {
+    "deletedSlots": 29,
+    "minimumWithDeletedSlotsFixed": "536870912",
+    "exactPreimagesWithInsertionPositionsFree": "26712045967327722367195472478181785600",
+    "allFourControlStatesPermitEitherDeletedLetter": true,
+    "independentPythonExactCountMatches": true,
+    "reachableDpStates": 5220
+  },
+  "counts": {
+    "reachablePairStates": 81,
+    "newSourceCandidatesMaterialized": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "This is a representational preimage count, not a count-preserving randomization probability or a search for alternative puzzle plaintext. It does not require the creator to use an invertible transformation: hashes, projections and seed derivations may intentionally be lossy. No inferred key/seed follows, and no alternative input is saved or tested.",
+  "next": "If interpreting the object as a reversible encoding, account for the deleted symbols/positions or specify a consumer that intentionally ignores them. Do not generate or test the counted preimages, and do not infer a 256-bit seed from the symbol count."
+}

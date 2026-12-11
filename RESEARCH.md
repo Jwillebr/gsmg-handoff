@@ -62,6 +62,14 @@ authenticated solved layer; no downstream chain is verified.
 
 ## Next research run
 
+S117 translates the I/O filter back to source columns: I removes CD×GI half-
+pairs, O removes GI×AF. Even fixing the full control stream, header and deletion
+positions leaves 2^29 compatible raw sources; allowing insertion positions gives
+an exact 26712045967327722367195472478181785600 preimages in the stated model.
+This is loss/ambiguity accounting, not a randomization test or rejection of
+intentional hashing. Do not enumerate those inputs; require a defined consumer
+or accounting for the discarded symbols before a reversible-encoding claim.
+
 S116 reproduces the published I/O-filtered Bifid carrier exactly: 285 letters
 minus 13 I and 16 O gives 256 symbols over 23 letters, SHA-256 1740b55b...9f35.
 Length alone does not select I/O: seven letter pairs remove 29 symbols. Base58
@@ -5350,4 +5358,49 @@ candidate requires verification without disclosing it.
 - Next: require an independently sourced I/O-deletion rule or consumer of this
   exact object before seed/key interpretation. Do not repeat the filter,
   select another pair for a nicer output, or launch a reshape/encoding sweep.
+  No confirmed puzzle solution found.
+
+## S117 — 2026-12-11: source-level meaning and information loss of the I/O filter
+
+- S116 reproduces the 256-symbol object but leaves its consumer unspecified.
+  Tested a precise representation question: what source information does this
+  filter discard, even if the other Bifid control channel is supplied separately?
+  Reused the same [community filter specification](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, and pinned S116/S5 input hashes. No new source poll,
+  filter variant, ciphertext or password is introduced.
+- Translate through the frozen square's coordinates. A removed carrier **I**
+  corresponds to a raw first-half letter in **CD** paired with a second-half
+  letter in **GI**; removed carrier **O** corresponds to **GI** paired with **AF**.
+  These are column-coordinate conditions. The control's row-coordinate bits
+  are not consulted by the deletion. All four control letters admit either I
+  or O within the 81 valid original pair states.
+- Consequently, even keeping the actual **285 control letters**, the noticed
+  header, and all **29 original deletion positions** fixed, the hidden I/O
+  choices alone permit **2^29 = 536,870,912** different valid raw source streams
+  with the same filtered object. Each source-pair mapping is bijective over
+  the nine-by-nine allowed input letters. This is a representational ambiguity,
+  not a password search or a source-count-preserving null model.
+- Computed a stronger exact count with deletion positions allowed to vary:
+  fix the same full control channel, the first three carrier letters preserving
+  the noticed header, the exact 256 filtered letters, and a total of 29 inserted
+  symbols chosen only from I/O. Dynamic programming requires each expanded pair
+  to be one of the 81 reachable states. Exact count:
+  **26712045967327722367195472478181785600** compatible expansions, each mapping
+  to one valid 570-symbol raw source. Independent Python agrees exactly.
+- Scope matters: original individual raw-letter frequencies are **not** fixed
+  in this model. No alternate source, stream, password or key was materialized.
+  The count neither disproves intended use nor requires a puzzle to be invertible:
+  a hash/projection/seed derivation may intentionally discard information. It
+  shows why a reversible-encoding claim needs a rule accounting for the omitted
+  positions and letters; a supplied one-way consumer could make that unnecessary.
+- Reproducer `research/audit-io-filter-preimages.cjs`; completed artifact
+  `research/io-filter-preimages-S117.json` pins source/prior/generator/decoded/
+  filtered fingerprints, exact constraints and independent counts. **81 pair
+  states, 5,220 reachable DP states, zero alternate inputs generated, zero
+  passwords and zero AES decryptions**. KDF: none; all ciphertexts unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts and its inputs are preserved.
+- Next: require a source-backed consumer or explicit treatment of the discarded
+  information before interpreting the object as a reversible encoding. Do not
+  enumerate the counted preimages or infer a 256-bit seed from 256 characters.
   No confirmed puzzle solution found.
