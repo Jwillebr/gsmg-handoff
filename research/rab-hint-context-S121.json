@@ -1,0 +1,214 @@
+{
+  "id": "S121-2026-12-13",
+  "complete": true,
+  "auditedAt": "2026-12-13T20:04:58.710Z",
+  "generatorSha256": "7e6f510a402e8e340b94ddcb805b28b4b505b62d2d43f13f91753a65affcb0a5",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "corpusSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "attributionCaveat": "Community export account attribution, not cryptographic identity verification"
+  },
+  "records": [
+    {
+      "id": 6884,
+      "creatorAttributed": true,
+      "authorId": "user9815232",
+      "replyTo": null,
+      "createdUtc": "2021-04-01T06:57:38.000Z",
+      "editedUtc": "2025-02-03T01:11:21.000Z",
+      "textSha256": "115baa5b4cb81eb04599caa889ed4126090dcd7eb1b51cd2ea07f9ee2c6f7e4b"
+    },
+    {
+      "id": 6911,
+      "creatorAttributed": false,
+      "authorId": "user139037664",
+      "replyTo": null,
+      "createdUtc": "2021-04-01T13:27:27.000Z",
+      "editedUtc": null,
+      "textSha256": "184ff8f14e385445ab8f7cd66e0d0ffe558cc6553502dfa96cd86e4213f26bf7"
+    },
+    {
+      "id": 6913,
+      "creatorAttributed": true,
+      "authorId": "user9815232",
+      "replyTo": null,
+      "createdUtc": "2021-04-01T13:29:41.000Z",
+      "editedUtc": "2025-08-09T07:30:56.000Z",
+      "textSha256": "e3d494ed1905e52c2793d2da93006d046233285ed4bb87a074d089c274bdc9f0"
+    },
+    {
+      "id": 7528,
+      "creatorAttributed": false,
+      "authorId": "user1783233127",
+      "replyTo": 6884,
+      "createdUtc": "2021-04-18T18:22:43.000Z",
+      "editedUtc": null,
+      "textSha256": "b0a9963ab711b01aba660654b4b9904f0383ed63c6fddc7db21e43949b1582d3"
+    },
+    {
+      "id": 7529,
+      "creatorAttributed": true,
+      "authorId": "user9815232",
+      "replyTo": 7528,
+      "createdUtc": "2021-04-18T18:24:13.000Z",
+      "editedUtc": "2026-07-22T14:09:58.000Z",
+      "textSha256": "291e0242f040eb99a21b64770eff5fe4a2bfbf281231c2b80c2e069bb49bc3e2"
+    },
+    {
+      "id": 7532,
+      "creatorAttributed": false,
+      "authorId": "user1783233127",
+      "replyTo": 6913,
+      "createdUtc": "2021-04-18T18:30:56.000Z",
+      "editedUtc": null,
+      "textSha256": "057d5175faf7c3633b892aea43e307755816e6cc49ca84470e23890ec4e495ff"
+    },
+    {
+      "id": 7535,
+      "creatorAttributed": false,
+      "authorId": "user1783233127",
+      "replyTo": 6913,
+      "createdUtc": "2021-04-18T18:47:05.000Z",
+      "editedUtc": null,
+      "textSha256": "d81b9122dd05c62eda3c885d1566addeda518c52ddd11e8d6f77f803bc902f49"
+    }
+  ],
+  "arithmetic": {
+    "explicitMappedLetters": [
+      {
+        "letter": "R",
+        "number": 18
+      },
+      {
+        "letter": "A",
+        "number": 1
+      },
+      {
+        "letter": "B",
+        "number": 2
+      }
+    ],
+    "A1Z26Agrees": true,
+    "sum": 21,
+    "decimalConcatenation": "1812",
+    "bothPublishedValuesReproduced": true,
+    "bitCountOperatorSpecified": false
+  },
+  "replyContext": {
+    "explicitAprilJokeChain": [
+      6884,
+      7528,
+      7529
+    ],
+    "rabRecordHasNoReplyParent": true,
+    "explicitQuestionsAboutRABBeingJoke": [
+      7532,
+      7535
+    ],
+    "rabDescendants": [
+      {
+        "id": 6925,
+        "creatorAttributed": false,
+        "authorId": "user139037664",
+        "replyTo": 6913,
+        "createdUtc": "2021-04-01T13:51:10.000Z",
+        "editedUtc": null,
+        "textSha256": "f89188bd1a6b9e6829e965280e67bbc121a840f680547ee69d755e68793f6a28"
+      },
+      {
+        "id": 6932,
+        "creatorAttributed": false,
+        "authorId": "user1711854791",
+        "replyTo": 6925,
+        "createdUtc": "2021-04-01T13:53:55.000Z",
+        "editedUtc": null,
+        "textSha256": "f2bbd5534ff7424bd009144472e25d22bc0c28ab8ee6a0fdd0e71d1a402b977f"
+      },
+      {
+        "id": 6954,
+        "creatorAttributed": false,
+        "authorId": "user750026879",
+        "replyTo": 6913,
+        "createdUtc": "2021-04-01T14:36:15.000Z",
+        "editedUtc": null,
+        "textSha256": "f48c5048b4b817997690fecade36f06894e7df69fc2e37258a7362450cb43915"
+      },
+      {
+        "id": 7532,
+        "creatorAttributed": false,
+        "authorId": "user1783233127",
+        "replyTo": 6913,
+        "createdUtc": "2021-04-18T18:30:56.000Z",
+        "editedUtc": null,
+        "textSha256": "057d5175faf7c3633b892aea43e307755816e6cc49ca84470e23890ec4e495ff"
+      },
+      {
+        "id": 7535,
+        "creatorAttributed": false,
+        "authorId": "user1783233127",
+        "replyTo": 6913,
+        "createdUtc": "2021-04-18T18:47:05.000Z",
+        "editedUtc": null,
+        "textSha256": "d81b9122dd05c62eda3c885d1566addeda518c52ddd11e8d6f77f803bc902f49"
+      },
+      {
+        "id": 39170,
+        "creatorAttributed": false,
+        "authorId": "user394589394",
+        "replyTo": 6913,
+        "createdUtc": "2025-04-28T12:41:34.000Z",
+        "editedUtc": "2025-04-28T12:55:33.000Z",
+        "textSha256": "5e5974212d804722019162ea75a5bd73cf47f5b8bb0574d0601ad80d07286199"
+      },
+      {
+        "id": 40733,
+        "creatorAttributed": false,
+        "authorId": "user7327122038",
+        "replyTo": 6913,
+        "createdUtc": "2025-05-17T00:17:17.000Z",
+        "editedUtc": null,
+        "textSha256": "921e52d9d5c0daceaced34e28984336cdd73dd39b74503cec07a9e848ad9cc8e"
+      },
+      {
+        "id": 41955,
+        "creatorAttributed": false,
+        "authorId": "user699153978",
+        "replyTo": 6913,
+        "createdUtc": "2025-06-01T19:22:29.000Z",
+        "editedUtc": null,
+        "textSha256": "8bf9c27745d36e0aea10fbb67249b3198a411810aded99d6c050364a3ce6fa1b"
+      },
+      {
+        "id": 50472,
+        "creatorAttributed": false,
+        "authorId": "user7895551210",
+        "replyTo": 6913,
+        "createdUtc": "2025-10-15T07:06:55.000Z",
+        "editedUtc": "2025-10-15T07:07:20.000Z",
+        "textSha256": "868874bf0b72924da7c5a4e3833f6321fa5081890e8919863b38bc377cccd171"
+      },
+      {
+        "id": 50477,
+        "creatorAttributed": false,
+        "authorId": "user398109413",
+        "replyTo": 50472,
+        "createdUtc": "2025-10-15T07:15:36.000Z",
+        "editedUtc": "2025-10-15T07:15:59.000Z",
+        "textSha256": "1d9e148294a1b484b750b6f0e07e0547ee522bfc276fc2948c95c0f501bfb551"
+      }
+    ],
+    "rabCreatorDescendants": 0,
+    "independentPythonArithmeticAndGraphMatch": true
+  },
+  "result": "The R/A/B values explicitly reproduce an A1Z26 example; summation and decimal concatenation give the two named numbers. The explicit April-first response in S48 targets another message via a different reply chain. Its interpretation cannot automatically be transferred to this R/A/B record. Conversely, this record supplies neither a complete cipher operator nor a rule that these numbers are bit lengths.",
+  "limitations": "The surrounding bit-count numerology is adjacent context, not an explicit reply referent. Calendar date alone neither authenticates nor disqualifies the statement. Its edit stamp is later than creation, and no earlier verbatim copy is established here. No creator-attributed clarification is present among exported explicit descendants; this does not prove none exists elsewhere.",
+  "counts": {
+    "explicitLetterMappings": 3,
+    "arithmeticRepresentations": 2,
+    "rabReplyDescendants": 10,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "next": "Keep the A1Z26 example as a source observation without promoting sum/concatenation/bit counts into cipher operands or inheriting the separate tuple-joke verdict. A downstream model still needs an object and operator instruction."
+}

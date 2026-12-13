@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S121 checks the separate creator-attributed R/A/B example (#6913): its explicit
+18/1/2 values agree with A1Z26 and produce 21 by sum or 1812 by concatenation.
+S48's explicit April-first reply chain targets #6884, not #6913. Ten explicit
+descendants of #6913 contain no creator clarification. Retain the actual example
+without treating the date as a verdict or its numbers as bit lengths/operators;
+no object/consumer rule is specified and this context check should not repeat.
+
 S120 strengthens #8000's wording provenance: its full current body appears in
 two unedited 2024 export records (#29342 forwarded, #30086 pasted with attribution),
 both predating the original's 2026 edit stamp. Exact Node/Python comparisons
@@ -5565,3 +5572,45 @@ candidate requires verification without disclosing it.
   Do not repeat these quote checks or use the late edit stamp as a blanket
   dismissal. A new experiment still needs a separately supported consumer or
   different primary instruction. No confirmed puzzle solution found.
+
+## S121 — 2026-12-13: the R/A/B example is distinct from the door-date joke
+
+- Followed another specific primary-record lead: creator-attributed **#6913**,
+  separate from S48's tuple/date message. Source is the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  This checks a different record and reply graph rather than repeating S48's
+  completed interpretation of the {1},{4},{21} tuple.
+- #6913 explicitly maps **R=18, A=1, B=2**, followed by the alternative numbers
+  **21** and **1812**. The three mappings match ordinary A1Z26; their **sum is
+  21** and **decimal concatenation is 1812**. Both stated numerical forms
+  reproduce exactly. The message does not supply a bit-count operator, source
+  object, cipher mode or a selection rule between those forms. No extended
+  word, byte count, operand or password is inferred.
+- Preserved creation and edit metadata separately: the record was created on
+  April 1, 2021 and has a later 2025 edit stamp. It has **no explicit reply
+  parent**. The preceding solver message #6911 discusses ad hoc color/bit
+  arithmetic; that is adjacent context, not proof of the creator's referent or
+  a prescribed operator.
+- The actual April-first reply chain is **#7529 -> #7528 -> #6884**. It does
+  not reply to #6913. Separate solver questions **#7532 and #7535** explicitly
+  reply to #6913 and ask whether it too is a joke. Its **ten explicit reply
+  descendants contain zero creator-attributed clarification** in this export.
+  Thus S48's message-specific response cannot automatically be transferred to
+  the R/A/B record. Calendar date alone neither validates nor disqualifies it.
+- Independent Python reproduces both arithmetic forms and the complete reply
+  descendant set. Account identity remains community-export attribution; exact
+  2021 wording is not independently dated here beyond creation/edit metadata.
+  No verdict about an unprovided creator intention is manufactured.
+- Reproducer `research/audit-rab-hint-context.cjs`; completed artifact
+  `research/rab-hint-context-S121.json` pins corpus/generator/record hashes,
+  UTC metadata, exact edges and limits. **Three explicit letter mappings, two
+  arithmetic forms, ten reply descendants, independent Python verification,
+  zero passwords and zero AES decryptions.** KDF: none; all ciphertexts and
+  private outputs unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: retain the explicit alphabet-to-number example as source evidence, while
+  requiring a source object and operator before further use. Do not invent bit
+  lengths or extend letters/representations to fit a target, and do not repeat
+  this context check. No confirmed puzzle solution found.
