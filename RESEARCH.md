@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S120 strengthens #8000's wording provenance: its full current body appears in
+two unedited 2024 export records (#29342 forwarded, #30086 pasted with attribution),
+both predating the original's 2026 edit stamp. Exact Node/Python comparisons
+agree. This corroborates pre-2026 wording within the export, not exact 2021
+text or platform edit semantics. The hint still does not specify I/O deletion
+or a consumer. Do not repeat the quote comparison or treat the late edit alone
+as evidence that the wording was invented in 2026.
+
 S119 searches the 492 creator-attributed export records for ten literal deletion/
 input/output terms and traverses all explicit descendants of the sole match,
 the known #8000 prime/zeroing hint. Ten direct replies and 22 total descendants
@@ -5510,3 +5518,50 @@ candidate requires verification without disclosing it.
   supply a different primary record or a separately justified encoding rule;
   do not keep extending arbitrary consumers merely because an object has an
   attractive length. No confirmed puzzle solution found.
+
+## S120 — 2026-12-13: earlier verbatim copies corroborate the zeroing hint wording
+
+- A bounded public-source lookup supplied a specific earlier-copy lead in the
+  [community canonical ledger](https://github.com/AppleLamps/combined-puzzle/blob/main/GSMG-CLEAN/16_CANONICAL_LEDGER_AND_WORKING_RULES_2026-11-10.md),
+  retrieved/frozen **2026-12-13**, content SHA-256
+  `cdeb76324724f5dc5babfd2bbdec744b384272337c4bbe2a25c82091cca1e97d`.
+  Tested its named records directly, rather than inheriting its unconditional
+  wording-safety conclusion or rerunning S119's literal/reply-tree search.
+- Primary evidence remains the [frozen public Telegram export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved 2026-11-28, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  Compared #8000 with **#29342** and **#30086**, which are outside S119's
+  creator-only match set and explicit reply descendants.
+- **#29342**, created **2024-11-11 01:48:24 UTC** (displayed November 10 in the
+  export's local time), is forwarded under the original author's display name.
+  Its entire body is byte-for-byte equal to #8000's current body. **#30086**,
+  created **2024-11-15 01:19:15 UTC** (local November 14), pastes the same body
+  after one explicit attribution/date line. Removing only that line yields
+  exactly the same text. **Neither copy has edited fields** in the export.
+- All three bodies share SHA-256
+  `2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8`.
+  Independent Python equality and UTF-8 hash checks agree. Both copy creation
+  times predate #8000's **2026-02-16 00:29:51 UTC** edit stamp. The export also
+  has a recent-reaction display timestamp equal to the original edit display
+  timestamp; that coincidence does not establish the platform's edit mechanism.
+- Updated interpretation: the late stamp alone is not evidence that this
+  wording originated in 2026. The export contains concrete unedited 2024 copies
+  of the full wording, strengthening temporal corroboration beyond S119's
+  original-record metadata. This does **not** by itself prove the exact text
+  in December 2021, creator account ownership, or independently archived 2024
+  snapshots: all three records come from the same community export.
+- The semantic gap remains unchanged. The reproduced hint still identifies no
+  specific I/O deletion, source object, numeric-zero representation or consumer.
+  Better provenance does not authorize an arbitrary filter or key derivation.
+- Reproducer `research/audit-zeroing-earlier-quotes.cjs`; completed artifact
+  `research/zeroing-earlier-quotes-S120.json` pins lead/corpus/generator/record
+  hashes, UTC metadata, exact prefix removal and limits. **Three source records,
+  two exact body comparisons, independent Python verification, zero passwords
+  and zero AES decryptions.** KDF: none; all ciphertexts/private outputs unchanged.
+- This scheduled session resumed on December 13; no background research process
+  was left running. At orientation no duplicate worker/sync/tester was active;
+  original dictionary log remains 128,000 / 1,538,994 attempts with inputs intact.
+- Next: use the corroborated wording with its still unresolved operator semantics.
+  Do not repeat these quote checks or use the late edit stamp as a blanket
+  dismissal. A new experiment still needs a separately supported consumer or
+  different primary instruction. No confirmed puzzle solution found.

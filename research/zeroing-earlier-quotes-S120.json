@@ -1,0 +1,65 @@
+{
+  "id": "S120-2026-12-13",
+  "complete": true,
+  "auditedAt": "2026-12-13T20:00:25.021Z",
+  "generatorSha256": "7109b81d9056c0e5d6cc1b527b72392712caa4c83733c64ca57a33f8bafc8827",
+  "leadSource": {
+    "url": "https://github.com/AppleLamps/combined-puzzle/blob/main/GSMG-CLEAN/16_CANONICAL_LEDGER_AND_WORKING_RULES_2026-11-10.md",
+    "retrievedAt": "2026-12-13T19:59:33.042Z",
+    "cacheSha256": "68e6976e4ee15c5e75d8f872aafe31a6164ce661ba6e6e2cbe146fc166af289e",
+    "contentSha256": "cdeb76324724f5dc5babfd2bbdec744b384272337c4bbe2a25c82091cca1e97d"
+  },
+  "primaryEvidence": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "records": [
+      {
+        "id": 8000,
+        "authorId": "user9815232",
+        "createdUtc": "2021-12-26T20:18:32.000Z",
+        "editedUtc": "2026-02-16T00:29:51.000Z",
+        "forwardedFromDisplayName": null,
+        "replyTo": null,
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8"
+      },
+      {
+        "id": 29342,
+        "authorId": "user497668740",
+        "createdUtc": "2024-11-11T01:48:24.000Z",
+        "editedUtc": null,
+        "forwardedFromDisplayName": "Jrk Bgrt",
+        "replyTo": null,
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8"
+      },
+      {
+        "id": 30086,
+        "authorId": "user6105632036",
+        "createdUtc": "2024-11-15T01:19:15.000Z",
+        "editedUtc": null,
+        "forwardedFromDisplayName": null,
+        "replyTo": 30076,
+        "textSha256": "feed9f26d04882f8a7f68cfcda05fb375c926e6f76ce2e59f5b56bfd9591bea5"
+      }
+    ]
+  },
+  "comparisons": {
+    "forwardBodyExactlyEqualsCurrentOriginal": true,
+    "pasteBodyAfterSingleExplicitAttributionLineExactlyEqualsCurrentOriginal": true,
+    "matchingBodySha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8",
+    "bothCopyRecordsHaveNoEditedFields": true,
+    "bothCopyCreationTimesPredateOriginalLateEdit": true,
+    "recentReactionDisplayTimestampExactlyEqualsOriginalEditDisplayTimestamp": true,
+    "independentPythonEqualityAndHashesMatch": true
+  },
+  "result": "The current hint wording is copied verbatim in two unedited 2024 records, predating the original 2026 edit stamp. This corroborates that wording before the late stamp within this export and weakens a claim that it originated in that 2026 edit.",
+  "limitations": "These are two records inside the same community export, not separately signed or historically archived snapshots. They do not by themselves prove exact 2021 wording or creator account identity. Timestamp/reaction coincidence does not establish the platform editing mechanism. The text still supplies no specific I/O deletion rule or consumer.",
+  "counts": {
+    "sourceRecordsCompared": 3,
+    "exactBodyComparisons": 2,
+    "independentPythonChecks": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "next": "Use the zeroing wording as pre-2026 corroborated within the export, while retaining the unresolved object/operator semantics. Do not repeat this quote comparison or use it as authority for I/O filtering."
+}
