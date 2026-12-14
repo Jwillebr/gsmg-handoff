@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S123 verifies a Bifid coordinate-label symmetry: all 120 simultaneous row/column
+permutations preserve the entire 570-letter output, while the source narrative's
+K coordinate takes 20 distinct pairs. Plaintext recognition therefore does not
+alone select numeric coordinate wording. A separately specified canonical square
+and labels could still legitimately do so; this is no rejection of that convention
+or change to S5's different key-family statistics. No words/passwords generated.
+
 S122 tests the creator-attributed Infrared remark's adjacent red/color context
 on the established original coarse grid. All eight red bit planes collapse to
 three unique masks; planes 6/7 reproduce only the known URL, others yield no
@@ -5669,3 +5676,47 @@ candidate requires verification without disclosing it.
 - Next: do not repeat these coarse red planes or probe their transformed routes.
   Another infrared interpretation needs an independently linked object/operator,
   rather than a channel/bit-plane sweep. No confirmed puzzle solution found.
+
+## S123 — 2026-12-14: coordinate-label ambiguity in the final-word convention
+
+- Tested a precise identifiability claim underlying the final convention in
+  [Telegram record #66722](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**. That source uses the classical square's numeric
+  coordinate of K in a semantic continuation and explicitly acknowledges a
+  convention rather than a forced final step. S111/S113 reproduced preceding
+  arithmetic/extraction; this run tests coordinate dependence without generating
+  the final narrative or any password.
+- Fixed the original FAED bytes, S5 whole-message Bifid algorithm and period.
+  Relabel the square's five rows and five columns by the **same permutation**.
+  This gives **5! = 120 distinct equivalent presentations**. Every one decodes
+  to the exact same full 570-letter output, SHA-256
+  `0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e`.
+  No alternative plaintext or key candidate is being selected.
+- Algebraic reason: relabelling both axes by the same bijection applies that
+  bijection to every flattened coordinate entry. The coordinate-list split is
+  unchanged, and the relabelled square lookup returns the original letter.
+  Thus deciphered text is invariant even though numeric labels are different.
+- K is at **(2,5)** in the canonical source-derived presentation. Across these
+  equivalent presentations its coordinates take **20 distinct ordered pairs**,
+  each **six times**. Both coordinates remain unequal. Independent Python
+  reconstructs all 120 squares, confirms the same output fingerprint for all,
+  and matches the full coordinate-pair multiplicities.
+- Result: recognition of this plaintext alone cannot identify those numeric
+  coordinates as a unique semantic instruction. This does **not** refute an
+  independently specified canonical square construction, fixed labels or an
+  intended coordinate convention; those extra rules could select the original
+  pair legitimately. Nor does it alter S5's frequencies over permutations of
+  eight seed letters: that is a different constrained family. No statistical
+  independence or global-significance claim is made.
+- Reproducer `research/audit-bifid-coordinate-symmetry.cjs`; completed artifact
+  `research/bifid-coordinate-symmetry-S123.json` pins corpus/record/page/FAED/
+  classical-square/output/generator fingerprints and exact scope. Primary page
+  snapshot was retrieved 2026-11-27; no source refetch or completed AES gate.
+  **120 equivalent presentations, 120 independent Python presentations, zero
+  new plaintexts, zero passwords and zero AES decryptions**. KDF: none; all
+  canonical ciphertexts and original private material remain unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: require independently specified canonical coordinates and the operation
+  consuming them before using such a pair as text. Do not enumerate derived
+  words or hash a final narrative as passwords. No confirmed solution found.

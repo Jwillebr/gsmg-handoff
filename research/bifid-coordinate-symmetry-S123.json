@@ -1,0 +1,44 @@
+{
+  "id": "S123-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T13:33:19.146Z",
+  "generatorSha256": "0509cfcbaa6d4fe8276b38f4f123b9581620e22b4ef427d53de11e9ab7f13973",
+  "source": {
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "recordId": 66722,
+    "recordTextSha256": "c31ef6749d25c9f74fb6cd0eb309cf63de9c0e05d80136ae6e2e1cfa600fa703",
+    "creatorAttributed": false
+  },
+  "inputs": {
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "fixedClassicalSquareSha256": "2d08df3d8f929d02699f9f683240b031e9732995d945c9a71fb9cf0c22968e96",
+    "fixedPlaintextSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "hypothesis": "The reproduced Bifid plaintext alone identifies the numeric K coordinates used in the community final-word convention.",
+  "model": "Apply every simultaneous permutation of the five row and five column labels; keep ciphertext, period and Bifid algorithm unchanged. These are equivalent square presentations, not new plaintext/password candidates.",
+  "results": {
+    "simultaneousPermutations": 120,
+    "distinctEquivalentSquares": 120,
+    "identicalFull570LetterDecodes": 120,
+    "distinctOneBasedKCoordinatePairs": 20,
+    "multiplicityPerPair": 6,
+    "canonicalKCoordinates": [
+      2,
+      5
+    ],
+    "independentPythonAllDecodeHashesAndCoordinateCountsMatch": true
+  },
+  "proof": "Relabel both coordinates by the same bijection f. Every flattened coordinate entry becomes f(entry); splitting is unchanged, and the relabelled square lookup at f(row),f(column) returns the same original letter. Thus all decoded letters are invariant, while numeric coordinate labels vary.",
+  "counts": {
+    "equivalentPresentationsVerified": 120,
+    "independentPythonPresentations": 120,
+    "newPlaintexts": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "A separately specified canonical square construction and labels could legitimately select the original coordinates. This does not refute that convention or the Bifid reading, prove statistical independence, or revise S5 key-family frequencies: these 120 presentations are a different family from its eight-seed permutations. It shows only that plaintext recognition alone cannot justify coordinate-derived wording. No final phrase, key material or alternative password is generated.",
+  "next": "Require independent canonical-coordinate and operation instructions before using a coordinate pair as semantic text; do not enumerate derived words or hash the final narrative as passwords."
+}
