@@ -1,0 +1,118 @@
+{
+  "id": "S133-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T23:44:07.974Z",
+  "generatorSha256": "c4de6b936de1ce18a62739d2af17487cdd396c5ac646fe1cc7a168a914bf618a",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claims": "Discoveries #70/#73: expanded nine-letter header family and endpoint/filter diagnostics"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "baselineArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+    "expandedArtifactSha256": "5381b27998ad7041f1dd8c2b201b7ffbfc135a805bb82d351ac83c0f9ca36cc8",
+    "canonicalDecodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "method": "Solve seven exact header coordinate equations with A fixed at position 8, all positions distinct. Node uses their explicit algebraic consequences; Python independently joins allowed coordinate relations. Neither enumerates 8! permutations. Only three noncanonical old passing keys are newly decoded.",
+  "equations": [
+    {
+      "a": "F",
+      "b": "A",
+      "part": 0,
+      "out": "B"
+    },
+    {
+      "a": "F",
+      "b": "A",
+      "part": 1,
+      "out": "T"
+    },
+    {
+      "a": "A",
+      "b": "I",
+      "part": 0,
+      "out": "C"
+    },
+    {
+      "a": "A",
+      "b": "I",
+      "part": 1,
+      "out": "S"
+    },
+    {
+      "a": "E",
+      "b": "E",
+      "part": 0,
+      "out": "E"
+    },
+    {
+      "a": "E",
+      "b": "E",
+      "part": 1,
+      "out": "E"
+    },
+    {
+      "a": "D",
+      "b": "D",
+      "part": 0,
+      "out": "D"
+    }
+  ],
+  "results": {
+    "oldPassingKeys": [
+      {
+        "square": "DBIFGCEHAKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 261
+      },
+      {
+        "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+        "endpointMatches": true,
+        "ioRetained": 256
+      },
+      {
+        "square": "EBIFGCDHAKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 255
+      },
+      {
+        "square": "EBIFHCDGAKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 248
+      }
+    ],
+    "pythonRelationJoinStateCounts": [
+      6,
+      1,
+      5,
+      2,
+      3,
+      3,
+      2
+    ],
+    "independentKeysMatch": true,
+    "totalHeaderKeysUsingS132": 8,
+    "endpointMatchingKeys": [
+      "DBIFHCEGAKLMNOPQRSTUVWXYZ"
+    ],
+    "io256Keys": [
+      "DBIFHCEGAKLMNOPQRSTUVWXYZ",
+      "ECGAHBDIFKLMNOPQRSTUVWXYZ"
+    ]
+  },
+  "counts": {
+    "headerCoordinateEquations": 7,
+    "algebraicCompletions": 4,
+    "newFullDecodes": 3,
+    "cachedCanonicalOutputs": 1,
+    "cachedS132Diagnostics": 4,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Completes the conditional published endpoint uniqueness and I/O-length counts among eight header keys; does not establish creator intent, a global discovery probability, independent corroboration by overlapping decoded letters, or a consumer. Endpoint and deletion criteria were selected before this audit. Derived plaintext strings remain unpublished; no hashes/passwords/key candidates are generated.",
+  "next": "This eight-key diagnostic is complete. Do not repeat square/header/endpoint searches or hash the noticed endpoint without independent evidence for the instruction and its consumer."
+}

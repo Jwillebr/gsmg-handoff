@@ -63,12 +63,19 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S133 closes S132's three unexamined old keys by solving the seven header
+coordinate equations, with independent Python relational joins; no 8! search
+is repeated. Across all eight header keys, only the canonical DBIFHCEGA square
+matches the published ten-letter reversed endpoint; exactly two leave 256
+carrier letters after I/O deletion. This verifies a conditional published
+criterion, not its intended instruction or consumer. The eight-key audit is
+complete; do not repeat it or hash the endpoint without independent evidence.
+
 S132 verifies the expanded nine-letter Bifid header family without repeating
 S5: the 322,560 previously untested orders add four BTCSEED matches to S5's
 four, giving eight total. Only one newly passing key leaves 256 carrier letters
 after I/O deletion; none has the published ten-letter reversed endpoint.
-The canonical cached output does have that endpoint, but three other old
-passing keys were not retested, so this is not a global uniqueness finding.
+Its then-unchecked three old passing keys are now resolved by S133 above.
 Do not turn the noticed endpoint into a hash/password instruction.
 
 S131 independently reproduces Discovery #69's exact prime-sum reference
@@ -6115,3 +6122,43 @@ candidate requires verification without disclosing it.
   source-backed operator is still needed before extending the endpoint reading.
   If the three old keys need further auditing, obtain them from explicit header
   constraints rather than repeating the 8! search. No confirmed solution found.
+
+## S133 — 2026-12-14: solve the old Bifid header keys without another census
+
+- Completed S132's explicitly remaining scope for Discoveries #70/#73 in the
+  [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content hash pinned through S132. Reused the
+  original source snapshot retrieved **2026-11-27** and validated the page,
+  FAED, S5 artifact, canonical decoded output and S132 artifact fingerprints.
+- Derived the seven exact coordinate equations for the BTCSEED header from
+  original FAED pairs F/A, A/I, E/E and D/D. In the old S5 family A occupies
+  zero-based square position 8. The equations force **F=3, B=1, I=2, C=5**;
+  D/E occupy **0/6** in either order, and G/H occupy **4/7** in either order.
+  Therefore only **four algebraic completions** remain, without enumerating
+  the 40,320 old square orders again.
+- Independent Python builds allowed relations for each header equation,
+  joins them under distinct-position constraints, and fills only the two
+  unbound positions. It obtains the same four keys. Three noncanonical old
+  passing keys are newly decoded; the canonical output is read from cache.
+  All four satisfy the exact seven-letter header.
+- Combining these diagnostics with S132's four cached new passing keys
+  verifies the published conditional claims completely: among **eight**
+  header keys, only **DBIFHCEGA** matches the specified ten-letter reversed
+  carrier endpoint. Exactly **two** keys, DBIFHCEGA and ECGAHBDIF, leave
+  256 carrier letters after I/O deletion. The old four retained lengths are
+  **261, 256, 255, 248** in the artifact's key order.
+- This confirms a finite uniqueness criterion, not a new instruction,
+  global probability, independent evidence from overlapping letters, or
+  authenticated intended decoding. The endpoint and deletion criteria were
+  already noticed before testing. No endpoint text is published here or
+  treated as a password/hash command, and no consumer is established.
+- Reproducer `research/solve-cached-bifid-header-constraints.cjs`; completed
+  artifact `research/cached-bifid-header-constraints-S133.json`. **Seven
+  coordinate equations, four algebraic completions, three new full Bifid
+  decodes, one cached canonical output and four cached S132 diagnostics**;
+  zero passwords/AES decryptions, KDF none. Canonical ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: this eight-key diagnostic is complete. Do not repeat either key census
+  or endpoint test. Require independent evidence for an instruction and its
+  consumer before further candidate derivation. No confirmed solution found.
