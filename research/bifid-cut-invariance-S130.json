@@ -1,0 +1,49 @@
+{
+  "id": "S130-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T20:31:13.562Z",
+  "generatorSha256": "16ed7e3b8294ce88333f9545ddc352fc7042df8c38419434e92fad172756cd85",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claim": "Discovery #76: suffix after sole Z re-encodes to two source spans; header-plus-suffix does not"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ"
+  },
+  "theorem": "For even n and even cut 2k, whole-period Bifid encryption of plaintext[2k:] equals ciphertext[k:n/2] concatenated with ciphertext[n/2+k:n]. Deleting 2k plaintext letters removes 2k entries from each coordinate rail; original adjacent coordinate pairs are preserved. Therefore any original source alphabet is automatically preserved.",
+  "results": {
+    "verifiedEvenNonemptySuffixCuts": 285,
+    "properNonemptySuffixCuts": 284,
+    "soleZOffset": 97,
+    "publishedCut": 98,
+    "publishedSuffixLength": 472,
+    "publishedSourceSpans": [
+      [
+        49,
+        285
+      ],
+      [
+        334,
+        570
+      ]
+    ],
+    "publishedSpansMatch": true,
+    "joinedHeaderSuffixLength": 479,
+    "joinedSymbolsOutsideOriginalAlphabet": 148,
+    "independentPythonMatches": true
+  },
+  "counts": {
+    "newCutIdentityChecks": 285,
+    "joinedControlChecks": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "The exact published inverse is true but is not independent evidence selecting this boundary: all 284 proper even suffix cuts have it. Does not negate Z uniqueness, independently verified cross-stage offsets, or possible intended use. Odd joins need not retain coordinate-pair alignment. No alternative cut is scored for language or used as key material; all derived strings remain unpublished.",
+  "next": "Do not count source alphabet preservation as additional support for choosing cut 98, and do not test these cuts as passwords. A semantic consumer still needs independent evidence."
+}

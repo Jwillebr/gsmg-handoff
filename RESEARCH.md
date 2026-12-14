@@ -63,6 +63,15 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S130 reproduces Discovery #76's source-preserving Bifid suffix, but proves
+that the property follows automatically for every even plaintext cut: all
+284 proper nonempty even suffixes retain the original source alphabet.
+The cut after sole Z is not independently selected by that property. Do not
+turn the audit cuts into passwords or treat an inverse identity as another
+clue. The Z boundary and proposed cross-stage meaning still need a consumer.
+S129 separately closes the stored alpha channel: both complete source images
+have constant alpha 255. No transparency bit-plane search is warranted.
+
 S128 checks the logical-cell origin in the established DBBI prime grammar.
 Zero-based primality fails at the fourth source symbol i (logical index3,
 requiring b/be); both cached one-based 83/84-cell parses remain valid. Python
@@ -5974,3 +5983,41 @@ candidate requires verification without disclosing it.
 - Next: do not enumerate alpha bit planes or transform constant alpha into
   passwords. A new image interpretation needs a separately evidenced operand.
   No confirmed puzzle solution found.
+
+## S130 — 2026-12-14: the source-preserving Bifid suffix is a parity invariant
+
+- Audited a new, precisely specified claim from Discovery #76 in the
+  [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  It cuts the already reproduced Bifid plaintext immediately after its sole
+  Z, at zero-based offset 98, and observes that encrypting the suffix yields
+  original source spans [49,285) and [334,570). Exact fingerprints remain
+  pinned to S5 and the original page retrieved **2026-11-27**.
+- Reproduced that equality exactly. The suffix has **472 letters**; joining
+  the seven-letter header to it instead has **479 letters** and re-encodes
+  to **148 symbols outside A-I**, also matching the published calculation.
+  These are verified computations, without adopting a downstream meaning.
+- Derived the necessary control algebraically: for even message length n,
+  cutting 2k plaintext letters removes 2k coordinates from each Bifid rail.
+  Because this removes complete adjacent coordinate pairs, encryption of
+  plaintext[2k:] equals ciphertext[k:n/2] + ciphertext[n/2+k:n]. Thus the
+  original source alphabet is preserved automatically for **every even cut**.
+- Checked all **285 nonempty even suffixes**, including the uncut control;
+  all **284 proper cuts** have this property. Independent Python encryption
+  agrees for every cut and for the joined control. No cut was scored for
+  language, saved as a candidate, hashed into a password or used for AES.
+- Therefore the claimed source-preserving inverse is true, but supplies no
+  independent selection evidence for the cut after Z. This does not negate
+  the unique Z or establish/disprove a cross-stage pointer. The odd-length
+  header join changes coordinate pairing; its alphabet failure does not
+  supply an independent cryptographic verdict on the proposed semantics.
+- Reproducer `research/audit-bifid-cut-invariance.cjs`; completed artifact
+  `research/bifid-cut-invariance-S130.json`. **285 cut identity checks, one
+  joined control, independent Python agreement, zero passwords and zero AES
+  decryptions**. KDF none; original ciphertexts and private data unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary log remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat this census or enumerate its cuts as key candidates.
+  Require independent evidence for a consumer before extending the boundary
+  interpretation. No confirmed puzzle solution found.
