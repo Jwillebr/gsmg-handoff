@@ -1,0 +1,75 @@
+{
+  "id": "S131-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T21:39:38.108Z",
+  "generatorSha256": "f82faa87e120d53859fcb2989fef054d5bdc54519338c296c093888e82f035c6",
+  "sources": {
+    "claimUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "claimRetrievedDate": "2026-12-11",
+    "claimContentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "imageUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "imageRetrievedDate": "2026-11-27",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "gridArtifactSha256": "2dad4c87bc69571ab5eee06264f1cb29d66ad9a60b2f21a6769956adc8f0a11d"
+  },
+  "model": "Uniform assignments of exactly nine yellow labels to the fixed first 24 primes; source-selected target sum 479. Joint count additionally keeps prime 5 blue. Reference family only, not a model of how the URL was generated.",
+  "results": {
+    "markerSequence": "BBBBYBBBYYBBBBYBBYYBYYBY",
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19,
+      23,
+      29,
+      31,
+      37,
+      41,
+      43,
+      47,
+      53,
+      59,
+      61,
+      67,
+      71,
+      73,
+      79,
+      83,
+      89
+    ],
+    "sums": {
+      "B": 484,
+      "Y": 479
+    },
+    "totalAssignments": 1307504,
+    "yellowSum479": 3040,
+    "yellowSum479AndFiveBlue": 2523,
+    "fiveBlueAssignments": 817190,
+    "fixedTargetFraction": 0.0023250406882120438,
+    "jointFixedTargetFraction": 0.0019296308080128245,
+    "conditionalOnFiveBlueFraction": 0.0030874092928205193,
+    "blueOnlyRemovalSubsetsBalancingSums": [
+      [
+        2,
+        3
+      ],
+      [
+        5
+      ]
+    ],
+    "independentPythonDPMatches": true
+  },
+  "counts": {
+    "referenceAssignments": 1307504,
+    "independentDPModels": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Reproduces Discovery #69 counts, not a global discovery probability. The color sequence is already fixed by ASCII URL parity; prime weighting, target offset, boundary interpretation and one-prime restriction were selected outside this family. The single-prime balancing answer is unique only after restricting subset size to one; two blue-prime subsets balance without that rule. No candidate or pointer-derived key is generated.",
+  "next": "Retain the exact arithmetic with its conditional scope; require an independently justified prime-weighting/removal rule or consumer before interpreting 479 as a key instruction. Do not repeat the census or scan nearby sums."
+}

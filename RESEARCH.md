@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S131 independently reproduces Discovery #69's exact prime-sum reference
+counts: 3,040 of 1,307,504 nine-yellow assignments sum to 479; 2,523 also
+leave prime 5 blue. The original colors are URL ASCII parity, so these are
+conditional reference fractions, not global discovery probabilities. Removing
+blue weight 5 balances the sums, but both {5} and {2,3} do so; choosing one
+prime is an added rule. Do not scan nearby sums or turn this into passwords.
+
 S130 reproduces Discovery #76's source-preserving Bifid suffix, but proves
 that the property follows automatically for every even plaintext cut: all
 284 proper nonempty even suffixes retain the original source alphabet.
@@ -6021,3 +6028,43 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this census or enumerate its cuts as key candidates.
   Require independent evidence for a consumer before extending the boundary
   interpretation. No confirmed puzzle solution found.
+
+## S131 — 2026-12-14: exact scope of the 479 prime-balance reference count
+
+- Checked a separate explicit claim in Discovery #69 of the [community
+  discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  Reused the original grid snapshot retrieved **2026-11-27**, validated its
+  image/artifact hashes, and recovered its unchanged down-first spiral color
+  order. S3's already known prime sums remain **blue 484, yellow 479**.
+- Newly enumerated the claim's exact reference family: assign nine yellow
+  positions among the fixed first 24 primes, with target sum fixed at 479.
+  Of **1,307,504** assignments, **3,040** hit that sum; **2,523** also keep
+  prime 5 blue. Independent Python dynamic programming, rather than another
+  subset enumerator, reproduces both counts exactly.
+- The corresponding fixed-target fraction is **0.232504%**; the joint
+  fixed-target/five-blue fraction is **0.192963%**. If five-blue is conditioned
+  upon instead, the denominator is **817,190**, giving **0.308741%**. These
+  are distinct questions, not interchangeable probabilities.
+- Also verified all blue-only removals that balance the original sums:
+  **{5} and {2,3}**. No larger prime can enter a positive subset totaling five.
+  Therefore prime 5 is unique only under an additional single-prime rule;
+  balance alone does not choose between 23 and 22 remaining colored markers.
+- This reproduces the published arithmetic, without authenticating the
+  weighting, removal rule or key instruction. The actual color sequence is
+  already determined by the URL's ASCII parity, not randomly assigned labels.
+  Historical choice of prime weighting, target offset and semantic boundary
+  lies outside this reference family. No global significance or solution
+  probability follows, and the fractions must not be multiplied with other
+  post-selected observations.
+- Reproducer `research/audit-prime-balance-reference.cjs`; completed artifact
+  `research/prime-balance-reference-S131.json`. **1,307,504 reference
+  assignments, two independent DP counts, zero passwords and zero AES
+  decryptions**; KDF none. No alternative streams, key material or source
+  mutations were produced; canonical ciphertexts remain unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary log remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repeat this census or scan nearby sums. Require independent
+  evidence for the prime-weighting/removal rule or a consumer before deriving
+  candidates. No confirmed puzzle solution found.
