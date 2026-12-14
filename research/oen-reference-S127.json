@@ -1,0 +1,79 @@
+{
+  "id": "S127-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T17:29:09.414Z",
+  "generatorSha256": "e0932f33be3a4bb1b6e796bbd507c5ca65b82088f3c8c1afc206507d43688d08",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "corpusSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "records": [
+      {
+        "id": 3403,
+        "authorId": "user713273879",
+        "creatorAttributed": false,
+        "replyTo": null,
+        "createdUtc": "2020-04-08T20:51:37.000Z",
+        "editedUtc": null,
+        "textSha256": "79c2bc721fb2b8696e33b111c48ba596764e75c37abaa75b3f48faa4bd6a7485"
+      },
+      {
+        "id": 3404,
+        "authorId": "user9815232",
+        "creatorAttributed": true,
+        "replyTo": null,
+        "createdUtc": "2020-04-08T20:51:58.000Z",
+        "editedUtc": "2025-09-21T19:35:54.000Z",
+        "textSha256": "a2f99df430036e119c9cd38d5963336f7b5bd70bc1b2da3535f86679f9e49f7f"
+      },
+      {
+        "id": 3405,
+        "authorId": "user952048031",
+        "creatorAttributed": false,
+        "replyTo": 3404,
+        "createdUtc": "2020-04-08T20:52:11.000Z",
+        "editedUtc": "2026-02-08T00:31:48.000Z",
+        "textSha256": "163de8430a89b1d9b1101df86bc77724a7e6ca3c6930bd13870806ac23ccbb01"
+      }
+    ]
+  },
+  "hypothesis": "The creator-attributed Oen addition uniquely specifies reversal as a downstream operation.",
+  "results": {
+    "sameThreeLetterMultiset": true,
+    "sourceSentenceCandidateInputs": [
+      {
+        "input": "NEO",
+        "mapping": [
+          [
+            2,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "input": "ONE",
+        "mapping": [
+          [
+            0,
+            2,
+            1
+          ]
+        ]
+      }
+    ],
+    "permutationsPerInput": 6,
+    "uniqueOperatorAcrossBothInputReferents": false,
+    "independentPythonMappingsMatch": true
+  },
+  "interpretation": "The remark is exactly a reversal if NEO is selected as input, but a last-two swap if ONE is selected. Both input words occur in the preceding sentence; the creator message has no explicit reply parent or specified source object. Thus the observed addition alone does not uniquely identify a downstream reversal operation.",
+  "counts": {
+    "sourceRecords": 3,
+    "referenceChoices": 2,
+    "permutationRelationsChecked": 12,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "Adjacent conversational context supports an anagram discussion, not an authenticated cipher instruction. This does not disprove an intended hint, a previously verified reversal elsewhere, or an original interpretation established by other evidence. No names, permutations or guesses are used as password material.",
+  "next": "Do not use this short remark alone to justify another reversal/permutation batch. A future operation needs an independently specified source object and reference convention."
+}

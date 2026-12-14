@@ -63,6 +63,12 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S127 checks the short creator-attributed Oen addition in its actual anagram
+context. OEN reverses NEO but swaps the final two letters of ONE; both candidate
+referents are in the preceding sentence, with no explicit parent/object in the
+creator remark. It does not uniquely specify a downstream reversal. No word or
+permutation is used as a password; do not build another batch from this alone.
+
 S126 tests one conditional X2SH layout: first nine fields as a 3x3 full magic
 square and trailing 15 as every line total. It is inconsistent before guessing
 any symbol: full magic requires total=3×center, but 15≠3×4. Exact Python ranks
@@ -5869,3 +5875,30 @@ candidate requires verification without disclosing it.
   block needs a source-backed layout/operator and justified operands; failure of
   this one model does not make the actual source block irrelevant. No confirmed
   puzzle solution found.
+
+## S127 — 2026-12-14: the short Oen remark does not uniquely select reversal
+
+- Checked the remaining short primary-record lead in the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**. Solver #3403 discusses Neo as an anagram of One;
+  creator-attributed #3404 adds Oen, **without an explicit reply parent**.
+  Solver #3405 explicitly replies with another anagram. Record authors, UTC
+  creation/edit metadata and text hashes are pinned in the artifact.
+- Tested whether that addition uniquely identifies a reversal operator. Across
+  the six possible position permutations of each of the **two words actually
+  present in the preceding sentence**, NEO -> OEN uses **[2,1,0]** (reversal),
+  while ONE -> OEN uses **[0,2,1]** (last-two swap). Independent Python agrees.
+  Thus choosing reversal requires first choosing the referent; no downstream
+  source object is named by this exchange.
+- This neither denies possible wordplay nor invalidates a reversal already
+  verified by its own decoded structure elsewhere. It supplies no independent
+  authority for reversing additional fields, trying names as passwords, or
+  interpreting a solver's follow-up as a creator instruction.
+- Reproducer `research/audit-oen-reference.cjs`; completed artifact
+  `research/oen-reference-S127.json`. **Three source records, two reference
+  choices, 12 elementary permutation relations, zero passwords and zero AES
+  decryptions**. KDF: none; original source/ciphertexts/private outputs unchanged.
+- No duplicate worker/sync/tester was active at orientation; original dictionary
+  log remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repeat this comparison or use the short remark alone to justify
+  a reversal/permutation batch. Require an independently specified object and
+  reference convention. No confirmed puzzle solution found.
