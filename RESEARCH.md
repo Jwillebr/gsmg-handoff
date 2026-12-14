@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S128 checks the logical-cell origin in the established DBBI prime grammar.
+Zero-based primality fails at the fourth source symbol i (logical index3,
+requiring b/be); both cached one-based 83/84-cell parses remain valid. Python
+independently confirms zero complete zero-based parses. This does not change
+image-bit conventions or prefer either parse. Do not move the source start or
+switch DBBI indexing to force alignment with the marked image cell.
+
 S127 checks the short creator-attributed Oen addition in its actual anagram
 context. OEN reverses NEO but swaps the final two letters of ONE; both candidate
 referents are in the preceding sentence, with no explicit parent/object in the
@@ -5902,3 +5909,40 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this comparison or use the short remark alone to justify
   a reversal/permutation batch. Require an independently specified object and
   reference convention. No confirmed puzzle solution found.
+
+## S128 — 2026-12-14: index-origin identifiability in the DBBI prime grammar
+
+- Tested one precise indexing question left separate from S125's image-bit
+  operation: can the established prime-marker grammar use **zero-based logical
+  cells** on the unchanged DBBI source? The first-or-zero remark motivates
+  checking the ambiguity, but supplies no explicit convention or target object.
+- Sources: [original Salphaseion snapshot](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, page/source hashes checked against S2; [creator-
+  attributed #4105](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)
+  from the frozen export retrieved **2026-11-28**. Corpus/hint/prior/generator
+  fingerprints and exact start conventions are recorded in the artifact.
+- Start at raw offset zero and logical cell zero; prime logical indices must
+  consume b or be, other cells one a-i symbol. **Zero complete parses**: the
+  fourth raw symbol is **i**, at zero-based logical index **3**, which is prime
+  and requires b/be. The preceding prime-2 b cannot take a following e, so no
+  alternative branch avoids that failure. Only **four parser states** are
+  needed to establish the obstruction.
+- Independently implemented Python recursion confirms zero complete parses.
+  Validated S2's **two cached one-based parses**, 83/84 cells, against the
+  unchanged source and token grammar without rerunning their enumeration or
+  random controls. Neither parse is preferred; no sign/value/grid meaning is
+  inferred by this indexing test.
+- This is a constraint **within the fixed grammar**, not proof of intended
+  encoding or a universal one-based rule. Image-bit indices and DBBI logical
+  cell indices are different namespaces. The marked image bit being prime under
+  a zero-based convention does not justify silently changing this parser's
+  origin or source start to make the objects agree.
+- Reproducer `research/test-dbbi-index-origin.cjs`; completed artifact
+  `research/dbbi-index-origin-S128.json`. **One new indexing model, four parser
+  states, two cached lossless controls, independent Python verification, zero
+  passwords and zero AES decryptions**. KDF: none; canonical envelopes unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repeat this origin check or shift/delete source symbols to rescue
+  it. A different layout/operator needs independent evidence. No confirmed
+  puzzle solution found.
