@@ -1,0 +1,172 @@
+{
+  "id": "S126-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T16:30:53.720Z",
+  "generatorSha256": "dea4af399c89099e4dec555de4dbb2c276933366214132a8dd1b12b6b898b126",
+  "source": {
+    "url": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "retrievedDate": "2026-11-28",
+    "sourceHtmlSha256": "06fbd4461ab20d45c54a7053c7c0cfa256ba82a5ad4c73a47fac67f3f1cdf7d9",
+    "upstreamPlaintextSha256": "e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a",
+    "priorArtifactSha256": "b83f0c956d75ed83464bf7cd4bd284eeabf37ad89addf3d8d9bec9e5454f199b",
+    "priorIndependentOpenSslVerified": true
+  },
+  "hypothesis": "Read the first nine literal X2SH fields as a row-major 3x3 full magic square, with trailing 15 as the common row/column/diagonal total.",
+  "model": {
+    "literalTokens": [
+      "X",
+      "2",
+      "S",
+      "H",
+      "4",
+      "Y",
+      "0",
+      "Q",
+      "B",
+      "15"
+    ],
+    "gridRows": [
+      [
+        "X",
+        "2",
+        "S"
+      ],
+      [
+        "H",
+        "4",
+        "Y"
+      ],
+      [
+        "0",
+        "Q",
+        "B"
+      ]
+    ],
+    "commonTotal": 15,
+    "arithmetic": "Exact rational/real (and any characteristic-zero field); no modulus, reordering, substituted constants or guessed riddle values"
+  },
+  "necessaryCondition": {
+    "fullMagicRequiresTotalEqualsThreeTimesCenter": true,
+    "actualThreeTimesCenter": 12,
+    "actualTotal": 15,
+    "contradiction": -3,
+    "symbolicLineCombinationCoefficients": [
+      0,
+      0,
+      0,
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      -1
+    ]
+  },
+  "independentExactLinearSystem": {
+    "unknowns": [
+      "X",
+      "S",
+      "H",
+      "Y",
+      "Q",
+      "B"
+    ],
+    "fullCoefficientRank": 6,
+    "fullAugmentedRank": 7,
+    "rowColumnCoefficientRank": 5,
+    "rowColumnAugmentedRank": 5,
+    "equations": [
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "rhs": [
+      13,
+      11,
+      15,
+      15,
+      9,
+      15,
+      11,
+      11
+    ]
+  },
+  "results": {
+    "fullMagicModelConsistent": false,
+    "geometricRotationsOrTransposeCannotChangeCenterContradiction": true,
+    "rowColumnOnlyModelConsistent": true,
+    "rowColumnOnlyFreeParameters": 1,
+    "known15TotalMagicFixturePasses": true
+  },
+  "counts": {
+    "sourceLayouts": 1,
+    "fullMagicLineConstraints": 8,
+    "newSymbolAssignmentsGuessed": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "The source does not actually draw this 3x3 layout or label 15 as a magic total; this is a bounded conditional reading. Failure excludes full magic-square semantics only, not the source block, a row/column-only matrix or other arithmetic. No S/B/H/Q value is promoted from a prior guess and X/Y remain unresolved.",
+  "next": "Do not repair the full-magic model by changing the literal center, total, field order or modulus. Any further table interpretation needs a source-backed layout/operator; no candidate key follows from these equations."
+}

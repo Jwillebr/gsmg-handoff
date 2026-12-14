@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S126 tests one conditional X2SH layout: first nine fields as a 3x3 full magic
+square and trailing 15 as every line total. It is inconsistent before guessing
+any symbol: full magic requires total=3×center, but 15≠3×4. Exact Python ranks
+confirm inconsistency; rows/columns alone remain a one-parameter family. Do not
+substitute constants, reorder fields or change modulus to rescue that model;
+the source itself does not prescribe this layout and X/Y remain unresolved.
+
 S125 separately tests zero-based prime-bit clearing on the original URL spiral,
 motivated by the first-or-zero and zeroing remarks. It clears 28 of 44 selected
 bits, yields 24 printable seven-bit bytes but no gsmg route, and leaves the
@@ -5820,3 +5827,45 @@ candidate requires verification without disclosing it.
   into URL/hash/password probes, or mutate indices to chase a route. A new
   bit/character operation needs a separately supported object and rule.
   No confirmed puzzle solution found.
+
+## S126 — 2026-12-14: necessary-condition test of a full-magic X2SH reading
+
+- Returned to a different genuine unresolved source object: the literal
+  **X 2 S H 4 Y 0 Q B 15** block authenticated in S16. Tested one small,
+  falsifiable reading suggested by its nine fields plus trailing number:
+  row-major **3x3 full magic square**, with **15 as the common total** of three
+  rows, three columns and both diagonals. The source does not draw this layout
+  or label the number as a total; this remains an explicit conditional hypothesis.
+- Source: [creator-hosted upstream page](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved **2026-11-28**, HTML SHA-256
+  `06fbd4461ab20d45c54a7053c7c0cfa256ba82a5ad4c73a47fac67f3f1cdf7d9`.
+  Reused the independently OpenSSL-verified S16 plaintext, SHA-256
+  `e2f9dd65604a3231f8b3301724e8d713a88fffc4b6c7c4aeeb20f58a582b593a`,
+  and verified the exact token order in those bytes. No earlier gate decrypted.
+- Layout rows are X/2/S, H/4/Y, 0/Q/B. A full 3x3 magic square over ordinary
+  rational/real numbers must satisfy **total = 3×center**: the four center-line
+  sums contain every outer cell once and the center four times; subtracting
+  all three row sums leaves 3×center minus the proposed total. Here center=4,
+  total=15, yielding **12−15 = −3**, so **no assignment of the six symbols can
+  satisfy the full model**. The identity also holds over any characteristic-zero
+  field; guessing a negative or complex riddle value cannot evade it.
+- Independently built all eight equations in Python using exact Fraction row
+  reduction. Coefficient rank **6**, augmented rank **7** confirms inconsistency.
+  A hand-known 15-total magic-square fixture passes the same line conditions.
+  Rotation/transposition keeps the center and total, so cannot fix the contradiction.
+- Scope control: **rows and columns only** have coefficient/augmented ranks
+  **5/5**, leaving **one free parameter**. That weaker model is not excluded.
+  No H/Q/B/S assumption or new X/Y value is adopted, and no field order, center,
+  total, modulus or riddle answer is changed to manufacture consistency.
+- Reproducer `research/test-x2sh-magic-square.cjs`; completed artifact
+  `research/x2sh-magic-square-S126.json` pins source/prior/raw/generator hashes,
+  layout, exact symbolic combination, independent system and limits.
+  **One conditional source layout, eight full-magic constraints, zero guessed
+  symbol assignments, zero passwords and zero AES decryptions**. KDF: none;
+  canonical ciphertexts and private material unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  log remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repair or repeat the full-magic reading. Any further use of the
+  block needs a source-backed layout/operator and justified operands; failure of
+  this one model does not make the actual source block irrelevant. No confirmed
+  puzzle solution found.
