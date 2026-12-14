@@ -5946,3 +5946,31 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this origin check or shift/delete source symbols to rescue
   it. A different layout/operator needs independent evidence. No confirmed
   puzzle solution found.
+
+## S129 — 2026-12-14: stored transparency contains no varying image operand
+
+- Closed a specific omission in S25/S122's RGB-only inventories: both source
+  images are stored as RGBA, so their alpha channel must be checked directly
+  before treating the visible palette as the whole pixel payload. This is a
+  completeness check, not a creator-prescribed transparency instruction.
+- Reused the hash-pinned [original grid](https://gsmg.io/img/follow_the_white_rabbit.png)
+  and [poster](https://gsmg.io/puzzle), retrieved **2026-11-27**. Extracted every
+  stored alpha sample with Pillow, without RGB conversion, averaging or
+  compositing. An independent Node PNG decoder verifies chunk CRCs, inflates
+  the image data and reverses scanline filters; five filter fixtures pass.
+- **All 122,500 grid pixels and all 1,630,688 poster pixels have alpha 255.**
+  Both decoders agree on complete alpha-stream hashes and histograms. Thus
+  neither exact image has varying transparency to supply an additional bit
+  stream, marked pixel or hidden alpha-channel drawing. Constant alpha does
+  not supply a new key hypothesis.
+- Reproducer `research/audit-image-alpha.py`; completed checkpoint
+  `research/image-alpha-S129.json`. Two images, **1,753,188 alpha samples**,
+  two independent decoders, zero passwords and zero AES decryptions; KDF none.
+  RGB residual extraction, palette tests and PNG filter numerology were not
+  repeated. This does not exclude other data or other files.
+- Original dictionary checkpoint remains 128,000 / 1,538,994 attempts. Process
+  inspection found no puzzle worker, sync or research batch running; unrelated
+  application processes were preserved. No original worker/input changes.
+- Next: do not enumerate alpha bit planes or transform constant alpha into
+  passwords. A new image interpretation needs a separately evidenced operand.
+  No confirmed puzzle solution found.

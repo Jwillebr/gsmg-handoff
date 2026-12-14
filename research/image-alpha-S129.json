@@ -1,0 +1,45 @@
+{
+  "id": "S129-2026-12-14",
+  "auditedAt": "2026-12-14T19:41:09.341665+00:00",
+  "generatorSha256": "f42dfe9afe9638f9a2a8f0d5e27b8cc662a62f6806685b85d663b7cd11c7bb3c",
+  "pillowVersion": "12.2.0",
+  "sources": [
+    {
+      "url": "https://gsmg.io/img/follow_the_white_rabbit.png",
+      "retrieved": "2026-11-27",
+      "sourceSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+      "width": 350,
+      "height": 350,
+      "storedMode": "RGBA",
+      "alphaSha256": "8a167498d38e122633a23a2b57fd5909350b71d756cbe701daee966b9b73eb9d",
+      "histogram": {
+        "255": 122500
+      }
+    },
+    {
+      "url": "https://gsmg.io/puzzle",
+      "retrieved": "2026-11-27",
+      "sourceSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+      "width": 1048,
+      "height": 1556,
+      "storedMode": "RGBA",
+      "alphaSha256": "c1096d40380822ecdde85762fab1b3ad256c107351288a2cc2a88325e4b03465",
+      "histogram": {
+        "255": 1630688
+      }
+    }
+  ],
+  "method": "Every stored alpha sample in original row-major order; Pillow channel extraction and independent Node PNG CRC/inflate/unfilter agree. No RGB conversion or compositing.",
+  "independentVerification": {
+    "decoders": 2,
+    "pngRowFilterFixtures": 5,
+    "agreement": true
+  },
+  "result": "Both complete images have constant alpha 255; no varying transparency operand exists in these exact files.",
+  "limits": "Does not exclude RGB, PNG ancillary metadata, encoding choices, other files, or physical infrared data; prior RGB experiments are not repeated.",
+  "kdf": null,
+  "passwords": 0,
+  "aesDecryptions": 0,
+  "workerInputsChanged": false,
+  "nextAction": "Do not search alpha bit planes or use constant alpha as a key; require a separately evidenced operand."
+}
