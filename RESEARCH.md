@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S125 separately tests zero-based prime-bit clearing on the original URL spiral,
+motivated by the first-or-zero and zeroing remarks. It clears 28 of 44 selected
+bits, yields 24 printable seven-bit bytes but no gsmg route, and leaves the
+already-zero marked bit 163 unchanged. Independent Python agrees. This is not
+S74's one-based model or a DBBI convention change. Do not repeat either route
+prediction, repair the output or turn it into a password without a new clue.
+
 S124 tests one new literal reading of the verified in-front-of-your-eyes hint:
 take each source symbol immediately before i in raw DBBI/FAED, then apply the
 demonstrated decimal-integer byte codec. Outputs are 2 and 32 bytes, neither
@@ -5771,3 +5778,45 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this exact extraction or repair it by changing marker,
   direction, offsets or codecs without a different source clue. Neither text
   nor the direct prize-key check confirms it. No puzzle solution found.
+
+## S125 — 2026-12-14: zero-based prime-bit clearing as a separate route prediction
+
+- Tested a distinct, explicit indexing hypothesis prompted by the creator-
+  attributed first-or-zero remark (#4105) and prime/zeroing remark (#8000).
+  Source: [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, corpus and exact hint hashes pinned in the artifact.
+  S23 established the former's initial-piece context, not an indexing operator;
+  neither message names this exact source/operation. The composition is conditional.
+- Used the [original grid snapshot](https://gsmg.io/img/follow_the_white_rabbit.png),
+  retrieved **2026-11-27**, SHA-256
+  `5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f`.
+  Kept the established coarse cells, down-first spiral, color-to-bit mapping,
+  source order, MSB byte framing and four residual bits. The original route is
+  reproduced as a positive control before applying the new operation.
+- Clear bits at prime **zero-based** indices 0..195. There are **44 selected
+  indices**, **28 actual one-to-zero changes**. This is distinct from S74's
+  already completed **one-based** prediction; that experiment was not rerun.
+  DBBI's separate one-based logical-cell convention is not changed or merged.
+- Result: **24 seven-bit printable ASCII bytes**, first byte code **66**, with
+  residual **0000**; output SHA-256
+  `cd9efc2bb4f448000da873f12152faccb33ba14b77034508b8859f364006d24a`.
+  It fails the required gsmg.io route form. Seven-bit validity is expected when
+  clearing bits in an ASCII source; it is not independent plaintext evidence.
+  The marked cell's zero-based prime index **163 already contains zero**, so
+  this operation does not change that marked bit. No URL probe or repair follows.
+- Independent Python trial-division prime selection and byte conversion match
+  every selected index, the full output hash and residual. This excludes only
+  a second **direct route** under this exact model, not every possible encoding,
+  a different source object or all meanings of either hint.
+- Reproducer `research/test-zero-based-prime-grid.cjs`; completed artifact
+  `research/zero-based-prime-grid-S125.json` records image/grid/corpus/hint/
+  generator fingerprints and all scope. Raw output stays ignored under
+  `.gsmg-private/zero-prime-grid-S125/`. **One indexing model, one route
+  prediction, independent Python verification, zero network route probes,
+  zero passwords and zero AES decryptions**. KDF: none; envelopes unchanged.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repeat either indexed route prediction, turn malformed output
+  into URL/hash/password probes, or mutate indices to chase a route. A new
+  bit/character operation needs a separately supported object and rule.
+  No confirmed puzzle solution found.

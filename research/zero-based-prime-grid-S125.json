@@ -1,0 +1,52 @@
+{
+  "id": "S125-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T15:33:16.690Z",
+  "generatorSha256": "48d01931616d0d33a85a4c771788cb8524426ef59acd32ea8679811b13d9335d",
+  "sources": {
+    "imageUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "imageRetrievedDate": "2026-11-27",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "gridArtifactSha256": "2dad4c87bc69571ab5eee06264f1cb29d66ad9a60b2f21a6769956adc8f0a11d",
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "hintRecords": [
+      {
+        "id": 4105,
+        "replyTo": null,
+        "textSha256": "f629d8aa89b42bc8f90700444d29ce38156841dfbff8c625dc459adb2b61c287"
+      },
+      {
+        "id": 8000,
+        "replyTo": null,
+        "textSha256": "2573718ab9ce8dc1d2ca2939c3473faefd076559d1eef9ff5679d45efcc9f2d8"
+      }
+    ]
+  },
+  "hypothesis": "Combine the prime/zeroing remark with the first-or-zero context as an explicit zero-based indexing hypothesis on the known first-piece spiral bits; predict a second direct route.",
+  "model": "Same original grid, down-first spiral, black/blue=1 and white/yellow=0. Clear prime zero-based bit indices 0..195; keep every bit, byte boundary and residual position. This is separate from S74 one-based zeroing, not a repair or a merged DBBI convention.",
+  "results": {
+    "primeIndices": 44,
+    "actuallyChangedBits": 28,
+    "firstOutputByte": 66,
+    "allBytesSevenBit": true,
+    "nonWhitespaceAsciiControls": 0,
+    "decodedBytes": 24,
+    "decodedSha256": "cd9efc2bb4f448000da873f12152faccb33ba14b77034508b8859f364006d24a",
+    "residualBits": "0000",
+    "originalMarkedIndex163AlreadyZero": true,
+    "markedBitChanged": false,
+    "gsmgRouteCondition": false,
+    "independentPythonIndicesAndOutputMatch": true
+  },
+  "counts": {
+    "indexingModels": 1,
+    "routePredictions": 1,
+    "networkRouteProbes": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "limitations": "First or zero has no explicit indexing instruction or reply parent; its original context concerns the initial puzzle piece. The zeroing hint names no source object. Thus the composition is conditional. This excludes only a direct route from this precise model, not all interpretations or a separately encoded payload. ASCII validity follows from clearing bits in ASCII source, not new evidence.",
+  "next": "Do not repeat either indexing variant or turn malformed routes into URL/hash/password probes. Require a source-backed operator/object before more bit or character mutations."
+}
