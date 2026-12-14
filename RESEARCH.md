@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S124 tests one new literal reading of the verified in-front-of-your-eyes hint:
+take each source symbol immediately before i in raw DBBI/FAED, then apply the
+demonstrated decimal-integer byte codec. Outputs are 2 and 32 bytes, neither
+meaningful text. The exact 32-byte scalar also misses the prize address in both
+public-key forms. No AES passwords or variants generated. Do not repeat or
+repair this extraction without a different source-backed rule.
+
 S123 verifies a Bifid coordinate-label symmetry: all 120 simultaneous row/column
 permutations preserve the entire 570-letter output, while the source narrative's
 K coordinate takes 20 distinct pairs. Plaintext recognition therefore does not
@@ -5720,3 +5727,47 @@ candidate requires verification without disclosing it.
 - Next: require independently specified canonical coordinates and the operation
   consuming them before using such a pair as text. Do not enumerate derived
   words or hash a final narrative as passwords. No confirmed solution found.
+
+## S124 — 2026-12-14: literal before-i extraction from the raw source fields
+
+- Tested a new bounded hypothesis from a verified primary cue, rather than
+  extending an unlinked consumer of the filtered object. Creator-attributed
+  record **#8446**, in the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved **2026-11-28**, has a previously reproduced decoded hint containing
+  the in-front-of-your-eyes wording. Frozen 161-character hint SHA-256
+  `d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018`.
+  Eyes -> literal i is an explicit **phonetic hypothesis**, not a creator-specified
+  operator or proof of the target object.
+- Fixed operation on each of the two unexplained raw a-i fields: for every i,
+  retain its immediately preceding source symbol, in order, including repeated/
+  overlapping markers. No field starts with i; no wrapping or boundary repair.
+  Map a-i to 1..9 and use the already demonstrated whole-decimal-integer to
+  minimal unsigned big-endian bytes. A known page clue checks the codec.
+  [Primary page](https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32),
+  retrieved **2026-11-27**, exact source/field hashes pinned in the artifact.
+- DBBI has **five i markers**, yielding five symbols and **two bytes**; the
+  output is valid UTF-8 but supplies no meaningful four-character text structure.
+  FAED has **75 i markers**, yielding 75 symbols and **32 bytes**, SHA-256
+  `3ec9b0999cd3fb7032e42d003b5ed21b0bbc82f15d1a2360e50df5b8c9f63006`;
+  it is invalid strict UTF-8. Python independently matches every marker index,
+  extracted-symbol fingerprint, decimal fingerprint and byte output fingerprint.
+  Full extracted strings and bytes remain private.
+- Because one exact output is 32 bytes, checked that **one direct scalar**
+  against the known public prize address in compressed and uncompressed forms:
+  **zero matches**. Valid scalar syntax or 32-byte width is not evidence of an
+  intended Bitcoin key. No truncation, reversal, hash, WIF-as-password or key
+  combination was tried. The previously validated key inspector's hash is
+  recorded, and it publishes only counters, never key material or addresses.
+- Reproducer `research/test-before-i-extraction.cjs`; completed artifact
+  `research/before-i-extraction-S124.json` pins source/hint/generator/inspector/
+  input/output hashes, exact extraction, indices and scope. **One wordplay rule,
+  two source fields, two independent Python transformation checks, one raw
+  scalar form, two address encodings checked / zero prize matches, zero new
+  passwords and zero AES decryptions**. No PKCS#7 claim is made: padding was
+  not tested in this direct extraction experiment. Canonical envelopes unchanged.
+  Private artifacts are under `.gsmg-private/before-i-S124/`.
+- No duplicate worker/sync/tester was active at orientation. Original dictionary
+  checkpoint remains 128,000 / 1,538,994 attempts with inputs preserved.
+- Next: do not repeat this exact extraction or repair it by changing marker,
+  direction, offsets or codecs without a different source clue. Neither text
+  nor the direct prize-key check confirms it. No puzzle solution found.
