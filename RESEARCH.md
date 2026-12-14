@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S132 verifies the expanded nine-letter Bifid header family without repeating
+S5: the 322,560 previously untested orders add four BTCSEED matches to S5's
+four, giving eight total. Only one newly passing key leaves 256 carrier letters
+after I/O deletion; none has the published ten-letter reversed endpoint.
+The canonical cached output does have that endpoint, but three other old
+passing keys were not retested, so this is not a global uniqueness finding.
+Do not turn the noticed endpoint into a hash/password instruction.
+
 S131 independently reproduces Discovery #69's exact prime-sum reference
 counts: 3,040 of 1,307,504 nine-yellow assignments sum to 479; 2,523 also
 leave prime 5 blue. The original colors are URL ASCII parity, so these are
@@ -6068,3 +6076,42 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this census or scan nearby sums. Require independent
   evidence for the prime-weighting/removal rule or a consumer before deriving
   candidates. No confirmed puzzle solution found.
+
+## S132 — 2026-12-14: extend the Bifid header census without repeating S5
+
+- Checked the expanded-square claims in Discoveries #70/#73 of the
+  [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  These concern all permutations of A-I in the first nine square positions,
+  followed by K-Z, using the same whole-message Bifid direction/period.
+- S5 already tested 40,320 orders with A fixed at position nine. Skipped that
+  entire family before decoding. Tested only the **322,560 remaining orders**,
+  with the original source/page and FAED fingerprints validated against S5.
+  Only the seven-letter header is checked unless a key passes it.
+- Found **four new BTCSEED keys**. Together with S5's cached four, the disjoint
+  union independently confirms the published **eight-of-362,880** header count.
+  Python independently checks precisely the new family and agrees on all four
+  keys and diagnostics. No direction, period, alphabet-completion or offset
+  variants were added.
+- For only the four newly passing keys, computed the full carrier and checked
+  the source's two specified diagnostics. Their I/O-filtered lengths are
+  **248, 255, 256 and 261**; only the prefix **ECGAHBDIF** gives 256. None
+  matches the published ten-letter reversed carrier endpoint. The canonical
+  S5 cached output does match that endpoint, without any I/O filtering.
+- The three noncanonical old passing keys are not re-enumerated here. Thus
+  this run confirms the total header count, the newly tested diagnostics and
+  the canonical endpoint, **not global endpoint uniqueness among all eight**.
+  No derived endpoint text is used as a hash instruction, password or key.
+  These were noticed criteria, not new globally corrected significance tests.
+- Reproducer `research/audit-expanded-bifid-header.cjs`; completed artifact
+  `research/expanded-bifid-header-S132.json`. **322,560 new header models,
+  four full decodes, one cached output read, independent Python agreement,
+  zero passwords and zero AES decryptions**. KDF none; canonical ciphertexts
+  unchanged and derived output strings unpublished.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat either enumerated square family. A consumer or explicit
+  source-backed operator is still needed before extending the endpoint reading.
+  If the three old keys need further auditing, obtain them from explicit header
+  constraints rather than repeating the 8! search. No confirmed solution found.

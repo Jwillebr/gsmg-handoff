@@ -1,0 +1,61 @@
+{
+  "id": "S132-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T22:39:04.003Z",
+  "generatorSha256": "0f0513a0d408c5b691a76b25c29f328d5b449554998dad370d522e522290204c",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claims": "Discoveries #70/#73: expanded nine-letter header family and endpoint/filter diagnostics"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "baselineArtifactSha256": "16cee82977d576577774a4fe7164db27c65c9ada47ebc563f63715014229ae0e",
+    "canonicalDecodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e"
+  },
+  "model": "Permute A..I in the first nine square positions, append K..Z with J omitted; fixed whole-message Bifid period and direction. Skip every square ending its first-nine prefix in A, the entire already completed S5 family. Decode only the seven-letter header except for passing keys.",
+  "results": {
+    "newSquareOrders": 322560,
+    "cachedSquareOrdersSkipped": 40320,
+    "newHeaderMatches": 4,
+    "cachedS5HeaderMatches": 4,
+    "totalHeaderMatchesByDisjointUnion": 8,
+    "newPassingKeys": [
+      {
+        "square": "DCGAHBEIFKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 248
+      },
+      {
+        "square": "DCHAGBEIFKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 255
+      },
+      {
+        "square": "ECGAHBDIFKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 256
+      },
+      {
+        "square": "ECHAGBDIFKLMNOPQRSTUVWXYZ",
+        "endpointMatches": false,
+        "ioRetained": 261
+      }
+    ],
+    "canonicalEndpointMatches": true,
+    "newEndpointMatches": 0,
+    "independentPythonMatches": true
+  },
+  "counts": {
+    "newHeaderModels": 322560,
+    "newFullDecodes": 4,
+    "cachedOutputsRead": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "The eight-header count is reproduced by a disjoint union with S5, not by rerunning its family. Canonical endpoint and all four newly passing keys are checked; the three other old passing keys are not enumerated here, so global endpoint uniqueness among all eight is not established by this run. Header/endpoint/filter were noticed before this test; no global significance or creator instruction is inferred. Derived output strings remain unpublished and are never hashed or used as passwords.",
+  "next": "Do not repeat either square family or use the endpoint as an instruction without independent evidence. If auditing the remaining old keys becomes necessary, derive them from explicit header constraints instead of repeating 8! enumeration."
+}
