@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S122 tests the creator-attributed Infrared remark's adjacent red/color context
+on the established original coarse grid. All eight red bit planes collapse to
+three unique masks; planes 6/7 reproduce only the known URL, others yield no
+gsmg route under the fixed polarity. Independent Node/Python hashes agree.
+No URL probes or passwords were generated. This does not prescribe an infrared
+operator or exclude fine overlay pixels; do not repeat these coarse red planes.
+
 S121 checks the separate creator-attributed R/A/B example (#6913): its explicit
 18/1/2 values agree with A1Z26 and produce 21 by sum or 1812 by concatenation.
 S48's explicit April-first reply chain targets #6884, not #6913. Ten explicit
@@ -5614,3 +5621,51 @@ candidate requires verification without disclosing it.
   requiring a source object and operator before further use. Do not invent bit
   lengths or extend letters/representations to fit a target, and do not repeat
   this context check. No confirmed puzzle solution found.
+
+## S122 — 2026-12-14: a bounded red-channel test of the Infrared remark
+
+- Investigated another actual creator-attributed record rather than generating
+  more filtered-object consumers. **#6250** says Infrared, created **2021-03-05
+  13:15:26 UTC**. The immediately preceding solver posts #6245/#6247/#6248 discuss
+  color XOR/sums and red; #6251's inversion suggestion is from a solver, while
+  creator-attributed #6252 follows with a no-hints remark. These are adjacent
+  records with **no explicit reply links**, so the context motivates a conditional
+  red-channel test but does not prescribe one or authenticate a cipher operator.
+  Source: [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, corpus and record hashes in the artifact.
+- Used the [original grid image](https://gsmg.io/img/follow_the_white_rabbit.png),
+  retrieved **2026-11-27**, SHA-256
+  `5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f`.
+  Its stored bands are RGBA. Recovered exact majority RGB for each original
+  25x25 cell and confirmed all 196 labels against the existing verified grid.
+  This preserves the established coarse source and does not redefine the
+  fine rabbit overlay or silently substitute a different image.
+- Tested **one channel**, all **eight red bit planes**, original down-first
+  inward spiral, and the known black=1/white=0 polarity (complement red bits).
+  No origins, thresholds, offsets, directions or other channels were searched.
+  All planes together have only **three distinct masks**: plane 0, planes 1..5,
+  and planes 6/7. This follows from the four sampled red levels **0,63,254,255**.
+- Planes **6 and 7** reproduce exactly the already known 24-byte URL plus the
+  existing four residual bits. All other tested planes fail the gsmg.io route
+  prefix; none supplies a new route in this family. Independent Node traversal
+  using a different direction/visited implementation matches Python's hashes
+  for every 196-bit mask and decoded 24-byte output. No transformed URL was
+  visited, repaired or turned into a password.
+- This excludes a new direct route from these **coarse red planes only**. It
+  neither establishes that the remark is an instruction nor excludes fine pixel
+  overlays, another linked object, encoded references or actual infrared data
+  in a different artifact. No physical infrared measurement is inferred from
+  this ordinary digital-channel test. S25's fine residual is not recomputed.
+- Reproducer `research/audit-infrared-red-planes.py`; completed artifact
+  `research/infrared-red-planes-S122.json` pins image/corpus/generator/record
+  fingerprints, Pillow version, sampling, parity, all plane hashes and scope.
+  Raw masks/output hex stay ignored under `.gsmg-private/infrared-S122/`.
+  **196 coarse cells, one channel, eight planes, independent Node verification,
+  zero network route probes, zero passwords and zero AES decryptions**. KDF:
+  none; canonical ciphertexts unchanged.
+- The scheduled session resumed on December 14; computation completed
+  **13:30:36 UTC**. No duplicate worker/sync/tester was active at orientation.
+  Original dictionary log remains 128,000 / 1,538,994 attempts with inputs intact.
+- Next: do not repeat these coarse red planes or probe their transformed routes.
+  Another infrared interpretation needs an independently linked object/operator,
+  rather than a channel/bit-plane sweep. No confirmed puzzle solution found.

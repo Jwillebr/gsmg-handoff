@@ -1,0 +1,158 @@
+{
+  "id": "S122-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-14T13:30:36Z",
+  "generatorSha256": "8c0c8bfdfac5ed256e124e0196dd79be7602c7cb6bf0dd65f7b514842b40c369",
+  "pillowVersion": "12.2.0",
+  "sources": {
+    "imageUrl": "https://gsmg.io/img/follow_the_white_rabbit.png",
+    "imageRetrievedDate": "2026-11-27",
+    "imageSha256": "5e8d84b88f8f829428df5d2a8bf36c7268346f169b799ac7570b6223990d204f",
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrievedDate": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "records": [
+      {
+        "id": 6245,
+        "createdUtc": "2021-03-05T13:15:08Z",
+        "replyTo": null,
+        "textSha256": "0764f3a057acc6bb435cb6d1fefa9ffb35b4d31dececf1155f2dacd4767fb02f",
+        "creatorAttributed": false
+      },
+      {
+        "id": 6247,
+        "createdUtc": "2021-03-05T13:15:15Z",
+        "replyTo": null,
+        "textSha256": "1843810fd707c69f885ce12ee9aa5f6ac8be7293ac8518eb005c7b66a3347d7a",
+        "creatorAttributed": false
+      },
+      {
+        "id": 6248,
+        "createdUtc": "2021-03-05T13:15:20Z",
+        "replyTo": null,
+        "textSha256": "b6db1c9d3c9e890b67aa7a715ef1841231734831756902f836e418a976067726",
+        "creatorAttributed": false
+      },
+      {
+        "id": 6250,
+        "createdUtc": "2021-03-05T13:15:26Z",
+        "replyTo": null,
+        "textSha256": "025e0d3c94a1364c923236c25994c43f243364ea0570b3042f7dbf04d6646db0",
+        "creatorAttributed": true
+      },
+      {
+        "id": 6251,
+        "createdUtc": "2021-03-05T13:15:44Z",
+        "replyTo": null,
+        "textSha256": "f3a34f79b0363263f23c0779415484fd10dbfcb047c23dc5037b737bf27b6fa3",
+        "creatorAttributed": false
+      },
+      {
+        "id": 6252,
+        "createdUtc": "2021-03-05T13:15:45Z",
+        "replyTo": null,
+        "textSha256": "f6d0548d90bfda4e12259c838cfe2ab45bdd5098f01772fc54649c98428d53bb",
+        "creatorAttributed": true
+      }
+    ]
+  },
+  "model": "One conditional red-channel test. Original 25px majority cells, original down-first spiral, all eight red bit planes; fixed black=1/white=0 polarity means complemented red bits. No routes, offsets, thresholds or channels searched.",
+  "imageMetadata": {
+    "sourceMode": "RGBA",
+    "sourceBands": [
+      "R",
+      "G",
+      "B",
+      "A"
+    ],
+    "sampledRedLevels": [
+      0,
+      63,
+      254,
+      255
+    ]
+  },
+  "results": [
+    {
+      "planeZeroBasedFromLsb": 0,
+      "bitsSha256": "e90f0a757d3cecc7c1cf5430855a9d1417d383170f881909e7e36d3bd5edd085",
+      "decodedSha256": "9de6d9cf107ccb2480ca027581107734dc446d071a9fcc525717fc9df89c5cc7",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 1,
+      "bitsSha256": "d36c43f14109bc2d79585c27962bc289554e2f03046af56e509bcb765325142d",
+      "decodedSha256": "c237964614ad51f77104b12d6199eecdfa5ada340064a67fecff1d7f8896fb93",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 2,
+      "bitsSha256": "d36c43f14109bc2d79585c27962bc289554e2f03046af56e509bcb765325142d",
+      "decodedSha256": "c237964614ad51f77104b12d6199eecdfa5ada340064a67fecff1d7f8896fb93",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 3,
+      "bitsSha256": "d36c43f14109bc2d79585c27962bc289554e2f03046af56e509bcb765325142d",
+      "decodedSha256": "c237964614ad51f77104b12d6199eecdfa5ada340064a67fecff1d7f8896fb93",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 4,
+      "bitsSha256": "d36c43f14109bc2d79585c27962bc289554e2f03046af56e509bcb765325142d",
+      "decodedSha256": "c237964614ad51f77104b12d6199eecdfa5ada340064a67fecff1d7f8896fb93",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 5,
+      "bitsSha256": "d36c43f14109bc2d79585c27962bc289554e2f03046af56e509bcb765325142d",
+      "decodedSha256": "c237964614ad51f77104b12d6199eecdfa5ada340064a67fecff1d7f8896fb93",
+      "knownUrlExact": false,
+      "gsmgRouteShape": false,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 6,
+      "bitsSha256": "15e6a0dfd82339ff97b8da559db6e7c1e477517121182095227379fd3c6a1798",
+      "decodedSha256": "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+      "knownUrlExact": true,
+      "gsmgRouteShape": true,
+      "residualBits": "0000"
+    },
+    {
+      "planeZeroBasedFromLsb": 7,
+      "bitsSha256": "15e6a0dfd82339ff97b8da559db6e7c1e477517121182095227379fd3c6a1798",
+      "decodedSha256": "3a3f0e245360d51ea41f55c7db8a13f270fbf3dcef3b4f94ac1c4b3cee8db2e9",
+      "knownUrlExact": true,
+      "gsmgRouteShape": true,
+      "residualBits": "0000"
+    }
+  ],
+  "uniqueBitPlanes": 3,
+  "knownUrlPlanes": [
+    6,
+    7
+  ],
+  "newGsmgRouteCandidates": 0,
+  "independentNodeSpiralAndBitPlaneHashesMatch": true,
+  "counts": {
+    "coarseCells": 196,
+    "channelChoices": 1,
+    "bitPlanes": 8,
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "networkRouteProbes": 0
+  },
+  "limitations": "Infrared is an isolated creator-attributed message adjacent to solver red/color arithmetic, with no reply parent, and followed by a no-hints remark. Context motivates this conditional test but does not prescribe a channel or bit plane. Only the established coarse grid is tested; fine overlay pixels, alternate images or encoded infrared references are not excluded. No literal infrared measurement is asserted.",
+  "next": "Do not repeat these coarse red planes or probe transformed URLs. A new infrared interpretation needs an independently linked object/operator; this tested family yields only the known route."
+}
