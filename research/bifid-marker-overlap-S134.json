@@ -1,0 +1,112 @@
+{
+  "id": "S134-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-15T00:46:45.477Z",
+  "generatorSha256": "38a43c5eae375834ee1eb1610f7e70a9f99c0614ba46b13e4bd781fc8ec3de43",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claim": "Discovery #73 fixed-bag joint BTCSEED/KMODEST diagnostic"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "headerArtifactSha256": "aab4269b1f4ca29f23803fa756d3b89740484b88eff0b4032b340ebe5f1c8e98",
+    "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ"
+  },
+  "model": "Uniform permutations of the actual 570-letter FAED multiset, fixed canonical square, whole-message period, source offset and both noticed marker strings/locations. Joint constraints are intersected before counting.",
+  "sourceConditions": [
+    {
+      "index": 0,
+      "allowed": "F"
+    },
+    {
+      "index": 1,
+      "allowed": "A"
+    },
+    {
+      "index": 2,
+      "allowed": "E"
+    },
+    {
+      "index": 3,
+      "allowed": "D"
+    },
+    {
+      "index": 4,
+      "allowed": "GI"
+    },
+    {
+      "index": 5,
+      "allowed": "GI"
+    },
+    {
+      "index": 6,
+      "allowed": "BE"
+    },
+    {
+      "index": 285,
+      "allowed": "A"
+    },
+    {
+      "index": 286,
+      "allowed": "I"
+    },
+    {
+      "index": 287,
+      "allowed": "E"
+    },
+    {
+      "index": 288,
+      "allowed": "D"
+    },
+    {
+      "index": 289,
+      "allowed": "AF"
+    },
+    {
+      "index": 290,
+      "allowed": "BE"
+    },
+    {
+      "index": 291,
+      "allowed": "H"
+    }
+  ],
+  "results": {
+    "nominalDecodedMarkerLetters": 14,
+    "sharedDecodedPositions": 3,
+    "distinctDecodedPositions": 11,
+    "constrainedSourcePositions": 14,
+    "sourceCounts": {
+      "A": 54,
+      "B": 49,
+      "C": 52,
+      "D": 49,
+      "E": 69,
+      "F": 57,
+      "G": 107,
+      "H": 58,
+      "I": 75
+    },
+    "numerator": "367586647994740706703360000",
+    "denominator": "325356359767702371910076713910664192000",
+    "reducedNumerator": "1152311447790",
+    "reducedDenominator": "1019927845629935198133463",
+    "jointReferenceFraction": 1.1297970270419482e-12,
+    "conditionalOnHeaderReferenceFraction": 0.0000025609239224349926,
+    "independentPythonMatches": true,
+    "pythonDPStates": 88
+  },
+  "counts": {
+    "specifiedJointModels": 1,
+    "sourceConditions": 14,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "The marker tests share three decoded letters and source dependencies. Their separate probabilities must not be multiplied. This reproduces the published fixed-bag reference only; noticed words, reversal, locations, square and family selection are not globally corrected. No creator intent, hash instruction, independent evidence or key consumer is established. No alternative marker or candidate is generated.",
+  "next": "Retain the exact joint constraint and conditional scope; do not repeat marker probability/count searches, multiply dependent criteria, or turn the endpoint into a password without independent evidence."
+}

@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S134 reproduces the published fixed-bag BTCSEED/KMODEST joint diagnostic
+exactly, with source-coordinate conditions intersected before counting. The
+markers share three decoded letters: 14 nominal letters constrain 11 distinct
+decoded positions and 14 source positions. Joint reference fraction is
+1.1297970270419482e-12; this is not a global discovery probability or an
+instruction. Do not multiply overlapping marker criteria or repeat the count.
+
 S133 closes S132's three unexamined old keys by solving the seven header
 coordinate equations, with independent Python relational joins; no 8! search
 is repeated. Across all eight header keys, only the canonical DBIFHCEGA square
@@ -6162,3 +6169,45 @@ candidate requires verification without disclosing it.
 - Next: this eight-key diagnostic is complete. Do not repeat either key census
   or endpoint test. Require independent evidence for an instruction and its
   consumer before further candidate derivation. No confirmed solution found.
+
+## S134 — 2026-12-14: exact joint marker reference with overlap counted once
+
+- Independently checked another precisely specified claim in Discovery #73
+  of the [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`:
+  the fixed-bag joint BTCSEED/KMODEST diagnostic, reported approximately
+  1.1298e-12. This is the specified seven-letter endpoint criterion, not the
+  ten-letter uniqueness criterion from S132/S133. No new marker was selected.
+- Validated original page/FAED and cached decoded fingerprints against S5,
+  plus S105's header artifact. The source snapshot was retrieved **2026-11-27**.
+  Translate the header and reversed first-seven carrier letters to necessary
+  and sufficient raw-source coordinate domains, intersecting all requirements
+  at shared positions before counting.
+- The nominal **14 decoded marker letters share three positions**, leaving
+  **11 distinct decoded positions**. Their complete constraints involve
+  **14 raw source positions**. This explicitly accounts for overlapping
+  marker evidence instead of treating the two readings as independent.
+- Counted favorable ordered draws from the actual FAED multiset exactly:
+  singleton requirements consume their letter counts; remaining domains are
+  disjoint coordinate-column classes. Falling factorials give numerator
+  **367586647994740706703360000** over denominator
+  **325356359767702371910076713910664192000**. An independent Python weighted
+  recursion, using **88 memoized states**, agrees on both integers.
+- The joint fixed-model fraction is **1.1297970270419482e-12**, reproducing
+  the published approximation. Relative to S105's cached header event, the
+  conditional fraction is **2.5609239224349926e-6**. These are uniform-multiset
+  reference fractions at a fixed square, period, source offset, words and
+  positions. Prior choice of those criteria is outside the model; this is
+  neither a global discovery probability nor proof of an intended instruction.
+- Reproducer `research/audit-bifid-marker-overlap.cjs`; completed artifact
+  `research/bifid-marker-overlap-S134.json` records all 14 source domains,
+  source frequencies, exact fraction and fingerprints. **One specified joint
+  model, two independent exact counting methods, zero passwords and zero AES
+  decryptions**. KDF none; canonical ciphertexts unchanged. No alternative
+  marker, candidate, endpoint hash or key material was generated.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat this diagnostic or multiply separate marker fractions.
+  Require independent evidence for an instruction/consumer before extending
+  the endpoint interpretation. No confirmed solution found.
