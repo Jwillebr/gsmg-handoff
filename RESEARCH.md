@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S135 reproduces the unconditional specified-pair sole-Z fraction, but separates
+it from noticing a sole Z anywhere. Under the fixed source-multiset/square
+model, these are 0.0502056% and 14.3086%, respectively, with 285 possible
+locations. This is a local reference distinction, not a global correction or
+an instruction. Its header-conditioned variant remains untested; do not
+multiply it with overlapping marker diagnostics or repeat this count.
+
 S134 reproduces the published fixed-bag BTCSEED/KMODEST joint diagnostic
 exactly, with source-coordinate conditions intersected before counting. The
 markers share three decoded letters: 14 nominal letters constrain 11 distinct
@@ -6211,3 +6218,43 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this diagnostic or multiply separate marker fractions.
   Require independent evidence for an instruction/consumer before extending
   the endpoint interpretation. No confirmed solution found.
+
+## S135 — 2026-12-14: a specified sole-Z location versus noticing one anywhere
+
+- Checked Discovery #76's unconditional specified-pair diagnostic in the
+  [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  Original page/FAED fingerprints match S5; snapshot retrieved **2026-11-27**.
+  The separate published header-conditioned value is outside this test.
+- The source contains **58 H symbols**. In the canonical square H is the
+  only A-I symbol in column 4, while all source rows are 0 or 1. Therefore
+  decoded Z occurs exactly when a half-aligned source pair is H/H; forced
+  even decoded positions cannot be Z. The sole actual pair is source
+  **48/333**, producing decoded offset **97**, as already established.
+- For one specified pair to be H/H with no other H/H pairs, place the
+  remaining 56 H symbols in distinct pairs among the remaining 284:
+  **C(284,56) × 2^56 / C(570,58)**. This gives
+  **0.0005020563981818517**, reproducing the published approximation.
+  An independent Python pair-by-pair polynomial recurrence agrees on the
+  exact numerator and denominator. Exhaustive enumeration also validates
+  **27 small models / 17,292 H-placement arrangements**.
+- A different question, exactly one Z **anywhere**, is the disjoint union
+  over **285 possible pairs**. Its exact reference fraction is therefore
+  **0.14308607348182772**, or **14.3086%**. The smaller specified-location
+  fraction cannot stand in for the chance of merely noticing a sole marker.
+  A separately pre-specified exact location would be a different event.
+- This is a local reference distinction under a fixed square/source multiset,
+  not a global correction over historically selected keys, transformations,
+  cuts or semantic pointers. It does not settle the boundary interpretation
+  or authorize deletion, and overlapping marker diagnostics remain dependent.
+- Reproducer `research/audit-sole-z-reference.cjs`; completed artifact
+  `research/sole-z-reference-S135.json` records exact integers and source
+  fingerprints. **Two reference questions, one independent recurrence,
+  27 exhaustive toy models, zero passwords and zero AES decryptions**;
+  KDF none. Canonical ciphertexts unchanged; no candidate or key generated.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the distinction between specified and noticed location; do not
+  repeat this count or multiply it by overlapping marker fractions. Require
+  independent evidence for a boundary consumer. No confirmed solution found.

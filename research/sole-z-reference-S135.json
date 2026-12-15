@@ -1,0 +1,47 @@
+{
+  "id": "S135-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-15T01:43:56.869Z",
+  "generatorSha256": "b0f48234c9b7c9659a8ad38807e11129240cb62f1f6cd179b133753d69b0b8ce",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "retrievedDate": "2026-12-11",
+    "contentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claim": "Discovery #76 unconditional fixed-bag sole-Z specified-pair diagnostic"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ"
+  },
+  "model": "Uniform permutations of the original 570-letter source multiset. H occupies a uniformly chosen 58-position subset. Under the fixed canonical Bifid square, Z is equivalent to HH in one of 285 half-aligned pairs; other source letters cannot produce Z.",
+  "formula": "Specified pair is HH and all others avoid HH: C(284,56)*2^56 / C(570,58). Exactly one HH anywhere: 285 times that fraction, since the specified-pair events are disjoint.",
+  "results": {
+    "sourceHCount": 58,
+    "pairCount": 285,
+    "actualSolePair": 48,
+    "decodedSoleZOffset": 97,
+    "specifiedPairNumerator": "73492654958018286164901364928622902047943544021177300017117732475148928286720",
+    "denominator": "146383265354579249376789031049003941415432935109916818178196260492310656936425745",
+    "reducedNumerator": "1495279257876671069882806646746382336",
+    "reducedDenominator": "2978309335946477993769421901835233745381",
+    "specifiedPairFraction": 0.0005020563981818517,
+    "exactlyOneAnywhereNumerator": "20945406663035211556996889004657527083663910046035530504878553755417444561715200",
+    "exactlyOneAnywhereFraction": 0.14308607348182772,
+    "locationMultiplicity": 285,
+    "independentPythonRecurrenceMatches": true,
+    "toyModels": 27,
+    "toyArrangements": 17292
+  },
+  "counts": {
+    "referenceQuestions": 2,
+    "independentRecurrencePairs": 284,
+    "toyModels": 27,
+    "toyArrangements": 17292,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Reproduces only the unconditional published diagnostic; its header-conditioned value is not tested. The 285-location reference is a local alternative for a noticed location, not a global correction over keys, cuts, transforms or semantic pointers. A separately pre-specified exact location is a different event; no independence among markers is assumed. No creator-intent, deletion instruction, boundary consumer or key is established.",
+  "next": "Do not cite the specified-location fraction as the chance of merely noticing a sole Z, and do not multiply it by overlapping marker diagnostics. No repeat of this count or new cut/password search is warranted."
+}
