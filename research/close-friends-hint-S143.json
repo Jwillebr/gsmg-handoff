@@ -1,0 +1,149 @@
+{
+  "id": "S143-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T09:45:37.512Z",
+  "generatorSha256": "bae63d25e95e66ace47e1f2d1404943f6c8b2c03db7227b2d349cd850bbf2361",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "records": 61798
+  },
+  "method": "Verify creator-attributed statement/adjacent hint label, full-corpus literal quotation matches, timestamps/edit flags and explicit reply edges. Independently reproduce quote/reply sets in Python. No personal-name, location, biography, phrase or password search.",
+  "results": {
+    "statement": {
+      "id": 66573,
+      "author": "user9815232",
+      "createdUtc": "2026-07-13T00:51:37.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "8f96717e8d4627a7ddbbb06b23538983a8127a79467e9d33e6a6140c01cf2696"
+    },
+    "hintLabel": {
+      "id": 66574,
+      "author": "user9815232",
+      "createdUtc": "2026-07-13T00:51:59.000Z",
+      "editedUtc": "2026-08-24T03:19:59.000Z",
+      "replyTo": null,
+      "textSha256": "d17ad35bd73c7bcce82fa191d4e7ca85d20a52d355da030c2171c18a24d55dfd"
+    },
+    "adjacentCreationGapSeconds": 22,
+    "exactStatementQuotations": [
+      {
+        "id": 68300,
+        "author": "user7833512942",
+        "createdUtc": "2026-08-08T21:26:35.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "92593bbd5094e3005fd3d42532e2daf630c49a0cb0dbb5473705872d52a181a9"
+      },
+      {
+        "id": 68341,
+        "author": "user497668740",
+        "createdUtc": "2026-08-09T08:23:13.000Z",
+        "editedUtc": "2026-08-09T08:44:18.000Z",
+        "replyTo": null,
+        "textSha256": "8f96717e8d4627a7ddbbb06b23538983a8127a79467e9d33e6a6140c01cf2696"
+      },
+      {
+        "id": 68906,
+        "author": "user497668740",
+        "createdUtc": "2026-08-17T11:51:51.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "8f96717e8d4627a7ddbbb06b23538983a8127a79467e9d33e6a6140c01cf2696"
+      }
+    ],
+    "jointStatementAndLabelCopies": [
+      {
+        "id": 68300,
+        "author": "user7833512942",
+        "createdUtc": "2026-08-08T21:26:35.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "92593bbd5094e3005fd3d42532e2daf630c49a0cb0dbb5473705872d52a181a9"
+      }
+    ],
+    "earliestUneditedJointBeforeLabelEdit": {
+      "id": 68300,
+      "author": "user7833512942",
+      "createdUtc": "2026-08-08T21:26:35.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "92593bbd5094e3005fd3d42532e2daf630c49a0cb0dbb5473705872d52a181a9"
+    },
+    "directReplies": [
+      {
+        "id": 66866,
+        "author": "user7361397393",
+        "createdUtc": "2026-07-15T19:01:27.000Z",
+        "editedUtc": null,
+        "replyTo": 66574,
+        "textSha256": "4602e16c9935cd7efcb8a277fa72f2dc496b05c0c74c2af6abed3c82646efc09"
+      },
+      {
+        "id": 66874,
+        "author": "user1266504486",
+        "createdUtc": "2026-07-16T12:07:45.000Z",
+        "editedUtc": null,
+        "replyTo": 66574,
+        "textSha256": "571c64e20a94e0a9c9afa2e6478eff2afd552197bb073df7f295d8ceb6e2eefd"
+      },
+      {
+        "id": 70031,
+        "author": "user7804514378",
+        "createdUtc": "2026-08-26T23:00:07.000Z",
+        "editedUtc": null,
+        "replyTo": 66574,
+        "textSha256": "b614c93c56f092ed3f2070fd0c678bd916435f4cbfc089a6d4362b45343761c8"
+      }
+    ],
+    "earlyDirectReplies": [
+      {
+        "id": 66866,
+        "author": "user7361397393",
+        "createdUtc": "2026-07-15T19:01:27.000Z",
+        "editedUtc": null,
+        "replyTo": 66574,
+        "textSha256": "4602e16c9935cd7efcb8a277fa72f2dc496b05c0c74c2af6abed3c82646efc09"
+      },
+      {
+        "id": 66874,
+        "author": "user1266504486",
+        "createdUtc": "2026-07-16T12:07:45.000Z",
+        "editedUtc": null,
+        "replyTo": 66574,
+        "textSha256": "571c64e20a94e0a9c9afa2e6478eff2afd552197bb073df7f295d8ceb6e2eefd"
+      }
+    ],
+    "motivationReply": {
+      "id": 66592,
+      "author": "user9815232",
+      "createdUtc": "2026-07-13T01:08:52.000Z",
+      "editedUtc": "2026-07-13T06:19:06.000Z",
+      "replyTo": 66556,
+      "textSha256": "419376a8eecf5628295ed1cec0f46d640baaf7cacbf11eba14ab209dcced15bb"
+    },
+    "motivationQuestion": {
+      "id": 66556,
+      "author": "user7731476133",
+      "createdUtc": "2026-07-13T00:30:08.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "40a2de27b79f15a0950fbe3474704d969151d7db8d136f086e44e17d920f3458"
+    },
+    "independentPythonMatches": true
+  },
+  "conclusions": "The exported friend-context statement is explicitly accompanied by a hint label, though neither has an explicit parent. The label was edited later; unedited joint copy #68300 establishes that its current wording was circulating before that edit, while #66874 establishes earlier solver interpretation as a close-friends hint. Motivation record #66592 explicitly replies to the inspiration question, not to the friends statement. No exact puzzle operand, required private information, algorithm or key consumer is specified by this exchange.",
+  "counts": {
+    "creatorContextRecords": 3,
+    "exactStatementQuotationCopies": 3,
+    "jointCopies": 1,
+    "directReplies": 3,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Export attribution is not independent creator identity authentication. No edit history is available; a later unedited copy proves circulation by its own creation, not the exact original creation-time wording. Adjacency is context, not an explicit reply link. Lack of a specified operand does not refute the hint or prove public information is sufficient. No community phrase-sweep negatives are inherited.",
+  "next": "Retain the verified hint and dated scope without inventing a biographical/password operand. An independently named public artifact or operator is needed before further cryptographic tests."
+}

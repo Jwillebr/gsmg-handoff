@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S143 verifies the July friend-context hint and its dating: creator-attributed
+#66573 is followed 22 seconds later by #66574's explicit hint label, with no
+reply parent. Although that label was edited August 24, an unedited August 8
+copy already quotes both texts; a July 16 direct reply already calls it a
+close-friends hint. The separate secret-in-my-head remark replies to an
+inspiration question. No exact public operand, required private fact or
+cryptographic consumer is specified; do not invent a biography/password sweep.
+
 S142 tests the explicit raw-stream prime-sieve claim as bytes: deleting the
 104 prime-numbered positions through 570 leaves 661 characters under either
 origin, but neither retained stream equals DBBI91+FAED570, nor does its removed
@@ -6592,3 +6600,42 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this identity test or shift/delete extra source symbols
   to rescue it. Require an independently stated object/operator before further
   prime transformations. No confirmed solution found.
+
+## S143 — 2026-12-15: date and delimit the explicit friend-context hint
+
+- Audited the July hint referenced by Discovery #60 without inheriting its
+  phrase-search results. Used the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, whole-file SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  Checked exact body fingerprints, authors, creation/edit times and reply edges.
+- Creator-attributed **#66573** says close friends have the best chance of
+  solving it despite lacking some solver skills; **#66574** explicitly calls
+  the preceding context a hint **22 seconds later**. Neither has an explicit
+  reply parent. Their creation is **2026-07-13 00:51 UTC / July 12 local time**.
+  The statement has no edit metadata; the label was edited **August 24 UTC**.
+- A full-corpus exact-string search finds an **unedited joint quotation in
+  #68300, August 8 21:26:35 UTC**, predating that label edit. It already contains
+  both current texts. An unedited **July 16** direct reply, **#66874 -> #66574**,
+  already describes it as a close-friends hint and asks which public artifact
+  it applies to. This establishes earlier circulation/interpretation, without
+  claiming unavailable creation-time edit history. Other exact copies and
+  direct replies are enumerated by ID/hash in the artifact.
+- Separately verified the explicit parent of **#66592**, the secret-in-my-head
+  remark: **#66556** asks about inspiration/desire to create the puzzle. It does
+  not explicitly reply to the friend statement. Combining these branches into
+  a named password, private fact or decoding operator would add an unstated rule.
+- The friend-context hint itself remains valid source evidence with a still
+  unspecified operand. This audit does not refute it, prove that public data
+  suffice, or authenticate account identity beyond the frozen export. It also
+  does not justify searching personal names, locations or biographical facts.
+- Reproducer `research/audit-close-friends-hint.cjs`; completed artifact
+  `research/close-friends-hint-S143.json`. Independent Python reproduces all
+  exact quotation/reply sets and the separate motivation parent. **One bounded
+  hint/context audit, zero phrase candidates, zero passwords and zero AES
+  decryptions**; KDF none, canonical ciphertexts unchanged. No community
+  phrase-sweep negatives or alleged coverage were inherited.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the hint and dated limits without inventing a private/biographical
+  operand. Require an independently named public artifact or operator before
+  further cryptographic tests. No confirmed solution found.
