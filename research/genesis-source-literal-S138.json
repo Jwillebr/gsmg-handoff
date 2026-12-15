@@ -1,0 +1,52 @@
+{
+  "id": "S138-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-15T04:49:01.591Z",
+  "generatorSha256": "9c871dd42b52db90d50396de8eb2adf7272ebb9cad234d90734311de0b9a4765",
+  "source": {
+    "url": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/blob/master/phase2.ipynb",
+    "retrievedDateUtc": "2026-12-15",
+    "notebookContentSha256": "fa884a087430deaeef17234c82c82d9e83e9bffd806dd2853b8680a7d9a1f1de",
+    "cacheSha256": "9bfcdb6e5adceeb073ab8550f6a5608bda8b20415caccdb6989ed488b2013ec7",
+    "literalCells": [
+      6,
+      6,
+      9,
+      10,
+      11
+    ],
+    "literalCopies": 5,
+    "primaryClueUrl": "https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself",
+    "primaryClueRetrieved": "2026-11-28",
+    "primaryCluePageSha256": "06fbd4461ab20d45c54a7053c7c0cfa256ba82a5ad4c73a47fac67f3f1cdf7d9",
+    "communityUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "communityRetrievedDate": "2026-12-11",
+    "communityContentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500"
+  },
+  "model": "Read only notebook cell source strings, collect exact long 0x literals, decode hex and reverse byte order. Independent Python interprets the same integer as fixed-width little-endian bytes. No notebook code or community search script is executed.",
+  "results": {
+    "distinctLiterals": 1,
+    "literalAsciiSha256": "e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84",
+    "encodedBytes": 69,
+    "encodedSha256": "b3f5d7e81029912febf919119722423e6c9696614195b2196965c81c61d6c796",
+    "reversedBytes": 69,
+    "reversedSha256": "a6d72baa3db900b03e70df880e503e9164013b4d9a470853edc115776323a098",
+    "spelling": "Chancellor",
+    "capitalizationAtHeadlineWord": "43 68 (C h)",
+    "conditionalRectangleRows": [
+      "The Times 03/Jan/2009 C",
+      "hancellor on brink of s",
+      "econd bailout for banks"
+    ],
+    "rectangleRoundtrip": true,
+    "independentPythonMatches": true
+  },
+  "counts": {
+    "distinctSourceObjects": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "The primary page confirms the raw-data-after-4/row-1616 clue, but does not contain this literal. The inspected notebook supplies a secondary source-code transcription; the referenced historical SourceForge page was inaccessible through browsing, so exact original source-line provenance remains unresolved. Discovery #46 rectangle bytes agree. Discovery #65 CHancellor spelling is not present in this notebook literal; this does not audit that experiment data. 69 bytes permits a 3x23 reshape but does not specify orientation or a prime/matrixsum consumer. No source spelling is silently repaired.",
+  "next": "Preserve this byte-exact conditional operand and spelling. Verify the historical code-line provenance before claiming a primary-source match; do not repeat rectangle/hash/prime sweeps inherited from community reports."
+}

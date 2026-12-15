@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S138 verifies a previously unaudited Genesis-source operand in the archived
+Phase-2 notebook: reversing its unique long hex literal gives exactly 69
+bytes and the conventional Chancellor spelling (C uppercase, h lowercase).
+The proposed 3x23 rows match Discovery #46; #65's CHancellor spelling is not
+this notebook's bytes. The primary page names raw data after 4 at row 1616,
+but does not contain the hex literal; original historical code-line provenance
+still needs verification. Do not inherit community rectangle/hash sweeps.
+
 S137 independently transcribes the archived 2023 binary-hint screenshot from
 pixels: all 1,288 digits / 161 bytes equal frozen Telegram record #8446, and
 its reversed bitstream equals the cached decoded hint. Three fixed image
@@ -6354,3 +6362,49 @@ candidate requires verification without disclosing it.
 - Next: do not repeat the transcription or derive another password family from
   this already decoded hint. Seek a new independently specified consumer or
   source operand. No confirmed solution found.
+
+## S138 — 2026-12-14: verify the Genesis literal before adopting its rectangle
+
+- Audited a new source operand from Discoveries #46/#65 in the [community
+  discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content hash retained. Retrieved the [Phase-2
+  notebook](https://github.com/Naddiseo/gsmgio-5btc-puzzle/blob/master/phase2.ipynb)
+  **2026-12-15 UTC / December 14 local time**; parsed cell source as data only.
+  No notebook code or reported candidate-search script was executed.
+- All long 0x literal copies in the relevant notebook cells are identical.
+  Hex decoding gives **69 bytes**; reversing byte order produces the familiar
+  Genesis headline, SHA-256
+  `a6d72baa3db900b03e70df880e503e9164013b4d9a470853edc115776323a098`.
+  Independent Python fixed-width little-endian integer conversion agrees on
+  every byte and round-trips to the original integer.
+- Its exact proposed 23-column rows are:
+
+  ```text
+  The Times 03/Jan/2009 C
+  hancellor on brink of s
+  econd bailout for banks
+  ```
+
+  These reproduce Discovery #46's rectangle. The notebook literal has
+  **Chancellor**, bytes **43 68** at that word's start, not **CHancellor** as
+  mentioned in Discovery #65. That difference is recorded, not repaired or
+  used to create spelling/hash variants. This does not audit #65's actual
+  experiment files or establish what its other fixtures contained.
+- The pinned [primary Phase-2 page](https://gsmg.io/choiceisanillusioncreatedbetweenthosewithpowerandthosewithoutaveryspecialdessertiwroteitmyself),
+  retrieved **2026-11-28**, verifies the clue referring to raw data after 4
+  on row 1616. It does **not** contain the hex literal itself. The notebook's
+  linked historical SourceForge code page was inaccessible through browsing;
+  this is a retrieval limitation, not evidence that the code line is absent.
+  Exact original-line provenance remains unresolved, so the operand is still
+  a secondary transcription rather than a newly authenticated primary match.
+- Reproducer `research/audit-genesis-source-literal.cjs`; completed artifact
+  `research/genesis-source-literal-S138.json` pins notebook/page/generator and
+  literal/byte hashes. **One distinct operand, two independent conversions,
+  one rectangle round-trip, zero passwords and zero AES decryptions**;
+  KDF none, canonical ciphertexts unchanged. A 69-byte length permits 3x23;
+  it does not by itself specify orientation or a prime/matrixsum consumer.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: verify historical code-line provenance before claiming an original
+  source match. Do not repeat inherited rectangle/hash/prime candidate sweeps
+  or silently substitute a different headline spelling. No confirmed solution.
