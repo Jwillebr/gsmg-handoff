@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S142 tests the explicit raw-stream prime-sieve claim as bytes: deleting the
+104 prime-numbered positions through 570 leaves 661 characters under either
+origin, but neither retained stream equals DBBI91+FAED570, nor does its removed
+stream equal the binary marker. First differences are at zero-based output
+indices 3 and 1. Do not repair offsets or promote matching lengths into a
+verified transformation; this finite identity test is complete.
+
 S141 completes the Genesis fixture chain: the immutable historical seven-part
 recipe contains the exact canonical hex literal and its SHA-256 ASCII password
 fingerprint matches the already accepted S16 gate. The retrieved LF README
@@ -6346,44 +6353,6 @@ candidate requires verification without disclosing it.
   as key/deletion instructions without independent evidence for a consumer.
   No confirmed solution found.
 
-## S141 — 2026-12-15: bind the canonical literal to the accepted upstream fixture
-
-- Checked whether S140's community typo also affected the previously accepted
-  upstream control, using the same [immutable historical README revision](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md)
-  as S16, retrieved **2026-12-15 UTC/local date**. This is fixture verification,
-  not a repeat of the solved gate or an extension to unsolved ciphertexts.
-- The retrieved Markdown uses LF line endings. Explicit CRLF serialization
-  matches S16's recorded archive SHA-256 exactly:
-  **ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875**.
-  Thus the initially differing file fingerprints are fully explained by newline
-  representation; no source change or alternative recipe was assumed.
-- Verified the README's published seven-part recipe digest. Its ASCII digest's
-  fingerprint exactly matches S16's accepted second-gate password fingerprint.
-  Isolated the 69-byte hex operand from that recipe: including 0x prefix and
-  literal casing, its SHA-256 equals S139's official row-1616 literal hash
-  **e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84**.
-  It differs from the typo established in S140.
-- Independent Python extraction and hashing confirms the archive representation,
-  recipe/password binding and exact operand equality. S16's already verified
-  SHA256-EVP/AES256CBC plaintext and OpenSSL byte agreement are read from their
-  fingerprinted artifact; **no AES decryption or KDF is repeated**.
-- This completes the chain between primary clue, official historical code,
-  archived recipe and accepted upstream control. The community fixture error
-  is separate from that known-answer fixture. It does not establish that the
-  seven-part recipe, Genesis bytes or its literal casing convention transfers
-  to any unsolved lock, and no corrected community batch is generated.
-- Reproducer `research/audit-upstream-genesis-binding.cjs`; completed artifact
-  `research/upstream-genesis-binding-S141.json` records source newline hashes,
-  gate/envelope/plaintext fingerprints and prior-artifact bindings. **One
-  known-recipe control, one operand comparison, independent Python checks,
-  zero new password candidates and zero AES decryptions**. Canonical targets
-  and all private worker inputs remain unchanged.
-- No puzzle worker, sync or research batch was active at orientation. Original
-  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
-- Next: this operand's source/fixture chain is complete. Seek a separately
-  supported final-stage consumer; do not repeat source checks or transfer the
-  upstream recipe into another password family. No confirmed solution found.
-
 ## S137 — 2026-12-14: binary-hint image independently matches the frozen export
 
 - Investigated a source-verification gap rather than extending the completed
@@ -6546,3 +6515,80 @@ candidate requires verification without disclosing it.
   Do not inherit the reported negatives as exact canonical-family coverage
   or rerun the broad synthesis without an independently justified consumer.
   No confirmed solution found.
+
+## S141 — 2026-12-15: bind the canonical literal to the accepted upstream fixture
+
+- Checked whether S140's community typo also affected the previously accepted
+  upstream control, using the same [immutable historical README revision](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md)
+  as S16, retrieved **2026-12-15 UTC/local date**. This is fixture verification,
+  not a repeat of the solved gate or an extension to unsolved ciphertexts.
+- The retrieved Markdown uses LF line endings. Explicit CRLF serialization
+  matches S16's recorded archive SHA-256 exactly:
+  **ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875**.
+  Thus the initially differing file fingerprints are fully explained by newline
+  representation; no source change or alternative recipe was assumed.
+- Verified the README's published seven-part recipe digest. Its ASCII digest's
+  fingerprint exactly matches S16's accepted second-gate password fingerprint.
+  Isolated the 69-byte hex operand from that recipe: including 0x prefix and
+  literal casing, its SHA-256 equals S139's official row-1616 literal hash
+  **e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84**.
+  It differs from the typo established in S140.
+- Independent Python extraction and hashing confirms the archive representation,
+  recipe/password binding and exact operand equality. S16's already verified
+  SHA256-EVP/AES256CBC plaintext and OpenSSL byte agreement are read from their
+  fingerprinted artifact; **no AES decryption or KDF is repeated**.
+- This completes the chain between primary clue, official historical code,
+  archived recipe and accepted upstream control. The community fixture error
+  is separate from that known-answer fixture. It does not establish that the
+  seven-part recipe, Genesis bytes or its literal casing convention transfers
+  to any unsolved lock, and no corrected community batch is generated.
+- Reproducer `research/audit-upstream-genesis-binding.cjs`; completed artifact
+  `research/upstream-genesis-binding-S141.json` records source newline hashes,
+  gate/envelope/plaintext fingerprints and prior-artifact bindings. **One
+  known-recipe control, one operand comparison, independent Python checks,
+  zero new password candidates and zero AES decryptions**. Canonical targets
+  and all private worker inputs remain unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: this operand's source/fixture chain is complete. Seek a separately
+  supported final-stage consumer; do not repeat source checks or transfer the
+  upstream recipe into another password family. No confirmed solution found.
+
+## S142 — 2026-12-15: the prime-sieve stream identity fails exact byte comparison
+
+- Independently checked Discovery #45's specific raw-stream deletion identity
+  in the [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, content SHA-256
+  `4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500`.
+  Reused the unchanged primary Salphaseion page retrieved **2026-11-27**, with
+  its full snapshot and individual region fingerprints verified.
+- Formed the actual **765-character DBBI91 + binary MID104 + FAED570** prefix.
+  Deleted prime-numbered positions with numerical labels through 570, once
+  under zero-based indexing and once under one-based indexing. Both remove
+  **104** characters and leave **661**, as the proposed arithmetic requires.
+- Neither retained stream equals the exact canonical **DBBI91 + FAED570**
+  concatenation. The zero-based model first differs at **output index 3**
+  (fourth character: actual b, expected i); the one-based model first differs
+  at **output index 1** (second character: actual i, expected b). Neither
+  deleted stream equals the original binary MID104 marker either.
+- Independent Python extracts the full raw run directly from HTML, uses
+  trial-division primes instead of Node's sieve, and reproduces every selected
+  index, length, output hash and first mismatch. Full transformed streams are
+  not published or used as key material; compact hashes/checkpoints suffice.
+- This verifies the reported failure of the particular stream identity.
+  Matching lengths do not establish that a sieve removes the middle clue.
+  S36's FAED-only prime **zeroing** and S46's DBBI logical-cell **grammar** are
+  different completed models; neither was rerun. No wider prime operation is
+  excluded, and the source's unrelated AES/matrix/weave negatives are not
+  inherited as tested coverage.
+- Reproducer `research/test-prime-sieve-stream-identity.cjs`; completed artifact
+  `research/prime-sieve-stream-identity-S142.json`. **Two new indexing models,
+  two exact stream predictions, independent Python checks, zero passwords and
+  zero AES decryptions**; KDF none, canonical ciphertexts unchanged. Also moved
+  S141's ledger entry after S140 to restore chronological order without altering
+  its contents.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat this identity test or shift/delete extra source symbols
+  to rescue it. Require an independently stated object/operator before further
+  prime transformations. No confirmed solution found.
