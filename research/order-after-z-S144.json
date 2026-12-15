@@ -1,0 +1,83 @@
+{
+  "id": "S144-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T10:45:39.116746+00:00",
+  "generatorSha256": "8dbb48cf06d7cff9a22b64c358cb1126ed5ccc30eec7a2b1dc262de8e8224466",
+  "inputs": {
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "payloadSha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selectorSha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "protocolContentSha256": "89dd0253b40d1460dd9fa2488f2ac1d91238cdea376d05a78ca9850dbd8c5926",
+    "methodContentSha256": "4ec8830ff9a171165f7143e9c07eb289357e250489ee4cc6ed68fbd514b3120f",
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77"
+  },
+  "sources": {
+    "protocolUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/PROTOCOL.md",
+    "methodUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/order_audit.py",
+    "retrievedDateUtc": "2026-12-15",
+    "originalPageRetrieved": "2026-11-27"
+  },
+  "model": "One pre-existing after-Z residual object; preserve original filtered-256 row labels (index//16), keep source pairs >=49, shuffle payload only within aligned B/C/D/E classes. No unrestricted null, other cuts, half tests or decoding candidates.",
+  "parameters": {
+    "targetTrials": 10000,
+    "seed": 20261215,
+    "numpyVersion": "2.4.4",
+    "rng": "PCG64"
+  },
+  "results": {
+    "size": 211,
+    "observed": 350.7997228465978,
+    "independentNodeObserved": 350.7997228465978,
+    "statisticFixtures": 2,
+    "exceedances": 6,
+    "trials": 10000,
+    "pMonteCarlo": 0.0006999300069993001,
+    "monteCarloStandardError": 0.0002644560772543912,
+    "nullMean": 270.9393919617441,
+    "nullSd": 21.25415901390026,
+    "rowSizes": [
+      0,
+      0,
+      3,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16,
+      16
+    ],
+    "selectorSizes": [
+      43,
+      62,
+      52,
+      54
+    ]
+  },
+  "checkpoint": {
+    "trials": 10000,
+    "exceedances": 6,
+    "sum": 2709393.919617441,
+    "sumSquares": 738598933.9198776,
+    "rngState": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 240508715086841173904667208981098710947,
+        "inc": 52438131650696570866968121996265743549
+      },
+      "has_uint32": 1,
+      "uinteger": 3548674337
+    }
+  },
+  "kdf": null,
+  "passwords": 0,
+  "aesDecryptions": 0,
+  "limitations": "Reproduces one previously noticed structural diagnostic with a new fixed bounded trial set. Marker deletion, row geometry and statistic are post-exploration choices; no global significance, plaintext, algorithm or key is established. Do not multiply with marker probabilities. Community 100000-trial results and selector key-search negatives are not inherited.",
+  "next": "Retain only the limited conditional order finding; require a source-backed decoding consumer. Do not rerun this completed trial set or expand cuts/nulls to obtain a smaller p-value."
+}

@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S144 independently tests one residual-order model after the sole-Z prefix,
+with original 256-object row labels and payload shuffled only within aligned
+B/C/D/E classes. Node/Python agree on statistic 350.7997228465978; 6/10,000
+bounded shuffles reach it, plus-one reference p=0.00069993 (MC SE 0.00026446).
+This supports nonhomogeneity under that fixed conditional model, not a decoder
+or key. No other cuts/nulls or community key-search negatives are inherited;
+do not repeat or expand probability tests to obtain a smaller result.
+
 S143 verifies the July friend-context hint and its dating: creator-attributed
 #66573 is followed 22 seconds later by #66574's explicit hint label, with no
 reply parent. Although that label was edited August 24, an unedited August 8
@@ -6639,3 +6647,45 @@ candidate requires verification without disclosing it.
 - Next: retain the hint and dated limits without inventing a private/biographical
   operand. Require an independently named public artifact or operator before
   further cryptographic tests. No confirmed solution found.
+
+## S144 — 2026-12-15: one bounded independent test of residual order after Z
+
+- Tested one explicit structural hypothesis from [Discovery #77's method](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/order_audit.py)
+  and [protocol](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/PROTOCOL.md),
+  retrieved **2026-12-15 UTC/local date**. Read community code as data only;
+  independently implemented the one selected model. No reported candidate
+  search, 100,000-trial result or multi-comparison coverage was inherited.
+- Validated the original page and S5 decoded fingerprints, then reconstructed
+  S116's exact 256-character carrier object with its aligned B/C/D/E controls.
+  Removed source pairs before 49, through the sole Z; **211 positions** remain.
+  Kept each position's original filtered-256 row label (index divided by 16),
+  without resetting it after removal: one three-character row and thirteen
+  full 16-character rows. This is the published fixed cut, not a new fitted cut.
+- The null permutes payload letters only within their original aligned control
+  classes, of sizes **43/62/52/54**. It preserves the selector sequence and
+  exact selector/letter contingency, rather than merely the overall letter
+  bag. Checkpoint checks confirm that contingency is unchanged. No alternative
+  row boundaries, cuts, half-statistics or unrestricted null were tested.
+- Python's contingency Pearson statistic and an independent Node implementation
+  using the equivalent occupied-cell sum both give **350.7997228465978**.
+  Two hand-checkable statistic fixtures, 8 and 32, pass. Among **10,000**
+  conditional shuffles with fixed seed **20261215**, **six** reach/exceed the
+  observed statistic. The plus-one Monte Carlo fraction is **0.0006999300**,
+  with approximate Monte Carlo standard error **0.0002644561**. Null mean and
+  standard deviation are **270.9394 / 21.2542**; no asymptotic tail is used.
+- This independently supports residual row nonhomogeneity under this specific
+  conditional model after excluding the marker prefix. It does **not** identify
+  plaintext, a positional decoder or a key. Choice of cut, geometry and statistic
+  followed earlier exploration, so no global significance or independent product
+  with marker probabilities is claimed. The finite trial uncertainty is retained.
+- Reproducer `research/test-order-after-z.py`; completed resumable artifact
+  `research/order-after-z-S144.json` records input/protocol/generator hashes,
+  RNG state, counts, margins and results, checkpointed every 1,000 trials.
+  **One object, one null, one statistic, 10,000 bounded permutations, independent
+  statistic calculation, zero passwords and zero AES decryptions**; KDF none.
+  No new transformed plaintext or key material published; ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the limited order finding and require a source-backed decoding
+  consumer. Do not repeat this completed trial set or add cuts/nulls to obtain
+  a smaller probability. No confirmed solution found.
