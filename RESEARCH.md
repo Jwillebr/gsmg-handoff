@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S137 independently transcribes the archived 2023 binary-hint screenshot from
+pixels: all 1,288 digits / 161 bytes equal frozen Telegram record #8446, and
+its reversed bitstream equals the cached decoded hint. Three fixed image
+thresholds and two glyph classifiers agree. This closes an image-versus-export
+provenance gap; it adds no new wording or password rule. Both remain secondary
+copies, so identity/posting-time authentication is not established.
+
 S136 resolves the source's previously ambiguous header conditioning by reading
 the actual public method: it means BTCSEED plus the ten-letter reversed
 carrier endpoint, not BTCSEED alone. All 1,024 allowed assignments consume
@@ -6307,3 +6314,43 @@ candidate requires verification without disclosing it.
   complete. Do not pursue further probability refinements or use these markers
   as key/deletion instructions without independent evidence for a consumer.
   No confirmed solution found.
+
+## S137 — 2026-12-14: binary-hint image independently matches the frozen export
+
+- Investigated a source-verification gap rather than extending the completed
+  marker statistics: S23 decoded Telegram record #8446, but had not transcribed
+  the [archived hint screenshot](https://github.com/Naddiseo/gsmgio-5btc-puzzle/blob/master/hints/2023-02-23.png)
+  directly from pixels. Retrieved **2026-12-15 UTC / December 14 local time**.
+  The 551x760 PNG has **155,098 bytes**, SHA-256
+  `5dddf73995c45497facb034e3d38d2bbbe3642603b15fce22e118d34209c0197`.
+  Its independently computed Git blob SHA-1 matches the repository directory
+  metadata: `1c7da1221bbe5fce0e4e35143caa7c0ecc2f0280`.
+- Inspected the image, then segmented the fixed message rectangle by occupied
+  rows and digit columns. At each of **three fixed intensity thresholds**,
+  **33 rows** contain 40 digits each except the final eight-digit row. Classified
+  every glyph independently by width and by enclosed background hole (0 has
+  a hole; 1 does not). Both classifiers agree on **all 1,288 digits** at all
+  three thresholds, without consulting the exported text or decoded language
+  during classification. No OCR package or community script was executed.
+- The resulting **161 bytes** have SHA-256
+  `ca3d8ab58d893c9a3b955adbdb4f6bf812dd86941401f2d583729e1c1e16c5f5`.
+  All end in binary 110. They match every byte in the independently frozen
+  export's #8446 token sequence, retrieved **2026-11-28**. Reversing token order
+  and each byte's bits reproduces the cached whole-bitstream decode, SHA-256
+  `d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018`.
+- Thus the image copy corroborates the exact exported binary payload and its
+  established decode. It adds no missing text, separate field boundaries or
+  new operation. Both image and export are secondary copies; the filename,
+  visible date and sender label do not independently authenticate creator
+  identity or original posting time.
+- Reproducer `research/audit-binary-hint-image.py`; completed artifact
+  `research/binary-hint-image-S137.json` records image/blob/export/generator
+  hashes, all threshold diagnostics and comparison results. **One archived
+  image, three threshold passes, two glyph classifiers, 161 byte comparisons,
+  zero passwords and zero AES decryptions**; KDF none. Original ciphertexts
+  unchanged; image and raw intermediates stay private.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat the transcription or derive another password family from
+  this already decoded hint. Seek a new independently specified consumer or
+  source operand. No confirmed solution found.

@@ -1,0 +1,72 @@
+{
+  "id": "S137-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-15T03:45:13.218835+00:00",
+  "generatorSha256": "7b2ed2dd9d191dc194da51cbf9444337bc553863d7802c7deba1d6783c21ec3f",
+  "source": {
+    "url": "https://github.com/Naddiseo/gsmgio-5btc-puzzle/blob/master/hints/2023-02-23.png",
+    "retrievedDateUtc": "2026-12-15",
+    "bytes": 155098,
+    "sha256": "5dddf73995c45497facb034e3d38d2bbbe3642603b15fce22e118d34209c0197",
+    "gitBlobSha1": "1c7da1221bbe5fce0e4e35143caa7c0ecc2f0280",
+    "exportRetrieved": "2026-11-28",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "record": 8446
+  },
+  "model": "Pixel transcription at three fixed intensity thresholds. Segment rows and digit columns; classify each glyph independently by width and enclosed background hole. No Telegram text or decoded language guides classification.",
+  "passes": [
+    {
+      "thresholdRgbSum": 420,
+      "rows": 33,
+      "digits": 1288,
+      "glyphWidths": {
+        "7": 390,
+        "5": 341,
+        "8": 193,
+        "4": 364
+      },
+      "widthAndHoleClassifiersAgree": true,
+      "byteSha256": "ca3d8ab58d893c9a3b955adbdb4f6bf812dd86941401f2d583729e1c1e16c5f5"
+    },
+    {
+      "thresholdRgbSum": 450,
+      "rows": 33,
+      "digits": 1288,
+      "glyphWidths": {
+        "7": 390,
+        "5": 341,
+        "8": 193,
+        "4": 364
+      },
+      "widthAndHoleClassifiersAgree": true,
+      "byteSha256": "ca3d8ab58d893c9a3b955adbdb4f6bf812dd86941401f2d583729e1c1e16c5f5"
+    },
+    {
+      "thresholdRgbSum": 480,
+      "rows": 33,
+      "digits": 1288,
+      "glyphWidths": {
+        "7": 390,
+        "5": 482,
+        "8": 193,
+        "4": 223
+      },
+      "widthAndHoleClassifiersAgree": true,
+      "byteSha256": "ca3d8ab58d893c9a3b955adbdb4f6bf812dd86941401f2d583729e1c1e16c5f5"
+    }
+  ],
+  "results": {
+    "tokens": 161,
+    "digits": 1288,
+    "rawByteSha256": "ca3d8ab58d893c9a3b955adbdb4f6bf812dd86941401f2d583729e1c1e16c5f5",
+    "allBytesEndIn110": true,
+    "imageBytesEqualExportRecord": true,
+    "reversedBitstreamEqualsCachedHint": true,
+    "decodedSha256": "d13afe77dd6969a438e2020cc3df22e0e7d589ae88196caa9162c9168e25a018"
+  },
+  "kdf": null,
+  "passwords": 0,
+  "aesDecryptions": 0,
+  "limitations": "Archive image and export agree byte-for-byte, but both are secondary copies; filename/date and visible sender label do not independently authenticate creator identity or original posting time. No new decoding rule, wording, field boundaries or solution is supplied.",
+  "next": "Use the pinned image/export equality as provenance support. Do not repeat binary transcription or create another password family from this already decoded hint."
+}
