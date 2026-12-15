@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S140 traces S138's spelling discrepancy into the actual community synthesis
+script and three saved report records: its hex fixture has 0x48 where the
+official source has 0x68, producing CHancellor. Its separately labeled display
+variant does contain the correct Chancellor headline. This is an actual
+fixture error, not just prose, but does not invalidate every branch. No
+cryptographic negatives or exact canonical-hex coverage are inherited from
+that report; do not rerun its broad synthesis without a justified consumer.
+
 S139 resolves S138's historical code-line gap: the official Bitcoin Git commit
 85de7d7c0cbb1e9aa311606644b697674c84f6f9 explicitly imports SVN trunk@133.
 Its tree-bound main.cpp has the exact notebook hex literal after 4 at line
@@ -6453,3 +6461,42 @@ candidate requires verification without disclosing it.
 - Next: row-1616 provenance is resolved. Preserve exact literal casing and byte
   orientation; require an independently justified final-stage consumer before
   any Genesis rectangle/prime/hash batch. No confirmed solution found.
+
+## S140 — 2026-12-15: the community headline discrepancy reached test fixtures
+
+- Resolved whether Discovery #65's CHancellor spelling was merely prose by
+  inspecting its actual [synthesis script](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/next_stage/full_password_synthesis_probe.py)
+  and [saved report](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/next_stage/full_password_synthesis_probe_report.json),
+  retrieved **2026-12-15 UTC/local date**. Parsed constants/report data only;
+  no community code was imported or executed and its candidate batch was
+  neither regenerated nor run.
+- Compared the script's GENESIS_HEX constant to S139's official revision-bound
+  source literal. Exactly **one hex digit differs**, at zero-based hex offset
+  **90**, canonical **6** versus community **4**. This changes byte **45** of
+  the reversed source object from **0x68 (h)** to **0x48 (H)**, yielding the
+  documented CHancellor spelling after byte reversal. Independent Python AST
+  literal extraction agrees with Node's source-text parsing and byte hashes.
+- Inspected three saved report prefixes: **full16-hex/concat** visibly includes
+  the wrong nibble; **full16-source/concat** includes CHancellor; and the
+  separately labeled **full16-display/concat** includes the correct Chancellor
+  spelling. Thus the discrepancy affected recorded test inputs, while the
+  correct decoded headline was also deliberately retained in another branch.
+- The report contains **115 labeled records**, but this run does not reproduce
+  their cryptographic outcomes or establish globally deduplicated coverage.
+  The fixture error does not invalidate every branch, and the presence of the
+  correct display variant does not establish coverage of the exact canonical
+  hex/reversed-source variants. No source repair is silently applied and no
+  corrected candidate batch is launched.
+- Reproducer `research/audit-community-genesis-fixture.cjs`; completed artifact
+  `research/community-genesis-fixture-S140.json` binds script/report/primary
+  source/prior artifact fingerprints and the exact one-byte difference.
+  **One source constant comparison, three saved prefixes, two independent
+  literal parsers, zero new password candidates and zero AES decryptions**;
+  KDF none, canonical ciphertexts unchanged. Only public operand hashes and
+  compact diagnostics are committed.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the canonical fixture and the community typo as distinct data.
+  Do not inherit the reported negatives as exact canonical-family coverage
+  or rerun the broad synthesis without an independently justified consumer.
+  No confirmed solution found.

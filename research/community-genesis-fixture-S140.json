@@ -1,0 +1,58 @@
+{
+  "id": "S140-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T06:46:54.613Z",
+  "generatorSha256": "a031642fc62388a96354e99ab82c0380a28443bab2ea3f2d167d603657a5164e",
+  "sources": {
+    "scriptUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/next_stage/full_password_synthesis_probe.py",
+    "reportUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/next_stage/full_password_synthesis_probe_report.json",
+    "retrievedDateUtc": "2026-12-15",
+    "scriptContentSha256": "53a1c6b72eedfd5ee25591238f7954cfc9aeb7ecd997ae366390d977db9f422f",
+    "reportContentSha256": "824e8b1cc66f8b69c62015cd117efc9ced34c5c7b4c0055caaa3d4a22cf950db"
+  },
+  "inputs": {
+    "primarySourceCacheSha256": "84c28e1e07ce9427a391912308c1930194c61b73c55f2a0194797f1d7cfa8697",
+    "primaryProvenanceArtifactSha256": "169a30e25f160130cf7026588451f0a27d845dc0fa1d0e87ce6b0346105a6683",
+    "primaryCommit": "85de7d7c0cbb1e9aa311606644b697674c84f6f9"
+  },
+  "method": "Parse public script constant text and Python AST literals without importing or executing the script. Compare it byte-for-byte with the official historical code literal. Inspect three saved report candidate prefixes to establish which operands were actually recorded; do not regenerate the 115 candidates, hashes or decryptions.",
+  "results": {
+    "byteDiffs": [
+      {
+        "reversedSourceOffset": 45,
+        "canonical": 104,
+        "community": 72
+      }
+    ],
+    "nibbleDiffs": [
+      {
+        "hexOffset": 90,
+        "canonical": "6",
+        "community": "4"
+      }
+    ],
+    "canonicalDecodedSha256": "a6d72baa3db900b03e70df880e503e9164013b4d9a470853edc115776323a098",
+    "communityDecodedSha256": "2fd94acba210e772081c4a4a81b8805109bf256651df159326039a24d6002bf0",
+    "communityHexAsciiSha256": "d70a38f90312d912ab578e910d188f50632624c63083e78f0d199e91c07581e7",
+    "wrongHexVisibleInSavedRecord": true,
+    "wrongDecodedSpellingVisibleInSavedRecord": true,
+    "correctDecodedSpellingAlsoVisibleInDisplayRecord": true,
+    "independentPythonLiteralParsingMatches": true,
+    "communityReportedLabels": 115,
+    "inspectedSavedRecordLabels": [
+      "full16-hex/concat",
+      "full16-source/concat",
+      "full16-display/concat"
+    ]
+  },
+  "counts": {
+    "sourceConstantsCompared": 1,
+    "savedRecordPrefixesInspected": 3,
+    "newCandidateStrings": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Confirms a one-byte source-transcription error in the community hex/source fixtures, rather than merely a prose typo. The correct decoded headline was also explicitly included as a separate display variant, so the finding does not invalidate every reported branch. Saved false lock/door flags are reports, not independently reproduced cryptographic negatives; whole-family coverage is not inherited. No corrected candidate batch or password hash is generated.",
+  "next": "Preserve the canonical source fixture separately from the community typo and its correct display variant. Do not claim the reported negatives cover the exact canonical hex/source family or rerun the broad synthesis without an independently justified consumer."
+}
