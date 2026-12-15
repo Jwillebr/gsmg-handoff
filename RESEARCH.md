@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S146 independently reads the original poster QR: its complete 73-byte payload
+is the public explorer URL for the known prize address, not new key material.
+The full poster, specified crop and bordered crop all agree under ZXing-C++;
+the tight crop works with this decoder, so a missing-border failure is not
+universal. No URL was followed, and no QR padding/steganography claim is made.
+This visible-payload provenance check is complete; do not repeat it.
+
 S145 independently checks the community's mislabeled scalar-2 oracle vector:
 its claimed address actually belongs to scalar 3. Python field arithmetic from
 SEC 2 generator parameters and the unchanged local Node helper agree on both
@@ -6733,3 +6740,42 @@ candidate requires verification without disclosing it.
 - Next: retain this public known-answer distinction as an oracle control;
   do not repeat it or reinterpret the fixture values as a puzzle rule/key.
   No confirmed solution found.
+
+## S146 — 2026-12-15: the original poster QR is a public address link
+
+- Independently checked Discovery #43's previously unaudited QR claim in the
+  [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, against the original [creator-hosted poster](https://gsmg.io/puzzle)
+  snapshot retrieved **2026-11-27**, SHA-256
+  `38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830`.
+- Used **ZXing-C++ 3.2.2**, independently of the community's OpenCV experiment,
+  following the [official Python-binding documentation](https://github.com/zxing-cpp/zxing-cpp/blob/master/wrappers/python/README.md),
+  inspected **2026-12-15**. Installed its pinned binary only in the private
+  project tools directory, leaving the global Python environment unchanged;
+  the artifact records the decoder binary fingerprint.
+- The full poster, the specified bottom-left crop [0,1289,231,1527), and that
+  crop with a 30-pixel white border each yield exactly **one valid QR** with
+  identical complete **73-byte raw payload**, SHA-256
+  `ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd`.
+  It is the public blockchain.com address-explorer link for
+  **1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe**, not a private key or new puzzle route.
+  Independently checked that address's Base58Check/version and verified the URL
+  has no query or fragment. **The decoded URL was not requested or followed.**
+- A white-image negative control yields no QR. The tight crop also decodes with
+  this library, so the community's earlier tight-crop failure is decoder/version
+  dependent; it is not evidence that this image lacks a readable code or that
+  a border is universally required. Three image views are robustness checks
+  with one library, not three independent decoder implementations.
+- This confirms the visible QR payload and image-to-target association. It does
+  not establish current prize status, creator identity or absence of other
+  steganography. QR padding, error-correction/mask choices and non-QR formats
+  were not analyzed and are not excluded.
+- Reproducer `research/audit-poster-qr.py`; completed artifact
+  `research/poster-qr-S146.json`. **Three positive views, one blank control,
+  complete payload/address checks, zero passwords and zero AES decryptions**;
+  KDF none, canonical ciphertexts unchanged. No new secret or key generated.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: visible-payload verification is complete. Do not repeat QR decoding or
+  treat this address URL as a new secret. Other mechanisms need independent
+  evidence. No confirmed solution found.

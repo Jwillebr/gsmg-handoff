@@ -1,0 +1,79 @@
+{
+  "id": "S146-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T12:49:13.296842+00:00",
+  "generatorSha256": "e63816ec078915c8546f5404e4b3de2c63939d58870f75b170cad1fe3da6f81a",
+  "sources": {
+    "imageUrl": "https://gsmg.io/puzzle",
+    "imageRetrieved": "2026-11-27",
+    "imageSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "claimUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "claimRetrieved": "2026-12-11",
+    "claimContentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "decoderDocs": "https://github.com/zxing-cpp/zxing-cpp/blob/master/wrappers/python/README.md",
+    "docsInspected": "2026-12-15"
+  },
+  "decoder": {
+    "package": "zxing-cpp",
+    "version": "3.2.2",
+    "binarySha256": "137fea79016e04d67992681dff9166bd36dd14ecacedbc46fe234c7f065755d0",
+    "installation": "private project tools directory; global environment unchanged"
+  },
+  "method": "Read original full poster and the pre-specified community crop with/without a white border, using an independent QR library from the community OpenCV experiment. Compare complete raw payload bytes and validate the address Base58Check. No URL navigation or QR re-encoding.",
+  "results": {
+    "variants": [
+      {
+        "input": "original-full-poster",
+        "size": [
+          1048,
+          1556
+        ],
+        "valid": true,
+        "qrCount": 1,
+        "payloadBytes": 73,
+        "payloadSha256": "ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd",
+        "position": "1x1289 232x1289 232x1520 1x1520"
+      },
+      {
+        "input": "specified-tight-crop",
+        "size": [
+          231,
+          238
+        ],
+        "valid": true,
+        "qrCount": 1,
+        "payloadBytes": 73,
+        "payloadSha256": "ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd",
+        "position": "1x0 232x0 232x231 1x231"
+      },
+      {
+        "input": "same-crop-30px-white-border",
+        "size": [
+          291,
+          298
+        ],
+        "valid": true,
+        "qrCount": 1,
+        "payloadBytes": 73,
+        "payloadSha256": "ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd",
+        "position": "31x30 262x30 262x261 31x261"
+      }
+    ],
+    "payload": "https://www.blockchain.com/btc/address/1GSMG1JC9wtdSwfwApgj2xcmJPAwx7prBe",
+    "payloadType": "public prize-address explorer link",
+    "addressChecksumValid": true,
+    "blankNegativeControlQrCount": 0,
+    "tightCropDecodesWithThisLibrary": true
+  },
+  "counts": {
+    "qrReads": 4,
+    "positiveViews": 3,
+    "negativeControlImages": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0,
+    "urlRequests": 0
+  },
+  "kdf": null,
+  "limitations": "Confirms the visible QR payload, not creator identity, present prize status or absence of other image steganography. Does not inspect unused QR padding, error-correction/mask choices or non-QR barcodes. Tight-crop failure is decoder/version-dependent; no universal border requirement is inferred. One library reads three views; these are robustness checks, not three independent decoders.",
+  "next": "Do not treat this QR as a new secret or repeat its decoding. Keep the image source bound to the public target; other image mechanisms require independent evidence."
+}
