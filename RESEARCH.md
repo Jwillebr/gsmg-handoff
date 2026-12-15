@@ -63,13 +63,20 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S139 resolves S138's historical code-line gap: the official Bitcoin Git commit
+85de7d7c0cbb1e9aa311606644b697674c84f6f9 explicitly imports SVN trunk@133.
+Its tree-bound main.cpp has the exact notebook hex literal after 4 at line
+1616; its timestamp at 1630 matches the previously decoded 69 bytes. Node
+and Python verify the Git blob hash and exact line. The source operand is now
+verified, but no final-stage rectangle/prime/hash consumer is established.
+
 S138 verifies a previously unaudited Genesis-source operand in the archived
 Phase-2 notebook: reversing its unique long hex literal gives exactly 69
 bytes and the conventional Chancellor spelling (C uppercase, h lowercase).
 The proposed 3x23 rows match Discovery #46; #65's CHancellor spelling is not
 this notebook's bytes. The primary page names raw data after 4 at row 1616,
-but does not contain the hex literal; original historical code-line provenance
-still needs verification. Do not inherit community rectangle/hash sweeps.
+but does not contain the hex literal; S139 now verifies its historical code-line
+provenance. Do not inherit community rectangle/hash sweeps.
 
 S137 independently transcribes the archived 2023 binary-hint screenshot from
 pixels: all 1,288 digits / 161 bytes equal frozen Telegram record #8446, and
@@ -6408,3 +6415,41 @@ candidate requires verification without disclosing it.
 - Next: verify historical code-line provenance before claiming an original
   source match. Do not repeat inherited rectangle/hash/prime candidate sweeps
   or silently substitute a different headline spelling. No confirmed solution.
+
+## S139 — 2026-12-15: original row-1616 provenance recovered from Bitcoin history
+
+- Resolved S138's explicit source gap through the official Bitcoin repository,
+  retrieved **2026-12-15 UTC/local date**. Direct historical SourceForge raw
+  retrieval returned HTTP 403. Instead, bounded repository-history reads
+  located [commit 85de7d7c](https://github.com/bitcoin/bitcoin/commit/85de7d7c0cbb1e9aa311606644b697674c84f6f9),
+  whose metadata explicitly records **SVN trunk@133**. An earlier v0.1.5
+  source also had the literal, but at a different line; it was not substituted
+  for the revision named in the archived notebook's SourceForge link.
+- Followed that commit's complete root tree to main.cpp, then recomputed
+  the Git blob SHA-1 from the exact **108,052 file bytes**. It matches tree
+  entry **6fe0c0e9ed874c4b87610b9608e0071c96fe24f7**. Independent Python
+  verifies the blob hash and independently finds the unique matching comment.
+  Source was inspected as data, never compiled or executed.
+- The [revision-bound source line 1616](https://github.com/bitcoin/bitcoin/blob/85de7d7c0cbb1e9aa311606644b697674c84f6f9/main.cpp#L1616)
+  contains the exact literal after 4, with ASCII SHA-256
+  **e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84**,
+  matching S138's notebook literal exactly. Line **1630** contains the timestamp
+  string whose bytes match S138's decoded 69-byte hash
+  **a6d72baa3db900b03e70df880e503e9164013b4d9a470853edc115776323a098**.
+  Its spelling is **Chancellor**, confirming the lowercase h in this source.
+- This closes the historical line/provenance question and connects the primary
+  puzzle's row-1616 clue to the exact upstream operand. It does not specify a
+  new final-stage consumer, orientation or prime operation on a 3x23 reshape.
+  No clue was inferred from the commit date, message or unrelated nearby code.
+  Repository metadata remains a historical record, not signed creator intent.
+- Reproducer `research/audit-genesis-revision-provenance.cjs`; completed artifact
+  `research/genesis-revision-provenance-S139.json` records commit/tree/blob/file,
+  prior-artifact and literal fingerprints. **One exact primary revision, one
+  literal comparison, independent Node/Python blob and line checks, zero
+  passwords and zero AES decryptions**; KDF none. Prior conversion/AES batches
+  were not repeated; canonical ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: row-1616 provenance is resolved. Preserve exact literal casing and byte
+  orientation; require an independently justified final-stage consumer before
+  any Genesis rectangle/prime/hash batch. No confirmed solution found.

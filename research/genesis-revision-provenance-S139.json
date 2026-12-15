@@ -1,0 +1,47 @@
+{
+  "id": "S139-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T05:44:52.976Z",
+  "generatorSha256": "329de43c1e2f0283487a94a345fc78960cb5ab46bc44a29e5b42b923af481677",
+  "source": {
+    "repository": "bitcoin/bitcoin",
+    "commit": "85de7d7c0cbb1e9aa311606644b697674c84f6f9",
+    "commitUrl": "https://github.com/bitcoin/bitcoin/commit/85de7d7c0cbb1e9aa311606644b697674c84f6f9",
+    "sourceUrl": "https://github.com/bitcoin/bitcoin/blob/85de7d7c0cbb1e9aa311606644b697674c84f6f9/main.cpp#L1616",
+    "retrievedDateUtc": "2026-12-15",
+    "gitSvnRevision": 133,
+    "commitDate": "2010-08-15T22:21:03Z",
+    "gitTreeSha": "fe0e9a0ac940d01d6c693e0e66709cca28e4c7a8",
+    "gitBlobSha1": "6fe0c0e9ed874c4b87610b9608e0071c96fe24f7",
+    "fileBytes": 108052,
+    "fileSha256": "17edc08b38af48087e501166bad6ce6561d64b56eedbc2218355c95f86da1e7a"
+  },
+  "inputs": {
+    "sourceCacheSha256": "84c28e1e07ce9427a391912308c1930194c61b73c55f2a0194797f1d7cfa8697",
+    "priorArtifactSha256": "ce7d5e55e8fe513315a5d980a4a538f795648d57d6ddd87e75950e891afd5cd3",
+    "primaryCluePageSha256": "06fbd4461ab20d45c54a7053c7c0cfa256ba82a5ad4c73a47fac67f3f1cdf7d9"
+  },
+  "results": {
+    "literalLineOneBased": 1616,
+    "timestampLineOneBased": 1630,
+    "exactNotebookLiteralMatches": true,
+    "literalAsciiSha256": "e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84",
+    "timestampMatchesPreviouslyDecodedBytes": true,
+    "timestampSha256": "a6d72baa3db900b03e70df880e503e9164013b4d9a470853edc115776323a098",
+    "spelling": "Chancellor",
+    "treeBlobBindingVerified": true,
+    "independentPythonBlobAndLineMatch": true
+  },
+  "method": "Read official repository commit metadata linking SVN trunk@133 to its Git commit; follow its complete root tree to main.cpp; recompute Git blob SHA-1 from exact file bytes. Compare the literal after 4 at one-based line 1616 with S138 hash, and source timestamp at line 1630 with the cached decoded-byte hash. Do not rerun conversions or AES.",
+  "retrievalNotes": "Direct historical SourceForge raw request returned HTTP 403. Official Git history supplies the explicit SVN revision mapping and exact line, rather than substituting an arbitrary modern version. Earlier v0.1.5 also contained the literal at a different line and was not used to satisfy the row clue.",
+  "counts": {
+    "primaryRevisionModels": 1,
+    "exactLiteralComparisons": 1,
+    "independentBlobChecks": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Closes historical source-line provenance of this upstream operand, not the unsolved final-stage consumer or interpretation of 3x23 geometry. Repository/API metadata is not a signed creator attestation; no new clue is inferred from commit date/message or surrounding unrelated code. Community search negatives remain unverified.",
+  "next": "The row-1616 literal provenance is resolved. Preserve exact literal casing and byte orientation; require a justified final-stage consumer before any Genesis rectangle/prime/hash batch."
+}
