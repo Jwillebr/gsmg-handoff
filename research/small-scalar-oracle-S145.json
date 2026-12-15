@@ -1,0 +1,66 @@
+{
+  "id": "S145-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T11:47:56.450Z",
+  "generatorSha256": "80d38fd32725b90f1d2e5f7bd00863791c2ff92adccd4982ce49b483f073f3bf",
+  "helperSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b",
+  "sources": {
+    "domainParameters": "https://www.secg.org/sec2-v2.pdf",
+    "referenceTitle": "Standards for Efficient Cryptography 2 (SEC 2), version 2.0, section 2.4.1",
+    "inspectedDate": "2026-12-15",
+    "communityUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "communityRetrievedDate": "2026-12-11",
+    "communityContentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claim": "Discovery #78 mislabeled scalar-2 known vector actually belongs to scalar 3"
+  },
+  "method": "Python stdlib affine point doubling/addition, SHA256/RIPEMD160/Base58Check from SEC2 generator; compare exact public points and both address serializations with Node ECDH and unchanged local oracle. Exercise raw/hex/WIF recognizers against correct and adjacent-scalar targets.",
+  "results": {
+    "publicSoftwareFixtures": [
+      {
+        "scalar": 2,
+        "compressed": false,
+        "pubkey": "04c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee51ae168fea63dc339a3c58419466ceaeef7f632653266d0e1236431a950cfe52a",
+        "address": "1LagHJk2FyCV2VzrNHVqg3gYG4TSYwDV4m",
+        "pythonAndNodeMatch": true
+      },
+      {
+        "scalar": 2,
+        "compressed": true,
+        "pubkey": "02c6047f9441ed7d6d3045406e95c07cd85c778e4b8cef3ca7abac09b95c709ee5",
+        "address": "1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP",
+        "pythonAndNodeMatch": true
+      },
+      {
+        "scalar": 3,
+        "compressed": false,
+        "pubkey": "04f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9388f7b0f632de8140fe337e62a37f3566500a99934c2231b6cb9fd7584b8e672",
+        "address": "1NZUP3JAc9JkmbvmoTv7nVgZGtyJjirKV1",
+        "pythonAndNodeMatch": true
+      },
+      {
+        "scalar": 3,
+        "compressed": true,
+        "pubkey": "02f9308a019258c31049344f85f89d5229b531c845836f99b08601f113bce036f9",
+        "address": "1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb",
+        "pythonAndNodeMatch": true
+      }
+    ],
+    "positiveRecognizerChecks": 12,
+    "adjacentScalarRejections": 12,
+    "communityMislabeledVectorConfirmed": true,
+    "localOracleCorrectForBothScalars": true
+  },
+  "counts": {
+    "publicControlScalars": 2,
+    "pubkeySerializations": 4,
+    "addressChecks": 4,
+    "wifDecodes": 4,
+    "positiveRecognizerChecks": 12,
+    "negativeRecognizerChecks": 12,
+    "newPuzzleKeyCandidates": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Public software fixtures only; no puzzle plaintext or derived secret is tested or published. Confirms this control case and prevents importing a bad community expectation. Does not authenticate the community oracle/search coverage or independently revalidate every past result. Production helper is unchanged, so no completed candidate batch is rerun.",
+  "next": "Keep the verified two-versus-three scalar distinction as an oracle control. Do not repeat this fixture audit or reinterpret it as a puzzle key/rule."
+}

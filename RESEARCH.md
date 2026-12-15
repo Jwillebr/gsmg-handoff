@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S145 independently checks the community's mislabeled scalar-2 oracle vector:
+its claimed address actually belongs to scalar 3. Python field arithmetic from
+SEC 2 generator parameters and the unchanged local Node helper agree on both
+public points/serializations; 12 recognizer matches and 12 adjacent-scalar
+rejections pass. No local oracle bug or candidate rerun is indicated. These
+are public software controls, not puzzle-derived keys or a new decoding rule.
+
 S144 independently tests one residual-order model after the sole-Z prefix,
 with original 256-object row labels and payload shuffled only within aligned
 B/C/D/E classes. Node/Python agree on statistic 350.7997228465978; 6/10,000
@@ -6689,3 +6696,40 @@ candidate requires verification without disclosing it.
 - Next: retain the limited order finding and require a source-backed decoding
   consumer. Do not repeat this completed trial set or add cuts/nulls to obtain
   a smaller probability. No confirmed solution found.
+
+## S145 — 2026-12-15: adversarial scalar-2 versus scalar-3 oracle control
+
+- Investigated the concrete bad-known-vector risk described in Discovery #78
+  of the [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, rather than importing its corrected oracle or past
+  search results. Our helper's existing four Bitcoin Core fixtures did not
+  include this particular scalar-2/scalar-3 distinction.
+- Independently derived the public points for the **public software control
+  scalars 2 and 3** using Python standard-library field arithmetic: double the
+  generator, then add it once. Domain parameters were checked against
+  [Standards for Efficient Cryptography 2 (SEC 2), version 2.0, section 2.4.1](https://www.secg.org/sec2-v2.pdf),
+  inspected **2026-12-15**. This path uses no EC library shared with Node.
+- Compared exact compressed/uncompressed public bytes, SHA256/RIPEMD160 and
+  Base58Check addresses with Node ECDH and the unchanged local key helper.
+  **All four serialization/address cases agree**. The compressed address for
+  scalar 2 is **1cMh228HTCiwS8ZsaakH8A8wze1JR5ZsP**; the community's mistaken
+  scalar-2 expectation, **1CUNEBjYrCn2y1SdiUMohaKUi4wpP326Lb**, is scalar 3.
+- Verified four independently generated WIF controls, then exercised raw,
+  hexadecimal and WIF recognizers for each case: **12 expected matches** and
+  **12 rejections against the adjacent scalar's address** all pass. This tests
+  exact target discrimination as well as positive parsing, without evaluating
+  any puzzle-derived key candidate.
+- Reproducer `research/audit-small-scalar-oracle.cjs`; completed artifact
+  `research/small-scalar-oracle-S145.json` pins generator/helper/source hashes
+  and the public control points. **Two public control scalars, four public-key
+  serializations, four addresses/WIF decodes, 24 recognizer assertions, zero
+  new puzzle candidates and zero AES decryptions**; KDF none.
+- The local helper is unchanged and correct for these cases. This control
+  neither authenticates the community's broader negative coverage nor
+  independently revalidates every historical candidate. Completed puzzle
+  batches and the existing unchanged fixture suite were not rerun.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain this public known-answer distinction as an oracle control;
+  do not repeat it or reinterpret the fixture values as a puzzle rule/key.
+  No confirmed solution found.
