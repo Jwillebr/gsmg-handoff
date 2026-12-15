@@ -1,0 +1,41 @@
+{
+  "id": "S141-2026-12-15",
+  "complete": true,
+  "auditedAt": "2026-12-15T07:46:07.230Z",
+  "generatorSha256": "064aab0465c4fcf366e04c764fc6de49efd2bb4d680a01fbbde3bc87cd6fc7f9",
+  "source": {
+    "url": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md",
+    "retrievedDateUtc": "2026-12-15",
+    "contentSha256LF": "442270a145641d6f75337bf0e12338889d22f029dc613d13f0a4d651875dae6a",
+    "contentSha256CRLF": "ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875",
+    "lfBytes": 28936,
+    "crlfBytes": 29332,
+    "lineEndingsExplainPriorArchiveHash": true
+  },
+  "inputs": {
+    "gateArtifactSha256": "b83f0c956d75ed83464bf7cd4bd284eeabf37ad89addf3d8d9bec9e5454f199b",
+    "provenanceArtifactSha256": "169a30e25f160130cf7026588451f0a27d845dc0fa1d0e87ce6b0346105a6683",
+    "communityArtifactSha256": "797f010b86f32837fd473a48297c382a72915122460766395431ed1e5942cccc",
+    "upstreamEnvelopeSha256": "9163a38d8c49038d01005bc468d9c677183b49b14d7a88fdf3bade75d1443f30",
+    "cachedPlaintextSha256": "c4ad94559a44a927c1032cc0e024515f9510a0806a2d14458dbf4a360af9865f"
+  },
+  "results": {
+    "publishedRecipeDigestMatches": true,
+    "recipeHashAsciiFingerprintMatchesS16AcceptedPassword": true,
+    "genesisLiteralMatchesOfficialRevisionIncludingHexCase": true,
+    "genesisLiteralAsciiSha256": "e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84",
+    "communityTypoIsDifferentOperand": true,
+    "independentPythonMatches": true,
+    "cachedS16OpenSslPlaintextAgreement": true
+  },
+  "method": "Retrieve the same immutable README revision used in S16. Resolve LF/CRLF representation against its archived file hash, verify its published recipe SHA-256, bind the ASCII digest to S16 accepted-password fingerprint, and isolate its exact 69-byte hex operand for comparison with S139. Read cached S16/OpenSSL evidence; do not repeat AES or reconstruct community synthesis candidates.",
+  "counts": {
+    "knownRecipeFixtures": 1,
+    "genesisOperandComparisons": 1,
+    "newCandidatePasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": "No new KDF/decryption. Cached S16 control used SHA256(recipe) ASCII as password to EVP_BytesToKey-SHA256/AES256CBC and matched OpenSSL.",
+  "limitations": "This validates the canonical source operand in the already solved upstream gate and distinguishes S140 typo from that known-answer fixture. It does not imply that the seven-part recipe, Genesis bytes, or its casing convention transfers to unsolved ciphertexts. Cached decryption evidence is reused, not newly reproduced; no corrected community password batch is run.",
+  "next": "Treat canonical Genesis casing as verified upstream data, with the fixture chain complete. Seek a separately supported final-stage consumer rather than repeating source verification or transferring the known recipe as a new password family."
+}

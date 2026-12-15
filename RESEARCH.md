@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S141 completes the Genesis fixture chain: the immutable historical seven-part
+recipe contains the exact canonical hex literal and its SHA-256 ASCII password
+fingerprint matches the already accepted S16 gate. The retrieved LF README
+matches S16's archive hash after explicit CRLF conversion. Cached OpenSSL
+agreement is reused, not rerun. The community typo is separate from this valid
+control; no transfer of the upstream recipe to final-stage locks is justified.
+Source/fixture verification for this operand is complete.
+
 S140 traces S138's spelling discrepancy into the actual community synthesis
 script and three saved report records: its hex fixture has 0x48 where the
 official source has 0x68, producing CHancellor. Its separately labeled display
@@ -6337,6 +6345,44 @@ candidate requires verification without disclosing it.
   complete. Do not pursue further probability refinements or use these markers
   as key/deletion instructions without independent evidence for a consumer.
   No confirmed solution found.
+
+## S141 — 2026-12-15: bind the canonical literal to the accepted upstream fixture
+
+- Checked whether S140's community typo also affected the previously accepted
+  upstream control, using the same [immutable historical README revision](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/blob/fb92dd15487c6e2d275adb8c923698b7166c328e/README.md)
+  as S16, retrieved **2026-12-15 UTC/local date**. This is fixture verification,
+  not a repeat of the solved gate or an extension to unsolved ciphertexts.
+- The retrieved Markdown uses LF line endings. Explicit CRLF serialization
+  matches S16's recorded archive SHA-256 exactly:
+  **ce43cd6d13c3dbb828d7c5a677ada23a925b851e33184ca9c5580863a124f875**.
+  Thus the initially differing file fingerprints are fully explained by newline
+  representation; no source change or alternative recipe was assumed.
+- Verified the README's published seven-part recipe digest. Its ASCII digest's
+  fingerprint exactly matches S16's accepted second-gate password fingerprint.
+  Isolated the 69-byte hex operand from that recipe: including 0x prefix and
+  literal casing, its SHA-256 equals S139's official row-1616 literal hash
+  **e60b6180ed8be9a4751a548079ccb703d2ccfa59ae079420c89505e7b2681a84**.
+  It differs from the typo established in S140.
+- Independent Python extraction and hashing confirms the archive representation,
+  recipe/password binding and exact operand equality. S16's already verified
+  SHA256-EVP/AES256CBC plaintext and OpenSSL byte agreement are read from their
+  fingerprinted artifact; **no AES decryption or KDF is repeated**.
+- This completes the chain between primary clue, official historical code,
+  archived recipe and accepted upstream control. The community fixture error
+  is separate from that known-answer fixture. It does not establish that the
+  seven-part recipe, Genesis bytes or its literal casing convention transfers
+  to any unsolved lock, and no corrected community batch is generated.
+- Reproducer `research/audit-upstream-genesis-binding.cjs`; completed artifact
+  `research/upstream-genesis-binding-S141.json` records source newline hashes,
+  gate/envelope/plaintext fingerprints and prior-artifact bindings. **One
+  known-recipe control, one operand comparison, independent Python checks,
+  zero new password candidates and zero AES decryptions**. Canonical targets
+  and all private worker inputs remain unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: this operand's source/fixture chain is complete. Seek a separately
+  supported final-stage consumer; do not repeat source checks or transfer the
+  upstream recipe into another password family. No confirmed solution found.
 
 ## S137 — 2026-12-14: binary-hint image independently matches the frozen export
 
