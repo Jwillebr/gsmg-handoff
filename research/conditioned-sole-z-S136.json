@@ -1,0 +1,130 @@
+{
+  "id": "S136-2026-12-14",
+  "complete": true,
+  "auditedAt": "2026-12-15T02:48:39.333Z",
+  "generatorSha256": "4d2648887f98a43716557a919aeafee05649507b4538fad26551ec9dc4a75bfc",
+  "source": {
+    "url": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/071-endpoint-instructions-2026-10-14/bridge_probe.py",
+    "retrievedDateUtc": "2026-12-15",
+    "contentSha256": "051fd8fd509adf92d2224b7f1c757dbe8731e6dffead3554378773052ee97e22",
+    "cacheSha256": "416c4b84ad0c8672ec3220c6174e7b831c2bb56181028f0e56910b7dff2d8642",
+    "scope": "bridge_probe.py lines 118-140 inspected as data only, never executed"
+  },
+  "inputs": {
+    "originalPageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "unconditionalArtifactSha256": "6d8a070a780d0a298444c17503c54e3c1ac500efac9113d2f0b9647cd2efd4b1",
+    "square": "DBIFHCEGAKLMNOPQRSTUVWXYZ"
+  },
+  "conditioning": "Joint BTCSEED header and reversed first ten carrier letters SHAKMODEST, fixing coordinate requirements at 20 original source slots (first ten aligned pairs). Not conditioning on BTCSEED alone.",
+  "sourceConditions": [
+    {
+      "index": 0,
+      "allowed": "F"
+    },
+    {
+      "index": 1,
+      "allowed": "A"
+    },
+    {
+      "index": 2,
+      "allowed": "E"
+    },
+    {
+      "index": 3,
+      "allowed": "D"
+    },
+    {
+      "index": 4,
+      "allowed": "GI"
+    },
+    {
+      "index": 5,
+      "allowed": "GI"
+    },
+    {
+      "index": 6,
+      "allowed": "BE"
+    },
+    {
+      "index": 7,
+      "allowed": "BE"
+    },
+    {
+      "index": 8,
+      "allowed": "CD"
+    },
+    {
+      "index": 9,
+      "allowed": "AF"
+    },
+    {
+      "index": 285,
+      "allowed": "A"
+    },
+    {
+      "index": 286,
+      "allowed": "I"
+    },
+    {
+      "index": 287,
+      "allowed": "E"
+    },
+    {
+      "index": 288,
+      "allowed": "D"
+    },
+    {
+      "index": 289,
+      "allowed": "AF"
+    },
+    {
+      "index": 290,
+      "allowed": "BE"
+    },
+    {
+      "index": 291,
+      "allowed": "H"
+    },
+    {
+      "index": 292,
+      "allowed": "AF"
+    },
+    {
+      "index": 293,
+      "allowed": "H"
+    },
+    {
+      "index": 294,
+      "allowed": "GI"
+    }
+  ],
+  "results": {
+    "allowedHeaderAssignments": 1024,
+    "consumedHForEveryAssignment": 2,
+    "hhPairsForEveryHeaderAssignment": 0,
+    "residualH": 56,
+    "residualPairs": 275,
+    "specifiedPairOriginalIndex": 48,
+    "numerator": "125515012483497853675017385726091820229500475351153298726726451911228129280",
+    "denominator": "223520386521071024069990103850847416834625398211638853423087689304453382792000",
+    "reducedNumerator": "60696360717712396607321630256491986419712",
+    "reducedDenominator": "108089651903824158206468577752517817947613675",
+    "specifiedPairFraction": 0.0005615372022080218,
+    "exactlyOneAnywhereResidualFraction": 0.154422730607206,
+    "locationMultiplicity": 275,
+    "independentPythonRecurrenceMatches": true
+  },
+  "reasoning": "Although allowed header assignments have unequal full-letter multiset weights, every assignment removes exactly two H and forbids HH in its ten pairs. Conditional on any assignment, the residual H positions are uniform among 56 of 550 slots; mixing such assignments leaves the same residual-H model. Thus C(274,54)*2^54/C(550,56) applies, and 275 disjoint locations give the anywhere event.",
+  "counts": {
+    "conditioningModels": 1,
+    "headerAssignmentsChecked": 1024,
+    "referenceQuestions": 2,
+    "independentRecurrencePairs": 274,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Reproduces the explicit community conditioning, not a creator instruction or a global probability. BTCSEED-only conditioning is a different question and is not evaluated. No probabilities are multiplied as independent evidence; location, words, key and endpoints were already noticed. No candidate, plaintext hash or key consumer is generated.",
+  "next": "The unconditional and explicitly marker-conditioned sole-Z diagnostics are complete. Do not repeat probability refinements or treat the marker as a deletion/key instruction without independent evidence."
+}

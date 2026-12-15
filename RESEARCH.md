@@ -63,11 +63,19 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S136 resolves the source's previously ambiguous header conditioning by reading
+the actual public method: it means BTCSEED plus the ten-letter reversed
+carrier endpoint, not BTCSEED alone. All 1,024 allowed assignments consume
+two H symbols and forbid H/H in the first ten pairs. Conditional specified-
+location and anywhere fractions reproduce as 0.0561537% and 15.4423% over
+the remaining 275 pairs. This diagnostic is complete; do not refine these
+probabilities further or use the endpoint/marker as a key instruction.
+
 S135 reproduces the unconditional specified-pair sole-Z fraction, but separates
 it from noticing a sole Z anywhere. Under the fixed source-multiset/square
 model, these are 0.0502056% and 14.3086%, respectively, with 285 possible
 locations. This is a local reference distinction, not a global correction or
-an instruction. Its header-conditioned variant remains untested; do not
+an instruction. Its explicit marker-conditioned variant is now S136; do not
 multiply it with overlapping marker diagnostics or repeat this count.
 
 S134 reproduces the published fixed-bag BTCSEED/KMODEST joint diagnostic
@@ -6258,3 +6266,44 @@ candidate requires verification without disclosing it.
 - Next: retain the distinction between specified and noticed location; do not
   repeat this count or multiply it by overlapping marker fractions. Require
   independent evidence for a boundary consumer. No confirmed solution found.
+
+## S136 — 2026-12-14: resolve and verify the explicit marker-conditioned Z model
+
+- Retrieved and inspected the actual [public bridge method](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/071-endpoint-instructions-2026-10-14/bridge_probe.py),
+  **2026-12-15 UTC / December 14 local time**, specifically its conditioning
+  definition and fraction at lines 118-140. Stored a private source snapshot
+  with content/cache hashes. Community code was read as data and never run;
+  unrelated community AES/key-search claims were not adopted or repeated.
+- The published phrase ten header pairs means **joint BTCSEED and the
+  ten-letter reversed carrier endpoint**, not BTCSEED alone. Derived the
+  corresponding 20 raw-source coordinate domains independently from the
+  canonical square. All **1,024 allowed assignments** consume exactly
+  **two H symbols**, in separate pairs, with **no H/H** in the first ten pairs.
+  Original source/page fingerprints match S5; S135's completed artifact is
+  bound by hash rather than rerunning its unconditional calculation.
+- Every allowed assignment therefore leaves **56 H among 550 slots / 275
+  pairs**. Even though assignments have unequal full-letter multiset weights,
+  their residual H-position distribution is the same uniform subset model.
+  Mixing them preserves that distribution; no equal-assignment assumption
+  or independence between the marker readings is needed.
+- For specified original pair 48 to be the sole H/H, the exact fraction is
+  **C(274,54) × 2^54 / C(550,56) = 0.0005615372022080218**, reproducing the
+  reported 0.00056154. Independent Python polynomial recurrence agrees on
+  exact numerator and denominator. Exactly one H/H anywhere in the remaining
+  275 pairs instead has fraction **0.154422730607206**, or **15.4423%**.
+- This clarifies and reproduces the community's specified conditional model.
+  BTCSEED-only conditioning is a different, unevaluated question. These remain
+  local multiset references for already noticed words, positions and square;
+  no global significance, creator intent, deletion instruction or independent
+  product of marker probabilities follows.
+- Reproducer `research/audit-conditioned-sole-z.cjs`; completed artifact
+  `research/conditioned-sole-z-S136.json` records all domains, exact integers,
+  source hashes and conditioning semantics. **One conditioning model, 1,024
+  assignments, two reference questions, independent recurrence, zero passwords
+  and zero AES decryptions**; KDF none, canonical ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: the unconditional and explicit marker-conditioned Z diagnostics are
+  complete. Do not pursue further probability refinements or use these markers
+  as key/deletion instructions without independent evidence for a consumer.
+  No confirmed solution found.
