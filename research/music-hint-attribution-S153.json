@@ -1,0 +1,80 @@
+{
+  "id": "S153-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T21:29:02.977Z",
+  "generatorSha256": "d7c364f57bbb36c6761e3e70a2d3c07928c3f2266c2719b1f8671a2c195d16ac",
+  "priorArtifactSha256": "6ac386ca24a09d37f81c9184f8fd2e9f626dddfec599a21e180566c49a5b02ff",
+  "sources": {
+    "mainUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "mainRetrieved": "2026-11-28",
+    "mainSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "publicUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json",
+    "publicRetrieved": "2026-12-17",
+    "publicSha256": "c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851"
+  },
+  "hypothesis": "The nearby first-official-hint label and Decentraland identification are creator-supplied attributes of the original Slack music reference.",
+  "results": {
+    "original": {
+      "chatId": 1246576180,
+      "id": 28961,
+      "author": "user9815232",
+      "createdUtc": "2019-04-22T13:06:52.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "b6c8dfe3905238453236e688f46d94943f22cf2faf6adf9dec0f90b41bcce65b"
+    },
+    "matchingForward": {
+      "chatId": 1166734859,
+      "id": 28293,
+      "author": "user5260693904",
+      "createdUtc": "2024-10-26T20:47:54.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "b6c8dfe3905238453236e688f46d94943f22cf2faf6adf9dec0f90b41bcce65b"
+    },
+    "firstOfficialLabel": {
+      "chatId": 1166734859,
+      "id": 28292,
+      "author": "user5260693904",
+      "createdUtc": "2024-10-26T20:42:11.000Z",
+      "editedUtc": "2024-10-26T20:42:29.000Z",
+      "replyTo": null,
+      "textSha256": "c1d308f999ef99ac2b90c608849a7b550188645702e4426f5ca2c4fb7528e744"
+    },
+    "dateQuestion": {
+      "chatId": 1166734859,
+      "id": 28299,
+      "author": "user497668740",
+      "createdUtc": "2024-10-26T20:54:34.000Z",
+      "editedUtc": null,
+      "replyTo": 28293,
+      "textSha256": "d139877ff98d984b168a148636100c8537f37ed8c0783c7956dd7d031a73850c"
+    },
+    "decentralandGuess": {
+      "chatId": 1166734859,
+      "id": 28305,
+      "author": "user497668740",
+      "createdUtc": "2024-10-26T21:06:07.000Z",
+      "editedUtc": null,
+      "replyTo": 28293,
+      "textSha256": "31e947d3b5ccfe018fb5dc83761d2992fc1880a4215e2ec73f60965872c8360a"
+    },
+    "exactBodyCorrespondence": true,
+    "originalPostCallsItFirst": false,
+    "originalPostNamesDecentraland": false,
+    "forwardHasOriginalDate": false,
+    "forwardHasOriginalMessageId": false,
+    "independentPythonMatches": true
+  },
+  "conclusion": "The forwarded body exactly matches the independently identified public post. The first-official label is supplied by solver #28292; the Decentraland link is expressly a solver guess in #28305, replying to that forward. Neither is an attribute supplied in the creator post. Missing forward-origin metadata cannot be replaced by the forwarding record creation date. This supplies no Slack media payload or first-hint directive binding.",
+  "counts": {
+    "sourceRecords": 5,
+    "attributionClaimsTested": 2,
+    "newPayloads": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Content correspondence across the separately identified chats is not an ID join or complete forwarding provenance. Solver conjecture may later prove right, but these records do not verify it; absence of named identifiers does not prove two hints differ. No global claim about all creator posts, no chronological census and no hash/password test is performed.",
+  "next": "Keep both analyst interpretations labeled as conjectures and the original payload unknown. Do not promote the forward to a creator-designated first hint or use S79 audio as its content without a source link."
+}

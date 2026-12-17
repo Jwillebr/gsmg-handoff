@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S153 traces the main-chat music forward to the exact public-post body, but
+separates two later solver interpretations: #28292 supplies the first-official
+label and #28305 explicitly guesses Decentraland. Neither comes from the
+creator's original wording, and the forward lacks an original date/message ID.
+No Slack payload or first-hint binding is recovered. Keep these interpretations
+as conjectures; do not promote the known MP3 into this hint by medium alone.
+
 S152 verifies an earlier public hint reference: #28961, April 22, 2019 UTC,
 mentions a tiny Slack music-channel hint for the rabbit phase, before the
 May correction. It supplies no media payload or identifier linking it to S79's
@@ -7047,3 +7054,39 @@ candidate requires verification without disclosing it.
 - Next: retain the April reference with unknown payload. Do not repeat this
   chronology check, select a first-hint referent by date alone, or equate it
   with HASHTHETEXT without a dated source link. No confirmed solution found.
+
+## S153 — 2026-12-17: first-hint and Decentraland labels come from solvers
+
+- Tested two specific attribution claims while seeking S152's missing music
+  payload: did the creator designate that reference the first official hint,
+  or identify it as the Decentraland audio? Used the separately scoped [main
+  export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)
+  retrieved **2026-11-28**, and [public community export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/CommunityGroup_2026-09-10_result.json)
+  retrieved **2026-12-17**, both validated against their pinned full-file hashes.
+- Main-chat **#28293**, forwarded in October 2024, matches public-chat
+  **#28961's** body exactly, with SHA-256
+  **b6c8dfe3905238453236e688f46d94943f22cf2faf6adf9dec0f90b41bcce65b**.
+  This is content correspondence across identified chats, not a numeric ID join.
+  The forward has a display-name attribution but no original message ID/date;
+  its forwarding date cannot stand in for original creation metadata.
+- The first-official-hint label occurs in **solver #28292**, immediately before
+  the forward. The asserted Decentraland link occurs in **solver #28305**, an
+  explicit reply to #28293 that describes it as a guess. Another solver's
+  **#28299 -> #28293** asks the original date. These are distinct authored
+  records, not creator-supplied attributes of the forwarded message.
+- The creator's original body names a Slack music-channel rabbit-phase hint;
+  it does not name first-hint status, Decentraland or the MP3. The solver guesses
+  might ultimately be right, but this context does not verify them or supply
+  the lost music payload. No global absence claim about other creator records
+  or proof that two hints differ is inferred.
+- Reproducer `research/audit-music-hint-attribution.cjs`; completed artifact
+  `research/music-hint-attribution-S153.json` binds export/S152/body hashes,
+  authors, timestamps and explicit reply fields. Independent Python parsing
+  verifies content correspondence and the authors of both interpretations.
+  **Five source records, two attribution claims, zero recovered payloads,
+  zero passwords and zero AES decryptions**; KDF none, ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the two interpretations as conjectures and the original payload
+  as unknown. Do not repeat this attribution audit or substitute S79 audio
+  without a source link. No confirmed solution found.
