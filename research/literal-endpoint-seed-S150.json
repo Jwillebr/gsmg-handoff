@@ -1,0 +1,44 @@
+{
+  "id": "S150-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T18:19:50.401Z",
+  "generatorSha256": "348d9f97717f6c1c7b9066e84830c43931a35050212b93698b0585ac8de536cc",
+  "modelSha256": "1993d468ac303cbf2fc14dc20e467c57e74519859f0add602451d3c9866d4e0d",
+  "model": {
+    "source": "canonical S5 full output",
+    "selection": "reverse first ten zero-based odd-index carrier letters; interpret first three as SHA and remaining seven as the literal uppercase operand",
+    "hash": "SHA256 once over exact ASCII operand",
+    "consumer": "raw 32-byte big-endian secp256k1 scalar; compare mainnet P2PKH in both public-key serializations to the fixed prize address"
+  },
+  "sources": {
+    "originalPage": "https://gsmg.io/89727c598b9cd1cf8873f27cb7057f050645ddb6a7a157a110239ac0152f6a32",
+    "pageSnapshotRetrieved": "2026-11-27",
+    "exportUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "exportRetrieved": "2026-11-28",
+    "keyFormatRecord": 20223,
+    "keyFormatQuestion": 20221,
+    "keyFormatStatementSha256": "5fbb8083afcff8a5e269063dfa93964812b9610bce7419b42eeb01c7b86c26bf"
+  },
+  "inputs": {
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "exportSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "canonicalEndpointArtifactSha256": "0b43080e7146ab28c67ef6d5d9919ad41ef012f0c590030b4e71a6791d09f331",
+    "helperSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b"
+  },
+  "rationale": "S133 verified a unique literal SHA-prefixed endpoint in the fixed eight-header-key family. The existing BTCSEED header and the explicit key-format reply #20223 supply the concrete ordinary-Bitcoin-key consumer missing from earlier endpoint-only audits. SHA256 is the demonstrated upstream hash convention. This is one conditional literal reading, not a creator-authenticated parsing instruction.",
+  "results": {
+    "validScalar": true,
+    "prizeAddressMatches": 0,
+    "publicKeySerializationsCompared": 2,
+    "independentPythonPointsAndAddressesMatch": true
+  },
+  "counts": {
+    "newLiteralSeedHypotheses": 1,
+    "nodeAddressComparisons": 2,
+    "independentAddressComparisons": 2,
+    "aesDecryptions": 0
+  },
+  "kdf": "SHA256(exact ASCII endpoint operand) once; raw digest as scalar, no EVP or AES",
+  "limitations": "No lowercase, alternate word parsing, K expansion, hash chaining, digest-hex scalar, nearby cuts or alternate target is tested. A negative result excludes only this complete predeclared producer/consumer model; it does not invalidate the Bifid endpoint, a different justified consumer, or an intended use of SHA. Scalar/digest, derived addresses, WIFs and public points are omitted from public progress.",
+  "next": "Do not repeat this literal uppercase SHA256-to-prize-key reading or repair it with variants. Require new evidence before another endpoint consumer."
+}

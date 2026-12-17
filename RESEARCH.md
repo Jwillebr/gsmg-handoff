@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S150 tests one concrete endpoint consumer: the canonical literal SHA-prefixed
+endpoint, exact uppercase operand, SHA256 once, digest as an ordinary Bitcoin
+scalar against the prize P2PKH address in both serializations. BTCSEED plus
+explicit key-format reply #20223 supplies the previously missing consumer.
+Node and independent Python curve arithmetic agree: neither address matches.
+No scalar/digest or derived addresses are published. This exact reading is
+closed; do not add casing, word-expansion or hash-chain variants to rescue it.
+
 S149 finds self-contained evidence for the narrower offline-solvability claim:
 creator-attributed #16624 embeds both its question about available knowledge
 and the negative answer to internet being required. That attribution does not
@@ -6912,3 +6920,41 @@ candidate requires verification without disclosing it.
 - Next: use the self-contained record for this limited attribution and stop
   treating the absent question as a blocker for it. A concrete decoding consumer
   is still needed before candidate generation. No confirmed solution found.
+
+## S150 — 2026-12-17: one literal endpoint-to-Bitcoin-key hypothesis fails
+
+- Tested one fully specified producer/consumer model after supplying the
+  missing consumer evidence from the [frozen export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**. Creator-attributed **#20223 explicitly replies to
+  #20221's key-format question** and describes an ordinary Bitcoin private key.
+  This, together with the existing BTCSEED header, supports testing a direct
+  Bitcoin-scalar consumer of S133's verified literal SHA-prefixed endpoint.
+- Fixed the complete hypothesis before evaluation: reverse the first ten
+  zero-based odd-index carrier letters of the unchanged canonical S5 output;
+  read the first three letters as SHA and the remaining seven as the **exact
+  uppercase ASCII operand**. Apply **SHA256 once**, using the demonstrated
+  upstream hash convention, and treat its raw 32-byte digest as a big-endian
+  secp256k1 scalar. Compare the fixed prize P2PKH address in both compressed
+  and uncompressed public-key serializations.
+- The derived scalar is valid, but **neither address matches the prize**.
+  Independent Python standard-library affine curve arithmetic derives the
+  same complete public points and addresses as Node ECDH/the unchanged local
+  oracle. No AES decryption, target-URL request or blockchain transaction occurs.
+- This is a negative result for **one conditional literal reading**, not a
+  disproof of the endpoint or a creator-authenticated parsing instruction.
+  No lowercase, different word split, K expansion, repeated hash, digest-hex
+  reinterpretation, nearby cut or alternative target was tried. In particular,
+  an AES-key consumer is a different hypothesis and is not excluded here.
+- Reproducer `research/test-literal-endpoint-seed.cjs`; completed artifact
+  `research/literal-endpoint-seed-S150.json` binds source/decoded/prior/helper
+  hashes and a model/generator checkpoint. **One new literal seed hypothesis,
+  two Node address comparisons, two independently reproduced comparisons,
+  zero AES decryptions**. KDF is the single SHA256 operation above; no EVP.
+  Scalar/digest, WIFs, derived addresses and public points are omitted from
+  public progress; no candidate key material was written to tracked files.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+  Canonical ciphertexts and completed earlier candidate batches were unchanged.
+- Next: this exact uppercase SHA256-to-prize-key model is closed. Do not repair
+  the miss with casing, word-expansion or hash-chain variants. Require new
+  evidence for another endpoint consumer. No confirmed solution found.
