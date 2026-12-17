@@ -1,0 +1,84 @@
+{
+  "id": "S151-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T19:24:34.086Z",
+  "generatorSha256": "96e8145ffe51e0168f1f6968cc027a6d513f437c565199370ed1d474d07d9237",
+  "priorArtifactSha256": "b4f2ccd70db7ac5336fddfd17fbabd17685889a5712f9823b3b6207da31a0adb",
+  "sources": {
+    "mainUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "mainRetrieved": "2026-11-28",
+    "mainSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "publicUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json",
+    "publicRetrieved": "2026-12-17",
+    "publicSha256": "c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851"
+  },
+  "hypothesis": "An unedited creator-attributed public-chat announcement corroborates the historical correction wording earlier than the edited main-chat copy can alone establish.",
+  "results": {
+    "editedMainCopy": {
+      "chatId": 1166734859,
+      "id": 867,
+      "author": "user9815232",
+      "createdUtc": "2019-05-17T22:43:46.000Z",
+      "editedUtc": "2025-04-30T22:53:20.000Z",
+      "replyTo": null,
+      "textSha256": "3c7a6141bfc94475abeb00aa65d35a93c7f47b0988ea4dff5045c2149c3b5da6"
+    },
+    "publicCreatorRecordsScanned": 5421,
+    "uneditedPublicOccurrences": [
+      {
+        "chatId": 1246576180,
+        "id": 31990,
+        "author": "user9815232",
+        "createdUtc": "2019-05-18T00:08:15.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "52e7a9b063eed436d04c27da08bd337ea59b67f9511b30931976c876096f3afe"
+      },
+      {
+        "chatId": 1246576180,
+        "id": 35284,
+        "author": "user9815232",
+        "createdUtc": "2019-08-08T12:29:35.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "43d9f76c6ed30b16802b6e38d8db5d11c2516fa6b841f111f0a4ee512358ef67"
+      },
+      {
+        "chatId": 1246576180,
+        "id": 36714,
+        "author": "user9815232",
+        "createdUtc": "2019-10-13T15:01:02.000Z",
+        "editedUtc": null,
+        "replyTo": null,
+        "textSha256": "b2f4afb948b32aae78b35edfd79a220f5f6621defe2b9036ee9f7630b50792c6"
+      }
+    ],
+    "earliestPublicOccurrence": {
+      "chatId": 1246576180,
+      "id": 31990,
+      "author": "user9815232",
+      "createdUtc": "2019-05-18T00:08:15.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "52e7a9b063eed436d04c27da08bd337ea59b67f9511b30931976c876096f3afe"
+    },
+    "exactCorrection": "giveit = givetit",
+    "uniqueLiteralInsertion": {
+      "character": "t",
+      "zeroBasedPosition": 4
+    },
+    "scopeExplicitlyPhaseIIIThreeAnswers": true,
+    "independentPythonMatches": true
+  },
+  "method": "Search only exact correction text in creator-attributed records of the separately identified public chat; verify metadata and earliest body scope. Match wording/author identity, never message IDs across chats. Compare main record with S57 hash and independently repeat the extraction and insertion relation in Python.",
+  "counts": {
+    "publicCreatorRecords": 5421,
+    "publicCorrectionRecords": 3,
+    "literalInsertionRelations": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Both exports are secondary records, not independent identity authentication or complete edit histories. Unedited metadata corroborates recorded circulation but is not a signed timestamp. This scopes one historical Phase-III correction; it does not select the later first-hint referent, authorize arbitrary typo repair or define how to change current accepted passwords/ciphertexts. No correction is applied to any puzzle material.",
+  "next": "Use the public May-2019 announcement to document this specific historical correction and its scope. Do not repeat its census, promote it into the final endpoint rule, or generate typo/password variants without new evidence."
+}

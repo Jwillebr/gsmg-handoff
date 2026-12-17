@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S151 corroborates the early giveit=givetit correction in three unedited public-
+chat records, earliest May 18, 2019 UTC / May 17 local. The announcement scopes
+it to Phase III and one extra character between three answers. This strengthens
+S57's historical wording evidence despite the main copy's 2025 edit, without
+choosing the later first-hint referent or authorizing other typo repairs. The
+public-chat source is compared by wording/author, never by cross-chat IDs.
+
 S150 tests one concrete endpoint consumer: the canonical literal SHA-prefixed
 endpoint, exact uppercase operand, SHA256 once, digest as an ordinary Bitcoin
 scalar against the prize P2PKH address in both serializations. BTCSEED plus
@@ -6958,3 +6965,42 @@ candidate requires verification without disclosing it.
 - Next: this exact uppercase SHA256-to-prize-key model is closed. Do not repair
   the miss with casing, word-expansion or hash-chain variants. Require new
   evidence for another endpoint consumer. No confirmed solution found.
+
+## S151 — 2026-12-17: original public announcement scopes the historical T fix
+
+- Investigated a new creator-attributed source in the separately identified
+  [public community export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/CommunityGroup_2026-09-10_result.json),
+  retrieved **2026-12-17**, SHA-256
+  `c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851`.
+  This extends S57's wording evidence, which was limited by later edit metadata
+  on the main chat's May-2019 correction record. No message IDs were joined
+  across the two chats.
+- Among **5,421 creator-attributed public-chat records**, the exact correction
+  **giveit = givetit** occurs in **three records without edit metadata**:
+  **#31990, #35284 and #36714**. The earliest is **May 18, 2019 00:08:15 UTC /
+  May 17 local time**; repeats are August 8 and October 13, 2019 UTC. Their
+  authors, timestamps and complete text hashes are pinned in the artifact.
+- The earliest announcement explicitly identifies a mistake in **Phase III**
+  and describes adding **one character between three answers**. The displayed
+  literal relation is exactly insertion of **t at zero-based offset 4**. This
+  is a scoped historical correction, rather than evidence for arbitrary edits
+  to other source operands or current accepted passwords.
+- Verified that the main chat's **#867** still matches S57's recorded body hash;
+  it has 2025 edit metadata. The separate unedited public announcement therefore
+  supplies earlier recorded circulation of the exact correction, without
+  reconstructing #867's unavailable original edit history. It still does not
+  explicitly identify the later page directive's first-hint referent.
+- Reproducer `research/audit-original-typo-announcement.cjs`; completed artifact
+  `research/original-typo-announcement-S151.json`. Independent Python confirms
+  all matching public records, edit flags and the literal insertion relation.
+  **One new source census, three correction records, zero passwords and zero
+  AES decryptions**; KDF none. No correction was applied to ciphertexts, source
+  strings, S150's rejected model or any worker input.
+- Both exports remain secondary records; unedited metadata is corroboration,
+  not a signed timestamp or independent account-identity authentication. No
+  community negative-search coverage was inherited.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the specific historical scope, do not repeat the census, and
+  do not turn it into a final-stage typo/password family or select a first-hint
+  referent by chronology alone. No confirmed solution found.
