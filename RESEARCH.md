@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S152 verifies an earlier public hint reference: #28961, April 22, 2019 UTC,
+mentions a tiny Slack music-channel hint for the rabbit phase, before the
+May correction. It supplies no media payload or identifier linking it to S79's
+parcel MP3. Thus neither chronological order nor both being music identifies
+the later first-hint referent. Do not hash the announcement or equate unknown
+Slack content with HASHTHETEXT without a source link.
+
 S151 corroborates the early giveit=givetit correction in three unedited public-
 chat records, earliest May 18, 2019 UTC / May 17 local. The announcement scopes
 it to Phase III and one extra character between three answers. This strengthens
@@ -7004,3 +7011,39 @@ candidate requires verification without disclosing it.
 - Next: retain the specific historical scope, do not repeat the census, and
   do not turn it into a final-stage typo/password family or select a first-hint
   referent by chronology alone. No confirmed solution found.
+
+## S152 — 2026-12-17: an earlier music-hint reference has no recovered payload
+
+- Tested a bounded chronology question in the separately identified [public
+  community export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/CommunityGroup_2026-09-10_result.json),
+  retrieved **2026-12-17**, SHA-256
+  `c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851`:
+  does the May-2019 correction exhaust the earliest explicit hint references
+  in currently available creator-attributed sources? No global census or
+  first-hint referent was assumed from a keyword/date alone.
+- **#28961**, created **April 22, 2019 13:06:52 UTC**, with no edit metadata,
+  explicitly mentions a tiny hint in the Slack music channel for the rabbit
+  phase. It predates S151's May correction announcement. Source context also
+  contains the April 1 UTC launch announcement and an April 21 statement
+  pointing to the puzzle website; all record identities/dates/hashes are pinned.
+- The earlier music reference supplies **no attached media payload** and no
+  filename, parcel reference or decoded phrase tying it to S79's independently
+  reproduced MP3. S79's audio fingerprint is bound for comparison, but its
+  decoding was not repeated. Two references involving music are insufficient
+  to identify the same clue or establish the later first-hint directive's operand.
+- This adds a positive earlier reference beyond S57/S151's correction context;
+  it does not recover the unknown Slack hint, identify the globally first hint,
+  or justify hashing the announcement itself. Absence of a media identifier
+  does not prove that the two audio-related leads differ; their equality simply
+  remains unestablished.
+- Reproducer `research/audit-early-music-hint-reference.cjs`; completed artifact
+  `research/early-music-hint-reference-S152.json` binds export/S151/S79 hashes
+  and four context records. Independent Python extraction confirms source
+  dates, ordering and body hashes. **Four source records, zero new media
+  payloads, zero passwords and zero AES decryptions**; KDF none. Canonical
+  ciphertexts and all worker inputs unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: retain the April reference with unknown payload. Do not repeat this
+  chronology check, select a first-hint referent by date alone, or equate it
+  with HASHTHETEXT without a dated source link. No confirmed solution found.

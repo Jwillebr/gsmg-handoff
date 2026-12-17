@@ -1,0 +1,70 @@
+{
+  "id": "S152-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T20:24:33.451Z",
+  "generatorSha256": "8466866111a0ef342fdf86fc73f2f9f1bbd86d4021a468c9a59e9bc8cea7fa1d",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json",
+    "retrievedDate": "2026-12-17",
+    "sha256": "c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851",
+    "chatId": 1246576180
+  },
+  "inputs": {
+    "priorTypoArtifactSha256": "173ec41dd7ec550293b8df3a5c4aec9b35e39d7333deba70e50b7422a5be522c",
+    "audioArtifactSha256": "a4cd2e60953ec31101064a6a0e6fa2771ad9f83334b27d8429b05869a967c812",
+    "previouslyVerifiedAudioSha256": "ef17a96dce37b4dd7cbf79f210c5cbaf37fcae60e5faf8004de4e0832bd0dfee"
+  },
+  "results": {
+    "launch": {
+      "chatId": 1246576180,
+      "id": 25986,
+      "author": "user9815232",
+      "createdUtc": "2019-04-01T00:55:34.000Z",
+      "editedUtc": "2019-04-01T01:27:53.000Z",
+      "replyTo": null,
+      "textSha256": "98656462fec7c2fa2a28d3caafee6fb6ed378107fc90a27533a0db5308f2b84d"
+    },
+    "siteStatement": {
+      "chatId": 1246576180,
+      "id": 28812,
+      "author": "user9815232",
+      "createdUtc": "2019-04-21T13:18:26.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "a037c2ae3f897cb7e61c63f711e24ac4cafd203e072b523ec124610df8968836"
+    },
+    "earlierMusicHintReference": {
+      "chatId": 1246576180,
+      "id": 28961,
+      "author": "user9815232",
+      "createdUtc": "2019-04-22T13:06:52.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "b6c8dfe3905238453236e688f46d94943f22cf2faf6adf9dec0f90b41bcce65b"
+    },
+    "laterTypoAnnouncement": {
+      "chatId": 1246576180,
+      "id": 31990,
+      "author": "user9815232",
+      "createdUtc": "2019-05-18T00:08:15.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "52e7a9b063eed436d04c27da08bd337ea59b67f9511b30931976c876096f3afe"
+    },
+    "musicReferencePredatesKnownMayCorrection": true,
+    "presentMediaKeys": [],
+    "directIdentifiersForS79Audio": [],
+    "independentPythonDatesAndHashesMatch": true
+  },
+  "hypothesis": "The known May-2019 correction is the earliest explicit hint reference across the currently available creator-attributed sources.",
+  "conclusion": "The public-chat record #28961 explicitly refers to a tiny music-channel hint for the rabbit phase in April 2019, after launch and before the May correction. This earlier reference weakens any chronological selection of the later first-hint directive. It reports where a hint existed, not its content or an identifier tying it to the independently reproduced later parcel MP3.",
+  "counts": {
+    "sourceContextRecords": 4,
+    "newMediaPayloads": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "No global earliest-hint census is claimed; one earlier positive reference is sufficient for this bounded chronology question. Both source attribution and unedited metadata remain export evidence, not signed identity/timestamp proof. Missing media identifiers do not prove the Slack hint and S79 audio differ; their equality is simply unestablished. Neither record names the later first-hint directive as its referent.",
+  "next": "Retain the April reference with unknown payload. Do not hash the reference text, equate it with HASHTHETEXT by medium alone, or select a first-hint referent by chronology."
+}
