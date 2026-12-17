@@ -1,0 +1,198 @@
+{
+  "id": "S147-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T15:18:42.650Z",
+  "generatorSha256": "418752d3157cffd93aae00dde454130631d5e3fa50592336fa1d881b54200c79",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "hypothesis": "Every explicit reply parent and ancestor needed by creator-attributed records is present in the frozen export.",
+  "method": "Index all message IDs, check uniqueness, resolve every explicit creator reply and walk ancestors with cycle detection. Distinguish no parent field, missing immediate parent and missing transitive ancestor; never infer missing text from adjacency. Independent Python graph traversal must agree.",
+  "results": {
+    "messages": 61798,
+    "uniqueIds": 61798,
+    "creatorRecords": 492,
+    "creatorWithParent": 151,
+    "creatorWithoutParent": 341,
+    "directMissing": [
+      {
+        "id": 851,
+        "parent": 849
+      },
+      {
+        "id": 950,
+        "parent": 949
+      },
+      {
+        "id": 1895,
+        "parent": 1888
+      },
+      {
+        "id": 5717,
+        "parent": 5715
+      },
+      {
+        "id": 7153,
+        "parent": 7142
+      },
+      {
+        "id": 7396,
+        "parent": 7389
+      },
+      {
+        "id": 9047,
+        "parent": 8988
+      },
+      {
+        "id": 27882,
+        "parent": 27602
+      }
+    ],
+    "lineageStatusCounts": {
+      "exportedRoot": 142,
+      "missingAncestor": 9
+    },
+    "maxCreatorReplyDepth": 6,
+    "unresolvedLineages": [
+      {
+        "id": 851,
+        "parent": 849,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 849
+      },
+      {
+        "id": 950,
+        "parent": 949,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 949
+      },
+      {
+        "id": 1895,
+        "parent": 1888,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 1888
+      },
+      {
+        "id": 5717,
+        "parent": 5715,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 5715
+      },
+      {
+        "id": 6846,
+        "parent": 6845,
+        "status": "missingAncestor",
+        "depth": 2,
+        "terminal": 6844
+      },
+      {
+        "id": 7153,
+        "parent": 7142,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 7142
+      },
+      {
+        "id": 7396,
+        "parent": 7389,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 7389
+      },
+      {
+        "id": 9047,
+        "parent": 8988,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 8988
+      },
+      {
+        "id": 27882,
+        "parent": 27602,
+        "status": "missingAncestor",
+        "depth": 1,
+        "terminal": 27602
+      }
+    ],
+    "independentPythonMatches": true,
+    "directMissingRecordMetadata": [
+      {
+        "id": 851,
+        "parent": 849,
+        "createdUtc": "2019-05-14T14:51:40.000Z",
+        "editedUtc": "2025-04-30T22:51:31.000Z",
+        "textSha256": "33bfc8bb9a198c5ebe2117f8b06c42fb10ebf49ee0b4c059aff131237f84946e"
+      },
+      {
+        "id": 950,
+        "parent": 949,
+        "createdUtc": "2019-05-27T00:25:10.000Z",
+        "editedUtc": null,
+        "textSha256": "88e938f0b3ca5b1a03ee73952a1d97337c02792c6d30c7fb96c669ed451b60f0"
+      },
+      {
+        "id": 1895,
+        "parent": 1888,
+        "createdUtc": "2020-02-25T12:45:53.000Z",
+        "editedUtc": "2025-09-27T00:03:01.000Z",
+        "textSha256": "b4ee2fe2c39268c490ee81bc39b01f8b2308d3355b8b07ad8116478d35846749"
+      },
+      {
+        "id": 5717,
+        "parent": 5715,
+        "createdUtc": "2021-01-21T11:35:49.000Z",
+        "editedUtc": "2025-02-02T01:18:34.000Z",
+        "textSha256": "35ed2a9a9afc52611a23e9ac6ec20ccb7a0803e5312e370f870e54598225c2eb"
+      },
+      {
+        "id": 7153,
+        "parent": 7142,
+        "createdUtc": "2021-04-06T14:09:36.000Z",
+        "editedUtc": null,
+        "textSha256": "e10ccdf1aa994fa311724ad8ca72b1a6952c283f8316fad6605344e625b75be2"
+      },
+      {
+        "id": 7396,
+        "parent": 7389,
+        "createdUtc": "2021-04-16T11:33:32.000Z",
+        "editedUtc": null,
+        "textSha256": "e8c2d9b71a01192e9200197b78cd15894fad6d388fcccf4efcaabb9fa3a48b91"
+      },
+      {
+        "id": 9047,
+        "parent": 8988,
+        "createdUtc": "2023-08-05T00:46:47.000Z",
+        "editedUtc": null,
+        "textSha256": "cbbe2201a5c99a4c3d4c4e74131a002ad6f537c31267597212307fd1032a85b7"
+      },
+      {
+        "id": 27882,
+        "parent": 27602,
+        "createdUtc": "2024-10-21T19:03:09.000Z",
+        "editedUtc": "2025-04-05T21:33:16.000Z",
+        "textSha256": "75e648f6c3b28789f157b03d889b074fb50a89d77c1ff01ca09dc0d209b56df3"
+      }
+    ]
+  },
+  "controls": {
+    "missingParent5717to5715Confirmed": true,
+    "resolved6509to6508to6491": true,
+    "resolved20223to20221": true,
+    "resolved66592to66556": true
+  },
+  "counts": {
+    "creatorRecordsAudited": 492,
+    "explicitCreatorReplyChains": 151,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "A present ancestor chain does not supply the whole conversation, prove message authenticity, or recover earlier edits. An absent parent is not proof of deletion: export omissions, access or other loss remain possible. No-parent and missing-parent are distinct states. The offline/internet remark #5717 has an absent target, so its object cannot be established from that edge. No wording is reconstructed, no cryptographic rule is inferred and no broader archive completeness is claimed.",
+  "next": "Use explicit coverage states when attributing hints. Do not interpret #5717 as a documented offline-solving instruction without recovering its referenced question; seek a dated public copy rather than inventing its antecedent."
+}

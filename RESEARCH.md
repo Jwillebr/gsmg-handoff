@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S147 audits explicit reply coverage for all 492 creator-attributed records:
+151 have a parent field; eight immediate parents are absent, and one further
+chain reaches a missing ancestor. Thus 142 chains reach an exported root and
+nine do not. In particular #5717's internet/offline remark points to absent
+#5715; do not invent that question or treat it as a defined solving operator.
+No-parent fields and absent referenced messages are distinct evidence states.
+
 S146 independently reads the original poster QR: its complete 73-byte payload
 is the public explorer URL for the known prize address, not new key material.
 The full poster, specified crop and bordered crop all agree under ZXing-C++;
@@ -6779,3 +6786,40 @@ candidate requires verification without disclosing it.
 - Next: visible-payload verification is complete. Do not repeat QR decoding or
   treat this address URL as a new secret. Other mechanisms need independent
   evidence. No confirmed solution found.
+
+## S147 — 2026-12-17: creator reply-context coverage has explicit gaps
+
+- Tested a concrete source-completeness premise before deriving another hint
+  interpretation: are all referenced parent/ancestor messages for creator-
+  attributed records actually present in the [frozen public export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)?
+  Reused the **2026-11-28** snapshot with its pinned full-file SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+- All **61,798 message IDs are unique**. Of **492 creator-attributed records**,
+  **151** contain an explicit reply-parent field and **341** do not. Eight
+  immediate referenced parents are absent: **851->849, 950->949, 1895->1888,
+  5717->5715, 7153->7142, 7396->7389, 9047->8988, 27882->27602**.
+- Following all 151 explicit creator reply chains reaches an exported root for
+  **142**; **nine** encounter a missing ancestor. The additional transitive
+  gap is **6846->6845->6844**, where 6845 exists but 6844 does not. Maximum
+  observed creator-chain depth is **six**; no cycle is encountered. Independent
+  Python ID indexing and graph traversal agrees on every count and gap.
+- This matters for one newly inspected lead: **#5717** says a few might no
+  longer require the internet, but explicitly replies to absent **#5715**.
+  Its referenced question/object cannot be recovered from that edge. Treating
+  it as a named offline-solving instruction would invent the missing antecedent.
+  Nearby messages were not substituted for the absent parent.
+- Positive controls correctly resolve **6509->6508->6491**, **20223->20221**
+  and **66592->66556**. A record with no parent field and a record pointing to
+  an absent parent are different evidence states; neither establishes a full
+  conversation. Absence does not prove deletion rather than export/access loss,
+  and a present chain does not authenticate identities or earlier edit history.
+- Reproducer `research/audit-creator-reply-coverage.cjs`; completed artifact
+  `research/creator-reply-coverage-S147.json` stores exact unresolved edges and
+  source-record metadata/hashes. **492 records, 151 explicit reply chains,
+  independent Python traversal, zero passwords and zero AES decryptions**;
+  KDF none, canonical ciphertexts unchanged. No missing wording reconstructed.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: use explicit context-coverage states for hint attribution. Recover a
+  dated public copy of an absent question before assigning that reply an
+  operand; do not repeat this completed graph audit. No confirmed solution.
