@@ -1,0 +1,54 @@
+{
+  "id": "S149-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T17:18:13.437Z",
+  "generatorSha256": "5e6a4a58669039a1ad55e8110e8e0aacd5283dd5d8b084d7ecd61df31984ca30",
+  "priorArtifactSha256": "a0aa789827aadc33c67c93952fa7165dbfc874274b74c2a58f6e4be0fd287378",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrievedDate": "2026-11-28",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505"
+  },
+  "hypothesis": "There is self-contained creator-attributed evidence for the internet-solvability statement, independent of absent parent #5715.",
+  "results": {
+    "standaloneClaim": {
+      "id": 16624,
+      "author": "user9815232",
+      "createdUtc": "2023-11-24T14:05:13.000Z",
+      "editedUtc": "2023-11-24T14:10:05.000Z",
+      "replyTo": null,
+      "textSha256": "bd98b4db434b3a2b2965eedb2872e13f1900b57e996cadaf875abfb2a67b4b23"
+    },
+    "embeddedQuestion": "Given the available knowledge, is internet still required to solve it?",
+    "embeddedAnswer": "Nope",
+    "earlierQuestion": {
+      "id": 9638,
+      "author": "user786391896",
+      "createdUtc": "2023-08-06T18:06:58.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "af7c62430ed8be4155ba5342829896865901c9b7727a8815fab082c6ebb318d5"
+    },
+    "earlierResponse": {
+      "id": 9639,
+      "author": "user9815232",
+      "createdUtc": "2023-08-06T18:39:34.000Z",
+      "editedUtc": null,
+      "replyTo": null,
+      "textSha256": "6dfa4a0eb2b9a5250b9ca1d216368ce7dcd5f66f83b7f5e94d64092f0dc8c112"
+    },
+    "earlierPairAdjacentWithoutReplyEdge": true,
+    "independentPythonMatches": true,
+    "missing5715Recovered": false
+  },
+  "conclusion": "Record #16624 includes the question and answer in its own body, so that specific conditional claim does not depend on recovering #5715. Earlier #9639 separates solving from claiming the prize, in adjacency to a relevant question but without an explicit reply link. This is source evidence about the available knowledge at the time, not a demonstrated solution or inventory of all required inputs.",
+  "counts": {
+    "newStandaloneClaimRecords": 1,
+    "earlierContextRecords": 2,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Export attribution is not independent identity authentication; #16624 has edit metadata and unavailable edit history. No claim of exact original creation-time wording, full cache completeness, an exclusively public operand, specific key format or a decoding algorithm follows. The lost #5715 text remains unknown. No external request or prize-claim action is performed.",
+  "next": "Use the self-contained claim when discussing offline research; stop using the missing #5715 question as a prerequisite for that narrower attribution. A concrete decoding consumer is still required before candidate generation."
+}

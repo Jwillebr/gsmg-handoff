@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S149 finds self-contained evidence for the narrower offline-solvability claim:
+creator-attributed #16624 embeds both its question about available knowledge
+and the negative answer to internet being required. That attribution does not
+depend on recovering #5715. Earlier #9639 is adjacent to a matching question
+but has no explicit reply edge. Neither statement inventories inputs or supplies
+a decoder; the lost parent stays unknown and does not block that limited claim.
+
 S148 checks an alternate public export and a missing-message supplement for
 S147's absent questions. The alternate file is a different chat: eight of nine
 target integers collide, but none is a recovered parent. The two exports share
@@ -6869,3 +6876,39 @@ candidate requires verification without disclosing it.
 - Next: key reply references by chat identity plus message ID. Do not repeat
   these two sources or reinterpret a numeric collision as recovered context.
   The original antecedent remains missing. No confirmed solution found.
+
+## S149 — 2026-12-17: standalone offline-solvability wording resolves a narrow gap
+
+- Tested a specific alternative to inventing S147/S148's absent parent #5715:
+  does the [frozen export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json)
+  contain a self-contained creator-attributed statement of the same narrower
+  internet-solvability claim? Reused the **2026-11-28** snapshot and pinned
+  full-file hash; did not merge another chat or reinterpret colliding IDs.
+- **#16624**, created **2023-11-24 14:05:13 UTC**, contains both its own
+  quoted question about whether internet is still required given the available
+  knowledge, and the answer **Nope**. That body is self-contained despite
+  having no reply-parent field. Its edit metadata is **14:10:05 UTC**; the
+  unavailable earlier text is not reconstructed or assumed identical.
+- Also verified the earlier exchange **#9638/#9639**, August 6, 2023: a solver
+  asks for reconfirmation about no longer needing internet, followed in the
+  export by the creator-attributed clarification about needing it to claim
+  the prize. These records are adjacent but separated by roughly 33 minutes
+  and have no explicit reply link. Adjacency is supporting context only;
+  #16624 supplies the self-contained statement independently of that inference.
+- Therefore missing #5715 is **not a prerequisite for attributing this narrower
+  statement**. It remains missing, and its actual text/object is still unknown.
+  The source statement concerns available knowledge at that time; it neither
+  inventories required files, proves our cache complete, specifies an exclusively
+  public operand nor provides a key format or decoding algorithm.
+- Reproducer `research/audit-standalone-offline-claim.cjs`; completed artifact
+  `research/standalone-offline-claim-S149.json` binds source/S147 fingerprints,
+  timestamps, exact body hashes and question/answer extraction. Independent
+  Python extraction confirms all claims about the text and reply fields.
+  **One standalone statement, two earlier context records, zero passwords and
+  zero AES decryptions**; KDF none. No network/prize-claim operation performed;
+  canonical ciphertexts and original worker inputs unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: use the self-contained record for this limited attribution and stop
+  treating the absent question as a blocker for it. A concrete decoding consumer
+  is still needed before candidate generation. No confirmed solution found.
