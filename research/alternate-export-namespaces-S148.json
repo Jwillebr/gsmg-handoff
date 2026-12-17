@@ -1,0 +1,76 @@
+{
+  "id": "S148-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-17T16:14:21.618Z",
+  "generatorSha256": "9bc30a986a014b3a13ae58418464cfe7dda9bdd5e9e6e5c9bbf4905cba4203cf",
+  "sources": {
+    "alternateUrl": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json",
+    "alternateRetrievedDateUtc": "2026-12-17",
+    "alternateSha256": "c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851",
+    "alternateGitBlobSha1": "b3346eaafd24f97cd5fbbaefeb33edc313f1afed",
+    "alternateBytes": 21084048,
+    "supplementUrl": "https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/messages_missing_from_2026-09-13_export.json",
+    "supplementRetrievedDateUtc": "2026-12-17",
+    "mainRetrievedDate": "2026-11-28"
+  },
+  "inputs": {
+    "mainSha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "priorArtifactSha256": "a0aa789827aadc33c67c93952fa7165dbfc874274b74c2a58f6e4be0fd287378",
+    "supplementContentSha256": "920bfd2a65af5393e623d65594c98b1bbfc7d49f525bfc6befb856219d45d368"
+  },
+  "hypothesis": "The alternate public export or its missing-message supplement recovers a referenced question absent from the main puzzle-solvers export.",
+  "results": {
+    "mainChat": {
+      "id": 1166734859,
+      "name": "GSMG Puzzle Solvers",
+      "type": "private_supergroup"
+    },
+    "alternateChat": {
+      "id": 1246576180,
+      "name": "GSMG - Community & support group",
+      "type": "public_supergroup"
+    },
+    "mainRecords": 61798,
+    "alternateRecords": 52913,
+    "numericIdsSharedAcrossChats": 45688,
+    "missingTargetIds": [
+      849,
+      949,
+      1888,
+      5715,
+      6844,
+      7142,
+      7389,
+      8988,
+      27602
+    ],
+    "apparentNumericMatchesFromWrongChat": [
+      849,
+      949,
+      5715,
+      6844,
+      7142,
+      7389,
+      8988,
+      27602
+    ],
+    "supplementRecords": 12,
+    "supplementMatchingTargetIds": [],
+    "exact5717BodyCopiesInAlternate": [],
+    "recoveredValidParents": 0,
+    "mergeAllowed": false,
+    "independentPythonMatches": true
+  },
+  "method": "Verify downloaded export against repository Git-blob metadata; compare top-level chat identities before any ID join. Use S147 unresolved targets only, inspect numeric collisions and one exact quoted hint-body search, then reject cross-namespace recovery. Independently reproduce all sets/counts in Python. No records are merged or modified.",
+  "counts": {
+    "alternateExportsInspected": 1,
+    "supplementsInspected": 1,
+    "missingTargetIds": 9,
+    "validRecoveredParents": 0,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Eight matching integers are not eight recovered questions: message IDs are scoped by chat. The flat supplement lacks a top-level chat identity and contains none of the nine targets anyway. This negative retrieval is limited to these two sources and does not prove a question was deleted or cannot be recovered elsewhere. No adjacent message or secondary analyst paraphrase is substituted.",
+  "next": "Keep reply references keyed by chat identity plus message ID. The #5715 antecedent is still unresolved; do not repeat these sources or infer its text from a colliding community-chat ID."
+}

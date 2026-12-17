@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S148 checks an alternate public export and a missing-message supplement for
+S147's absent questions. The alternate file is a different chat: eight of nine
+target integers collide, but none is a recovered parent. The two exports share
+45,688 numeric IDs, so joins must use chat identity plus message ID. The
+12-record supplement supplies none of the nine targets; #5715 remains missing.
+Do not repeat these sources or substitute a colliding community-chat message.
+
 S147 audits explicit reply coverage for all 492 creator-attributed records:
 151 have a parent field; eight immediate parents are absent, and one further
 chain reaches a missing ancestor. Thus 142 chains reach an exported root and
@@ -6823,3 +6830,42 @@ candidate requires verification without disclosing it.
 - Next: use explicit context-coverage states for hint attribution. Recover a
   dated public copy of an absent question before assigning that reply an
   operand; do not repeat this completed graph audit. No confirmed solution.
+
+## S148 — 2026-12-17: alternate export IDs cannot recover another chat's context
+
+- Followed S147's missing-question lead with two concrete public sources:
+  the [September 10 community export](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/CommunityGroup_2026-09-10_result.json)
+  and [missing-message supplement](https://github.com/AppleLamps/GSMG-CLEAN/blob/main/telegram/messages_missing_from_2026-09-13_export.json),
+  retrieved **2026-12-17 UTC/local date**. The 21,084,048-byte alternate export
+  has SHA-256 **c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851**;
+  its recomputed Git blob hash **b3346eaafd24f97cd5fbbaefeb33edc313f1afed**
+  matches repository directory metadata. Original frozen export is unchanged.
+- Checked top-level identity **before** merging or interpreting any ID match.
+  The main source is **GSMG Puzzle Solvers, chat 1166734859**; the alternate
+  is **GSMG - Community & support group, chat 1246576180**. They are distinct
+  message-ID namespaces. The alternate contains **52,913 unique records**;
+  **45,688 numeric IDs** also occur in the 61,798-record main export.
+- **Eight of S147's nine missing target integers appear in the other chat**,
+  including 5715. Those matches are not recovered parent messages: joining by
+  number alone would import another conversation's text as false context.
+  The one full-body search for #5717's exact hint finds no copy in the alternate
+  export either. No wording from a colliding ID was adopted or published.
+- The separate flat supplement contains **12 records**, none matching the nine
+  missing targets. It has no top-level chat identity and was not merged into
+  the source. Independent Python parsing/set comparison reproduces every
+  identity, count, target collision and absence result.
+- This bounded recovery attempt supplies **zero valid missing questions**.
+  It does not prove deletion or rule out other archives. A search-result analyst
+  gloss is also not a replacement for the missing parent. Preserve #5715 as
+  unresolved instead of inferring an offline-solving operator from another chat.
+- Reproducer `research/audit-alternate-export-namespaces.cjs`; completed artifact
+  `research/alternate-export-namespaces-S148.json` binds both source namespaces,
+  blob/file/supplement hashes and S147's exact target set. **One alternate
+  export, one supplement, nine target IDs, independent Python verification,
+  zero passwords and zero AES decryptions**; KDF none. Canonical ciphertexts,
+  source records and worker inputs unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: key reply references by chat identity plus message ID. Do not repeat
+  these two sources or reinterpret a numeric collision as recovered context.
+  The original antecedent remains missing. No confirmed solution found.
