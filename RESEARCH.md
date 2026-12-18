@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S160 corrects an adjacent-thread conflation in a secondary source: creator
+"Que?" (#39234) replies to #39221, not the AES/yinyang question (#39233).
+The creator's next-phase sentence (#39237) does directly reply to that question
+in the frozen export, but does not state an AES mechanism. Both question and
+answer carry edit metadata, and no creation-time wording was recovered.
+Preserve the direct reply evidence without promoting it to a cipher recipe
+or using the unrelated "Que?" as a rejection. Seek a source-bound consumer.
+
 S159 parses and regenerates every binary QR module: version 4-L, mask 2,
 ECI 26 (UTF-8), one 73-byte public URL segment, standard EC/11/EC padding,
 20 exact Reed-Solomon parity bytes and seven zero remainder bits. All 1,089
@@ -7382,3 +7390,46 @@ candidate requires verification without disclosing it.
   leave this fully reconstructed QR branch unless an independent clue supplies
   a specific consumer; pursue a separate unresolved source question.
   No confirmed solution found.
+
+## S160 — 2026-12-18: AES/yinyang reply and adjacent Que? belong to distinct threads
+
+- Bounded source hypothesis: does the creator's adjacent "Que?" address the
+  AES/yinyang question, as a later solver summary says? This matters when
+  evaluating whether an AES mechanism has creator support; it supplies no new
+  password candidate. S49 studied the milestone but not these two reply chains.
+- Read the fingerprinted [puzzle-chat export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`,
+  and [public-chat export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json),
+  retrieved **2026-12-17**, SHA-256
+  `c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851`.
+  Verified cached sources reused; no new retrieval. Account attribution is
+  exported metadata, not cryptographic proof of authorship.
+- Public-chat solver #69314 says the creator reacted "Que?" to the AES
+  question. Primary reply pointers contradict that attribution: puzzle-chat
+  **#39234 (Que?) -> #39221** (a solver asks why something was added after six
+  years). **#39235 -> #39234** quotes the bunny-hunter HTML comment. The object
+  of #39221 is implicit; this context does not establish every author's intent.
+- The separate AES thread is **#39233 -> #39224**, then creator
+  **#39237 -> #39233**. The current solver question asks whether yinyang is
+  found after decoding an AES ciphertext; the current creator reply calls it
+  the next phase and says nobody has reached it yet. The direct link is real
+  in this snapshot, but the reply does not explicitly specify AES or endorse
+  a particular ciphertext, KDF or plaintext. Do not replace the false Que?
+  attribution with a false claim that no direct reply exists.
+- The question was created **2025-04-28T17:00:12Z** and edited
+  **2025-08-27T00:32:45Z**. The answer was created
+  **2025-04-28T17:01:36Z**, edited **2025-04-28T17:20:30Z**.
+  These dates use Unix timestamps, not export display timezone. No pre-edit
+  text is recovered. This export alone does not establish immutable reply
+  history, why an edit occurred, or the wording seen when the reply was made.
+- Reproducer `research/audit-aes-yinyang-thread.cjs`; checkpoint
+  `research/aes-yinyang-thread-S160.json` binds both corpus hashes, chat IDs,
+  six primary record text hashes, the secondary claim hash and all four edges.
+  Independent Python flattening/hashing and edge extraction agree. Zero
+  passwords/AES decryptions; KDF none; ciphertexts unchanged. Original worker
+  and sync inactive; 128,000-word / 1,538,994-attempt checkpoint preserved.
+- Next: treat milestone confirmation and mechanism specification separately.
+  Neither this generic reply nor the unrelated Que? resolves the next
+  transformation. Require source evidence for a concrete consumer before new
+  cryptographic testing; no confirmed solution found.

@@ -1,0 +1,123 @@
+{
+  "id": "S160-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T20:05:18.352Z",
+  "generatorSha256": "cfddcc8ad8492475d8b5be2645fb1a986a6ae6f0ffd25f7f863ff9b69de9bc72",
+  "sources": [
+    {
+      "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+      "retrieved": "2026-11-28",
+      "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+      "chatId": 1166734859
+    },
+    {
+      "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/CommunityGroup_2026-09-10_result.json",
+      "retrieved": "2026-12-17",
+      "sha256": "c9775f08dd1e7fde8f554e0eb5da819f5ac079b2a8aa4f3828d9065ead18b851",
+      "chatId": 1246576180
+    }
+  ],
+  "hypothesis": "The adjacent creator Que? reply addresses the AES/yinyang question, as claimed in a later solver summary.",
+  "records": [
+    {
+      "chatId": 1166734859,
+      "id": 39221,
+      "authorId": "user497668740",
+      "replyTo": null,
+      "createdUtc": "2025-04-28T16:56:43.000Z",
+      "editedUtc": null,
+      "textSha256": "cc6324db116b09985f6fb07f6fc44e2413b3d370e67d873863a60f864e2231ae"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 39224,
+      "authorId": "user9815232",
+      "replyTo": null,
+      "createdUtc": "2025-04-28T16:57:17.000Z",
+      "editedUtc": "2025-04-28T16:57:31.000Z",
+      "textSha256": "6a6129f85f7ca44d567ea170af826f2ae6ba2d82de956eea1df8d870cd15e209"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 39233,
+      "authorId": "user432257224",
+      "replyTo": 39224,
+      "createdUtc": "2025-04-28T17:00:12.000Z",
+      "editedUtc": "2025-08-27T00:32:45.000Z",
+      "textSha256": "037f0ce85b3fe401762ec63613bc6a7376d6a1048f05873b6056cfa6d2217608"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 39234,
+      "authorId": "user9815232",
+      "replyTo": 39221,
+      "createdUtc": "2025-04-28T17:00:26.000Z",
+      "editedUtc": null,
+      "textSha256": "11d2776787c8df6dd94ee46200b67ea281460e8f4f6d1acb5988d4804ece5a4c"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 39235,
+      "authorId": "user497668740",
+      "replyTo": 39234,
+      "createdUtc": "2025-04-28T17:00:46.000Z",
+      "editedUtc": null,
+      "textSha256": "7378640bc883a2e06b851b1ff06d77d15fe9c3220146be4e027dde7a72c71918"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 39237,
+      "authorId": "user9815232",
+      "replyTo": 39233,
+      "createdUtc": "2025-04-28T17:01:36.000Z",
+      "editedUtc": "2025-04-28T17:20:30.000Z",
+      "textSha256": "a6716da7b951f612d3f4499c978480950b8ac45b8b8dde99c924214f15e31785"
+    }
+  ],
+  "secondaryClaim": {
+    "chatId": 1246576180,
+    "id": 69314,
+    "authorId": "user1475840553",
+    "replyTo": null,
+    "createdUtc": "2026-08-26T04:43:17.000Z",
+    "editedUtc": "2026-08-28T06:41:28.000Z",
+    "textSha256": "2bb4ce5812f829ab574cfbcf31ece51e04f10c44d3ac7cbf10802a168ee4ef1e"
+  },
+  "results": {
+    "aesThreadEdges": [
+      [
+        39233,
+        39224
+      ],
+      [
+        39237,
+        39233
+      ]
+    ],
+    "otherThreadEdges": [
+      [
+        39234,
+        39221
+      ],
+      [
+        39235,
+        39234
+      ]
+    ],
+    "queReplyDirectlyAddressesAesQuestion": false,
+    "creatorNextPhaseReplyDirectlyAddressesAesQuestion": true,
+    "questionEditedAfterAnswerCreation": true,
+    "preEditQuestionRecovered": false,
+    "independentPythonEdgesAndHashesMatch": true
+  },
+  "conclusion": "The secondary Que? attribution conflates adjacent threads. The next-phase response really does point to the AES question in the frozen export; its current wording identifies a milestone without explicitly specifying an AES mechanism. Both question and answer have edit metadata, so their creation-time wording is unknown.",
+  "limitations": "Exported reply pointers and account attribution are evidence from this snapshot, not independently authenticated immutable history. No assertion about all historical edits or author intent. Current text is not a cryptographic validation.",
+  "counts": {
+    "primaryRecords": 6,
+    "secondaryClaims": 1,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "next": "Do not use Que? as an AES rejection or the generic next-phase sentence as a cipher specification; require a source-bound transformation and independently verified plaintext."
+}
