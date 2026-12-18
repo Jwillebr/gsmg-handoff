@@ -1,0 +1,50 @@
+{
+  "id": "S154-2026-12-17",
+  "complete": true,
+  "auditedAt": "2026-12-18T02:26:07.459Z",
+  "generatorSha256": "92351e0d9a68a8a273fe84f149e05a67bc7058356e59621f792ca840fb45a0be",
+  "modelSha256": "d796204e9f2b14b135829f18122304b0417784d6564d5c9d913256bedb7307a1",
+  "model": {
+    "filter": "S116 exact carrier I/O omissions; retain aligned zero-based even controls",
+    "mapping": "canonical Bifid-square row and column coordinates separately, each 0/1",
+    "packing": "original source-pair order, first bit is MSB of first byte, no fill",
+    "consumer": "each 256-bit lane as a raw big-endian secp256k1 scalar, fixed prize P2PKH address in both serializations"
+  },
+  "sources": {
+    "communityUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "communityRetrieved": "2026-12-11",
+    "communityContentSha256": "4d0ee5ed0bbb220c17139c16ed8b797c8678f8e59d98328bebd7df8ba4a50500",
+    "claim": "Discovery #70 two canonical 256-bit coordinate streams",
+    "pageRetrieved": "2026-11-27",
+    "keyConsumerRecord": 20223
+  },
+  "inputs": {
+    "pageSha256": "a83d3de7810f26b19b4965339b76d403e44f6b6877e5d7de2555480ca1779d77",
+    "faedSha256": "066191b4aafc114fbca7f0d168382f40129c4ff18490375b689741081d5ef3c2",
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "filterArtifactSha256": "2b3aa9c36603dc4d7bf04bf0dc657dc280222368aabd0e8ecdf17106a378b63b",
+    "consumerArtifactSha256": "1e1a5777323c5275c5628e07f0914bac7be6dac641add363b3e8ff30c2552143",
+    "helperSha256": "0e969a208674d83031af9971640c38d076645c7c9aaf75408ef7810a4296856b"
+  },
+  "rationale": "The published I/O-filter model gives 256 aligned four-state controls with canonical 0/1 square coordinates. Together with BTCSEED and the explicit ordinary-key consumer, test only the two direct coordinate lanes; do not assume 256 characters automatically imply a seed or that the deletion rule is intended.",
+  "results": {
+    "retainedPairs": 256,
+    "sourceCoordinateChecks": 512,
+    "bitsPerLane": 256,
+    "bytesPerLane": 32,
+    "distinctLanes": 2,
+    "validScalars": 2,
+    "prizeAddressMatches": 0,
+    "independentPythonPublicPointsAndAddressesMatch": true
+  },
+  "counts": {
+    "fixedModels": 1,
+    "newDirectSeedMaterials": 2,
+    "nodeAddressComparisons": 4,
+    "independentAddressComparisons": 4,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "Both direct raw coordinate lanes fail if matches is zero. Does not establish or refute the I/O filter, another consumer, or intended seed meaning. No stream reversal, complement, hash, alternate square, XOR, BIP32 or alternate prize is tried; no community negative family is inherited. Raw bits/scalars, candidate fingerprints, WIFs, public points and derived addresses are omitted from public artifacts.",
+  "next": "This exact pair of raw coordinate-lane-to-prize-key readings is closed. Require new independent evidence instead of repairing it with bit/hash/XOR/seed-format variants."
+}

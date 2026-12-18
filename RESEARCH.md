@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S154 tests the published two canonical 256-bit coordinate streams as direct
+ordinary Bitcoin keys. The exact S116 omissions retain 256 aligned controls;
+their row/column 0/1 coordinates are separately packed in source order, MSB
+first. Both raw scalars are valid; neither matches the fixed prize address in
+either serialization. Independent Python public points/addresses agree. This
+direct two-lane consumer is closed; do not repair it with bit/hash/XOR variants.
+
 S153 traces the main-chat music forward to the exact public-post body, but
 separates two later solver interpretations: #28292 supplies the first-official
 label and #28305 explicitly guesses Decentraland. Neither comes from the
@@ -7090,3 +7097,44 @@ candidate requires verification without disclosing it.
 - Next: retain the two interpretations as conjectures and the original payload
   as unknown. Do not repeat this attribution audit or substitute S79 audio
   without a source link. No confirmed solution found.
+
+## S154 — 2026-12-17: the two filtered coordinate lanes are not direct prize keys
+
+- Tested the specific two-stream proposal in Discovery #70 of the [community
+  discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**, using the unchanged S5 source/decoded fingerprints.
+  Its description of two canonical 256-bit coordinate streams supplies a fixed
+  producer; BTCSEED and the explicit ordinary-key reply #20223 supply the
+  concrete consumer previously verified in S150. This remains a conditional
+  model, not an authenticated I/O-deletion instruction.
+- Kept exactly S116's **256 carrier positions after I/O omission** and their
+  aligned four-state controls. Read the canonical square's **row and column
+  coordinates separately**, each 0 or 1. Verified all **512 coordinates** against
+  the corresponding original first/second FAED-half row coordinates. The
+  D/B/C/E mapping is fixed by the square, with no arbitrary symbol permutation.
+- Packed each 256-bit lane in original source-pair order, **MSB first**, giving
+  two distinct 32-byte materials. Interpreted each directly as a big-endian
+  secp256k1 scalar and compared the fixed prize P2PKH address under both public-
+  key serializations. **Both scalars are valid; all four comparisons fail.**
+  Scalar validity alone is not evidence of a solution.
+- Independent Python integer bit-packing, affine curve arithmetic and address
+  construction reproduces both complete public points/addresses exactly.
+  No hash, reversal, complement, XOR, BIP32 derivation, alternate square/target
+  or AES operation was tried. No community 32-material negative family is
+  inherited as reproduced coverage.
+- This closes the **two direct raw-coordinate-lane key readings** within this
+  exact filter/square/ordering. It does not invalidate the filtered object or
+  establish what consumer, if any, its structure was intended to have. S24's
+  full 285-control packing and S150's literal endpoint hashing are different
+  completed models and were not re-evaluated.
+- Reproducer `research/test-filtered-coordinate-seeds.cjs`; completed artifact
+  `research/filtered-coordinate-seeds-S154.json` binds source/filter/consumer/
+  helper and model/generator hashes. **One fixed model, two new raw materials,
+  four address comparisons independently reproduced, zero AES decryptions**;
+  KDF none. Raw bits, scalars, candidate fingerprints, WIFs, public points and
+  derived addresses are omitted from public artifacts; ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat these raw readings or repair them with bit/hash/XOR/
+  seed-format variants. Require new independent evidence for another consumer.
+  No confirmed solution found.
