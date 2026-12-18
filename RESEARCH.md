@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S155 tests the entire 256-character filtered carrier as Bitcoin Base58Check/
+WIF. Exact Base58 decoding round-trips, but yields 188 bytes / a 1,499-bit
+integer, fails the four-byte checksum, and has the wrong whole-WIF size.
+Independent Python conversion agrees. This closes only the complete-object
+serialization reading; do not rescue it by slicing, checksum removal or a
+different alphabet. No scalar/address candidate was generated.
+
 S154 tests the published two canonical 256-bit coordinate streams as direct
 ordinary Bitcoin keys. The exact S116 omissions retain 256 aligned controls;
 their row/column 0/1 coordinates are separately packed in source order, MSB
@@ -7137,4 +7144,41 @@ candidate requires verification without disclosing it.
   dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
 - Next: do not repeat these raw readings or repair them with bit/hash/XOR/
   seed-format variants. Require new independent evidence for another consumer.
+  No confirmed solution found.
+
+## S155 — 2026-12-18: the complete filtered carrier is not Base58Check/WIF
+
+- Tested one distinct, completely specified serialization consumer of S116's
+  unchanged **256-character carrier**, SHA-256
+  `1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35`.
+  Its published I/O filter comes from the [community discoveries log](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md),
+  retrieved **2026-12-11**; source page snapshot retrieved **2026-11-27**.
+  The existing BTCSEED marker and explicit ordinary-key reply #20223 motivate
+  this conditional whole-object WIF reading, without authenticating it.
+- Decode the **entire unchanged string** in Bitcoin Base58, preserving leading
+  zeros, and require exact re-encoding. This succeeds numerically but gives
+  **188 bytes / a 1,499-bit integer**, not a 256-bit value. Its four-byte
+  double-SHA256 Base58Check checksum **fails**; its total byte length is also
+  outside the whole-WIF 37/38-byte layouts. Thus it is not a complete mainnet WIF.
+- Independent Python positional-power summation, rather than Node's rolling
+  accumulator, reproduces the exact numeric width and checksum result. Leading-
+  zero fixtures pass; one already published Bitcoin Core WIF control validates
+  real framing/checksum, and a one-bit checksum corruption is rejected.
+- Base58 alphabet membership was already explained in S116 by deleting the
+  only excluded uppercase letters, I and O. It is not independent support for
+  this serialization. This test consumes the **carrier letters**, unlike
+  S154's control-coordinate lanes; it does not add variants to those lanes.
+- Reproducer `research/test-filtered-base58check.cjs`; completed artifact
+  `research/filtered-base58check-S155.json` binds source/filter/consumer and
+  generator fingerprints. **One complete-object model, independent numerical/
+  checksum verification, zero scalar candidates, zero address derivations and
+  zero AES decryptions**; KDF none. Decoded bytes/subfields are not published or
+  scanned as key material; canonical ciphertexts unchanged.
+- This excludes only the exact complete-object Base58Check/WIF model. No
+  slicing, extra deletion, alternate alphabet, endian change or checksum-removal
+  repair was tried. Other consumers need their own independent evidence.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not repeat this decoding or repair the failed format. Retain the
+  filtered object's proven length/alphabet while requiring a justified consumer.
   No confirmed solution found.

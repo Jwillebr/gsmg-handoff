@@ -1,0 +1,45 @@
+{
+  "id": "S155-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T14:57:37.459Z",
+  "generatorSha256": "4602c827fb0398c2c30f61e81612ae557ecc56a9cab5118298c5e791f76107c2",
+  "inputs": {
+    "filteredObjectSha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "filterArtifactSha256": "2b3aa9c36603dc4d7bf04bf0dc657dc280222368aabd0e8ecdf17106a378b63b",
+    "consumerArtifactSha256": "1e1a5777323c5275c5628e07f0914bac7be6dac641add363b3e8ff30c2552143"
+  },
+  "sources": {
+    "filterClaimUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/discoveries.md",
+    "filterClaimRetrieved": "2026-12-11",
+    "originalPageRetrieved": "2026-11-27",
+    "ordinaryKeyReply": 20223,
+    "publicFixture": "Bitcoin Core WIF/address fixture already pinned in research/key-material.test.cjs"
+  },
+  "hypothesis": "The entire source-defined I/O-filtered 256-character carrier is a Base58Check-serialized ordinary Bitcoin private key (mainnet WIF).",
+  "method": "Decode the unchanged complete string in Bitcoin Base58, preserve leading-zero semantics, round-trip exactly, then test the double-SHA256 four-byte checksum and whole-object WIF size. Independent Python positional-power conversion verifies numeric width and checksum. No split, character deletion, endianness change or scalar-window scan.",
+  "results": {
+    "symbols": 256,
+    "decodedBytes": 188,
+    "integerBits": 1499,
+    "exactBase58Roundtrip": true,
+    "base58CheckChecksumValid": false,
+    "wholeWifByteLength": false,
+    "wholeObjectCanBeMainnetWif": false,
+    "independentPythonMatches": true
+  },
+  "controls": {
+    "leadingZeroExamples": 2,
+    "knownWifChecksumAndFramingPass": true,
+    "oneBitChecksumCorruptionRejected": true
+  },
+  "rationale": "The exact deletion leaves Base58-compatible uppercase characters; the BTCSEED waypoint and explicit ordinary-key reply supply a concrete serialization consumer to test. Alphabet membership alone is forced by I/O deletion and is not independent evidence. This consumer is distinct from S154 raw coordinate bits and does not repair those rejected lanes.",
+  "counts": {
+    "completeObjectModels": 1,
+    "newScalarCandidates": 0,
+    "addressDerivations": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "A negative result excludes this complete-object Base58Check/WIF model only. It does not invalidate the filtered object or rule out another independently justified encoding/consumer, binary contents, concatenation or steganography. No decoded byte stream, digest, key candidate, address or subfield is published or inspected as secret material.",
+  "next": "Do not repeat this complete-object decoding or rescue it by slicing/checksum removal/other alphabets. Require independent evidence for a different serialization consumer."
+}
