@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S159 parses and regenerates every binary QR module: version 4-L, mask 2,
+ECI 26 (UTF-8), one 73-byte public URL segment, standard EC/11/EC padding,
+20 exact Reed-Solomon parity bytes and seven zero remainder bits. All 1,089
+modules match, including both exact format copies. No extra QR data segment,
+nonstandard pad bytes or parity modifications occur in this representation.
+Do not repeat its payload decode or speculate on arbitrary pad extraction;
+mask/ECI selection and the gray sprite's intent remain separate questions.
+
 S158 excludes one specific ordinary-rendering explanation: Pillow Lanczos
 enlargement of a standard 7x7 binary finder to 49x49 differs at 1,417 pixels,
 with maximum intensity error 214. Do not extend this failed fixed model into
@@ -7328,3 +7336,49 @@ candidate requires verification without disclosing it.
 - Next: stop this unsupported rendering branch. Require independent source
   evidence for another model or a clue-bound consumer; do not turn residual
   pixel differences into passwords. No confirmed solution found.
+
+## S159 — 2026-12-18: QR framing, padding and parity reconstruct every binary module
+
+- Bounded structural follow-up to S146/S157: does the QR binary raster contain
+  extra segments, nonstandard padding or modified parity beyond its public URL?
+  Used the [original poster](https://gsmg.io/puzzle), retrieved **2026-11-27**,
+  SHA-256 `38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830`.
+  Fixed origin, pitch and module matrix hash agree with S157; gray texture is
+  outside this binary-codeword experiment. No dictionary/crypto batch repeated.
+- Extracted both 15-bit format copies: both equal **32170**, with an exact
+  BCH codeword for data value 10, hence **version 4, level L, mask 2**. No format
+  correction is needed. All 32 valid format words were compared for recognition,
+  not tried as password/decoder variants.
+- An initial single byte-only re-encoding differs at 344 modules. Direct raw
+  framing inspection explains that miss: the observed stream begins with
+  **ECI mode, assignment 26**, then **byte mode, length 73**, and exactly the
+  known public blockchain.com prize-address URL (SHA-256
+  `ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd`).
+  ECI 26 denotes UTF-8 in the [ZXing character-set mapping](https://github.com/zxing/zxing/blob/master/core/src/main/java/com/google/zxing/common/CharacterSetECI.java),
+  inspected **2026-12-18**. This is an observed framing field, not a filter or
+  mask search to rescue a failed hypothesis. No URL was followed.
+- The next four bits are a zero terminator; alignment bits are zero, followed
+  by standard alternating **EC 11 EC** pad bytes. Version 4-L has one block of
+  **80 data + 20 parity bytes**. Rebuilding framing and padding from the parsed
+  public payload, generating Reed-Solomon parity, placing bits and applying
+  the observed mask reproduces **all 100 codewords and all 1,089 modules**.
+  Seven remainder bits are zero. Codeword SHA-256:
+  `f25dae5576338def8743f410b4a76970f933d05c16ff129bec59ed681d6dd330`.
+- Used installed `qrcode` **8.2** for BCH, function placement, masking and parity;
+  wrote the extraction/parser and explicit ECI stream construction here.
+  [Encoder implementation](https://github.com/lincolnloop/python-qrcode/blob/main/qrcode/main.py)
+  inspected **2026-12-18**; actual installed source hashes are in the artifact.
+  This complements S146's separate ZXing-C++ payload decoder. Extraction and
+  reconstruction share `qrcode` conventions; they are not two independent
+  complete QR implementations.
+- Reproducer `research/audit-qr-codewords.py`; completed checkpoint
+  `research/qr-codewords-S159.json` binds generator, poster, library source,
+  payload and codeword hashes. Zero passwords/AES decryptions; KDF none;
+  ciphertexts unchanged. Worker/sync inactive; original checkpoint remains
+  128,000 words / 1,538,994 attempts and its inputs are preserved.
+- This closes extra-segment/nonstandard-pad/parity-modification readings of
+  this binary raster. It does not prove how the author chose ECI/mask, explain
+  grayscale styling or exclude arbitrary steganography elsewhere. Next:
+  leave this fully reconstructed QR branch unless an independent clue supplies
+  a specific consumer; pursue a separate unresolved source question.
+  No confirmed solution found.

@@ -1,0 +1,58 @@
+{
+  "status": "complete",
+  "completedUtc": "2026-12-18T19:02:13.185498+00:00",
+  "generatorSha256": "b57aabe0a21b0992b2c86e61ed4c8aceb050ccba7c4c10dd3534381a907feaff",
+  "posterSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+  "posterRetrieved": "2026-11-27",
+  "library": {
+    "name": "qrcode",
+    "version": "8.2",
+    "mainSourceSha256": "385eee1c3033d938a1a5ee857ed79fe9f8951f6b69a152797a42c2206e25c890",
+    "utilSourceSha256": "54e1b846b27a4243ecd1f2da6647de330c70c5d2292ac4479ba757be3a3d625e"
+  },
+  "results": {
+    "version": 4,
+    "side": 33,
+    "formatCopies": [
+      32170,
+      32170
+    ],
+    "formatData": 10,
+    "formatBitErrors": 0,
+    "errorCorrection": "L",
+    "mask": 2,
+    "eciAssignment": 26,
+    "mode": "byte",
+    "payloadBytes": 73,
+    "payloadSha256": "ac3ff50c0b294480714198a7827b64854c29508e53f8a278a5f334b9884647bd",
+    "totalCodewords": 100,
+    "dataCodewords": 80,
+    "parityCodewords": 20,
+    "paddingBytes": "ec11ec",
+    "remainderBits": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "codewordsSha256": "f25dae5576338def8743f410b4a76970f933d05c16ff129bec59ed681d6dd330",
+    "regeneratedCodewordsMatch": true,
+    "comparedModules": 1089,
+    "differentModules": 0
+  },
+  "method": "Extract both format copies; unmask zigzag codewords; parse ECI and byte segment, terminator and pad; regenerate RS parity and binary raster.",
+  "exploration": "Initial single byte-only encoding differed at 344 modules; raw framing inspection revealed ECI 26. No mask/segment search.",
+  "sources": [
+    "https://gsmg.io/puzzle",
+    "https://github.com/lincolnloop/python-qrcode/blob/main/qrcode/main.py",
+    "https://github.com/zxing/zxing/blob/master/core/src/main/java/com/google/zxing/common/CharacterSetECI.java"
+  ],
+  "documentationRetrieved": "2026-12-18",
+  "scope": "Exact binary representation only; format/mask/ECI selection and gray sprite intent remain unconstrained.",
+  "passwords": 0,
+  "decryptions": 0,
+  "kdf": null
+}
