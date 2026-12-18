@@ -1,0 +1,180 @@
+{
+  "id": "S156-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T16:16:44.006080+00:00",
+  "generatorSha256": "93597e70ee4d89f361edaca5b694f940bc52cfd1f4107f4b3ac3a1dfe8222d29",
+  "sources": {
+    "issueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/67",
+    "issueCreated": "2025-12-14T10:56:56Z",
+    "issueRetrievedDateUtc": "2026-12-18",
+    "issueCacheSha256": "9be2b9c87204c0512f973050d2beb0e9a57920ecb17ce09faa40010f8dc02092",
+    "attachmentUrls": [
+      "https://github.com/user-attachments/assets/b5941e00-ed2d-404c-9b45-730aed240f9c",
+      "https://github.com/user-attachments/assets/c09af128-befb-447b-892a-eea93f0be00b"
+    ],
+    "attachmentSha256": [
+      "74f02405066ef2f901d57d3ce467b69d8b4f0ad4b81a806ef03de3a83904fdb6",
+      "e7c1aa344dec3985207d37aaf5662476a7b5539e1e1efe5e0c2fc31c750f1594"
+    ],
+    "originalPosterUrl": "https://gsmg.io/puzzle",
+    "originalPosterRetrieved": "2026-11-27",
+    "originalPosterSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "finderReference": "https://www.denso.com/global/en/technology/qrcode/",
+    "referenceInspected": "2026-12-18"
+  },
+  "method": "At three fixed native QR finder coordinates, compare every thresholded pixel to an explicit 7x7 concentric-square template at seven pixels per module; compare all RGB bytes across the three native finders. Fit only the issue rendering dark mask to the same template at 112 pixels per module. Independently construct both masks in Node. Reproduce only the specified 14x14 majority count, no route/key generation.",
+  "results": {
+    "nativeFinderOrigins": [
+      [
+        1,
+        1289
+      ],
+      [
+        183,
+        1289
+      ],
+      [
+        1,
+        1471
+      ]
+    ],
+    "nativeFinderSize": 49,
+    "qrModulesPerFinder": 7,
+    "nativePixelsPerModule": 7,
+    "nativeTemplateMismatches": [
+      0,
+      0,
+      0
+    ],
+    "allThreeNativeRgbFindersIdentical": true,
+    "nativeFinderRgbSha256": "64d157f0f51b4c822a3336fc6e65a7a9f4aa2d7e51fecd48db392d2a2cf39bdb",
+    "nativeMaskSha256": "4c894e48b280a515a7332e1a974e0eb3461e8e8d6a0a57ccf22622350e6b5296",
+    "attachmentBodyOrigin": [
+      5,
+      6
+    ],
+    "attachmentBodySize": 784,
+    "attachmentDarkMaskTemplateMismatches": 0,
+    "attachmentPixelsPerModule": 112,
+    "attachmentToNativeGeometryScale": 16,
+    "attachmentMaskSha256": "c47e1490542777983e32b245fbf73b8c615944c3427355953a3d3ff3d1fff8b9",
+    "independentNodeMasksMatch": true,
+    "nativeLightSquareSizePixels": 35,
+    "nativeDarkCenterSizePixels": 21,
+    "attachmentLightSquareSizePixels": 560,
+    "attachmentDarkCenterSizePixels": 336,
+    "communityCropOrigin": [
+      118,
+      118
+    ],
+    "communityGridSize": 14,
+    "communityGridCellPixels": 40,
+    "countsWithRowMajorFirstSeenTieRule": {
+      "R": 64,
+      "W": 68,
+      "K": 64
+    },
+    "countsWithRedPriorityTies": {
+      "R": 72,
+      "W": 60,
+      "K": 64
+    },
+    "exactlyTiedCells": [
+      {
+        "row": 11,
+        "column": 3,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 4,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 5,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 6,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 7,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 8,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 9,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      },
+      {
+        "row": 11,
+        "column": 10,
+        "labels": [
+          "R",
+          "W"
+        ],
+        "pixelsEach": 640,
+        "blackPixels": 320
+      }
+    ],
+    "independentPerCellArgmaxLabelings": 256,
+    "nativePixelWidthPerCommunityCell": 2.5,
+    "nativeLightRingPixels": 784,
+    "nativeLightRingNonWhitePixels": 405
+  },
+  "conclusion": "The native geometry is the ordinary QR finder: 7 modules, with 5-module light square and 3-module center. The community 14x14 object is a 40px resampling of its enlarged light-square region, not fourteen native QR modules; its 8x8 sampled center corresponds to a 21-native-pixel (3-module) center. All three source finders, including their gray detail, are byte-identical. Eight sampled cells contain 640 red, 640 white and 320 black pixels; the published 72/60/64 counts require red on these equal dominant-color ties, so no unique argmax grid follows.",
+  "counts": {
+    "nativeFinderPixelsCompared": 7203,
+    "attachmentDarkMaskPixelsCompared": 614656,
+    "communityMajorityCells": 196,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "This explains geometry, not the origin or intent of the gray merlon texture. Dark-mask agreement does not prove an exact full-color reconstruction of the recolored attachment. Identical source copies cannot supply independent payloads, but a repeated deliberate mark is not excluded. QR decoding/padding/error correction and the community 300-candidate family were not rerun; no claim of absent steganography.",
+  "next": "Do not treat the arbitrary 14x14 resampling or 8x8 majority center as native source dimensions. Preserve the gray detail as unexplained, and require an independently specified consumer before generating routes or keys."
+}

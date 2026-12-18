@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S156 resolves native geometry behind the secondary merlon image. All three
+original 49x49 finder bitmaps, including gray detail, are identical; their dark
+masks are standard seven-module QR finders. The recolored attachment matches
+that dark geometry at 16x scale. Its proposed 14x14 grid is a resampling of a
+five-module light-square region, and eight cells have tied dominant colors:
+72/60/64 requires red on ties; another fixed rule gives 64/68/64. Do not treat
+those dimensions/counts as unique native data. Gray texture intent is unresolved.
+
 S155 tests the entire 256-character filtered carrier as Bitcoin Base58Check/
 WIF. Exact Base58 decoding round-trips, but yields 188 bytes / a 1,499-bit
 integer, fails the four-byte checksum, and has the wrong whole-WIF size.
@@ -7182,3 +7190,58 @@ candidate requires verification without disclosing it.
 - Next: do not repeat this decoding or repair the failed format. Retain the
   filtered object's proven length/alphabet while requiring a justified consumer.
   No confirmed solution found.
+
+## S156 — 2026-12-18: merlon rendering geometry is QR-native, not a 14-module grid
+
+- Investigated the concrete image lead in [issue #67](https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/67)
+  and Discovery #59, without inheriting its 300-candidate negative family.
+  Retrieved both original issue attachments **2026-12-18**; hashes are pinned
+  in the artifact. Reused the original poster snapshot retrieved **2026-11-27**,
+  SHA-256 `38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830`.
+  The issue is secondary solver research, not a creator instruction.
+- At original poster coordinates **(1,1289), (183,1289), (1,1471)**, each QR
+  finder is **49x49 pixels**. All three RGB blocks are **byte-identical**,
+  including the gray merlon detail. Each complete thresholded dark mask exactly
+  matches a seven-module concentric-square finder with **seven pixels/module**.
+  The standard finder ratio is documented by [DENSO](https://www.denso.com/global/en/technology/qrcode/),
+  inspected **2026-12-18**. This is exact geometry, not an inference of intent.
+- The recolored attachment's 784x784 body at **(5,6)** has exactly the same
+  dark-mask geometry at **112 pixels/module**, a **16x** enlargement relative
+  to the native finder. Independent Node mask construction agrees with Python
+  over all native/enlarged mask pixels.
+
+  | Region | QR modules across | Native pixels | Attachment pixels |
+  | --- | ---: | ---: | ---: |
+  | Whole finder | 7 | 49 | 784 |
+  | Inner light square | 5 | 35 | 560 |
+  | Dark center | 3 | 21 | 336 |
+
+- Discovery #59's 560-pixel crop divided into fourteen 40-pixel cells is
+  therefore a **resampling of the light-square region**, equivalent to 2.5
+  native pixels per cell under the fitted geometry, not fourteen native QR
+  modules. Its eight-cell sampled dark center is the ordinary three-module
+  center under that resampling; no second 14x14 source layout follows.
+- Found an additional extraction ambiguity at the exact specified crop:
+  **eight cells** (row 11, columns 3-10, zero-based) each contain **640 red,
+  640 white and 320 black pixels**. There is no unique dominant color.
+  Choosing red on ties reproduces **R72/W60/K64**; a fixed row-major first-seen
+  rule gives **R64/W68/K64**. No alternative grid candidates were generated or
+  tested. A tie convention is required before treating any resulting stream
+  as a defined object.
+- This explains the dimensions and repeated source texture, **not the origin
+  or purpose of the gray detail**: 405 of 784 native light-ring pixels are not
+  pure white. A deliberate repeated mark remains possible. Dark-mask agreement
+  also does not establish an exact full-color reconstruction of the recolored
+  attachment. No QR padding, error-correction or steganographic exclusion is made;
+  S146's QR payload decoding was not rerun.
+- Reproducer `research/audit-merlon-native-geometry.py`; completed artifact
+  `research/merlon-native-geometry-S156.json` records source/attachment/generator
+  hashes, coordinates, masks, gray-detail identity and all tied cells. **7,203
+  native finder pixels, 614,656 attachment mask pixels, 196 sampled cells,
+  independent Node mask verification, zero passwords and zero AES decryptions**;
+  KDF none, canonical ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: do not promote the 14x14 resampling or tie-dependent counts to native
+  dimensions, and do not enumerate tie choices as keys. The gray texture needs
+  an independently specified consumer before further tests. No confirmed solution.
