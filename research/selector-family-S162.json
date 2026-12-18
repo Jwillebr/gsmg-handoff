@@ -1,0 +1,36 @@
+{
+  "id": "S162-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T22:08:12.330933+00:00",
+  "generatorSha256": "c8b79ae2bb4779190d7a4de3745b35b6053f63e094f0430dabb1cc9db2ef2bd1",
+  "sources": {
+    "retrieved": "2026-12-18",
+    "codeUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/selector_probe.py",
+    "reportUrl": "https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/selector_report.json",
+    "extractedReferenceSha256": "3e7f0a560e6d6224bb801fd4b15e8072712baea79e2129921089fa8217e73791",
+    "cachedCodeSha256": "6e2dae33a41a43b4863f66022b41e0deb462fd9ad5143a742f60efe9e7ec547b"
+  },
+  "inputs": {
+    "decodedSha256": "0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e",
+    "payloadSha256": "1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35",
+    "selectorSha256": "70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f",
+    "sourcePageRetrieved": "2026-11-27"
+  },
+  "results": {
+    "labeledMaterials": 6912,
+    "distinctMaterials": 5328,
+    "distinctPackedStreams": 1776,
+    "exactPublishedMaterialHashSetMatch": true,
+    "sortedMaterialHashListSha256": "504cb111a046e657d87f5d553843d0b113363517232f04953e863ca51b16156e",
+    "staticForwardRepresentable": 0,
+    "staticReverseRepresentable": 0,
+    "bitConventionsVerifiedByStringIndexing": true,
+    "staticMembershipFixtures": 2
+  },
+  "scope": "Generator and nonmembership audit only. Does not reproduce published AES/address negatives, 391 padding events or structured-plaintext classifications.",
+  "passwordsEvaluated": 0,
+  "aesDecryptions": 0,
+  "addressDerivations": 0,
+  "kdf": null,
+  "next": "Avoid repeating this published generator. Its structural coverage is reproduced; cryptographic negatives remain external claims."
+}

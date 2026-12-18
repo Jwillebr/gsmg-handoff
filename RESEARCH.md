@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S162 independently reconstructs the published prime-bit selector generator:
+all 6,912 labels collapse to exactly 5,328 materials / 1,776 packed streams,
+and the complete material hash set matches its saved report. Every packed
+stream provably conflicts with a static letter-to-bit map in both orientations
+of the filtered carrier. This validates generation and scope, not the external
+AES/address negatives or plaintext classifications. Do not rerun that family
+as a new search; a dynamic consumer still needs separate clue support.
+
 S161 separates key-location claims from share-model confirmation. Creator
 #2910 explicitly declines whether the complete key is at the end or divided
 across pieces; #2918 only says something is hidden in the last cipher. The
@@ -7481,3 +7489,50 @@ candidate requires verification without disclosing it.
 - Next: do not upgrade these replies into a complete-key or two-share recipe.
   Keep candidate consumers tied to independent clues and cryptographic
   verification; no solution is confirmed.
+
+## S162 — 2026-12-18: published prime-bit generator and static-family separation reproduced
+
+- Bounded computational audit of Discovery #77's previously unverified
+  generation/coverage claim, motivated by S144's residual-order result. No
+  search for a winning filter or new password was performed. Read the community
+  [selector implementation](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/selector_probe.py)
+  and [saved report](https://github.com/turjaun985123/gsmgiopuzzle/blob/main/experiments/072-prime-bit-selector-2026-10-14/selector_report.json)
+  on **2026-12-18** through GitHub. Treated them as an external method and
+  reference set; did not execute that code or its crypto search.
+- Reconstructed inputs from the local S5 plaintext, SHA-256
+  `0c5d984f90e9baefc09f1d3888e62acbd101f9b0194887e2ae88fc6c9967745e`:
+  apply the S116 I/O omissions to the odd-indexed carrier and retain aligned
+  even-indexed controls. Both 256-character hashes exactly match the report:
+  carrier `1740b55ba5d224e86f61054bacd7caf90a8cf2c4418535c67d092903c4509f35`,
+  selector `70edc3a3330f4640b7bb9769bce72c0c7e653f1ed5107efa3bbbe03558469a6f`.
+- Independently implemented the fixed published family: 24 assignments of
+  prime bit positions 2/3/5/7 to B/C/D/E; eight numeric encodings (upper/lower
+  ASCII, alphabet 0/1, observed-letter rank 0/1, canonical-square index 0/1);
+  three bit frames (7-bit MSB, 8-bit MSB, LSB); both full-stream orientations
+  and complements; packed, hexadecimal-text and bit-text renderings.
+  Every extracted bit agrees with a separate string-index expression.
+- **6,912 labeled materials, 5,328 distinct materials, 1,776 distinct packed
+  streams**. All 5,328 generated SHA-256 values match the complete extracted
+  published set exactly. SHA-256 of the sorted, newline-terminated hash list:
+  `504cb111a046e657d87f5d553843d0b113363517232f04953e863ca51b16156e`.
+  This is a full set comparison, not a few sampled checkpoints.
+- For each packed stream, tested the necessary and sufficient condition for
+  membership in any static per-letter bit mapping: all occurrences of each
+  carrier letter must have one bit value. **Zero of 1,776** satisfy it against
+  either the forward or reversed carrier. Thus none can equal any static-map
+  output in either orientation; no 2^23-map enumeration is required. Two small
+  positive/negative membership fixtures pass. This reproduces the reported
+  separation, not the intendedness of either family.
+- Reproducer `research/audit-selector-family.py`; completed artifact
+  `research/selector-family-S162.json` records generator/input/code hashes and
+  the extracted-reference fingerprint. Raw candidate materials are not emitted
+  or committed. References remain in the ignored private cache. The external
+  report's claimed AES/address negatives, 391 padding events and plaintext
+  classifications were **not reproduced** and are not inherited as coverage.
+  No new AES decryptions, address derivations or evaluated passwords; KDF none;
+  source ciphertexts unchanged. No independent second full generator is claimed.
+- Worker and sync inactive; dictionary checkpoint remains 128,000 words /
+  1,538,994 attempts with inputs preserved. Next: do not repeat this generator
+  under a different label. Generation and family separation are now verified;
+  a new position-dependent consumer requires independent clue support.
+  No solution is confirmed.
