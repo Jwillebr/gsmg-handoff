@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "completedUtc": "2026-12-18T18:05:19.990798+00:00",
+  "generatorSha256": "86b816897de974ba3a14642733e12c34b17f4c691daa9c23f835591300e53436",
+  "inputs": {
+    "posterSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "retrievalDate": "2026-11-27",
+    "sourceUrl": "https://gsmg.io/puzzle",
+    "finderRgbSha256": "64d157f0f51b4c822a3336fc6e65a7a9f4aa2d7e51fecd48db392d2a2cf39bdb"
+  },
+  "model": {
+    "template": "7x7 standard finder: dark outer border and central 3x3",
+    "templateSha256": "03af223914bfc96d498f406e1e079d9e640b37c8a18b0830292cff28ca6e942d",
+    "inputMode": "L",
+    "outputSize": [
+      49,
+      49
+    ],
+    "filter": "Pillow Image.Resampling.LANCZOS",
+    "pillowVersion": "12.2.0",
+    "modelPlaneSha256": "077840e3065e1a8fea1f4fb0ad5674df59bb1a8dc12ee8bffc79e39cd3211b01",
+    "testedModels": 1
+  },
+  "results": {
+    "comparedPixels": 2401,
+    "differentPixels": 1417,
+    "maximumAbsoluteError": 214,
+    "modelGrayPixels": 1312,
+    "originalGrayPixels": 489,
+    "exactMatch": false
+  },
+  "scope": "Excludes only this fixed Pillow Lanczos 7-to-49 enlargement; no inference about other renderers or intent.",
+  "passwords": 0,
+  "decryptions": 0,
+  "kdf": null
+}

@@ -63,6 +63,12 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S158 excludes one specific ordinary-rendering explanation: Pillow Lanczos
+enlargement of a standard 7x7 binary finder to 49x49 differs at 1,417 pixels,
+with maximum intensity error 214. Do not extend this failed fixed model into
+a filter/phase search without source evidence. The sprite's cause remains
+unknown; choose a separately justified source question or consumer next.
+
 S157 inventories the entire native QR raster: all 1,467 gray pixels occur
 inside the three identical finder sprites, 489 per copy. The 46,158 pixels
 outside them are ideal uniform black/white modules. A binary 33x33 module
@@ -7293,3 +7299,32 @@ candidate requires verification without disclosing it.
 - Next: gray uncertainty is localized to the single repeated sprite. Do not
   treat copies as independent inputs or enumerate intensities as passwords;
   require independent evidence for a consumer. No confirmed solution found.
+
+## S158 — 2026-12-18: one fixed Lanczos finder-generation model fails
+
+- Tested whether S157's repeated gray sprite is exactly explained by ordinary
+  Pillow Lanczos enlargement of a standard binary QR finder from 7x7 to 49x49.
+  The fixed model uses grayscale mode L, a dark outer border and central 3x3,
+  white intervening ring, and no fitted offsets or parameters. The motivation
+  was gray confined to finder edges; this was a rendering hypothesis, not an
+  inherited claim that this particular software generated the poster.
+- Used the original [poster](https://gsmg.io/puzzle), retrieved **2026-11-27**,
+  SHA-256 `38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830`.
+  Compared the established top-left finder at (1,1289), 49x49 pixels, verifying
+  its full RGB fingerprint against S156 before reducing to its equal channels.
+- **No exact match:** 1,417 of 2,401 pixels differ; maximum absolute intensity
+  error is 214. The generated model has 1,312 intermediate gray pixels versus
+  489 in the native sprite. This rejects only the stated fixed Pillow model.
+  It neither establishes a hidden message nor excludes other rendering causes.
+  No filter, phase, scale, threshold or color-mode search followed the failure.
+- Reproducer `research/audit-finder-lanczos.py`; completed checkpoint
+  `research/finder-lanczos-S158.json` records Pillow version, generator/input/
+  template/model hashes, exact parameters and counts. One model, zero passwords,
+  zero AES decryptions, KDF none; ciphertexts unchanged. Prototype and recorded
+  implementation agree on all four reported counts, using the same library;
+  this is not an independent resampler verification.
+- No puzzle worker or sync process was active at orientation. Dictionary
+  checkpoint remains 128,000 words / 1,538,994 attempts; inputs preserved.
+- Next: stop this unsupported rendering branch. Require independent source
+  evidence for another model or a clue-bound consumer; do not turn residual
+  pixel differences into passwords. No confirmed solution found.
