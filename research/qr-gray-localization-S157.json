@@ -1,0 +1,59 @@
+{
+  "id": "S157-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T17:04:27.844635+00:00",
+  "generatorSha256": "959c2aabc6f93c689be3fbfbe9ce34da069c5cd2888a71ed6bfa23225e94140b",
+  "sources": {
+    "imageUrl": "https://gsmg.io/puzzle",
+    "imageRetrieved": "2026-11-27",
+    "imageSha256": "38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830",
+    "priorIssueUrl": "https://github.com/puzzlehunt/gsmgio-5btc-puzzle/issues/67"
+  },
+  "inputs": {
+    "geometryArtifactSha256": "60a341b687420c6a0f4b953b43ca6eef46ced0a7442a60d74ddda7b9673fac88",
+    "qrRgbSha256": "4d4f737f7a2dec55e7c0d6091dc0743ed4792a0f167112bcbcf2dddc1c555715",
+    "finderSpriteRgbSha256": "64d157f0f51b4c822a3336fc6e65a7a9f4aa2d7e51fecd48db392d2a2cf39bdb",
+    "binaryModuleLabelsSha256": "6af27552dcf0d410afff9c67f76be9d19495dd678fd65f8ba3e37e5b484ea5dd"
+  },
+  "hypothesis": "Every non-binary intensity in the complete original QR rectangle is confined to three identical finder sprites; all other modules are ideal uniform black/white.",
+  "method": "Use the already established rectangle/origin/module pitch. Verify every pixel within each 7x7 module has the same threshold class; inventory every gray pixel. Build uniform modules, replace the three finder regions by one copied source sprite, and compare every RGB byte. Independently rebuild the complete raster in Node from the module labels and one sprite, without QR decoding.",
+  "results": {
+    "qrOrigin": [
+      1,
+      1289
+    ],
+    "qrSize": 231,
+    "modulesPerSide": 33,
+    "modulePixels": 7,
+    "totalModules": 1089,
+    "lightModules": 542,
+    "darkModules": 547,
+    "mixedThresholdModules": 0,
+    "uniqueRgbTilesByBinaryClass": {
+      "0": 7,
+      "1": 6
+    },
+    "grayPixels": 1467,
+    "grayPixelsPerFinder": [
+      489,
+      489,
+      489
+    ],
+    "grayPixelsOutsideFinders": 0,
+    "nonFinderPixels": 46158,
+    "nonFinderIdealRasterMismatches": 0,
+    "fullSpriteReconstructionMismatches": 0,
+    "reconstructedRgbBytes": 160083,
+    "independentNodeReconstructionMatches": true
+  },
+  "counts": {
+    "sourcePixelsInventoried": 53361,
+    "moduleClassChecks": 1089,
+    "independentReconstructionBytes": 160083,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "limitations": "This is an exact image representation/localization result, not a proof of how or why the finder sprite was created. A deliberate repeated clue inside that one sprite is not excluded. The binary QR matrix includes function/data/error-correction modules; no claim about unused QR payload bits or other image regions is made. No payload decoding, grayscale bit-plane sweep, key extraction or community candidate batch is run.",
+  "next": "Do not treat the three finder copies as independent gray messages or infer extra gray payload outside them. A consumer for the single repeated sprite still needs independent evidence; do not enumerate its intensities as passwords."
+}

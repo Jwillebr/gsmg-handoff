@@ -63,6 +63,13 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S157 inventories the entire native QR raster: all 1,467 gray pixels occur
+inside the three identical finder sprites, 489 per copy. The 46,158 pixels
+outside them are ideal uniform black/white modules. A binary 33x33 module
+matrix plus one copied finder sprite reconstructs all 160,083 RGB bytes exactly,
+independently in Python and Node. This localizes unexplained gray detail to one
+repeated sprite; it does not establish its origin or supply a decoding consumer.
+
 S156 resolves native geometry behind the secondary merlon image. All three
 original 49x49 finder bitmaps, including gray detail, are identical; their dark
 masks are standard seven-module QR finders. The recolored attachment matches
@@ -7245,3 +7252,44 @@ candidate requires verification without disclosing it.
 - Next: do not promote the 14x14 resampling or tie-dependent counts to native
   dimensions, and do not enumerate tie choices as keys. The gray texture needs
   an independently specified consumer before further tests. No confirmed solution.
+
+## S157 — 2026-12-18: all QR gray detail is confined to one repeated finder sprite
+
+- Tested a new image-forensics hypothesis prompted by S156's native geometry:
+  can every non-binary intensity in the **complete original QR rectangle** be
+  localized to the three identical finders, with ideal uniform modules elsewhere?
+  Used the original [poster](https://gsmg.io/puzzle), retrieved **2026-11-27**,
+  full-file SHA-256
+  `38125bbdf1ea58b9b30b075bc6bf71e4089d04bba37098317e47097e2f2a1830`,
+  and S156's fingerprinted geometry. No new crop/phase/threshold search.
+- At the established origin **(1,1289)**, the QR rectangle is **231x231 pixels**,
+  comprising **33x33 seven-pixel modules**. Every pixel inside each of the
+  **1,089 modules** agrees on its threshold class: **542 light / 547 dark**,
+  with **zero mixed-class modules**. Across raw RGB data there are seven light
+  tile types and six dark tile types, so a global two-uniform-tile description
+  alone does not capture the finder styling.
+- Exhaustive pixel inventory finds **1,467 gray pixels**, exactly **489 in
+  each finder**, and **zero outside the three finder regions**. All **46,158
+  non-finder pixels** agree exactly with the ideal uniform black/white raster
+  generated from their module labels.
+- Reconstructed the full QR by rendering the binary module matrix uniformly
+  and pasting **one** native 49x49 RGB finder sprite into its three known
+  locations. It matches **every one of the 160,083 RGB bytes**, with zero
+  differing pixels. Independent Node loops rebuild the whole raster from
+  the module labels and single sprite, matching Python's exact source hash.
+- This is a complete localization/representation result, **not a causal claim
+  about how the sprite was created**. A deliberate clue inside the repeated
+  sprite remains possible. It provides no three independent gray messages,
+  nor an additional gray payload outside those regions. Binary function/data/
+  error-correction modules and other poster regions are outside that conclusion.
+- Reproducer `research/audit-qr-gray-localization.py`; completed artifact
+  `research/qr-gray-localization-S157.json` binds image/geometry/module/sprite
+  and generator hashes. **53,361 pixels inventoried, 1,089 module checks,
+  independent whole-raster reconstruction, zero passwords and zero AES
+  decryptions**; KDF none. No QR payload decode, grayscale bit-plane sweep,
+  key extraction or community candidate family was rerun; ciphertexts unchanged.
+- No puzzle worker, sync or research batch was active at orientation. Original
+  dictionary checkpoint remains 128,000 / 1,538,994 attempts; inputs preserved.
+- Next: gray uncertainty is localized to the single repeated sprite. Do not
+  treat copies as independent inputs or enumerate intensities as passwords;
+  require independent evidence for a consumer. No confirmed solution found.
