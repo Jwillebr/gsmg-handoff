@@ -1,0 +1,128 @@
+{
+  "id": "S161-2026-12-18",
+  "complete": true,
+  "auditedAt": "2026-12-18T21:07:58.037Z",
+  "generatorSha256": "aac9c3c2e172a5f771f7afd6f1027629c13c5e908c935e08295af51669650ab3",
+  "source": {
+    "url": "https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json",
+    "retrieved": "2026-11-28",
+    "sha256": "22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505",
+    "chatId": 1166734859
+  },
+  "hypothesis": "These creator replies establish that the complete key, rather than a fragment, is directly inside the last phase-3.2 ciphertext.",
+  "records": [
+    {
+      "chatId": 1166734859,
+      "id": 2906,
+      "authorId": "user952048031",
+      "replyTo": 2905,
+      "createdUtc": "2020-03-25T00:45:29.000Z",
+      "editedUtc": null,
+      "textSha256": "b3833c0c42d0c58076a0af83c8de85140dc4d8cc835416ad7edfe60ed913b050"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 2910,
+      "authorId": "user9815232",
+      "replyTo": 2906,
+      "createdUtc": "2020-03-25T01:02:42.000Z",
+      "editedUtc": null,
+      "textSha256": "8528a892a22dde64134478d211f468732924f38a9a81beadbaf2c35ae3bb1831"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 2911,
+      "authorId": "user231061724",
+      "replyTo": 2910,
+      "createdUtc": "2020-03-25T01:09:34.000Z",
+      "editedUtc": null,
+      "textSha256": "b1af69f17bc4d60fb9b9720c698f813dbe94f5af53c3de2dee7ce6bc908c0412"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 2918,
+      "authorId": "user9815232",
+      "replyTo": 2911,
+      "createdUtc": "2020-03-25T01:22:40.000Z",
+      "editedUtc": null,
+      "textSha256": "1967efe73c87316dbab7ca8067bada2d349f8eae7f7140f2821ff7e86d34de81"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 7826,
+      "authorId": "user231061724",
+      "replyTo": null,
+      "createdUtc": "2021-08-10T16:18:03.000Z",
+      "editedUtc": null,
+      "textSha256": "811b1054e0261d3d9bf8d4ec09bff8b5d261b3e0298d0ef4831d9857abd2dcea"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 7830,
+      "authorId": "user9815232",
+      "replyTo": 7826,
+      "createdUtc": "2021-08-10T20:51:12.000Z",
+      "editedUtc": null,
+      "textSha256": "e139038c14922baa0f5936853182bcce02b16cd9be7bd11f525feffd87175a71"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 7831,
+      "authorId": "user231061724",
+      "replyTo": null,
+      "createdUtc": "2021-08-11T10:11:13.000Z",
+      "editedUtc": null,
+      "textSha256": "486ed38d356b15be75de5b273fc50a8dba1dd8c8410b9c36fbd609c97c9f5110"
+    },
+    {
+      "chatId": 1166734859,
+      "id": 7832,
+      "authorId": "user9815232",
+      "replyTo": 7831,
+      "createdUtc": "2021-08-11T10:55:52.000Z",
+      "editedUtc": "2026-01-06T22:05:22.000Z",
+      "textSha256": "fe2f75fb98a383040604e138773d0234ce3480dac5ce9c700aad6600e41f2412"
+    }
+  ],
+  "edges": [
+    [
+      2910,
+      2906
+    ],
+    [
+      2911,
+      2910
+    ],
+    [
+      2918,
+      2911
+    ],
+    [
+      7830,
+      7826
+    ],
+    [
+      7832,
+      7831
+    ]
+  ],
+  "results": {
+    "wholeVersusSplitQuestionExplicitlyDeclined": true,
+    "lastCipherReplyOnlySaysSomethingHidden": true,
+    "onlineKeyDiscussionPresent": true,
+    "onlineEncryptedKeyQuestionHasAffirmativeLinkedReply": true,
+    "affirmationHasLaterEditMetadata": true,
+    "noSpecificCiphertextOrKdfSpecified": true,
+    "independentPythonEdgesAndHashesMatch": true
+  },
+  "conclusion": "The creator explicitly declines the whole-versus-distributed-key question. A later reply to the last-cipher question only confirms something hidden. The separate online-key conversation supports a puzzle-hidden key in its current wording without identifying a blob, serialization or share-combination rule.",
+  "limitations": "Export attribution and current text only; no edit history or cryptographic solution. No completeness claim about all creator statements. Do not infer a unique cryptographic mechanism from these replies.",
+  "counts": {
+    "sourceRecords": 8,
+    "replyEdges": 5,
+    "newPasswords": 0,
+    "aesDecryptions": 0
+  },
+  "kdf": null,
+  "next": "Keep whole-key and share models as unconfirmed alternatives; require a specific clue-bound consumer instead of treating these replies as endorsement of XOR/addition or a chosen envelope."
+}

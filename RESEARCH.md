@@ -63,6 +63,14 @@ relations computationally; their creator-intended meaning remains unverified.
 
 ## Next research run
 
+S161 separates key-location claims from share-model confirmation. Creator
+#2910 explicitly declines whether the complete key is at the end or divided
+across pieces; #2918 only says something is hidden in the last cipher. The
+later online-key exchange has a linked affirmative reply, edited in 2026,
+but identifies no ciphertext, serialization or share-combination operation.
+Neither whole-key nor distributed-key assumptions are established here.
+Do not infer XOR/addition or a particular blob from these remarks.
+
 S160 corrects an adjacent-thread conflation in a secondary source: creator
 "Que?" (#39234) replies to #39221, not the AES/yinyang question (#39233).
 The creator's next-phase sentence (#39237) does directly reply to that question
@@ -7433,3 +7441,43 @@ candidate requires verification without disclosing it.
   Neither this generic reply nor the unrelated Que? resolves the next
   transformation. Require source evidence for a concrete consumer before new
   cryptographic testing; no confirmed solution found.
+
+## S161 — 2026-12-18: key-location replies do not settle whole versus distributed key
+
+- Tested a source hypothesis relevant to the handoff's intertwined-key idea:
+  do creator replies establish that the complete key is directly in the last
+  phase-3.2 cipher, or that earlier pieces must combine? Reused the verified
+  [puzzle-chat export](https://raw.githubusercontent.com/AppleLamps/GSMG-CLEAN/main/telegram/ChatExport_2026-09-13_result.json),
+  retrieved **2026-11-28**, SHA-256
+  `22a837cf4ebc05786a8ffb8220688e634f361764f9f214de5710b06c9af0d505`.
+  No new retrieval; attribution remains an export claim.
+- Explicit chain **#2910 -> #2906**: a solver asks whether the complete key is
+  hidden in the final chapter or distributed across puzzle pieces. The creator
+  declines to answer because it would reveal too much. These records have no
+  edit metadata. This is direct evidence of an unanswered architecture question,
+  not confirmation of either architecture.
+- Follow-up **#2911 -> #2910**, **#2918 -> #2911**: the solver asks whether the
+  key is in the last decoded cipher of phase 3.2. The creator says at least
+  something must be hidden there. No edit metadata on either record; the
+  answer does not affirm that the something is the complete prize key. The
+  phrase last cipher alone also does not fingerprint a specific envelope.
+- Separate chain **#7830 -> #7826**: a solver says the creators do not store
+  the key online; the creator says they technically do. **#7832 -> #7831**
+  directly answers a question about an encrypted private key online, identifying
+  it as the one found by solving the puzzle. #7831 has no reply pointer to
+  #7830, so proximity is context rather than an exported edge. The affirmative
+  answer #7832 has edit metadata dated **2026-01-06**; no pre-edit wording was
+  recovered. No ciphertext, KDF, key encoding or share-combination rule appears
+  in these replies. This supports the current-text hidden-key claim without
+  establishing a particular mechanism.
+- Reproducer `research/audit-key-location-claims.cjs`; completed artifact
+  `research/key-location-claims-S161.json` binds generator/source hashes,
+  chat ID, eight text fingerprints, Unix-derived dates and five explicit edges.
+  Independent Python record flattening, hashing and reply extraction agree.
+  Zero new passwords or AES decryptions; KDF none; ciphertexts unchanged.
+  Original worker/sync inactive; checkpoint 128,000 words / 1,538,994 attempts
+  and inputs preserved. The previously pending S160 commit was pushed
+  successfully this run after GitHub connectivity recovered.
+- Next: do not upgrade these replies into a complete-key or two-share recipe.
+  Keep candidate consumers tied to independent clues and cryptographic
+  verification; no solution is confirmed.
